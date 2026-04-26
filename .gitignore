@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.coverage
+.mypy_cache/
+
+# OS
+.DS_Store
+
+# Project
+outputs/
+corpus/
+data/
+notebooks/
+
+# Large binary inputs
+*.pdf
+*.docx
+*.doc
+*.epub

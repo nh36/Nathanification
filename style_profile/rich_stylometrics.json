@@ -1,0 +1,46 @@
+{
+  "document_count": 112,
+  "total_words": 801664,
+  "lexical": {
+    "avg_type_token_ratio": 0.2942677913840807,
+    "avg_hapax_ratio": 0.17910995113349357,
+    "avg_word_length": 4.801614048200563,
+    "avg_long_words_ratio": 0.043766541238500205,
+    "avg_yules_k": 106.19640797947348,
+    "tibetan_terms_total": 807,
+    "sanskrit_terms_total": 2674,
+    "chinese_terms_total": 1572
+  },
+  "syntactic": {
+    "avg_sentence_length": 28.00856397856529,
+    "avg_sentence_length_std": 36.511531434913664,
+    "avg_clauses_per_sentence": 1.8491331810573641,
+    "avg_subordinate_clause_ratio": 0.020015809865186314,
+    "avg_parenthetical_density": 3.682970196735524
+  },
+  "discourse": {
+    "avg_connective_density": 0.5788105215412207,
+    "avg_hedging_density": 0.43479428562963796,
+    "avg_certainty_density": 0.21825412555460968,
+    "connective_totals": {
+      "additive": 473,
+      "adversative": 850,
+      "causal": 519,
+      "temporal": 717
+    }
+  },
+  "academic": {
+    "avg_citation_density": 0.6092653757348165,
+    "avg_first_person_singular": 0.5658176269598817,
+    "avg_first_person_plural": 0.3011674269441657,
+    "avg_passive_density": 0.5174567237735079,
+    "total_example_markers": 2707
+  },
+  "punctuation": {
+    "avg_comma_density": 6.95536340557778,
+    "avg_semicolon_density": 0.34446523479585206,
+    "avg_colon_density": 2.1139101207781663,
+    "avg_dash_density": 0.3047576407821052,
+    "avg_parenthesis_density": 3.6897512313009266
+  }
+}

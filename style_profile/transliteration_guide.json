@@ -1,0 +1,1316 @@
+{
+  "summary": {
+    "documents_analyzed": 112,
+    "languages_found": [
+      "tibetan",
+      "sanskrit",
+      "chinese",
+      "burmese"
+    ]
+  },
+  "tibetan": {
+    "primary_scheme": "Wylie",
+    "total_terms_found": 19959,
+    "unique_terms": 1122,
+    "top_terms": [
+      [
+        "pa",
+        1715
+      ],
+      [
+        "can",
+        1571
+      ],
+      [
+        "po",
+        1171
+      ],
+      [
+        "pres",
+        1143
+      ],
+      [
+        "btsan",
+        729
+      ],
+      [
+        "press",
+        419
+      ],
+      [
+        "las",
+        389
+      ],
+      [
+        "ni",
+        356
+      ],
+      [
+        "gyi",
+        317
+      ],
+      [
+        "gong",
+        305
+      ],
+      [
+        "being",
+        299
+      ],
+      [
+        "dang",
+        276
+      ],
+      [
+        "long",
+        273
+      ],
+      [
+        "kyi",
+        235
+      ],
+      [
+        "rje",
+        208
+      ],
+      [
+        "king",
+        194
+      ],
+      [
+        "pre",
+        175
+      ],
+      [
+        "gyis",
+        171
+      ],
+      [
+        "mang",
+        162
+      ],
+      [
+        "brill",
+        150
+      ],
+      [
+        "brtsan",
+        147
+      ],
+      [
+        "jong",
+        132
+      ],
+      [
+        "song",
+        128
+      ],
+      [
+        "bla",
+        127
+      ],
+      [
+        "sku",
+        126
+      ],
+      [
+        "spread",
+        117
+      ],
+      [
+        "wang",
+        109
+      ],
+      [
+        "lde",
+        107
+      ],
+      [
+        "brag",
+        104
+      ],
+      [
+        "dag",
+        104
+      ]
+    ],
+    "diacritics_used": {
+      "ü": 62,
+      "ä": 65,
+      "ö": 60,
+      "ï": 20,
+      "ë": 5
+    },
+    "by_audience": {
+      "tibetan_specialist": [
+        [
+          "pa",
+          1217
+        ],
+        [
+          "pres",
+          1056
+        ],
+        [
+          "po",
+          943
+        ],
+        [
+          "btsan",
+          684
+        ],
+        [
+          "can",
+          569
+        ],
+        [
+          "las",
+          356
+        ],
+        [
+          "gyi",
+          288
+        ],
+        [
+          "ni",
+          285
+        ],
+        [
+          "dang",
+          247
+        ],
+        [
+          "kyi",
+          200
+        ]
+      ],
+      "comparative": [
+        [
+          "can",
+          1002
+        ],
+        [
+          "pa",
+          498
+        ],
+        [
+          "press",
+          279
+        ],
+        [
+          "po",
+          228
+        ],
+        [
+          "gong",
+          195
+        ],
+        [
+          "long",
+          167
+        ],
+        [
+          "being",
+          134
+        ],
+        [
+          "pre",
+          128
+        ],
+        [
+          "brill",
+          123
+        ],
+        [
+          "song",
+          99
+        ]
+      ]
+    },
+    "by_period": {
+      "early": [
+        [
+          "pa",
+          299
+        ],
+        [
+          "can",
+          125
+        ],
+        [
+          "po",
+          95
+        ],
+        [
+          "press",
+          76
+        ],
+        [
+          "dang",
+          65
+        ],
+        [
+          "btsan",
+          64
+        ],
+        [
+          "rang",
+          49
+        ],
+        [
+          "gong",
+          46
+        ],
+        [
+          "mang",
+          45
+        ],
+        [
+          "long",
+          41
+        ]
+      ],
+      "middle": [
+        [
+          "pres",
+          1082
+        ],
+        [
+          "pa",
+          1005
+        ],
+        [
+          "po",
+          912
+        ],
+        [
+          "can",
+          881
+        ],
+        [
+          "btsan",
+          588
+        ],
+        [
+          "las",
+          324
+        ],
+        [
+          "gyi",
+          268
+        ],
+        [
+          "press",
+          261
+        ],
+        [
+          "gong",
+          242
+        ],
+        [
+          "being",
+          195
+        ]
+      ],
+      "recent": [
+        [
+          "can",
+          565
+        ],
+        [
+          "pa",
+          411
+        ],
+        [
+          "ni",
+          186
+        ],
+        [
+          "po",
+          164
+        ],
+        [
+          "dang",
+          85
+        ],
+        [
+          "press",
+          82
+        ],
+        [
+          "btsan",
+          77
+        ],
+        [
+          "song",
+          66
+        ],
+        [
+          "brill",
+          66
+        ],
+        [
+          "being",
+          64
+        ]
+      ]
+    },
+    "notes": [
+      "Uses diacritics: {'ü': 62, 'ä': 65, 'ö': 60, 'ï': 20, 'ë': 5}",
+      "Comparative-only terms: ['dzong', 'brilll', 'sran', \"'ing\", \"'see\", 'drjen', \"mm'kers\", 'seung', 'drel', 'broo']",
+      "Specialist-only terms: ['bzung', 'bskul', 'sngo', 'mngon', 'bsnyungs', 'tseng', 'dgri', 'bskyal', 'gzing', 'bskrab']",
+      "Transliteration practices have evolved over time"
+    ]
+  },
+  "sanskrit": {
+    "primary_scheme": "IAST",
+    "total_terms_found": 12175,
+    "unique_terms": 2957,
+    "top_terms": [
+      [
+        "daṅ",
+        340
+      ],
+      [
+        "ḥ",
+        318
+      ],
+      [
+        "ḥdug",
+        128
+      ],
+      [
+        "gśegs",
+        116
+      ],
+      [
+        "yaṅ",
+        114
+      ],
+      [
+        "Ḥphags",
+        107
+      ],
+      [
+        "ṅa",
+        107
+      ],
+      [
+        "ḥdun",
+        95
+      ],
+      [
+        "ḥo",
+        89
+      ],
+      [
+        "śig",
+        88
+      ],
+      [
+        "ḥi",
+        87
+      ],
+      [
+        "paḥi",
+        79
+      ],
+      [
+        "gnaṅ",
+        78
+      ],
+      [
+        "źiṅ",
+        72
+      ],
+      [
+        "bkaḥ",
+        72
+      ],
+      [
+        "kyaṅ",
+        69
+      ],
+      [
+        "baḥi",
+        64
+      ],
+      [
+        "Dbaḥs",
+        61
+      ],
+      [
+        "ḥdi",
+        60
+      ],
+      [
+        "ṅan",
+        60
+      ],
+      [
+        "Mdzaṅs",
+        56
+      ],
+      [
+        "gaṅ",
+        55
+      ],
+      [
+        "Zhūxī",
+        55
+      ],
+      [
+        "gñis",
+        53
+      ],
+      [
+        "xiéshēng",
+        53
+      ],
+      [
+        "ḥĭ",
+        47
+      ],
+      [
+        "ḥA",
+        47
+      ],
+      [
+        "Rāī",
+        47
+      ],
+      [
+        "naṅ",
+        43
+      ],
+      [
+        "Rkoṅ",
+        43
+      ]
+    ],
+    "diacritics_used": {
+      "Ś": 52,
+      "ā": 1654,
+      "ś": 749,
+      "ī": 679,
+      "ṅ": 4229,
+      "ō": 424,
+      "ū": 416,
+      "ṣ": 112,
+      "ñ": 690,
+      "ṃ": 198,
+      "ṇ": 94,
+      "ḥ": 3877,
+      "ṭ": 218,
+      "Ṭ": 2,
+      "ṛ": 17,
+      "ḍ": 129,
+      "Ā": 10,
+      "Ḥ": 187,
+      "Ṅ": 28,
+      "Ñ": 53,
+      "ḷ": 1,
+      "ē": 165,
+      "Ḍ": 2,
+      "Ṛ": 2,
+      "Ō": 4
+    },
+    "by_audience": {
+      "tibetan_specialist": [
+        [
+          "daṅ",
+          281
+        ],
+        [
+          "ḥ",
+          151
+        ],
+        [
+          "ḥdug",
+          123
+        ],
+        [
+          "gśegs",
+          108
+        ],
+        [
+          "yaṅ",
+          101
+        ],
+        [
+          "ṅa",
+          96
+        ],
+        [
+          "ḥdun",
+          95
+        ],
+        [
+          "ḥo",
+          83
+        ],
+        [
+          "ḥi",
+          77
+        ],
+        [
+          "śig",
+          75
+        ]
+      ],
+      "comparative": [
+        [
+          "ḥ",
+          167
+        ],
+        [
+          "Ḥphags",
+          102
+        ],
+        [
+          "daṅ",
+          59
+        ],
+        [
+          "Zhūxī",
+          55
+        ],
+        [
+          "xiéshēng",
+          53
+        ],
+        [
+          "Rāī",
+          47
+        ],
+        [
+          "Ña",
+          39
+        ],
+        [
+          "Rkoṅ",
+          34
+        ],
+        [
+          "ś",
+          31
+        ],
+        [
+          "ḅiṃḥ",
+          26
+        ]
+      ]
+    },
+    "by_period": {
+      "early": [
+        [
+          "ḥ",
+          176
+        ],
+        [
+          "Ḥphags",
+          104
+        ],
+        [
+          "Mngaḥ",
+          25
+        ],
+        [
+          "Gō",
+          12
+        ],
+        [
+          "Saitō",
+          12
+        ],
+        [
+          "ḥo",
+          8
+        ],
+        [
+          "Someśvara",
+          7
+        ],
+        [
+          "ḥod",
+          7
+        ],
+        [
+          "ḥwa",
+          6
+        ],
+        [
+          "rteḥu",
+          6
+        ]
+      ],
+      "middle": [
+        [
+          "daṅ",
+          230
+        ],
+        [
+          "ḥdug",
+          125
+        ],
+        [
+          "ḥ",
+          102
+        ],
+        [
+          "ṅa",
+          101
+        ],
+        [
+          "ḥdun",
+          95
+        ],
+        [
+          "gśegs",
+          82
+        ],
+        [
+          "ḥo",
+          65
+        ],
+        [
+          "yaṅ",
+          64
+        ],
+        [
+          "śig",
+          63
+        ],
+        [
+          "paḥi",
+          62
+        ]
+      ],
+      "recent": [
+        [
+          "daṅ",
+          110
+        ],
+        [
+          "Zhūxī",
+          55
+        ],
+        [
+          "gnaṅ",
+          53
+        ],
+        [
+          "yaṅ",
+          50
+        ],
+        [
+          "xiéshēng",
+          49
+        ],
+        [
+          "ḥ",
+          40
+        ],
+        [
+          "gśegs",
+          34
+        ],
+        [
+          "bkaḥ",
+          30
+        ],
+        [
+          "loṅ",
+          26
+        ],
+        [
+          "baḥi",
+          26
+        ]
+      ]
+    },
+    "notes": [
+      "Most common IAST diacritics: [('ṅ', 4229), ('ḥ', 3877), ('ā', 1654), ('ś', 749), ('ñ', 690), ('ī', 679), ('ō', 424), ('ū', 416), ('ṭ', 218), ('ṃ', 198)]"
+    ]
+  },
+  "chinese": {
+    "primary_scheme": "Pinyin (with tone marks)",
+    "total_terms_found": 3903,
+    "unique_terms": 1526,
+    "top_terms": [
+      [
+        "tibétain",
+        101
+      ],
+      [
+        "à",
+        87
+      ],
+      [
+        "Róna",
+        85
+      ],
+      [
+        "Leggbó",
+        61
+      ],
+      [
+        "Rāma",
+        42
+      ],
+      [
+        "Wáng",
+        35
+      ],
+      [
+        "Hàn",
+        30
+      ],
+      [
+        "Géza",
+        28
+      ],
+      [
+        "kkú",
+        28
+      ],
+      [
+        "ètti",
+        28
+      ],
+      [
+        "Bibliothèque",
+        27
+      ],
+      [
+        "kenkyū",
+        27
+      ],
+      [
+        "tibétaine",
+        26
+      ],
+      [
+        "Shìga",
+        24
+      ],
+      [
+        "tibétaines",
+        23
+      ],
+      [
+        "Givón",
+        21
+      ],
+      [
+        "Cerrón",
+        21
+      ],
+      [
+        "Études",
+        19
+      ],
+      [
+        "Kenkyū",
+        19
+      ],
+      [
+        "tōng",
+        19
+      ],
+      [
+        "András",
+        18
+      ],
+      [
+        "Tibétaines",
+        18
+      ],
+      [
+        "sūtra",
+        18
+      ],
+      [
+        "phonétique",
+        18
+      ],
+      [
+        "iì",
+        18
+      ],
+      [
+        "impériale",
+        17
+      ],
+      [
+        "École",
+        17
+      ],
+      [
+        "Lì",
+        17
+      ],
+      [
+        "Dài",
+        17
+      ],
+      [
+        "Gō",
+        16
+      ]
+    ],
+    "diacritics_used": {
+      "ā": 633,
+      "è": 261,
+      "é": 1007,
+      "ǐ": 41,
+      "à": 267,
+      "ó": 280,
+      "ú": 85,
+      "á": 208,
+      "ō": 224,
+      "É": 73,
+      "ī": 146,
+      "ū": 204,
+      "À": 4,
+      "ò": 24,
+      "ù": 58,
+      "ì": 154,
+      "í": 107,
+      "Á": 3,
+      "ě": 10,
+      "ǔ": 24,
+      "ē": 43,
+      "Ā": 3,
+      "È": 1,
+      "ǎ": 31,
+      "Ó": 2,
+      "ǒ": 5,
+      "Ō": 4,
+      "ǘ": 1
+    },
+    "by_audience": {
+      "tibetan_specialist": [
+        [
+          "tibétain",
+          78
+        ],
+        [
+          "Róna",
+          62
+        ],
+        [
+          "Leggbó",
+          61
+        ],
+        [
+          "à",
+          59
+        ],
+        [
+          "Rāma",
+          38
+        ],
+        [
+          "kkú",
+          28
+        ],
+        [
+          "ètti",
+          28
+        ],
+        [
+          "tibétaines",
+          18
+        ],
+        [
+          "tibétaine",
+          18
+        ],
+        [
+          "iì",
+          18
+        ]
+      ],
+      "comparative": [
+        [
+          "Wáng",
+          35
+        ],
+        [
+          "Hàn",
+          30
+        ],
+        [
+          "à",
+          28
+        ],
+        [
+          "Shìga",
+          24
+        ],
+        [
+          "Róna",
+          23
+        ],
+        [
+          "tibétain",
+          23
+        ],
+        [
+          "Givón",
+          21
+        ],
+        [
+          "Cerrón",
+          21
+        ],
+        [
+          "tōng",
+          19
+        ],
+        [
+          "kenkyū",
+          18
+        ]
+      ]
+    },
+    "by_period": {
+      "early": [
+        [
+          "Leggbó",
+          61
+        ],
+        [
+          "Róna",
+          45
+        ],
+        [
+          "kkú",
+          28
+        ],
+        [
+          "ètti",
+          28
+        ],
+        [
+          "à",
+          22
+        ],
+        [
+          "iì",
+          18
+        ],
+        [
+          "Széchenyi",
+          16
+        ],
+        [
+          "nyína",
+          16
+        ],
+        [
+          "yǐng",
+          16
+        ],
+        [
+          "è",
+          15
+        ]
+      ],
+      "middle": [
+        [
+          "tibétain",
+          76
+        ],
+        [
+          "à",
+          59
+        ],
+        [
+          "Rāma",
+          39
+        ],
+        [
+          "Róna",
+          34
+        ],
+        [
+          "Givón",
+          21
+        ],
+        [
+          "Géza",
+          20
+        ],
+        [
+          "Cerrón",
+          19
+        ],
+        [
+          "tibétaine",
+          18
+        ],
+        [
+          "Bibliothèque",
+          17
+        ],
+        [
+          "tibétaines",
+          15
+        ]
+      ],
+      "recent": [
+        [
+          "Wáng",
+          35
+        ],
+        [
+          "Shìga",
+          24
+        ],
+        [
+          "Hàn",
+          23
+        ],
+        [
+          "tōng",
+          19
+        ],
+        [
+          "Dài",
+          15
+        ],
+        [
+          "kenkyū",
+          14
+        ],
+        [
+          "zhī",
+          14
+        ],
+        [
+          "pét",
+          13
+        ],
+        [
+          "Lì",
+          13
+        ],
+        [
+          "Shī",
+          13
+        ]
+      ]
+    },
+    "notes": [
+      "Common romanized terms: ['tibétain', 'à', 'Róna', 'Leggbó', 'Rāma', 'Wáng', 'Hàn', 'Géza', 'kkú', 'ètti', 'Bibliothèque', 'kenkyū', 'tibétaine', 'Shìga', 'tibétaines', 'Givón', 'Cerrón', 'Études', 'Kenkyū', 'tōng']"
+    ]
+  },
+  "burmese": {
+    "primary_scheme": "MLC-based",
+    "total_terms_found": 11618,
+    "unique_terms": 1191,
+    "top_terms": [
+      [
+        "btsan",
+        729
+      ],
+      [
+        "following",
+        679
+      ],
+      [
+        "thus",
+        464
+      ],
+      [
+        "school",
+        412
+      ],
+      [
+        "himalayan",
+        384
+      ],
+      [
+        "gyi",
+        318
+      ],
+      [
+        "nominalization",
+        238
+      ],
+      [
+        "sanskrit",
+        231
+      ],
+      [
+        "minister",
+        220
+      ],
+      [
+        "scholars",
+        190
+      ],
+      [
+        "nominalizer",
+        180
+      ],
+      [
+        "gyis",
+        171
+      ],
+      [
+        "winter",
+        150
+      ],
+      [
+        "nominalized",
+        150
+      ],
+      [
+        "rtsan",
+        148
+      ],
+      [
+        "brtsan",
+        147
+      ],
+      [
+        "rhyming",
+        124
+      ],
+      [
+        "nominal",
+        110
+      ],
+      [
+        "mind",
+        103
+      ],
+      [
+        "choice",
+        100
+      ],
+      [
+        "chos",
+        92
+      ],
+      [
+        "nominalizations",
+        87
+      ],
+      [
+        "diminutive",
+        85
+      ],
+      [
+        "myazedi",
+        79
+      ],
+      [
+        "examination",
+        74
+      ],
+      [
+        "rtsang",
+        73
+      ],
+      [
+        "thurgood",
+        68
+      ],
+      [
+        "himalayas",
+        67
+      ],
+      [
+        "scholarship",
+        64
+      ],
+      [
+        "thu",
+        64
+      ]
+    ],
+    "notes": [
+      "Common terms: ['btsan', 'following', 'thus', 'school', 'himalayan', 'gyi', 'nominalization', 'sanskrit', 'minister', 'scholars', 'nominalizer', 'gyis', 'winter', 'nominalized', 'rtsan', 'brtsan', 'rhyming', 'nominal', 'mind', 'choice']"
+    ]
+  },
+  "recommendations": [
+    {
+      "language": "Tibetan",
+      "scheme": "Wylie transliteration",
+      "conventions": [
+        "Use apostrophe (') for achung (འ)",
+        "Maintain syllable boundaries with spaces or periods",
+        "Preserve tsheg points as periods in technical contexts"
+      ],
+      "examples": [
+        [
+          "bka' 'gyur",
+          "Kangyur"
+        ],
+        [
+          "bstan 'gyur",
+          "Tengyur"
+        ],
+        [
+          "dge lugs",
+          "Geluk"
+        ]
+      ]
+    },
+    {
+      "language": "Sanskrit",
+      "scheme": "IAST (International Alphabet of Sanskrit Transliteration)",
+      "conventions": [
+        "Use full IAST diacritics in scholarly contexts",
+        "Maintain consistent use of retroflex markers (ṭ, ḍ, ṇ)",
+        "Use ṃ for anusvāra, ḥ for visarga"
+      ],
+      "examples": [
+        [
+          "dharma",
+          "dharma (no diacritics needed)"
+        ],
+        [
+          "saṃskṛta",
+          "Sanskrit (with retroflex ṛ)"
+        ],
+        [
+          "śūnyatā",
+          "emptiness (with palatal ś)"
+        ]
+      ]
+    },
+    {
+      "language": "Chinese",
+      "scheme": "Pinyin with tone marks",
+      "conventions": [
+        "Use Hanyu Pinyin for Modern Standard Chinese",
+        "Include tone marks in running text",
+        "Capitalize proper nouns"
+      ],
+      "examples": [
+        [
+          "Zhōngguó",
+          "China (with tones)"
+        ],
+        [
+          "Hànyǔ",
+          "Chinese language"
+        ]
+      ]
+    },
+    {
+      "language": "Burmese",
+      "scheme": "MLC-based romanization",
+      "conventions": [
+        "Use Myanmar Language Commission conventions as baseline",
+        "Mark tones where relevant for linguistic discussion",
+        "Use 'ky-' for palatal initials, not 'c-'"
+      ]
+    }
+  ]
+}

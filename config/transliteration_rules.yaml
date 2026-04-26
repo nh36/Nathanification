@@ -1,0 +1,75 @@
+# Nathanification Machine - Transliteration Rules
+# Rules for checking transliteration consistency
+
+# Tibetan transliteration schemes
+tibetan:
+  preferred_scheme: "wylie"
+  schemes:
+    wylie:
+      description: "Extended Wylie transliteration (THL standard)"
+      examples:
+        - "bsgrubs" 
+        - "mdzad"
+        - "'phags"
+      markers:
+        - "'" # achung
+        - "'" # prefix marker (different from achung)
+    
+    # Common inconsistencies to flag
+    inconsistencies:
+      - {wrong: "ü", correct: "u with umlaut should be noted"}
+      - {wrong: "ö", correct: "o with umlaut should be noted"}
+
+# Sanskrit transliteration
+sanskrit:
+  preferred_scheme: "iast"
+  schemes:
+    iast:
+      description: "International Alphabet of Sanskrit Transliteration"
+      markers:
+        - "ā"
+        - "ī" 
+        - "ū"
+        - "ṛ"
+        - "ṃ"
+        - "ḥ"
+        - "ś"
+        - "ṣ"
+        - "ñ"
+        - "ṅ"
+        - "ṭ"
+        - "ḍ"
+        - "ṇ"
+
+# Middle Chinese notation
+middle_chinese:
+  preferred_scheme: "baxter_sagart"
+  notes:
+    - "Use angle brackets for OC reconstructions"
+    - "Use asterisk for proto-forms"
+
+# Burmese transliteration  
+burmese:
+  preferred_scheme: "okell"
+  notes:
+    - "Maintain consistency within document"
+    - "Note transcription vs transliteration distinction"
+
+# General rules
+general:
+  # Original script policy
+  original_script:
+    policy: "prefer_with_transliteration"
+    description: "Include original script where relevant, followed by transliteration"
+  
+  # Italics policy
+  italics:
+    foreign_terms: true
+    transliterations: true
+    reconstructed_forms: true
+  
+  # Consistency checks
+  consistency:
+    - "Same word should use same transliteration throughout document"
+    - "Choose one scheme and maintain it"
+    - "Note scheme used if non-standard"

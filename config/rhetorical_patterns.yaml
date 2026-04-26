@@ -1,0 +1,96 @@
+# Nathanification Machine - Rhetorical Patterns
+# Characteristic rhetorical moves in Nathan's prose
+
+# Opening patterns (for articles/chapters)
+openings:
+  preferred:
+    - type: "direct_claim"
+      description: "Open with a substantive claim or observation"
+      example: "The Tibetan verb 'to write' presents an unusual pattern..."
+    - type: "problem_statement"
+      description: "Open with a clear statement of the problem"
+      example: "Previous analyses of X have failed to account for Y."
+    - type: "evidence_first"
+      description: "Open with striking evidence"
+      example: "Consider the following alternation..."
+      
+  dispreferred:
+    - type: "generic_importance"
+      description: "Generic claims about importance of the topic"
+      patterns:
+        - "X is an important topic"
+        - "X has attracted much attention"
+        - "X is a fascinating subject"
+      suggestion: "Be specific about what makes the topic important"
+    - type: "historical_survey_opening"
+      description: "Long historical surveys before stating the point"
+      suggestion: "State the point first, then provide background as needed"
+
+# Argumentation patterns
+argumentation:
+  evidence_presentation:
+    - "Direct citation of data"
+    - "Comparative evidence from related languages"
+    - "Historical attestation"
+    - "Philological analysis"
+    
+  counterargument_handling:
+    style: "direct_but_respectful"
+    patterns:
+      - "Against this view..."
+      - "This analysis is untenable because..."
+      - "While X argues Y, the evidence suggests..."
+      - "The difficulty with this proposal is..."
+    avoid:
+      - "With all due respect..."
+      - "While I appreciate the effort..."
+      - "Some might say..."
+
+# Conclusion patterns  
+conclusions:
+  preferred:
+    - type: "sharpened_claim"
+      description: "Restate main claim with additional force"
+    - type: "implications"
+      description: "Draw out implications for the field"
+    - type: "remaining_questions"
+      description: "Note what remains to be investigated"
+      
+  dispreferred:
+    - type: "mere_summary"
+      description: "Simply restating what was said"
+      suggestion: "Add analytical value in the conclusion"
+    - type: "excessive_hedging"
+      description: "Undermining claims at the end"
+      suggestion: "Maintain confidence in well-supported claims"
+
+# Citation integration
+citations:
+  preferred_patterns:
+    - "As X (YEAR) demonstrates..."
+    - "X (YEAR: PAGE) argues that..."
+    - "Following X (YEAR)..."
+    - "Contra X (YEAR)..."
+    
+  dispreferred_patterns:
+    - "According to X..."  # too weak
+    - "X says that..."     # too informal
+    
+  notes:
+    - "Integrate citations into argument flow"
+    - "Cite specific pages for specific claims"
+    - "Distinguish 'following X' from 'X argues'"
+
+# Paragraph structure
+paragraphs:
+  preferred:
+    - "Topic sentence followed by evidence and analysis"
+    - "Clear logical progression"
+    - "One main point per paragraph"
+    
+  flags:
+    - type: "overlong"
+      threshold: 300  # words
+      suggestion: "Consider breaking into multiple paragraphs"
+    - type: "single_sentence"
+      suggestion: "Develop the point or combine with adjacent paragraph"

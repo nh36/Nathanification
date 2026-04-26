@@ -1,0 +1,44 @@
+{
+  "sentence_length_mean": {
+    "values": {
+      "article": 15.374,
+      "dissertation": 20.471,
+      "book_chapter": 22.249,
+      "review": 17.412
+    },
+    "deviations_percent": {
+      "article": -18.6,
+      "dissertation": 8.4,
+      "book_chapter": 17.9,
+      "review": -7.8
+    }
+  },
+  "passive_density": {
+    "values": {
+      "article": 0.505,
+      "dissertation": 0.887,
+      "book_chapter": 0.667,
+      "review": 0.499
+    },
+    "deviations_percent": {
+      "article": -21.1,
+      "dissertation": 38.7,
+      "book_chapter": 4.3,
+      "review": -21.9
+    }
+  },
+  "first_person_singular_density": {
+    "values": {
+      "article": 2.575,
+      "dissertation": 1.401,
+      "book_chapter": 2.746,
+      "review": 3.567
+    },
+    "deviations_percent": {
+      "article": 0.1,
+      "dissertation": -45.5,
+      "book_chapter": 6.8,
+      "review": 38.7
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "semicolon_density": {
+    "mean": 3.694,
+    "std": 1.523,
+    "cv": 0.412,
+    "min": 1.719,
+    "max": 7.337
+  },
+  "colon_density": {
+    "mean": 22.665,
+    "std": 12.89,
+    "cv": 0.569,
+    "min": 12.175,
+    "max": 72.038
+  },
+  "first_person_singular_density": {
+    "mean": 2.973,
+    "std": 2.372,
+    "cv": 0.798,
+    "min": 0.367,
+    "max": 11.877
+  },
+  "first_person_plural_density": {
+    "mean": 2.661,
+    "std": 2.553,
+    "cv": 0.96,
+    "min": 0.239,
+    "max": 11.555
+  }
+}

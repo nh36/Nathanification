@@ -1,0 +1,179 @@
+# Nathanification Machine - Dispreferred Phrases
+# Phrases to flag and suggest alternatives
+
+# Generic academic padding (vague, adds no content)
+academic_padding:
+  - pattern: "it is important to note that"
+    severity: medium
+    suggestion: "Delete or replace with direct statement"
+  - pattern: "it should be noted that"
+    severity: medium
+    suggestion: "Delete and state directly"
+  - pattern: "it is worth mentioning that"
+    severity: low
+    suggestion: "State directly"
+  - pattern: "it goes without saying"
+    severity: high
+    suggestion: "Delete entirely"
+  - pattern: "needless to say"
+    severity: high
+    suggestion: "Delete entirely"
+  - pattern: "as we all know"
+    severity: high
+    suggestion: "Delete or provide citation"
+
+# AI-generated prose markers (characteristic of LLM output)
+ai_markers:
+  - pattern: "delve into"
+    severity: high
+    suggestion: "Use 'examine', 'analyze', or 'investigate'"
+  - pattern: "delves into"
+    severity: high
+    suggestion: "Use 'examines', 'analyzes', or 'investigates'"
+  - pattern: "it's important to"
+    severity: medium
+    suggestion: "State directly without preamble"
+  - pattern: "it's worth noting"
+    severity: medium
+    suggestion: "State directly"
+  - pattern: "in this context"
+    severity: low
+    suggestion: "Often deletable"
+  - pattern: "in today's world"
+    severity: high
+    suggestion: "Delete or be specific"
+  - pattern: "crucial role"
+    severity: medium
+    suggestion: "Be specific about the role"
+  - pattern: "play a crucial role"
+    severity: high
+    suggestion: "Be specific about the contribution"
+  - pattern: "rich tapestry"
+    severity: high
+    suggestion: "Delete metaphor; be concrete"
+  - pattern: "a testament to"
+    severity: medium
+    suggestion: "Be direct about the evidence"
+  - pattern: "pave the way"
+    severity: medium
+    suggestion: "Be specific about the contribution"
+  - pattern: "at the heart of"
+    severity: medium
+    suggestion: "Use 'central to' or be more specific"
+  - pattern: "dive deep"
+    severity: high
+    suggestion: "Use 'examine closely' or 'analyze'"
+  - pattern: "leverage"
+    severity: medium
+    suggestion: "Use 'use', 'employ', or be specific"
+  - pattern: "utilize"
+    severity: low
+    suggestion: "Use 'use'"
+  - pattern: "impactful"
+    severity: medium
+    suggestion: "Be specific about the effect"
+  - pattern: "navigate the complexities"
+    severity: high
+    suggestion: "Be specific about the difficulty"
+  - pattern: "shed light on"
+    severity: medium
+    suggestion: "Use 'clarify', 'explain', or 'illuminate'"
+  - pattern: "take a closer look"
+    severity: medium
+    suggestion: "Use 'examine' or 'analyze'"
+  - pattern: "embark on"
+    severity: medium
+    suggestion: "Use 'begin' or 'undertake'"
+  - pattern: "firstly"
+    severity: low
+    suggestion: "Use 'first'"
+  - pattern: "secondly"
+    severity: low
+    suggestion: "Use 'second'"
+  - pattern: "additionally"
+    severity: low
+    suggestion: "Use 'also' or 'moreover'"
+  - pattern: "furthermore"
+    severity: low
+    suggestion: "Often deletable; consider 'moreover'"
+  - pattern: "in conclusion"
+    severity: low
+    suggestion: "Often deletable in academic prose"
+
+# Weak hedging (excessive qualification)
+weak_hedging:
+  - pattern: "somewhat"
+    severity: low
+    suggestion: "Be more precise or delete"
+  - pattern: "quite"
+    severity: low
+    suggestion: "Often deletable or imprecise"
+  - pattern: "rather"
+    severity: low
+    suggestion: "Be more precise"
+  - pattern: "fairly"
+    severity: low
+    suggestion: "Be more precise or delete"
+  - pattern: "perhaps"
+    severity: low
+    suggestion: "Consider if hedge is necessary"
+
+# Contemporary jargon (fashionable but often empty)
+contemporary_jargon:
+  - pattern: "problematize"
+    severity: medium
+    suggestion: "Use 'question', 'challenge', or be specific"
+  - pattern: "unpack"
+    severity: medium
+    suggestion: "Use 'analyze', 'examine', or 'explain'"
+  - pattern: "foreground"
+    severity: medium
+    suggestion: "Use 'emphasize' or 'highlight'"
+  - pattern: "decentering"
+    severity: medium
+    suggestion: "Be specific about what is being done"
+  - pattern: "situate"
+    severity: low
+    suggestion: "Use 'place' or 'locate'"
+  - pattern: "interrogate"
+    severity: medium
+    suggestion: "Use 'question', 'examine', or 'analyze'"
+  - pattern: "gesture toward"
+    severity: medium
+    suggestion: "Use 'suggest', 'indicate', or be direct"
+
+# Nominalization patterns (often weaker than verbal forms)
+nominalizations:
+  - pattern: "make a determination"
+    severity: medium
+    suggestion: "Use 'determine'"
+  - pattern: "provide an explanation"
+    severity: medium
+    suggestion: "Use 'explain'"
+  - pattern: "offer a description"
+    severity: medium
+    suggestion: "Use 'describe'"
+  - pattern: "conduct an analysis"
+    severity: medium
+    suggestion: "Use 'analyze'"
+  - pattern: "perform an examination"
+    severity: medium
+    suggestion: "Use 'examine'"
+  - pattern: "give consideration to"
+    severity: medium
+    suggestion: "Use 'consider'"
+
+# Empty intensifiers
+empty_intensifiers:
+  - pattern: "very unique"
+    severity: high
+    suggestion: "Use 'unique' (absolute term)"
+  - pattern: "extremely important"
+    severity: medium
+    suggestion: "Be specific about importance"
+  - pattern: "highly significant"
+    severity: medium
+    suggestion: "Be specific about significance"
+  - pattern: "absolutely essential"
+    severity: medium
+    suggestion: "Use 'essential'"

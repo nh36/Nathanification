@@ -1,0 +1,2201 @@
+{
+  "periods": {
+    "early": {
+      "total_documents": 55,
+      "total_words": 362663,
+      "total_sentences": 17025,
+      "total_paragraphs": 2245,
+      "sentence_length_mean": 21.301791483113067,
+      "sentence_length_median": 14,
+      "sentence_length_std": 27.862063946165435,
+      "sentence_length_min": 1,
+      "sentence_length_max": 501,
+      "paragraph_length_mean": 161.54253897550112,
+      "sentences_per_paragraph_mean": 7.583518930957684,
+      "passive_density": 0.6112350418848389,
+      "passive_total": 2216,
+      "semicolon_density": 3.317129125386378,
+      "colon_density": 23.208874354428218,
+      "parenthesis_density": 31.781571321033578,
+      "dash_density": 1.6296120640925598,
+      "type_token_ratio": 0.28698,
+      "hapax_ratio": 0.7230120565893093,
+      "first_person_singular_density": 2.509216545387867,
+      "first_person_plural_density": 0.7693092485310054,
+      "non_latin_density": 101.24692863130177,
+      "scripts_found": {
+        "latin": 1623326,
+        "other": 105461,
+        "chinese": 69792,
+        "cyrillic": 4373,
+        "tibetan": 1949,
+        "greek": 1200,
+        "arabic": 87,
+        "devanagari": 10
+      },
+      "top_words": [
+        [
+          "tibetan",
+          3507
+        ],
+        [
+          "old",
+          1422
+        ],
+        [
+          "initial",
+          701
+        ],
+        [
+          "letter",
+          686
+        ],
+        [
+          "word",
+          628
+        ],
+        [
+          "two",
+          492
+        ],
+        [
+          "chinese",
+          491
+        ],
+        [
+          "languages",
+          480
+        ],
+        [
+          "written",
+          473
+        ],
+        [
+          "his",
+          469
+        ],
+        [
+          "words",
+          419
+        ],
+        [
+          "glottal",
+          389
+        ],
+        [
+          "they",
+          347
+        ],
+        [
+          "does",
+          344
+        ],
+        [
+          "language",
+          338
+        ],
+        [
+          "used",
+          337
+        ],
+        [
+          "use",
+          333
+        ],
+        [
+          "voiced",
+          324
+        ],
+        [
+          "evidence",
+          310
+        ],
+        [
+          "examples",
+          308
+        ],
+        [
+          "voiceless",
+          301
+        ],
+        [
+          "between",
+          300
+        ],
+        [
+          "phonetic",
+          295
+        ],
+        [
+          "before",
+          290
+        ],
+        [
+          "vowel",
+          283
+        ],
+        [
+          "first",
+          281
+        ],
+        [
+          "represents",
+          281
+        ],
+        [
+          "mongolian",
+          278
+        ],
+        [
+          "che",
+          277
+        ],
+        [
+          "where",
+          276
+        ],
+        [
+          "stop",
+          274
+        ],
+        [
+          "value",
+          267
+        ],
+        [
+          "because",
+          266
+        ],
+        [
+          "des",
+          265
+        ],
+        [
+          "sound",
+          262
+        ],
+        [
+          "line",
+          261
+        ],
+        [
+          "final",
+          246
+        ],
+        [
+          "following",
+          243
+        ],
+        [
+          "rather",
+          240
+        ],
+        [
+          "central",
+          240
+        ],
+        [
+          "same",
+          239
+        ],
+        [
+          "case",
+          239
+        ],
+        [
+          "syllable",
+          235
+        ],
+        [
+          "consonants",
+          235
+        ],
+        [
+          "must",
+          232
+        ],
+        [
+          "most",
+          232
+        ],
+        [
+          "verb",
+          229
+        ],
+        [
+          "three",
+          225
+        ],
+        [
+          "dans",
+          222
+        ],
+        [
+          "both",
+          220
+        ]
+      ],
+      "top_bigrams": [
+        [
+          "old tibetan",
+          1051
+        ],
+        [
+          "glottal stop",
+          215
+        ],
+        [
+          "use of",
+          210
+        ],
+        [
+          "does not",
+          196
+        ],
+        [
+          "(hua 2001:",
+          189
+        ],
+        [
+          "* *",
+          187
+        ],
+        [
+          "/ /",
+          170
+        ],
+        [
+          "(qu and",
+          168
+        ],
+        [
+          "tang 1983:",
+          168
+        ],
+        [
+          "written tibetan",
+          165
+        ],
+        [
+          ". .",
+          160
+        ],
+        [
+          "value of",
+          156
+        ],
+        [
+          "study of",
+          152
+        ],
+        [
+          "letter <\u1e25>",
+          150
+        ],
+        [
+          "tibetan languages",
+          140
+        ],
+        [
+          "do not",
+          139
+        ],
+        [
+          "nathan w.",
+          137
+        ],
+        [
+          "rather than",
+          132
+        ],
+        [
+          "de la",
+          131
+        ],
+        [
+          "must be",
+          127
+        ],
+        [
+          "h l",
+          127
+        ],
+        [
+          "w. hill",
+          125
+        ],
+        [
+          "du texte",
+          122
+        ],
+        [
+          "represents a",
+          119
+        ],
+        [
+          "university of",
+          116
+        ],
+        [
+          "journal of",
+          116
+        ],
+        [
+          "phonetic value",
+          114
+        ],
+        [
+          "used to",
+          110
+        ],
+        [
+          "l h",
+          108
+        ],
+        [
+          "reflexes of",
+          107
+        ]
+      ],
+      "top_sentence_openings": [
+        [
+          "(Beitr\u00e4ge zur tibetischen",
+          60
+        ],
+        [
+          "Bonn: VGH Wissenschaftsverlag.",
+          55
+        ],
+        [
+          "Journal of the",
+          46
+        ],
+        [
+          "Tibetan <\u1e25> and",
+          42
+        ],
+        [
+          "Bulletin of the",
+          37
+        ],
+        [
+          "Dialekt und Erz\u00e4hlungen",
+          32
+        ],
+        [
+          "Acta Orientalia Academiae",
+          31
+        ],
+        [
+          "Miller, Roy Andrew",
+          31
+        ],
+        [
+          "Nathan W.",
+          28
+        ],
+        [
+          "The use of",
+          27
+        ],
+        [
+          "So one year.",
+          27
+        ],
+        [
+          "In the case",
+          25
+        ],
+        [
+          "Coblin, W.",
+          24
+        ],
+        [
+          "Tokyo: Institute for",
+          23
+        ],
+        [
+          "The Classical Tibetan",
+          22
+        ],
+        [
+          "Albany: State University",
+          22
+        ],
+        [
+          "Erz\u00e4hlungen und Dialekt",
+          22
+        ],
+        [
+          "In contrast to",
+          21
+        ],
+        [
+          "There is a",
+          21
+        ],
+        [
+          "J.",
+          20
+        ],
+        [
+          "S\u00e5dhana di Yam\u00e5ntaka-Vajrabhairava",
+          20
+        ],
+        [
+          "The fact that",
+          19
+        ],
+        [
+          "Sprigg, Richard Keith",
+          19
+        ],
+        [
+          "Sun, Jackson T.",
+          19
+        ],
+        [
+          "In the Old",
+          18
+        ],
+        [
+          "It would be",
+          18
+        ],
+        [
+          "Narrog, Heiko, Udoh,",
+          18
+        ],
+        [
+          "Miller, Roy Andrew.",
+          18
+        ],
+        [
+          "There is no",
+          17
+        ],
+        [
+          "The Old Tibetan",
+          17
+        ]
+      ],
+      "connective_counts": {
+        "however": 70,
+        "moreover": 1,
+        "nonetheless": 2,
+        "therefore": 76,
+        "thus": 110,
+        "hence": 6,
+        "accordingly": 1,
+        "consequently": 17,
+        "furthermore": 1,
+        "although": 179,
+        "though": 18,
+        "whereas": 70,
+        "while": 108,
+        "since": 145,
+        "because": 266,
+        "indeed": 41,
+        "certainly": 32,
+        "clearly": 76,
+        "obviously": 5,
+        "apparently": 17,
+        "perhaps": 189,
+        "possibly": 9,
+        "probably": 77,
+        "presumably": 17,
+        "specifically": 34,
+        "particularly": 34,
+        "especially": 26,
+        "notably": 1,
+        "first": 281,
+        "second": 162,
+        "third": 49,
+        "finally": 8,
+        "similarly": 26,
+        "likewise": 4,
+        "alternatively": 4
+      }
+    },
+    "middle": {
+      "total_documents": 361,
+      "total_words": 2630789,
+      "total_sentences": 160447,
+      "total_paragraphs": 64682,
+      "sentence_length_mean": 16.396623183979756,
+      "sentence_length_median": 9,
+      "sentence_length_std": 25.13488252111134,
+      "sentence_length_min": 1,
+      "sentence_length_max": 507,
+      "paragraph_length_mean": 40.67266009090628,
+      "sentences_per_paragraph_mean": 2.480551003370335,
+      "passive_density": 0.6346551889572739,
+      "passive_total": 16696,
+      "semicolon_density": 3.7532466495792707,
+      "colon_density": 20.74016578296473,
+      "parenthesis_density": 36.110079523671416,
+      "dash_density": 3.790877945741753,
+      "type_token_ratio": 0.20795,
+      "hapax_ratio": 0.5590767011300793,
+      "first_person_singular_density": 2.472642237746927,
+      "first_person_plural_density": 1.8378516863191994,
+      "non_latin_density": 30.023799876277547,
+      "scripts_found": {
+        "latin": 11880640,
+        "other": 156859,
+        "tibetan": 109680,
+        "chinese": 86683,
+        "cyrillic": 9461,
+        "burmese": 3728,
+        "greek": 1008,
+        "hebrew": 312,
+        "devanagari": 8,
+        "arabic": 4
+      },
+      "top_words": [
+        [
+          "tibetan",
+          12551
+        ],
+        [
+          "chinese",
+          5551
+        ],
+        [
+          "verb",
+          4953
+        ],
+        [
+          "old",
+          4448
+        ],
+        [
+          "two",
+          4116
+        ],
+        [
+          "his",
+          3892
+        ],
+        [
+          "word",
+          3826
+        ],
+        [
+          "languages",
+          3635
+        ],
+        [
+          "used",
+          3456
+        ],
+        [
+          "burmese",
+          2911
+        ],
+        [
+          "language",
+          2865
+        ],
+        [
+          "between",
+          2859
+        ],
+        [
+          "present",
+          2821
+        ],
+        [
+          "they",
+          2766
+        ],
+        [
+          "evidence",
+          2753
+        ],
+        [
+          "tangut",
+          2689
+        ],
+        [
+          "examples",
+          2671
+        ],
+        [
+          "use",
+          2637
+        ],
+        [
+          "does",
+          2622
+        ],
+        [
+          "words",
+          2609
+        ],
+        [
+          "after",
+          2601
+        ],
+        [
+          "first",
+          2563
+        ],
+        [
+          "example",
+          2522
+        ],
+        [
+          "because",
+          2501
+        ],
+        [
+          "both",
+          2409
+        ],
+        [
+          "form",
+          2393
+        ],
+        [
+          "meaning",
+          2358
+        ],
+        [
+          "table",
+          2267
+        ],
+        [
+          "see",
+          2262
+        ],
+        [
+          "speaker",
+          2143
+        ],
+        [
+          "evidential",
+          2090
+        ],
+        [
+          "case",
+          2078
+        ],
+        [
+          "verbs",
+          2077
+        ],
+        [
+          "forms",
+          2033
+        ],
+        [
+          "before",
+          1990
+        ],
+        [
+          "person",
+          1970
+        ],
+        [
+          "hill",
+          1955
+        ],
+        [
+          "university",
+          1950
+        ],
+        [
+          "three",
+          1921
+        ],
+        [
+          "rather",
+          1838
+        ],
+        [
+          "system",
+          1790
+        ],
+        [
+          "same",
+          1764
+        ],
+        [
+          "change",
+          1755
+        ],
+        [
+          "then",
+          1726
+        ],
+        [
+          "possible",
+          1715
+        ],
+        [
+          "where",
+          1681
+        ],
+        [
+          "any",
+          1645
+        ],
+        [
+          "following",
+          1643
+        ],
+        [
+          "verbal",
+          1635
+        ],
+        [
+          "noun",
+          1633
+        ]
+      ],
+      "top_bigrams": [
+        [
+          "does not",
+          2133
+        ],
+        [
+          "- n.,",
+          1820
+        ],
+        [
+          ". .",
+          1811
+        ],
+        [
+          "old tibetan",
+          1546
+        ],
+        [
+          "use of",
+          1435
+        ],
+        [
+          "--- ---",
+          1399
+        ],
+        [
+          "rather than",
+          1271
+        ],
+        [
+          "nathan w.",
+          1262
+        ],
+        [
+          "old chinese",
+          1142
+        ],
+        [
+          "university of",
+          1119
+        ],
+        [
+          "examples of",
+          1005
+        ],
+        [
+          "do not",
+          986
+        ],
+        [
+          "number of",
+          978
+        ],
+        [
+          "et al.",
+          916
+        ],
+        [
+          "according to",
+          896
+        ],
+        [
+          "based on",
+          886
+        ],
+        [
+          "suggests that",
+          726
+        ],
+        [
+          "\u2014 n.,",
+          726
+        ],
+        [
+          "used in",
+          682
+        ],
+        [
+          "between the",
+          675
+        ],
+        [
+          "part of",
+          672
+        ],
+        [
+          "should be",
+          658
+        ],
+        [
+          "used to",
+          657
+        ],
+        [
+          "found in",
+          646
+        ],
+        [
+          "& sagart",
+          637
+        ],
+        [
+          "tibetan and",
+          627
+        ],
+        [
+          "study of",
+          624
+        ],
+        [
+          "baxter &",
+          616
+        ],
+        [
+          "followed by",
+          612
+        ],
+        [
+          "- v.,",
+          610
+        ]
+      ],
+      "top_sentence_openings": [
+        [
+          "---",
+          1994
+        ],
+        [
+          "Hill, Nathan W.",
+          525
+        ],
+        [
+          "meaning",
+          347
+        ],
+        [
+          "tsh-",
+          328
+        ],
+        [
+          "Other sources: \u2082",
+          282
+        ],
+        [
+          "Linguistics of the",
+          280
+        ],
+        [
+          "ts-",
+          257
+        ],
+        [
+          "The use of",
+          178
+        ],
+        [
+          "A.",
+          175
+        ],
+        [
+          "In addition to",
+          174
+        ],
+        [
+          "For example, the",
+          161
+        ],
+        [
+          "Baxter & Sagart",
+          155
+        ],
+        [
+          "[n.count]",
+          153
+        ],
+        [
+          "In order to",
+          151
+        ],
+        [
+          "J.",
+          151
+        ],
+        [
+          "Journal of the",
+          146
+        ],
+        [
+          "()",
+          145
+        ],
+        [
+          "\u010dh-",
+          135
+        ],
+        [
+          "H.",
+          134
+        ],
+        [
+          "Oxford: Oxford University",
+          133
+        ],
+        [
+          "Nathan W.",
+          129
+        ],
+        [
+          "TWO LEPCHA DEL\u00daK",
+          129
+        ],
+        [
+          "RULE: If a",
+          128
+        ],
+        [
+          "See discussion at",
+          127
+        ],
+        [
+          "a.",
+          125
+        ],
+        [
+          "Tibetan",
+          124
+        ],
+        [
+          "Burmese",
+          123
+        ],
+        [
+          "The present stem",
+          122
+        ],
+        [
+          "REPLACE: $1$2",
+          120
+        ],
+        [
+          "Of those verbs",
+          119
+        ]
+      ],
+      "connective_counts": {
+        "however": 457,
+        "nonetheless": 95,
+        "nevertheless": 30,
+        "therefore": 317,
+        "thus": 1173,
+        "hence": 87,
+        "accordingly": 13,
+        "consequently": 105,
+        "furthermore": 6,
+        "although": 1545,
+        "though": 281,
+        "whereas": 758,
+        "while": 806,
+        "since": 916,
+        "because": 2501,
+        "indeed": 165,
+        "certainly": 169,
+        "clearly": 364,
+        "obviously": 78,
+        "apparently": 188,
+        "perhaps": 574,
+        "possibly": 168,
+        "probably": 740,
+        "presumably": 151,
+        "specifically": 116,
+        "particularly": 261,
+        "especially": 212,
+        "notably": 22,
+        "first": 2563,
+        "second": 1200,
+        "third": 627,
+        "finally": 64,
+        "lastly": 3,
+        "similarly": 136,
+        "likewise": 70,
+        "conversely": 3,
+        "alternatively": 8
+      }
+    },
+    "recent": {
+      "total_documents": 121,
+      "total_words": 691336,
+      "total_sentences": 34993,
+      "total_paragraphs": 8387,
+      "sentence_length_mean": 19.75640842454205,
+      "sentence_length_median": 14,
+      "sentence_length_std": 24.481888657529623,
+      "sentence_length_min": 1,
+      "sentence_length_max": 1695,
+      "paragraph_length_mean": 82.42947418624061,
+      "sentences_per_paragraph_mean": 4.172290449505186,
+      "passive_density": 0.5900580036638112,
+      "passive_total": 4079,
+      "semicolon_density": 4.184651168172929,
+      "colon_density": 21.23424789103996,
+      "parenthesis_density": 28.945404260735735,
+      "dash_density": 3.603168358077693,
+      "type_token_ratio": 0.21104,
+      "hapax_ratio": 0.6136277482941622,
+      "first_person_singular_density": 3.5105939803510884,
+      "first_person_plural_density": 4.23238483168821,
+      "non_latin_density": 18.942127262724085,
+      "scripts_found": {
+        "latin": 3742880,
+        "tibetan": 29411,
+        "other": 21223,
+        "chinese": 17661,
+        "cyrillic": 2312,
+        "greek": 1310,
+        "burmese": 350
+      },
+      "top_words": [
+        [
+          "tibetan",
+          2283
+        ],
+        [
+          "data",
+          1184
+        ],
+        [
+          "word",
+          1117
+        ],
+        [
+          "two",
+          1077
+        ],
+        [
+          "between",
+          869
+        ],
+        [
+          "verb",
+          866
+        ],
+        [
+          "chinese",
+          821
+        ],
+        [
+          "used",
+          815
+        ],
+        [
+          "his",
+          813
+        ],
+        [
+          "und",
+          796
+        ],
+        [
+          "they",
+          792
+        ],
+        [
+          "first",
+          789
+        ],
+        [
+          "old",
+          774
+        ],
+        [
+          "languages",
+          767
+        ],
+        [
+          "use",
+          744
+        ],
+        [
+          "language",
+          712
+        ],
+        [
+          "model",
+          693
+        ],
+        [
+          "based",
+          687
+        ],
+        [
+          "information",
+          673
+        ],
+        [
+          "der",
+          664
+        ],
+        [
+          "text",
+          656
+        ],
+        [
+          "method",
+          637
+        ],
+        [
+          "you",
+          637
+        ],
+        [
+          "number",
+          607
+        ],
+        [
+          "dmu",
+          596
+        ],
+        [
+          "each",
+          586
+        ],
+        [
+          "our",
+          573
+        ],
+        [
+          "different",
+          569
+        ],
+        [
+          "network",
+          566
+        ],
+        [
+          "example",
+          560
+        ],
+        [
+          "words",
+          558
+        ],
+        [
+          "both",
+          555
+        ],
+        [
+          "clause",
+          553
+        ],
+        [
+          "time",
+          552
+        ],
+        [
+          "same",
+          544
+        ],
+        [
+          "present",
+          492
+        ],
+        [
+          "where",
+          491
+        ],
+        [
+          "university",
+          489
+        ],
+        [
+          "research",
+          486
+        ],
+        [
+          "then",
+          471
+        ],
+        [
+          "die",
+          463
+        ],
+        [
+          "following",
+          460
+        ],
+        [
+          "does",
+          460
+        ],
+        [
+          "case",
+          460
+        ],
+        [
+          "second",
+          449
+        ],
+        [
+          "system",
+          445
+        ],
+        [
+          "like",
+          442
+        ],
+        [
+          "see",
+          440
+        ],
+        [
+          "three",
+          430
+        ],
+        [
+          "subject",
+          427
+        ]
+      ],
+      "top_bigrams": [
+        [
+          ". .",
+          2447
+        ],
+        [
+          "based on",
+          601
+        ],
+        [
+          "number of",
+          498
+        ],
+        [
+          "/ /",
+          407
+        ],
+        [
+          "old tibetan",
+          393
+        ],
+        [
+          "does not",
+          360
+        ],
+        [
+          "nathan w.",
+          315
+        ],
+        [
+          "et al.",
+          314
+        ],
+        [
+          "university of",
+          301
+        ],
+        [
+          "according to",
+          282
+        ],
+        [
+          "use of",
+          281
+        ],
+        [
+          "(rama a",
+          281
+        ],
+        [
+          "do not",
+          267
+        ],
+        [
+          "shown in",
+          266
+        ],
+        [
+          "between the",
+          250
+        ],
+        [
+          "used to",
+          238
+        ],
+        [
+          "part of",
+          232
+        ],
+        [
+          "lord of",
+          231
+        ],
+        [
+          "envoys of",
+          207
+        ],
+        [
+          "we have",
+          198
+        ],
+        [
+          "we can",
+          195
+        ],
+        [
+          "\u0f53\u0f66\u0f0b -nas",
+          188
+        ],
+        [
+          "1 2",
+          183
+        ],
+        [
+          "rather than",
+          182
+        ],
+        [
+          "order to",
+          182
+        ],
+        [
+          "agent of",
+          178
+        ],
+        [
+          "study of",
+          166
+        ],
+        [
+          "should be",
+          163
+        ],
+        [
+          "they are",
+          162
+        ],
+        [
+          "w. hill",
+          157
+        ]
+      ],
+      "top_sentence_openings": [
+        [
+          "Hill, Nathan W.",
+          117
+        ],
+        [
+          "In order to",
+          75
+        ],
+        [
+          "Envoys of Phywa",
+          62
+        ],
+        [
+          "Is there or",
+          49
+        ],
+        [
+          "Leiden: Brill.",
+          46
+        ],
+        [
+          "Nathan W.",
+          45
+        ],
+        [
+          "On the other",
+          45
+        ],
+        [
+          "Matisoff, James A.",
+          43
+        ],
+        [
+          "The second clause",
+          41
+        ],
+        [
+          "In this paper,",
+          41
+        ],
+        [
+          "Linguistics of the",
+          40
+        ],
+        [
+          "In: Proceedings of",
+          39
+        ],
+        [
+          "I do not",
+          37
+        ],
+        [
+          "Berlin: Mouton de",
+          36
+        ],
+        [
+          "The third clause",
+          34
+        ],
+        [
+          "A grammar of",
+          34
+        ],
+        [
+          "Cambridge: Cambridge University",
+          33
+        ],
+        [
+          "This content downloaded",
+          32
+        ],
+        [
+          "At the same",
+          32
+        ],
+        [
+          "References 1.",
+          32
+        ],
+        [
+          "There is no",
+          29
+        ],
+        [
+          "LaPolla, Randy J.",
+          28
+        ],
+        [
+          "In the first",
+          28
+        ],
+        [
+          "Cahiers de Linguistique",
+          28
+        ],
+        [
+          "It is not",
+          28
+        ],
+        [
+          "Berkeley: University of",
+          28
+        ],
+        [
+          "Do you have",
+          28
+        ],
+        [
+          "In addition, the",
+          28
+        ],
+        [
+          "References",
+          28
+        ],
+        [
+          "According to the",
+          27
+        ]
+      ],
+      "connective_counts": {
+        "however": 77,
+        "nonetheless": 17,
+        "nevertheless": 4,
+        "therefore": 70,
+        "thus": 198,
+        "hence": 19,
+        "consequently": 25,
+        "furthermore": 8,
+        "although": 272,
+        "though": 69,
+        "whereas": 115,
+        "while": 280,
+        "since": 362,
+        "because": 424,
+        "indeed": 48,
+        "certainly": 35,
+        "clearly": 133,
+        "obviously": 14,
+        "apparently": 17,
+        "perhaps": 75,
+        "possibly": 20,
+        "probably": 117,
+        "presumably": 55,
+        "specifically": 32,
+        "particularly": 50,
+        "especially": 61,
+        "notably": 5,
+        "first": 789,
+        "second": 449,
+        "third": 228,
+        "finally": 34,
+        "similarly": 80,
+        "likewise": 16
+      }
+    }
+  },
+  "trends": {
+    "sentence_length_mean": {
+      "label": "Sentence length",
+      "early_mean": 20.123,
+      "recent_mean": 20.875,
+      "change_percent": 3.7,
+      "direction": "stable",
+      "yearly_values": [
+        [
+          2004,
+          19.838
+        ],
+        [
+          2005,
+          30.624
+        ],
+        [
+          2006,
+          31.074
+        ],
+        [
+          2007,
+          20.552
+        ],
+        [
+          2008,
+          14.84
+        ],
+        [
+          2009,
+          18.601
+        ],
+        [
+          2010,
+          19.968
+        ],
+        [
+          2011,
+          15.471
+        ],
+        [
+          2012,
+          16.278
+        ],
+        [
+          2013,
+          13.98
+        ],
+        [
+          2014,
+          16.926
+        ],
+        [
+          2015,
+          15.473
+        ],
+        [
+          2016,
+          24.671
+        ],
+        [
+          2017,
+          18.006
+        ],
+        [
+          2019,
+          20.652
+        ],
+        [
+          2020,
+          23.756
+        ],
+        [
+          2021,
+          18.778
+        ],
+        [
+          2022,
+          19.987
+        ],
+        [
+          2023,
+          20.04
+        ],
+        [
+          2024,
+          27.959
+        ],
+        [
+          2025,
+          23.376
+        ]
+      ]
+    },
+    "passive_density": {
+      "label": "Passive voice usage",
+      "early_mean": 0.623,
+      "recent_mean": 0.606,
+      "change_percent": -2.7,
+      "direction": "stable",
+      "yearly_values": [
+        [
+          2004,
+          0.12
+        ],
+        [
+          2005,
+          0.527
+        ],
+        [
+          2006,
+          0.283
+        ],
+        [
+          2007,
+          0.503
+        ],
+        [
+          2008,
+          1.26
+        ],
+        [
+          2009,
+          0.732
+        ],
+        [
+          2010,
+          0.719
+        ],
+        [
+          2011,
+          0.671
+        ],
+        [
+          2012,
+          0.817
+        ],
+        [
+          2013,
+          0.6
+        ],
+        [
+          2014,
+          0.595
+        ],
+        [
+          2015,
+          0.447
+        ],
+        [
+          2016,
+          0.44
+        ],
+        [
+          2017,
+          0.596
+        ],
+        [
+          2019,
+          0.68
+        ],
+        [
+          2020,
+          0.567
+        ],
+        [
+          2021,
+          0.892
+        ],
+        [
+          2022,
+          0.654
+        ],
+        [
+          2023,
+          0.419
+        ],
+        [
+          2024,
+          0.697
+        ],
+        [
+          2025,
+          0.684
+        ]
+      ]
+    },
+    "semicolon_density": {
+      "label": "Semicolon usage",
+      "early_mean": 3.537,
+      "recent_mean": 3.837,
+      "change_percent": 8.5,
+      "direction": "stable",
+      "yearly_values": [
+        [
+          2004,
+          2.39
+        ],
+        [
+          2005,
+          6.065
+        ],
+        [
+          2006,
+          4.841
+        ],
+        [
+          2007,
+          4.593
+        ],
+        [
+          2008,
+          2.327
+        ],
+        [
+          2009,
+          1.784
+        ],
+        [
+          2010,
+          3.239
+        ],
+        [
+          2011,
+          1.932
+        ],
+        [
+          2012,
+          4.024
+        ],
+        [
+          2013,
+          4.179
+        ],
+        [
+          2014,
+          2.756
+        ],
+        [
+          2015,
+          5.428
+        ],
+        [
+          2016,
+          1.994
+        ],
+        [
+          2017,
+          3.431
+        ],
+        [
+          2019,
+          4.312
+        ],
+        [
+          2020,
+          3.362
+        ],
+        [
+          2021,
+          5.103
+        ],
+        [
+          2022,
+          2.64
+        ],
+        [
+          2023,
+          1.719
+        ],
+        [
+          2024,
+          7.337
+        ],
+        [
+          2025,
+          4.127
+        ]
+      ]
+    },
+    "colon_density": {
+      "label": "Colon usage",
+      "early_mean": 26.76,
+      "recent_mean": 18.942,
+      "change_percent": -29.2,
+      "direction": "decreasing",
+      "yearly_values": [
+        [
+          2004,
+          19.989
+        ],
+        [
+          2005,
+          22.036
+        ],
+        [
+          2006,
+          12.175
+        ],
+        [
+          2007,
+          17.539
+        ],
+        [
+          2008,
+          72.038
+        ],
+        [
+          2009,
+          26.116
+        ],
+        [
+          2010,
+          22.152
+        ],
+        [
+          2011,
+          35.942
+        ],
+        [
+          2012,
+          19.848
+        ],
+        [
+          2013,
+          19.762
+        ],
+        [
+          2014,
+          32.474
+        ],
+        [
+          2015,
+          18.509
+        ],
+        [
+          2016,
+          16.61
+        ],
+        [
+          2017,
+          15.621
+        ],
+        [
+          2019,
+          18.16
+        ],
+        [
+          2020,
+          14.476
+        ],
+        [
+          2021,
+          26.787
+        ],
+        [
+          2022,
+          15.435
+        ],
+        [
+          2023,
+          12.76
+        ],
+        [
+          2024,
+          23.844
+        ],
+        [
+          2025,
+          13.689
+        ]
+      ]
+    },
+    "parenthesis_density": {
+      "label": "Parenthesis usage",
+      "early_mean": 31.467,
+      "recent_mean": 30.858,
+      "change_percent": -1.9,
+      "direction": "stable",
+      "yearly_values": [
+        [
+          2004,
+          21.945
+        ],
+        [
+          2005,
+          32.546
+        ],
+        [
+          2006,
+          38.785
+        ],
+        [
+          2007,
+          31.911
+        ],
+        [
+          2008,
+          26.954
+        ],
+        [
+          2009,
+          27.012
+        ],
+        [
+          2010,
+          37.323
+        ],
+        [
+          2011,
+          32.643
+        ],
+        [
+          2012,
+          31.784
+        ],
+        [
+          2013,
+          33.772
+        ],
+        [
+          2014,
+          45.152
+        ],
+        [
+          2015,
+          33.084
+        ],
+        [
+          2016,
+          38.74
+        ],
+        [
+          2017,
+          37.379
+        ],
+        [
+          2019,
+          24.897
+        ],
+        [
+          2020,
+          38.372
+        ],
+        [
+          2021,
+          30.376
+        ],
+        [
+          2022,
+          39.749
+        ],
+        [
+          2023,
+          24.041
+        ],
+        [
+          2024,
+          12.656
+        ],
+        [
+          2025,
+          14.997
+        ]
+      ]
+    },
+    "first_person_singular_density": {
+      "label": "First person singular (I)",
+      "early_mean": 2.455,
+      "recent_mean": 3.444,
+      "change_percent": 40.3,
+      "direction": "increasing",
+      "yearly_values": [
+        [
+          2004,
+          1.412
+        ],
+        [
+          2005,
+          1.683
+        ],
+        [
+          2006,
+          4.414
+        ],
+        [
+          2007,
+          2.93
+        ],
+        [
+          2008,
+          0.582
+        ],
+        [
+          2009,
+          1.784
+        ],
+        [
+          2010,
+          3.281
+        ],
+        [
+          2011,
+          2.279
+        ],
+        [
+          2012,
+          3.624
+        ],
+        [
+          2013,
+          2.556
+        ],
+        [
+          2014,
+          1.259
+        ],
+        [
+          2015,
+          1.407
+        ],
+        [
+          2016,
+          2.115
+        ],
+        [
+          2017,
+          2.668
+        ],
+        [
+          2019,
+          4.772
+        ],
+        [
+          2020,
+          4.223
+        ],
+        [
+          2021,
+          2.949
+        ],
+        [
+          2022,
+          3.79
+        ],
+        [
+          2023,
+          2.458
+        ],
+        [
+          2024,
+          0.367
+        ],
+        [
+          2025,
+          11.877
+        ]
+      ]
+    },
+    "first_person_plural_density": {
+      "label": "First person plural (we)",
+      "early_mean": 1.206,
+      "recent_mean": 3.971,
+      "change_percent": 229.4,
+      "direction": "increasing",
+      "yearly_values": [
+        [
+          2005,
+          1.058
+        ],
+        [
+          2006,
+          1.602
+        ],
+        [
+          2007,
+          1.821
+        ],
+        [
+          2009,
+          0.493
+        ],
+        [
+          2010,
+          0.322
+        ],
+        [
+          2011,
+          0.239
+        ],
+        [
+          2012,
+          1.55
+        ],
+        [
+          2013,
+          1.638
+        ],
+        [
+          2014,
+          2.127
+        ],
+        [
+          2015,
+          2.991
+        ],
+        [
+          2016,
+          1.561
+        ],
+        [
+          2017,
+          1.677
+        ],
+        [
+          2019,
+          4.312
+        ],
+        [
+          2020,
+          2.723
+        ],
+        [
+          2021,
+          4.684
+        ],
+        [
+          2022,
+          5.131
+        ],
+        [
+          2023,
+          2.458
+        ],
+        [
+          2024,
+          11.555
+        ],
+        [
+          2025,
+          2.617
+        ]
+      ]
+    }
+  }
+}

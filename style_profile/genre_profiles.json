@@ -1,0 +1,2067 @@
+{
+  "article": {
+    "total_documents": 384,
+    "total_words": 2190215,
+    "total_sentences": 142462,
+    "total_paragraphs": 64500,
+    "sentence_length_mean": 15.374029565778944,
+    "sentence_length_median": 8.0,
+    "sentence_length_std": 23.978424580407506,
+    "sentence_length_min": 1,
+    "sentence_length_max": 1695,
+    "paragraph_length_mean": 33.95682170542636,
+    "sentences_per_paragraph_mean": 2.2087131782945737,
+    "passive_density": 0.5045167279608669,
+    "passive_total": 11050,
+    "semicolon_density": 3.695984184201094,
+    "colon_density": 23.498149725026995,
+    "parenthesis_density": 35.73119533927035,
+    "dash_density": 2.6038539595427848,
+    "type_token_ratio": 0.18118,
+    "hapax_ratio": 0.4466828568274644,
+    "first_person_singular_density": 2.5746330839666425,
+    "first_person_plural_density": 2.4915362190469885,
+    "non_latin_density": 44.75536063669896,
+    "scripts_found": {
+      "latin": 10306997,
+      "other": 224474,
+      "tibetan": 122976,
+      "chinese": 118653,
+      "cyrillic": 10032,
+      "burmese": 3280,
+      "greek": 3092,
+      "hebrew": 312,
+      "arabic": 77,
+      "devanagari": 10
+    },
+    "top_words": [
+      [
+        "tibetan",
+        11295
+      ],
+      [
+        "old",
+        5103
+      ],
+      [
+        "chinese",
+        4930
+      ],
+      [
+        "word",
+        4613
+      ],
+      [
+        "verb",
+        4214
+      ],
+      [
+        "two",
+        3573
+      ],
+      [
+        "words",
+        2911
+      ],
+      [
+        "his",
+        2698
+      ],
+      [
+        "burmese",
+        2548
+      ],
+      [
+        "languages",
+        2499
+      ],
+      [
+        "present",
+        2361
+      ],
+      [
+        "after",
+        2357
+      ],
+      [
+        "examples",
+        2264
+      ],
+      [
+        "because",
+        2225
+      ],
+      [
+        "between",
+        2208
+      ],
+      [
+        "used",
+        2138
+      ],
+      [
+        "they",
+        2135
+      ],
+      [
+        "example",
+        2134
+      ],
+      [
+        "does",
+        2046
+      ],
+      [
+        "evidence",
+        2045
+      ],
+      [
+        "before",
+        2016
+      ],
+      [
+        "first",
+        1987
+      ],
+      [
+        "case",
+        1974
+      ],
+      [
+        "use",
+        1973
+      ],
+      [
+        "language",
+        1930
+      ],
+      [
+        "hill",
+        1912
+      ],
+      [
+        "meaning",
+        1911
+      ],
+      [
+        "both",
+        1852
+      ],
+      [
+        "change",
+        1793
+      ],
+      [
+        "table",
+        1769
+      ],
+      [
+        "noun",
+        1767
+      ],
+      [
+        "data",
+        1738
+      ],
+      [
+        "then",
+        1694
+      ],
+      [
+        "three",
+        1617
+      ],
+      [
+        "sound",
+        1616
+      ],
+      [
+        "see",
+        1476
+      ],
+      [
+        "stem",
+        1471
+      ],
+      [
+        "where",
+        1455
+      ],
+      [
+        "verbal",
+        1444
+      ],
+      [
+        "possible",
+        1436
+      ],
+      [
+        "final",
+        1431
+      ],
+      [
+        "rather",
+        1425
+      ],
+      [
+        "form",
+        1405
+      ],
+      [
+        "following",
+        1388
+      ],
+      [
+        "verbs",
+        1377
+      ],
+      [
+        "same",
+        1375
+      ],
+      [
+        "written",
+        1370
+      ],
+      [
+        "like",
+        1359
+      ],
+      [
+        "university",
+        1351
+      ],
+      [
+        "system",
+        1346
+      ]
+    ],
+    "top_bigrams": [
+      [
+        ". .",
+        3164
+      ],
+      [
+        "old tibetan",
+        2339
+      ],
+      [
+        "- n.,",
+        1820
+      ],
+      [
+        "does not",
+        1631
+      ],
+      [
+        "--- ---",
+        1391
+      ],
+      [
+        "nathan w.",
+        1225
+      ],
+      [
+        "old chinese",
+        1116
+      ],
+      [
+        "rather than",
+        1032
+      ],
+      [
+        "/ /",
+        1017
+      ],
+      [
+        "number of",
+        1012
+      ],
+      [
+        "use of",
+        1009
+      ],
+      [
+        "et al.",
+        944
+      ],
+      [
+        "university of",
+        888
+      ],
+      [
+        "examples of",
+        856
+      ],
+      [
+        "based on",
+        830
+      ],
+      [
+        "suggests that",
+        783
+      ],
+      [
+        "do not",
+        756
+      ],
+      [
+        "\u2014 n.,",
+        726
+      ],
+      [
+        "according to",
+        684
+      ],
+      [
+        "- v.,",
+        610
+      ],
+      [
+        "hill, nathan",
+        604
+      ],
+      [
+        "& sagart",
+        598
+      ],
+      [
+        "followed by",
+        574
+      ],
+      [
+        "baxter &",
+        574
+      ],
+      [
+        "w. hill",
+        570
+      ],
+      [
+        "used to",
+        564
+      ],
+      [
+        "must be",
+        544
+      ],
+      [
+        "verb stem",
+        540
+      ],
+      [
+        "order to",
+        538
+      ],
+      [
+        "evidence for",
+        513
+      ]
+    ],
+    "top_sentence_openings": [
+      [
+        "---",
+        1996
+      ],
+      [
+        "Hill, Nathan W.",
+        489
+      ],
+      [
+        "meaning",
+        347
+      ],
+      [
+        "tsh-",
+        328
+      ],
+      [
+        "ts-",
+        258
+      ],
+      [
+        "In order to",
+        197
+      ],
+      [
+        "Baxter & Sagart",
+        154
+      ],
+      [
+        "[n.count]",
+        153
+      ],
+      [
+        "Linguistics of the",
+        149
+      ],
+      [
+        "()",
+        145
+      ],
+      [
+        "Nathan W.",
+        137
+      ],
+      [
+        "\u010dh-",
+        135
+      ],
+      [
+        "For example, the",
+        134
+      ],
+      [
+        "RULE: If a",
+        128
+      ],
+      [
+        "Coblin, W.",
+        127
+      ],
+      [
+        "See discussion at",
+        127
+      ],
+      [
+        "a.",
+        125
+      ],
+      [
+        "Burmese",
+        124
+      ],
+      [
+        "Tibetan",
+        124
+      ],
+      [
+        "Leiden: Brill.",
+        122
+      ],
+      [
+        "The present stem",
+        122
+      ],
+      [
+        "REPLACE: $1$2",
+        120
+      ],
+      [
+        "Of those verbs",
+        119
+      ],
+      [
+        "s-",
+        119
+      ],
+      [
+        "Coblin 1979: 48",
+        118
+      ],
+      [
+        "Summarizing the effect",
+        118
+      ],
+      [
+        "Journal of the",
+        116
+      ],
+      [
+        "The correlation of",
+        116
+      ],
+      [
+        "This suggestion in",
+        116
+      ],
+      [
+        "The development with",
+        116
+      ]
+    ],
+    "connective_counts": {
+      "however": 441,
+      "moreover": 1,
+      "nonetheless": 85,
+      "nevertheless": 3,
+      "therefore": 222,
+      "thus": 719,
+      "hence": 26,
+      "accordingly": 1,
+      "consequently": 117,
+      "furthermore": 12,
+      "although": 1272,
+      "though": 134,
+      "whereas": 442,
+      "while": 477,
+      "since": 934,
+      "because": 2225,
+      "indeed": 148,
+      "certainly": 125,
+      "clearly": 328,
+      "obviously": 48,
+      "apparently": 109,
+      "perhaps": 536,
+      "possibly": 92,
+      "probably": 450,
+      "presumably": 163,
+      "specifically": 104,
+      "particularly": 207,
+      "especially": 104,
+      "notably": 7,
+      "first": 1987,
+      "second": 965,
+      "third": 456,
+      "finally": 60,
+      "similarly": 161,
+      "likewise": 57,
+      "alternatively": 7
+    }
+  },
+  "dissertation": {
+    "total_documents": 1,
+    "total_words": 54248,
+    "total_sentences": 2650,
+    "total_paragraphs": 268,
+    "sentence_length_mean": 20.470943396226414,
+    "sentence_length_median": 16.0,
+    "sentence_length_std": 19.49570194563806,
+    "sentence_length_min": 1,
+    "sentence_length_max": 172,
+    "paragraph_length_mean": 202.4179104477612,
+    "sentences_per_paragraph_mean": 9.888059701492537,
+    "passive_density": 0.8866686329449933,
+    "passive_total": 481,
+    "semicolon_density": 2.4332694292877157,
+    "colon_density": 24.95944550951187,
+    "parenthesis_density": 28.94115912107359,
+    "dash_density": 1.3088040112077863,
+    "type_token_ratio": 0.22758442707565255,
+    "hapax_ratio": 0.6445812408877369,
+    "first_person_singular_density": 1.400973307771715,
+    "first_person_plural_density": 0.5161480607580003,
+    "non_latin_density": 28.72663071852445,
+    "scripts_found": {
+      "latin": 243709,
+      "other": 4657,
+      "chinese": 969,
+      "cyrillic": 896,
+      "tibetan": 541,
+      "greek": 129,
+      "arabic": 14,
+      "devanagari": 2
+    },
+    "top_words": [
+      [
+        "tibetan",
+        696
+      ],
+      [
+        "old",
+        281
+      ],
+      [
+        "letter",
+        204
+      ],
+      [
+        "initial",
+        203
+      ],
+      [
+        "word",
+        172
+      ],
+      [
+        "written",
+        138
+      ],
+      [
+        "two",
+        126
+      ],
+      [
+        "glottal",
+        116
+      ],
+      [
+        "words",
+        110
+      ],
+      [
+        "languages",
+        107
+      ],
+      [
+        "chinese",
+        107
+      ],
+      [
+        "phonetic",
+        105
+      ],
+      [
+        "mongolian",
+        91
+      ],
+      [
+        "sound",
+        91
+      ],
+      [
+        "before",
+        89
+      ],
+      [
+        "stop",
+        88
+      ],
+      [
+        "voiced",
+        88
+      ],
+      [
+        "evidence",
+        87
+      ],
+      [
+        "between",
+        81
+      ],
+      [
+        "value",
+        81
+      ],
+      [
+        "use",
+        80
+      ],
+      [
+        "used",
+        77
+      ],
+      [
+        "voiceless",
+        75
+      ],
+      [
+        "language",
+        73
+      ],
+      [
+        "his",
+        73
+      ],
+      [
+        "does",
+        70
+      ],
+      [
+        "they",
+        68
+      ],
+      [
+        "vowel",
+        68
+      ],
+      [
+        "represents",
+        68
+      ],
+      [
+        "syllable",
+        67
+      ],
+      [
+        "because",
+        66
+      ],
+      [
+        "script",
+        66
+      ],
+      [
+        "tang",
+        66
+      ],
+      [
+        "represent",
+        63
+      ],
+      [
+        "position",
+        62
+      ],
+      [
+        "must",
+        61
+      ],
+      [
+        "examples",
+        61
+      ],
+      [
+        "pronounced",
+        60
+      ],
+      [
+        "both",
+        60
+      ],
+      [
+        "consonants",
+        59
+      ],
+      [
+        "occurs",
+        59
+      ],
+      [
+        "dialect",
+        58
+      ],
+      [
+        "same",
+        58
+      ],
+      [
+        "pronunciation",
+        57
+      ],
+      [
+        "character",
+        57
+      ],
+      [
+        "consonant",
+        55
+      ],
+      [
+        "final",
+        51
+      ],
+      [
+        "following",
+        49
+      ],
+      [
+        "letters",
+        48
+      ],
+      [
+        "modern",
+        48
+      ]
+    ],
+    "top_bigrams": [
+      [
+        "old tibetan",
+        198
+      ],
+      [
+        "(hua 2001:",
+        69
+      ],
+      [
+        "glottal stop",
+        65
+      ],
+      [
+        "(qu and",
+        64
+      ],
+      [
+        "tang 1983:",
+        64
+      ],
+      [
+        "use of",
+        54
+      ],
+      [
+        "letter <\u1e25>",
+        53
+      ],
+      [
+        "written tibetan",
+        50
+      ],
+      [
+        "value of",
+        45
+      ],
+      [
+        "tibetan languages",
+        42
+      ],
+      [
+        "phonetic value",
+        39
+      ],
+      [
+        "does not",
+        37
+      ],
+      [
+        "used to",
+        36
+      ],
+      [
+        "must be",
+        34
+      ],
+      [
+        "reflexes of",
+        28
+      ],
+      [
+        "<\u1e25> in",
+        28
+      ],
+      [
+        "suggests that",
+        27
+      ],
+      [
+        "modern tibetan",
+        27
+      ],
+      [
+        "rather than",
+        27
+      ],
+      [
+        "sound change",
+        26
+      ],
+      [
+        "<gy> and",
+        26
+      ],
+      [
+        "pronunciation of",
+        25
+      ],
+      [
+        "should be",
+        25
+      ],
+      [
+        "study of",
+        25
+      ],
+      [
+        "tibetan script",
+        25
+      ],
+      [
+        "do not",
+        25
+      ],
+      [
+        "represents a",
+        25
+      ],
+      [
+        "\u1e25phags-pa letter",
+        24
+      ],
+      [
+        "before the",
+        24
+      ],
+      [
+        "examples of",
+        23
+      ]
+    ],
+    "top_sentence_openings": [
+      [
+        "Journal of the",
+        12
+      ],
+      [
+        "Bulletin of the",
+        11
+      ],
+      [
+        "Miller, Roy Andrew",
+        11
+      ],
+      [
+        "The use of",
+        10
+      ],
+      [
+        "There is no",
+        8
+      ],
+      [
+        "Acta Orientalia Academiae",
+        8
+      ],
+      [
+        "In contrast to",
+        7
+      ],
+      [
+        "(Beitr\u00e4ge zur tibetischen",
+        7
+      ],
+      [
+        "Bonn: VGH Wissenschaftsverlag.",
+        7
+      ],
+      [
+        "The fact that",
+        6
+      ],
+      [
+        "The first is",
+        6
+      ],
+      [
+        "In the case",
+        6
+      ],
+      [
+        "Ph.D.",
+        6
+      ],
+      [
+        "There is a",
+        5
+      ],
+      [
+        "In the Old",
+        5
+      ],
+      [
+        "The phonetic value",
+        5
+      ],
+      [
+        "Coblin, W.",
+        5
+      ],
+      [
+        "Linguistics of the",
+        5
+      ],
+      [
+        "Clauson and Yoshitake",
+        4
+      ],
+      [
+        "The letter <\u1e25>",
+        4
+      ],
+      [
+        "In addition to",
+        4
+      ],
+      [
+        "The difference between",
+        4
+      ],
+      [
+        "Thesis, University of",
+        4
+      ],
+      [
+        "Sprigg, Richard Keith",
+        4
+      ],
+      [
+        "The classification of",
+        3
+      ],
+      [
+        "The Tibetan script",
+        3
+      ],
+      [
+        "The case for",
+        3
+      ],
+      [
+        "In fact, the",
+        3
+      ],
+      [
+        "In contrast, the",
+        3
+      ],
+      [
+        "He suggests that",
+        3
+      ]
+    ],
+    "connective_counts": {
+      "however": 16,
+      "nonetheless": 1,
+      "therefore": 19,
+      "thus": 31,
+      "hence": 1,
+      "consequently": 7,
+      "although": 34,
+      "though": 1,
+      "whereas": 18,
+      "while": 15,
+      "since": 30,
+      "because": 66,
+      "indeed": 10,
+      "certainly": 6,
+      "clearly": 14,
+      "obviously": 1,
+      "apparently": 2,
+      "perhaps": 48,
+      "possibly": 3,
+      "probably": 16,
+      "presumably": 5,
+      "specifically": 6,
+      "particularly": 3,
+      "especially": 5,
+      "notably": 1,
+      "first": 48,
+      "second": 35,
+      "third": 8,
+      "finally": 1,
+      "similarly": 5,
+      "alternatively": 1
+    }
+  },
+  "book_chapter": {
+    "total_documents": 72,
+    "total_words": 1230877,
+    "total_sentences": 55324,
+    "total_paragraphs": 6874,
+    "sentence_length_mean": 22.248517822283276,
+    "sentence_length_median": 14.0,
+    "sentence_length_std": 28.705621881262168,
+    "sentence_length_min": 1,
+    "sentence_length_max": 507,
+    "paragraph_length_mean": 179.06270002909514,
+    "sentences_per_paragraph_mean": 8.048297934244982,
+    "passive_density": 0.667219493525547,
+    "passive_total": 8212,
+    "semicolon_density": 4.13526290604179,
+    "colon_density": 17.804378504107234,
+    "parenthesis_density": 32.59627078903903,
+    "dash_density": 5.54807669653426,
+    "type_token_ratio": 0.22318,
+    "hapax_ratio": 0.6339277713056726,
+    "first_person_singular_density": 2.7460095525385557,
+    "first_person_plural_density": 1.8117163615860887,
+    "non_latin_density": 20.675519146497564,
+    "scripts_found": {
+      "latin": 5712859,
+      "chinese": 51685,
+      "other": 48645,
+      "tibetan": 16262,
+      "cyrillic": 3766,
+      "greek": 238,
+      "burmese": 8,
+      "devanagari": 6
+    },
+    "top_words": [
+      [
+        "tibetan",
+        4962
+      ],
+      [
+        "tangut",
+        2363
+      ],
+      [
+        "used",
+        2243
+      ],
+      [
+        "languages",
+        1978
+      ],
+      [
+        "his",
+        1953
+      ],
+      [
+        "speaker",
+        1854
+      ],
+      [
+        "evidential",
+        1785
+      ],
+      [
+        "two",
+        1730
+      ],
+      [
+        "language",
+        1644
+      ],
+      [
+        "person",
+        1575
+      ],
+      [
+        "between",
+        1550
+      ],
+      [
+        "verb",
+        1535
+      ],
+      [
+        "they",
+        1499
+      ],
+      [
+        "chinese",
+        1420
+      ],
+      [
+        "use",
+        1416
+      ],
+      [
+        "first",
+        1412
+      ],
+      [
+        "form",
+        1349
+      ],
+      [
+        "see",
+        1197
+      ],
+      [
+        "forms",
+        1163
+      ],
+      [
+        "university",
+        1120
+      ],
+      [
+        "both",
+        1083
+      ],
+      [
+        "egophoric",
+        1081
+      ],
+      [
+        "does",
+        1055
+      ],
+      [
+        "evidence",
+        1040
+      ],
+      [
+        "verbs",
+        1032
+      ],
+      [
+        "same",
+        967
+      ],
+      [
+        "example",
+        957
+      ],
+      [
+        "table",
+        933
+      ],
+      [
+        "und",
+        906
+      ],
+      [
+        "examples",
+        897
+      ],
+      [
+        "present",
+        888
+      ],
+      [
+        "old",
+        887
+      ],
+      [
+        "text",
+        863
+      ],
+      [
+        "any",
+        840
+      ],
+      [
+        "system",
+        835
+      ],
+      [
+        "most",
+        830
+      ],
+      [
+        "der",
+        822
+      ],
+      [
+        "personal",
+        810
+      ],
+      [
+        "three",
+        802
+      ],
+      [
+        "you",
+        792
+      ],
+      [
+        "tibetic",
+        790
+      ],
+      [
+        "texts",
+        790
+      ],
+      [
+        "should",
+        787
+      ],
+      [
+        "where",
+        781
+      ],
+      [
+        "she",
+        780
+      ],
+      [
+        "past",
+        762
+      ],
+      [
+        "different",
+        760
+      ],
+      [
+        "meaning",
+        760
+      ],
+      [
+        "markers",
+        756
+      ],
+      [
+        "pyu",
+        748
+      ]
+    ],
+    "top_bigrams": [
+      [
+        ". .",
+        1245
+      ],
+      [
+        "does not",
+        845
+      ],
+      [
+        "use of",
+        751
+      ],
+      [
+        "based on",
+        650
+      ],
+      [
+        "university of",
+        544
+      ],
+      [
+        "do not",
+        502
+      ],
+      [
+        "according to",
+        488
+      ],
+      [
+        "found in",
+        487
+      ],
+      [
+        "number of",
+        460
+      ],
+      [
+        "part of",
+        450
+      ],
+      [
+        "between the",
+        448
+      ],
+      [
+        "used in",
+        375
+      ],
+      [
+        "used to",
+        373
+      ],
+      [
+        "dbu med",
+        368
+      ],
+      [
+        "well as",
+        366
+      ],
+      [
+        "should be",
+        365
+      ],
+      [
+        "rather than",
+        357
+      ],
+      [
+        "old tibetan",
+        354
+      ],
+      [
+        "nathan w.",
+        348
+      ],
+      [
+        "during the",
+        343
+      ],
+      [
+        "study of",
+        342
+      ],
+      [
+        "first person",
+        338
+      ],
+      [
+        "used for",
+        329
+      ],
+      [
+        "they are",
+        327
+      ],
+      [
+        "meaning of",
+        318
+      ],
+      [
+        ". ..",
+        308
+      ],
+      [
+        "myazedi pyu",
+        305
+      ],
+      [
+        "languages of",
+        300
+      ],
+      [
+        "tibetic languages",
+        299
+      ],
+      [
+        "history of",
+        298
+      ]
+    ],
+    "top_sentence_openings": [
+      [
+        "Other sources: \u2082",
+        282
+      ],
+      [
+        "Linguistics of the",
+        169
+      ],
+      [
+        "TWO LEPCHA DEL\u00daK",
+        129
+      ],
+      [
+        "A.",
+        127
+      ],
+      [
+        "N\u00c1NY\u00c1NG HU\u00ccZH\u014cNG IN",
+        117
+      ],
+      [
+        "Hill, Nathan W.",
+        115
+      ],
+      [
+        "The use of",
+        105
+      ],
+      [
+        "H.",
+        92
+      ],
+      [
+        "Journal of the",
+        76
+      ],
+      [
+        "REASSESSMENT OF MYAZEDI",
+        72
+      ],
+      [
+        "J.",
+        70
+      ],
+      [
+        "W.",
+        69
+      ],
+      [
+        "On the other",
+        68
+      ],
+      [
+        "Oxford: Oxford University",
+        67
+      ],
+      [
+        "I.",
+        65
+      ],
+      [
+        "This volume.",
+        65
+      ],
+      [
+        "Ph.D.",
+        63
+      ],
+      [
+        "Bulletin of the",
+        62
+      ],
+      [
+        "A grammar of",
+        60
+      ],
+      [
+        "In other words,",
+        60
+      ],
+      [
+        "In L.",
+        60
+      ],
+      [
+        "Gawne & N.W.",
+        60
+      ],
+      [
+        "S.",
+        56
+      ],
+      [
+        "Hill (eds.), Evidential",
+        56
+      ],
+      [
+        "In addition to",
+        53
+      ],
+      [
+        "Bonn: VGH Wissenschaftsverlag.",
+        53
+      ],
+      [
+        "Berlin: Mouton de",
+        51
+      ],
+      [
+        "ORIGIN OF TIBETAN",
+        51
+      ],
+      [
+        "Tournadre, Nicolas &",
+        51
+      ],
+      [
+        "Translation from specified",
+        50
+      ]
+    ],
+    "connective_counts": {
+      "however": 126,
+      "nonetheless": 19,
+      "nevertheless": 31,
+      "therefore": 198,
+      "thus": 694,
+      "hence": 75,
+      "accordingly": 13,
+      "consequently": 16,
+      "furthermore": 2,
+      "although": 567,
+      "though": 228,
+      "whereas": 433,
+      "while": 628,
+      "since": 385,
+      "because": 729,
+      "indeed": 74,
+      "certainly": 82,
+      "clearly": 202,
+      "obviously": 39,
+      "apparently": 94,
+      "perhaps": 204,
+      "possibly": 101,
+      "probably": 416,
+      "presumably": 47,
+      "specifically": 67,
+      "particularly": 110,
+      "especially": 174,
+      "notably": 19,
+      "first": 1412,
+      "second": 710,
+      "third": 396,
+      "finally": 41,
+      "lastly": 3,
+      "similarly": 70,
+      "likewise": 30,
+      "conversely": 3,
+      "alternatively": 4
+    }
+  },
+  "review": {
+    "total_documents": 80,
+    "total_words": 209448,
+    "total_sentences": 12029,
+    "total_paragraphs": 3672,
+    "sentence_length_mean": 17.411921190456397,
+    "sentence_length_median": 12,
+    "sentence_length_std": 21.87055276756709,
+    "sentence_length_min": 1,
+    "sentence_length_max": 501,
+    "paragraph_length_mean": 57.03921568627451,
+    "sentences_per_paragraph_mean": 3.275871459694989,
+    "passive_density": 0.4992233725889485,
+    "passive_total": 1045,
+    "semicolon_density": 3.1177189564951684,
+    "colon_density": 13.965280165005158,
+    "parenthesis_density": 31.435010121844083,
+    "dash_density": 2.1580535502845577,
+    "type_token_ratio": 0.17173,
+    "hapax_ratio": 0.43050136842718223,
+    "first_person_singular_density": 3.56651770367824,
+    "first_person_plural_density": 1.551697796111684,
+    "non_latin_density": 12.213706716333196,
+    "scripts_found": {
+      "latin": 983281,
+      "other": 5767,
+      "chinese": 2829,
+      "cyrillic": 1452,
+      "tibetan": 1261,
+      "burmese": 790,
+      "greek": 59
+    },
+    "top_words": [
+      [
+        "tibetan",
+        1388
+      ],
+      [
+        "his",
+        450
+      ],
+      [
+        "chinese",
+        406
+      ],
+      [
+        "old",
+        373
+      ],
+      [
+        "jacques",
+        350
+      ],
+      [
+        "word",
+        338
+      ],
+      [
+        "languages",
+        298
+      ],
+      [
+        "verb",
+        291
+      ],
+      [
+        "tangut",
+        280
+      ],
+      [
+        "language",
+        268
+      ],
+      [
+        "two",
+        256
+      ],
+      [
+        "does",
+        255
+      ],
+      [
+        "use",
+        245
+      ],
+      [
+        "rather",
+        234
+      ],
+      [
+        "john",
+        216
+      ],
+      [
+        "empathy",
+        212
+      ],
+      [
+        "verbs",
+        210
+      ],
+      [
+        "they",
+        203
+      ],
+      [
+        "work",
+        202
+      ],
+      [
+        "burmese",
+        201
+      ],
+      [
+        "both",
+        189
+      ],
+      [
+        "between",
+        189
+      ],
+      [
+        "following",
+        189
+      ],
+      [
+        "words",
+        187
+      ],
+      [
+        "first",
+        186
+      ],
+      [
+        "should",
+        184
+      ],
+      [
+        "system",
+        181
+      ],
+      [
+        "personal",
+        179
+      ],
+      [
+        "linguistics",
+        172
+      ],
+      [
+        "because",
+        171
+      ],
+      [
+        "nathan",
+        170
+      ],
+      [
+        "new",
+        170
+      ],
+      [
+        "where",
+        168
+      ],
+      [
+        "case",
+        161
+      ],
+      [
+        "university",
+        158
+      ],
+      [
+        "hill",
+        157
+      ],
+      [
+        "present",
+        155
+      ],
+      [
+        "historical",
+        155
+      ],
+      [
+        "many",
+        150
+      ],
+      [
+        "used",
+        150
+      ],
+      [
+        "classical",
+        149
+      ],
+      [
+        "same",
+        147
+      ],
+      [
+        "person",
+        145
+      ],
+      [
+        "any",
+        142
+      ],
+      [
+        "reconstruction",
+        142
+      ],
+      [
+        "she",
+        141
+      ],
+      [
+        "forms",
+        134
+      ],
+      [
+        "book",
+        134
+      ],
+      [
+        "comparison",
+        130
+      ],
+      [
+        "examples",
+        126
+      ]
+    ],
+    "top_bigrams": [
+      [
+        "j. rgy.",
+        180
+      ],
+      [
+        "does not",
+        176
+      ],
+      [
+        "rather than",
+        169
+      ],
+      [
+        "nathan w.",
+        141
+      ],
+      [
+        "old chinese",
+        117
+      ],
+      [
+        "use of",
+        112
+      ],
+      [
+        "do not",
+        109
+      ],
+      [
+        "tibetan and",
+        104
+      ],
+      [
+        "old tibetan",
+        99
+      ],
+      [
+        "university of",
+        92
+      ],
+      [
+        "should be",
+        85
+      ],
+      [
+        "p. 467",
+        83
+      ],
+      [
+        "n. a",
+        81
+      ],
+      [
+        "classical tibetan",
+        78
+      ],
+      [
+        "et al.",
+        78
+      ],
+      [
+        "discussion of",
+        76
+      ],
+      [
+        "tan. <",
+        75
+      ],
+      [
+        "study of",
+        72
+      ],
+      [
+        "number of",
+        71
+      ],
+      [
+        "de la",
+        69
+      ],
+      [
+        "0 0",
+        68
+      ],
+      [
+        "history of",
+        67
+      ],
+      [
+        "fact that",
+        67
+      ],
+      [
+        "comparison of",
+        66
+      ],
+      [
+        "i have",
+        63
+      ],
+      [
+        "p. 455",
+        63
+      ],
+      [
+        "up to",
+        61
+      ],
+      [
+        "w. hill",
+        60
+      ],
+      [
+        "seems to",
+        60
+      ],
+      [
+        "addition to",
+        59
+      ]
+    ],
+    "top_sentence_openings": [
+      [
+        "0",
+        102
+      ],
+      [
+        "J.",
+        58
+      ],
+      [
+        "1",
+        47
+      ],
+      [
+        "Hill, Nathan W.",
+        43
+      ],
+      [
+        "In addition to",
+        41
+      ],
+      [
+        "0.99",
+        41
+      ],
+      [
+        "On the other",
+        35
+      ],
+      [
+        "This content downloaded",
+        32
+      ],
+      [
+        "0.96",
+        32
+      ],
+      [
+        "Nathan W.",
+        30
+      ],
+      [
+        "0.98",
+        28
+      ],
+      [
+        "For example, he",
+        24
+      ],
+      [
+        "Berlin: Mouton de",
+        24
+      ],
+      [
+        "0.97",
+        23
+      ],
+      [
+        "EMPATHY AND SYNTAX",
+        22
+      ],
+      [
+        "To the comparison",
+        21
+      ],
+      [
+        "Coblin, W.",
+        18
+      ],
+      [
+        "0.9",
+        17
+      ],
+      [
+        "Jacques refers to",
+        16
+      ],
+      [
+        "0.93",
+        16
+      ],
+      [
+        "Honolulu: University of",
+        15
+      ],
+      [
+        "The book contains",
+        14
+      ],
+      [
+        "References",
+        14
+      ],
+      [
+        "0.95",
+        14
+      ],
+      [
+        "Jacques compares Tan.",
+        13
+      ],
+      [
+        "Acta Orientalia Academiae",
+        13
+      ],
+      [
+        "0.94",
+        13
+      ],
+      [
+        "Journal of the",
+        12
+      ],
+      [
+        "However, in the",
+        12
+      ],
+      [
+        "The work under",
+        12
+      ]
+    ],
+    "connective_counts": {
+      "however": 21,
+      "nonetheless": 9,
+      "therefore": 24,
+      "thus": 37,
+      "hence": 10,
+      "consequently": 7,
+      "furthermore": 1,
+      "although": 123,
+      "though": 5,
+      "whereas": 50,
+      "while": 74,
+      "since": 74,
+      "because": 171,
+      "indeed": 22,
+      "certainly": 23,
+      "clearly": 29,
+      "obviously": 9,
+      "apparently": 17,
+      "perhaps": 50,
+      "possibly": 1,
+      "probably": 52,
+      "presumably": 8,
+      "specifically": 5,
+      "particularly": 25,
+      "especially": 16,
+      "notably": 1,
+      "first": 186,
+      "second": 101,
+      "third": 44,
+      "finally": 4,
+      "similarly": 6,
+      "likewise": 3
+    }
+  }
+}

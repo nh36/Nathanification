@@ -1,0 +1,140 @@
+{
+  "comparative": {
+    "count": 77,
+    "total_words": 601200,
+    "first_person_singular_pct": 0.34682670565633555,
+    "first_person_plural_pct": 0.2074159710297693,
+    "adversative_pct": 0.41653207296961864,
+    "top_content_words": [
+      [
+        "tibetan",
+        531
+      ],
+      [
+        "chinese",
+        242
+      ],
+      [
+        "languages",
+        136
+      ],
+      [
+        "word",
+        118
+      ],
+      [
+        "hill",
+        113
+      ],
+      [
+        "language",
+        95
+      ],
+      [
+        "first",
+        94
+      ],
+      [
+        "only",
+        91
+      ],
+      [
+        "present",
+        91
+      ],
+      [
+        "words",
+        81
+      ],
+      [
+        "verb",
+        81
+      ],
+      [
+        "three",
+        78
+      ],
+      [
+        "burmese",
+        75
+      ],
+      [
+        "nathan",
+        71
+      ],
+      [
+        "written",
+        71
+      ]
+    ]
+  },
+  "tibetan_specialist": {
+    "count": 35,
+    "total_words": 274027,
+    "first_person_singular_pct": 0.6133815007149845,
+    "first_person_plural_pct": 0.2935199819372319,
+    "adversative_pct": 0.2634153684052081,
+    "top_content_words": [
+      [
+        "tibetan",
+        173
+      ],
+      [
+        "[cv.term]",
+        110
+      ],
+      [
+        "first",
+        49
+      ],
+      [
+        "[v.pres]",
+        49
+      ],
+      [
+        "when",
+        42
+      ],
+      [
+        "used",
+        36
+      ],
+      [
+        "will",
+        36
+      ],
+      [
+        "they",
+        36
+      ],
+      [
+        "speaker",
+        34
+      ],
+      [
+        "there",
+        31
+      ],
+      [
+        "sound",
+        31
+      ],
+      [
+        "both",
+        30
+      ],
+      [
+        "[v.fut.v.pres]",
+        29
+      ],
+      [
+        "person",
+        28
+      ],
+      [
+        "only",
+        27
+      ]
+    ]
+  }
+}

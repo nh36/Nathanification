@@ -1,0 +1,72 @@
+[project]
+name = "nathanification"
+version = "0.1.0"
+description = "Prose-style analysis and revision system for Nathan Hill's scholarly writing"
+readme = "README_nathanification_machine.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Nathan Hill"}
+]
+keywords = ["nlp", "style-analysis", "scholarly-writing", "linguistics"]
+
+dependencies = [
+    # Text extraction
+    "pdfplumber>=0.10.0",
+    "pypdf>=4.0.0",
+    "python-docx>=1.0.0",
+    "odfpy>=1.4.0",
+    
+    # NLP
+    "spacy>=3.7.0",
+    
+    # Data processing
+    "pyyaml>=6.0",
+    "orjson>=3.9.0",
+    
+    # CLI
+    "click>=8.1.0",
+    "rich>=13.0.0",
+    
+    # Utilities
+    "chardet>=5.0.0",
+    "regex>=2023.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=4.0.0",
+    "ruff>=0.3.0",
+    "mypy>=1.8.0",
+]
+llm = [
+    "openai>=1.0.0",
+    "anthropic>=0.18.0",
+]
+
+[project.scripts]
+nathanify = "src.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"

@@ -1,0 +1,79 @@
+# Nathanification Machine - Script Policies
+# Policies for handling non-Latin scripts
+
+# Script detection configuration
+scripts:
+  tibetan:
+    unicode_range: [0x0F00, 0x0FFF]
+    name: "Tibetan"
+    expected_in_nathan: true
+    policy: "preserve_and_transliterate"
+    
+  chinese:
+    unicode_ranges:
+      - [0x4E00, 0x9FFF]   # CJK Unified Ideographs
+      - [0x3400, 0x4DBF]   # CJK Extension A
+      - [0x20000, 0x2A6DF] # CJK Extension B
+      - [0x2A700, 0x2B73F] # CJK Extension C
+      - [0x2B740, 0x2B81F] # CJK Extension D
+    name: "Chinese"
+    expected_in_nathan: true
+    policy: "preserve_original"
+    
+  devanagari:
+    unicode_range: [0x0900, 0x097F]
+    name: "Devanagari"
+    expected_in_nathan: true
+    policy: "preserve_and_transliterate"
+    notes: "Used for Sanskrit, Hindi"
+    
+  burmese:
+    unicode_range: [0x1000, 0x109F]
+    name: "Myanmar/Burmese"
+    expected_in_nathan: true
+    policy: "preserve_and_transliterate"
+    
+  greek:
+    unicode_range: [0x0370, 0x03FF]
+    name: "Greek"
+    expected_in_nathan: true
+    policy: "preserve_original"
+    notes: "Used for Greek terms and reconstructions"
+    
+  cyrillic:
+    unicode_range: [0x0400, 0x04FF]
+    name: "Cyrillic"
+    expected_in_nathan: false
+    policy: "transliterate_preferred"
+    
+  phags_pa:
+    unicode_range: [0xA840, 0xA87F]
+    name: "Phags-pa"
+    expected_in_nathan: true
+    policy: "preserve_and_transliterate"
+    notes: "Historical Tibetan/Mongolian script"
+
+# Encoding policies
+encoding:
+  preferred: "UTF-8"
+  normalization: "NFC"
+  notes:
+    - "Prefer precomposed characters over combining sequences where available"
+    - "Preserve combining characters when no precomposed equivalent exists"
+    - "Flag corrupted or garbled script as high-severity issue"
+
+# Script mixing rules
+mixing:
+  allow_in_running_text: true
+  require_transliteration: true
+  formatting:
+    - "Original script should be followed by transliteration in parentheses"
+    - "Or transliteration followed by original script in parentheses"
+    - "Maintain consistent order within document"
+
+# Quotation handling
+quotations:
+  foreign_script_quotes:
+    - "Preserve original script in quoted material"
+    - "Do not modify quoted foreign-language text"
+    - "Note when quoting differs from Nathan's own conventions"

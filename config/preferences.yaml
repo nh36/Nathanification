@@ -1,0 +1,72 @@
+# Nathanification Machine - Preferred Style Conventions
+# Edit this file to customize style preferences
+
+# Preferred terminology - Nathan's preferred word choices
+preferred_terms:
+  # Historical linguistics terminology
+  - {prefer: "cognate", over: "related word"}
+  - {prefer: "sound law", over: "sound change rule"}
+  - {prefer: "proto-form", over: "reconstructed form"}
+  - {prefer: "reflexes", over: "descendants"}
+  
+  # Academic conventions
+  - {prefer: "argue", over: "posit"}
+  - {prefer: "demonstrate", over: "show that"}
+  - {prefer: "evidence suggests", over: "it seems that"}
+
+# Connectives Nathan prefers
+preferred_connectives:
+  - "however"
+  - "moreover"
+  - "nonetheless"
+  - "consequently"
+  - "thus"
+  - "accordingly"
+  - "in particular"
+
+# Strong evaluative language (Nathan uses controlled but direct evaluation)
+evaluative_patterns:
+  positive:
+    - "convincingly"
+    - "rightly"
+    - "correctly"
+    - "importantly"
+  negative:
+    - "unconvincing"
+    - "problematic"
+    - "mistaken"
+    - "untenable"
+
+# German technical terms that should remain in German
+german_terms_preserve:
+  - "Ablaut"
+  - "Umlaut"
+  - "Ausnahmslosigkeit"
+  - "Lautgesetz"
+  - "Grundsprache"
+  - "Ursprache"
+  - "Stamm"
+  - "Wurzel"
+
+# Sentence opening patterns characteristic of Nathan
+characteristic_openings:
+  - "It is worth noting that"
+  - "One might object that"
+  - "The evidence suggests"
+  - "A closer examination reveals"
+  - "This analysis predicts"
+
+# Ways of introducing examples
+example_introductions:
+  - "consider"
+  - "for example"
+  - "cf."
+  - "compare"
+  - "witness"
+
+# Ways of framing disagreement (polite but direct)
+disagreement_patterns:
+  - "This view is untenable because"
+  - "Against this interpretation"
+  - "This analysis cannot be correct"
+  - "The difficulty with this proposal"
