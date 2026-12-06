@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: jacques-2012-tibetan
-  witness: outputs/reading/jacques-2012.pdf
-  sha256: 2e1fe514dc894ca3e79733a7b06abfb0d9a047fa7c8d667b708a0671a6690c0e
-  locus: Printed pp. 212–224.
-  remaining: Read Jacques’s internal reconstruction as an external comparator, not as evidence of Hill’s authorial prose.
+  map: li-hill-2023-chinese-ipa
+  witness: corpus/07 final published/Li and Hill 2023 Tujia.pdf
+  sha256: 82bcb6d39e720e393a313da7a3bca66f9edf59ac84609c030ec37e6ea84b056b
+  locus: Printed pp. 1–8.
+  remaining: Examine how the data paper distinguishes transcription, pair alignment, correction and validated reuse.
 records:
+  jacques-2012-tibetan:
+    status: substantially complete
+    reading: dossiers/jacques-2012-tibetan-prose.md
+    sha256: 2e1fe514dc894ca3e79733a7b06abfb0d9a047fa7c8d667b708a0671a6690c0e
   hill-zadoks-tibetan-lan:
     status: substantially complete
     reading: dossiers/hill-zadoks-tibetan-lan-prose.md
