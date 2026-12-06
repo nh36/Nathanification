@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: fellner-hill-2019-allofams
-  witness: corpus/06 work published/2019 ar on wordfamilies Cahiers/Hill ar 2019 with Fellner allofams/Fellner and Hill 2019 Word families, allofams, and the comparative method.pdf
-  sha256: 7501ec3a5dab390aa6ae5131c888a5cdb58d2996f6da9a41a99f9fa6bf9994a4
-  locus: Printed pp. 91–124.
-  remaining: Read the jointly authored attack on a method and distinguish rejected inference from successful alternative etymology.
+  map: fellner-hill-2019-differing-status
+  witness: corpus/07 final published/Hill ar 2019 with Fellner allofams/Fellner and Hill 2019b differing status.pdf
+  sha256: ca908e40f3989e9de1f57f67da8bde5c7d90f16d978fe17cea3de97ab9cb943d
+  locus: Printed pp. 159–172.
+  remaining: Read the response as a separate refinement of the method, including corrections, concessions and unresolved cases.
 records:
+  fellner-hill-2019-allofams:
+    status: substantially complete
+    reading: dossiers/fellner-hill-2019-allofams-prose.md
+    sha256: 7501ec3a5dab390aa6ae5131c888a5cdb58d2996f6da9a41a99f9fa6bf9994a4
   dugdak-hill-2019-share-the-sweets:
     status: substantially complete
     reading: dossiers/dugdak-hill-2019-share-the-sweets-prose.md

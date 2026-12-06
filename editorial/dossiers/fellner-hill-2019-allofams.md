@@ -1,6 +1,6 @@
 # Word families, allofams, and the comparative method
 
-[Map and edition pin](../maps/fellner-hill-2019-allofams.yaml) · [Register](../catalog/coverage.tsv)
+[Map and edition pin](../maps/fellner-hill-2019-allofams.yaml) · [Version 2 reading](fellner-hill-2019-allofams-prose.md) · [Register](../catalog/coverage.tsv)
 
 Hannes A. Fellner and Nathan W. Hill, *Cahiers de Linguistique Asie Orientale* 48(2), 91–124 (2019), [DOI](https://doi.org/10.1163/19606028-04802001). The reading uses the paginated local Brill PDF matching the map's SHA-256 `7501ec3a5dab390aa6ae5131c888a5cdb58d2996f6da9a41a99f9fa6bf9994a4`. The other local journal copy does not match those bytes; no collation or repin is implied. The text layer can distort Tibetan stacks and combining marks; use the rendered tables and forms when verifying an equation. The argument and exposition are attributed to the coauthors jointly, not assigned to either individual.
 
