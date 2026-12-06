@@ -1,6 +1,6 @@
 # Some Tibetan first-person plural inclusive pronouns
 
-[Map](../maps/hill-2015-inclusive-pronouns.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2015-inclusive-pronouns.yaml) · [Version 2 reading](hill-2015-inclusive-pronouns-prose.md) · [Precedents](../precedents.yaml)
 
 The signed local *From Bhakti to Bon* scan starts on the unnumbered opening of the chapter, immediately before p. 242, and ends on p. 248. Both institutional entries give the same 2015 Novus volume and pp. 242–248. The map includes that opening as inferred p. 241. The Festschrift salutation and credit to Abel Zadoks are part of the published opening, not the attribution of joint authorship.
 
