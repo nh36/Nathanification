@@ -36,6 +36,30 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: date-individual-counterexamples
+    work: hill-2007-aspiration
+    step: date-individual-counterexamples
+    functions: [audit-evidence-provenance, handle-counterexample]
+    move: Test eligibility of each apparent counterexample before applying it to a chronology.
+    preserve: A valid later contrast cannot assign an early date, and loan status needs item-specific support.
+  - id: bridge-reconstruction-to-old-phoneme
+    work: hill-2009-tibetan-initial
+    step: bridge-reconstruction-to-old-phoneme
+    functions: [make-paragraph-hinge, test-evidential-sufficiency]
+    move: Mark the change in evidential burden when moving from one reconstructed sound and position to a wider phonemic analysis.
+    preserve: The phonetic reconstruction cannot demonstrate the earlier phoneme without structural evidence.
+  - id: intersect-two-diagnostics
+    work: hill-2009-tibetan-initial
+    step: intersect-two-diagnostics
+    functions: [allocate-evidential-weight, compare-reconstructions]
+    move: Combine differently distributed tests by identifying the conclusion compatible with both.
+    preserve: An intersection favors a candidate under the tests; disputed observations remain disputed.
+  - id: move-from-pair-to-feature
+    work: hill-2010-synchronic
+    step: move-from-pair-to-feature
+    functions: [introduce-evidence-in-use, test-evidential-sufficiency]
+    move: Let an interpretable pair establish a contrast before asking what its distribution says about the analysis.
+    preserve: A writing-system distinction and a phonemic analysis do not have identical evidential burdens.
   - id: keep-a-recovered-argument-distinct-from-new-apparatus
     work: nishi-hill-2016-written-burmese-ac
     step: keep-a-recovered-argument-distinct-from-new-apparatus

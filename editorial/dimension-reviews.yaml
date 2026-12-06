@@ -1,4 +1,4 @@
-holdouts: [hill-2007-aspiration, hill-2009-tibetan-initial, hill-2010-synchronic]
+holdouts: []
 reviews:
   hill-2007-milarepa-pronouns:
     dimensions: &all [edition, contribution, inference, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, retrieval, connections]
@@ -973,6 +973,27 @@ reviews:
       standard: 1
       sha256: e8899afe7752a3b89299a20c3eb29a843ebf98fc292c157ef2bb20b06b74f653
       judgment: Documentation types, philology, phonological access, internal and external distribution, and digital-corpus limitations assessed on the final chapter and collated against V2.
+  hill-2007-aspiration:
+    dimensions: *all
+    reading: dossiers/hill-2007-aspiration.md
+    completion:
+      standard: 1
+      sha256: b9293fb123fbac3a0b6622a90112abe0db82571ac3d5c5081e350c55e6012261
+      judgment: Chronological eligibility, clitic analysis, inscriptional tests and the scope of the conclusion assessed after calibration.
+  hill-2009-tibetan-initial:
+    dimensions: *all
+    reading: dossiers/hill-2009-tibetan-initial.md
+    completion:
+      standard: 1
+      sha256: 5ea495d1001ed5ba053a77d3fc0cf366fe3e2868a63ddcaa6cc4b39fd7c0a7f3
+      judgment: Four lexical dossiers, diagnostic intersection, positional argument and separate limits on vocalic onset assessed after blinded scoring.
+  hill-2010-synchronic:
+    dimensions: *all
+    reading: dossiers/hill-2010-synchronic.md
+    completion:
+      standard: 1
+      sha256: 9350d011248e6d88a078de2147a1511cf14e7184eaa96c589657bb33504769d0
+      judgment: Reference architecture, written distinctions, phonemic interpretation and syllable distribution assessed after blinded scoring.
   hill-2023-transcription:
     dimensions: *all
     reading: dossiers/chinese-transcription.md#2023-compatible-notation-for-middle-chinese-categories
