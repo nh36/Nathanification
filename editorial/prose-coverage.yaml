@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2017-singular-pronouns
-  witness: outputs/reading/campaign3/pronouns.pdf
-  sha256: a295dd24d233fc4992b1aa63493a52758b35652e1eee985ebfea1d31aebc31ec
-  locus: Journal PDF, printed pp. 161–169; the same-title local final file has a different hash.
-  remaining: Read the controlled shifts of self-reference and the Kanjur collation; check the numbered or reviewed working witnesses without assigning changes from filenames.
+  map: hill-2015-inclusive-pronouns
+  witness: corpus/07 final published/Hill ch 2015 Kvaerne.pdf
+  sha256: 037dd0ee9e2662e2417ce3791929577e583283c5711c7239cf052d4be54f23c3
+  locus: Festschrift scan, opening inferred as p. 241 through printed p. 248.
+  remaining: Read distinctions between participant count, inclusion, register and dialect; compare the marked working witness where it clarifies a print decision.
 records:
+  hill-2017-singular-pronouns:
+    status: substantially complete
+    reading: dossiers/hill-2017-singular-pronouns-prose.md
+    sha256: a295dd24d233fc4992b1aa63493a52758b35652e1eee985ebfea1d31aebc31ec
   hill-2007-milarepa-pronouns:
     status: substantially complete
     reading: dossiers/hill-2007-milarepa-pronouns-prose.md

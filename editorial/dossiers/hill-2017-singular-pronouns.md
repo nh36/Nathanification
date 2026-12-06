@@ -1,6 +1,6 @@
 # Tibetan First Person Singular Pronouns
 
-[Map and edition pin](../maps/hill-2017-singular-pronouns.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2017-singular-pronouns.yaml) · [Version 2 reading](hill-2017-singular-pronouns-prose.md) · [Precedents](../precedents.yaml)
 
 Nathan W. Hill, *Rocznik Orientalistyczny* 70(2) (2017), 161–169. Read the journal PDF `outputs/reading/campaign3/pronouns.pdf`, SHA-256 `a295dd24d233fc4992b1aa63493a52758b35652e1eee985ebfea1d31aebc31ec`, not the differently hashed same-title file in `corpus/07 final published`. The citation text is legible. Hill adds reader-facing punctuation in the examples (162 n. 2) and follows the Derge witness's punctuation in the Kanjur collation (167 n. 7); neither should be taken for a reconstruction of the oldest punctuation.
 
