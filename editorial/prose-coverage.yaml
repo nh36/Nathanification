@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2013-lumbini-black-headed
-  witness: corpus/06 work published/2013 Lumbini/Hill 2013 Lumbini paper.pdf
-  sha256: a32e0d1a2a75be2e309ce167cbe6a7a47e496f4c5a24fae9d1bbb8de60c56006
-  locus: Printed pp. 169–179; distinguish the separate editors' introduction.
-  remaining: Read the changing distribution of roles, the counterimage and the closing cross-cultural analogy, comparing the later article without double-counting the attestations.
+  map: hill-2013-rkong-po-incipit
+  witness: corpus/07 final published/Hill ch 2013 Rkong po incipit.pdf
+  sha256: de275b74d91aecb7bcf2f23dca29382eeb0ea197ec3aa42715da5fd7226626c1
+  locus: Printed pp. 171–182.
+  remaining: Follow how local grammatical readings license, and limit, the reconstruction of the petition's legal setting.
 records:
+  hill-2013-lumbini-black-headed:
+    status: substantially complete
+    reading: dossiers/hill-2013-lumbini-black-headed-prose.md
+    sha256: a32e0d1a2a75be2e309ce167cbe6a7a47e496f4c5a24fae9d1bbb8de60c56006
   hill-2013-burmish-affricates:
     status: substantially complete
     reading: dossiers/hill-2013-burmish-affricates-prose.md

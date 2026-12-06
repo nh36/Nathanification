@@ -1,6 +1,6 @@
 # Come as lord of the black-headed (Lumbini proceedings)
 
-[Proceedings map](../maps/hill-2013-lumbini-black-headed.yaml) · [Later article dossier](hill-2016-black-headed.md) · [Precedents](../precedents.yaml)
+[Proceedings map](../maps/hill-2013-lumbini-black-headed.yaml) · [Version 2 reading](hill-2013-lumbini-black-headed-prose.md) · [Later article dossier](hill-2016-black-headed.md) · [Precedents](../precedents.yaml)
 
 The signed printed Lumbini chapter occupies pp. 169–179 of *Tibet after Empire*. The local extract also includes the editors' introduction, which summarizes the argument in its own terms; this is editorial reception, not part of Hill's chapter. The proceedings version and later journal publication are separate events. The recurring evidence and reasoning are not two independent sets of attestations.
 
