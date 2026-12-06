@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2022-tibetan-orthography
-  witness: corpus/07 final published/Hill ch 2023 brtsan.pdf
-  sha256: 670c61288d646e2ff52caf5d7337ecb05e03870190f4ceee2e0ba1430d06663b
-  locus: Printed pp. 313–333, PDF leaves 55–75; title page and colophon on leaves 5–6.
-  remaining: Compare the distributional tests inside compounds with the dated-witness argument and the chapter's German expository choices.
+  map: hill-2025-root-a
+  witness: corpus/07 final published/Hill ch 2025 Tibetan_verbs_with_root_-a-.pdf
+  sha256: 9bc8184eec520a9f9f5205527b70ebc7e5b4405f9b64e31d76299ef9383a34a0
+  locus: Printed pp. 185–202.
+  remaining: Analyze how the inventory and neighboring paradigms constrain historical alternatives, including residual cases.
 records:
+  hill-2022-tibetan-orthography:
+    status: substantially complete
+    reading: dossiers/hill-2022-tibetan-orthography-prose.md
+    sha256: 670c61288d646e2ff52caf5d7337ecb05e03870190f4ceee2e0ba1430d06663b
   hill-2022-honorifics:
     status: substantially complete
     reading: dossiers/hill-2022-honorifics-prose.md

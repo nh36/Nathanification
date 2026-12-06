@@ -1,6 +1,6 @@
 # Präskription and Superskription in Tibetan orthography
 
-[Version 1 map](../maps/hill-2022-tibetan-orthography.yaml) · Register work `tcd:267636` (`soas:595563`)
+[Version 1 map](../maps/hill-2022-tibetan-orthography.yaml) · [Version 2 reading](hill-2022-tibetan-orthography-prose.md) · Register work `tcd:267636` (`soas:595563`)
 
 Nathan W. Hill, “Worin besteht der Unterschied zwischen Präskription und Superskription in der tibetischen Orthographie?,” in Christoph Cüppers, Karl-Heinz Everding and Peter Schwieger (eds.), *A Life in Tibetan Studies: Festschrift for Dieter Schuh at the Occasion of his 80th Birthday* (Lumbini International Research Institute, 2022), 313–333. Witness: `corpus/07 final published/Hill ch 2023 brtsan.pdf`, SHA-256 `670c61288d646e2ff52caf5d7337ecb05e03870190f4ceee2e0ba1430d06663b`. PDF leaves 55–75 are printed pp. 313–333; leaves 5–6 give the title page and colophon with 2022. The filename’s 2023 and the TCD record’s pp. 217–229 do not describe the published witness’s year and pagination.
 
