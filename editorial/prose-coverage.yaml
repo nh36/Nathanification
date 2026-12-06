@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hay-canterbury
-  witness: outputs/hay-canterbury.md
-  sha256: 6acea75f48512efc357a1d4d85e314f8867644744eed04e5d478ca8fb6df98bb
-  locus: Markdown lines 1–1221; argument-map anchors delimit the diagnostic passages.
-  remaining: Read the draft as a comparator with unstated authorship, not as a published stylistic exemplar.
+  map: list-et-al-2022-sigtyp
+  witness: corpus/07 final published/List et al 2022 sigtyp.pdf
+  sha256: f15840345a791ec55df9649e4374d0711e26ffa8f0ec1fc9ed88f2df3e079ec2
+  locus: Printed pp. 52–62.
+  remaining: Read the relationship among task design, score choice, reported generalization and organizer attribution.
 records:
+  hay-canterbury:
+    status: substantially complete
+    reading: dossiers/hay-canterbury-prose.md
+    sha256: 6acea75f48512efc357a1d4d85e314f8867644744eed04e5d478ca8fb6df98bb
   garrett-hill-2015-constraint-grammar:
     status: substantially complete
     reading: dossiers/garrett-hill-2015-constraint-grammar-prose.md
