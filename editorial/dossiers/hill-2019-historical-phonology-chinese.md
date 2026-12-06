@@ -1,6 +1,6 @@
 # Chinese: building a reconstruction the reader can test
 
-[Parent book dossier and selected reading](hill-2019-historical-phonology.md#chinese-turn-a-reference-system-into-a-readers-workflow) · [Chapter map](../maps/hill-2019-historical-phonology-chinese.yaml) · [Analytical standard](../ANALYTICAL_STANDARD.md)
+[Parent book dossier and selected reading](hill-2019-historical-phonology.md#chinese-turn-a-reference-system-into-a-readers-workflow) · [Chapter map](../maps/hill-2019-historical-phonology-chinese.yaml) · [Version 2 prose reading](hill-2019-historical-phonology-chinese-prose.md) · [Analytical standard](../ANALYTICAL_STANDARD.md)
 
 **Witness.** Nathan W. Hill, “Chinese,” chapter 3 of *The Historical Phonology of Tibetan, Burmese, and Chinese* (Cambridge University Press, 2019), DOI `10.1017/9781316550939`, printed pp. 84–210. The local Cambridge PDF matches the book and chapter pin, SHA-256 `246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254`. Printed p. 84 is PDF page 98 and printed p. 210 is PDF page 224, counting from one. The prose and display layout are legible for this reading; text extraction can drop rare graphs and flatten phonetic marks or table distinctions. No other edition is used to supply readings. This is a chapter reading under the book, not a new bibliographic work.
 

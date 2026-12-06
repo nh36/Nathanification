@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2019-historical-phonology-tibetan
-  witness: corpus/07 final published/Hill bk 2019 hist phon of tib bur and chi.pdf
-  sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
-  locus: Printed pp. 3–45; PDF leaves 17–59.
-  remaining: Complete the chapter-scale analysis of the two reconstructive horizons, changing diagnostics and their forward reprises. Then continue with the Burmese and Chinese chapters on the same edition.
+  map: hill-2012-burmese-vowels
+  witness: Published issue offprint identified in the dossier and publication holdings.
+  sha256: ae1e34675514e08650168c0ce511bb4de36871c0ff924988c1650cbd37bee28d
+  locus: Printed pp. 64–79.
+  remaining: Complete the prose reading and compare the second proof with the issue at selected loci.
 records:
+  hill-2005-letter:
+    status: substantially complete
+    reading: dossiers/hill-2005-letter-prose.md
+    sha256: 450931ae31cb9eb32ae19da770c115819e7a053b336c30ce4dd1799fea17c2a1
   adams-et-al-2021-elpis:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#elpis-distinguish-software-delivery-from-a-change-in-practice
@@ -15,6 +19,10 @@ records:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#fox-strong-local-judgment-open-comparative-proposal
     sha256: 6bfbfc73d5581a58d84a8d4f863acff21c26ec38527da3105da5d319628ce154
+  hill-2007-aspiration:
+    status: substantially complete
+    reading: dossiers/hill-2007-aspiration-prose.md
+    sha256: b9293fb123fbac3a0b6622a90112abe0db82571ac3d5c5081e350c55e6012261
   hill-review-tea-war:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#tea-war-a-shift-of-grammatical-subject-can-clarify-or-misattribute-agency
@@ -42,6 +50,18 @@ records:
   hill-2019-historical-phonology-trans-himalayan:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#trans-himalayan-synthesis-make-the-residuals-legible
+    sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+  hill-2019-historical-phonology-tibetan:
+    status: substantially complete
+    reading: dossiers/hill-2019-historical-phonology-tibetan-prose.md
+    sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+  hill-2019-historical-phonology-burmese:
+    status: substantially complete
+    reading: dossiers/hill-2019-historical-phonology-burmese-prose.md
+    sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+  hill-2019-historical-phonology-chinese:
+    status: substantially complete
+    reading: dossiers/hill-2019-historical-phonology-chinese-prose.md
     sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
   nishi-hill-2016-written-burmese-ac:
     status: substantially complete

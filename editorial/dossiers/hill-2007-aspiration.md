@@ -1,5 +1,7 @@
 # Aspiration in Old Tibetan: position, provenance and emerging contrast
 
+[Version 2 prose reading](hill-2007-aspiration-prose.md). The six named candidates in §5 (479–480) are not reconciled by the count in §9 (489): three candidates with variant spellings, the separately identified hapax, and the two cases discussed in §6. The draft also prints five. Use the explicit list rather than silently treating the conclusion's tally as verified.
+
 [Argument map and edition pin](../maps/hill-2007-aspiration.yaml) · [Publication register](../catalog/coverage.tsv) · [Analytical Standard 1](../ANALYTICAL_STANDARD.md) · [Evaluation design](../EVALUATION.md)
 
 **Witness.** Nathan W. Hill, “Aspirated and Unaspirated Voiceless Consonants in Old Tibetan,” *Language and Linguistics* 8(2), 471–493 (2007). The sole byline and Harvard affiliation are printed on 471. The local journal PDF in `corpus/07 final published/` matches the map’s SHA-256 `b9293fb123fbac3a0b6622a90112abe0db82571ac3d5c5081e350c55e6012261`. The complete 23-page witness was read in layout order: the first page gives the range in the issue header; the succeeding folios run from 472 through 493 without a gap. The argument ends on 489; references and publication history occupy 490–492, and the Chinese abstract and keywords are on 493. The PDF is legible, but extracted Tibetan-script glyphs in the references and some phonetic symbols do not reliably represent the printed forms. The local working versions were not collated and are not the source of these locators.

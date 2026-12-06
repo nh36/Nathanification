@@ -1,8 +1,10 @@
 # Once more on the letter འ
 
-[Map and edition pin](../maps/hill-2005-letter.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2005-letter.yaml) · [Version 2 prose reading](hill-2005-letter-prose.md) · [Precedents](../precedents.yaml)
 
 Nathan W. Hill, *Linguistics of the Tibeto-Burman Area* 28(2), 111–141 (Fall 2005). This reading uses the pinned publication-layout PDF, not the separate issue scan. Pagination and Latin prose are recoverable from a fresh layout extraction, but the Tibetan and some phonetic signs are unreliable as extracted text. The paper's *v* refers to འ, and *q* to ཨ; nn. 2 and 4 explicitly set that notation. Neither the older issue witness nor the underlying inscription and manuscript readings have been independently collated here.
+
+The [revision reading](../REVISION_READINGS.md) verifies one substantive difference at two corresponding issue loci: the printed issue includes initial *vu-* both when describing simple initial environments and when summarizing positional values. The observations below remain bound to the layout witness; neither a full issue collation nor a map repin is implied.
 
 The abstract promises both an answer to Coblin's account of a graph with no phonetic value of its own and a further inquiry into why the positional values belong together. The digression on ཨ (112–113) is a prerequisite for one part of the first answer: Zhang's transcription, grammatical terminology and articulation description are each granted a more limited evidential job. The possibility of a predictable glottal onset is conceded without making that onset the thing the graph represents. That distinction removes the need to read *v* as a second vowel-onset sign. It does not by itself establish the articulation of *v*.
 
