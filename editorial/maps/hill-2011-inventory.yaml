@@ -5,15 +5,15 @@ source:
   authors: Nathan W. Hill
   genre: Sole-authored research article
   venue: Journal of the Royal Asiatic Society 21(4), 441–457 (2011)
-  edition: Local author manuscript with internal pagination; journal edition at https://doi.org/10.1017/S1356186311000332
+  edition: Local scan of published journal pages 441–457; https://doi.org/10.1017/S1356186311000332
   locator: pages
-  sha256: c080c5f2685f12e0ea5f65b99fc17fbbf8a7725ba1d1e5a683f4b6a2de5de180
-review: {method: Close reading of local author manuscript, reviewer: Copilot, state: candidate for author review}
+  sha256: a2cf22504e55c9e00f2a1a6ac8a60ab984a8b71880052f81553b4094197e6c2e
+review: {method: Close reading of manuscript and targeted collation with printed article, reviewer: Copilot, state: candidate for author review}
 anchors:
-  practice: {pages: [1, 2], cue: convention for names and difference between rules and laws}
-  synchronic: {pages: [2, 4], cue: the status of aspiration and of gy versus g.y}
-  revision: {pages: [15, 17], cue: Simon’s law and individual reconsidered comparisons}
-  mysteries: {pages: [23, 24], cue: Diachronic mysteries and collected exceptions}
+  practice: {pages: [441, 441], cue: convention for names and difference between rules and laws}
+  synchronic: {pages: [441, 443], cue: the status of aspiration and of gy versus g.y}
+  revision: {pages: [448, 450], cue: Simon’s law and individual reconsidered comparisons}
+  mysteries: {pages: [453, 453], cue: Diachronic mysteries and collected exceptions}
 nodes:
   proposal: {kind: claim, status: argued, attribution: Hill, statement: An inventory should distinguish analyses of the Tibetan writing system from historical changes and preserve provenance for the individual proposals., anchors: [practice, synchronic]}
   tests: {kind: evidence, status: observed, attribution: Hill, statement: Checking phonology and meanings removes some earlier comparisons without erasing the viable core of a proposed sound correspondence., anchors: [revision]}

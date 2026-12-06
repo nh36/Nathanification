@@ -5,10 +5,10 @@ source:
   authors: Nathan W. Hill
   genre: Sole-authored research article
   venue: Bulletin of Chinese Linguistics 9(2), 190–204 (issue year 2016)
-  edition: Local corrected proof with matching pages 190–204 and 2017 imprint; https://doi.org/10.1163/2405478X-00902003
+  edition: Local final journal offprint, pp. 190–204; https://doi.org/10.1163/2405478X-00902003
   locator: pages
-  sha256: 5ff9a09ddad57dc872a43bc534ea4607b492576c38aaebf00151637f6015ef79
-review: {method: Close reading of corrected proof, reviewer: Copilot, state: candidate for author review}
+  sha256: b9543f6738758f153072f62a7fdf088e8e002480503033fde05c52f42dba3eb8
+review: {method: Corrected proof reading collated with final offprint and unchanged anchor folios, reviewer: Copilot, state: candidate for author review}
 anchors:
   notations: {pages: [190, 191], cue: bracket notation and confidence}
   direct: {pages: [191, 192], cue: three types of direct evidence and their relative strength}

@@ -5,15 +5,15 @@ source:
   authors: Nathan W. Hill
   genre: Sole-authored research article
   venue: Zentralasiatische Studien 45, 203–216 (2016)
-  edition: Related local author manuscript with internal pagination; correspondence to the printed article not verified line for line
+  edition: Local journal offprint, printed pp. 203–216; https://soas-repository.worktribe.com/output/420166
   locator: pages
-  sha256: 8bb6210cd419672f98946b7793a6499e933e97d052c958f6282826710e32440f
-review: {method: Close reading of local author manuscript, reviewer: Copilot, state: candidate for author review}
+  sha256: a2872bb9033c99d4ce86ab98223d04a2086fb318c08a865cc5b762bda44eca53
+review: {method: Manuscript reading with targeted collation against the printed article, reviewer: Copilot, state: candidate for author review}
 anchors:
-  narrative: {pages: [1, 5], cue: the Chronicle’s restoration episode read against the descent of the first ruler}
-  pair: {pages: [5, 8], cue: black-headed people and maned yaks as paired groups}
-  dossier: {pages: [9, 14], cue: governance examples and the difficult divination passage}
-  inversion: {pages: [15, 16], cue: Decline of the Good Age reverses the ruler’s origin and conduct}
+  narrative: {pages: [203, 205], cue: the Chronicle’s restoration episode read against the descent of the first ruler}
+  pair: {pages: [205, 208], cue: black-headed people and maned yaks as paired groups}
+  dossier: {pages: [209, 213], cue: governance examples and the difficult divination passage}
+  inversion: {pages: [213, 214], cue: Decline of the Good Age reverses the ruler’s origin and conduct}
 nodes:
   echo: {kind: claim, status: argued, attribution: Hill, statement: The restoration language invokes narratives in which a divine ruler first comes to govern humans and their animals., anchors: [narrative, pair]}
   burden: {kind: limitation, status: unresolved, attribution: Hill, statement: Not every local sense is equally recoverable; the divination passage may contain other formulaic images still to be explained., anchors: [dossier]}

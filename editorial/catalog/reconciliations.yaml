@@ -114,7 +114,29 @@ hill-2019-historical-phonology:
   verified: true
   authors: Nathan W. Hill
   published_edition: https://doi.org/10.1017/9781316550939
-  note: Begin with a book spine and chapter maps once chapter boundaries and source files are pinned.
+  source_state: usable
+  map: hill-2019-historical-phonology
+  note: Book-level map and separate chapter 1 map pin the same published Cambridge PDF. The three other chapter maps are pending.
+soas:419741:
+  records: ['tcd:222765', 'soas:419741']
+  verified: true
+  authors: Nathan W. Hill and Johann-Mattis List
+  published_edition: https://doi.org/10.1163/2405478X-01202008
+  source_state: usable
+  note: Printed BCL 12(2), 186–200, gives 2019. Trinity gives 2020 for the same DOI and pagination.
+tcd:222777:
+  records: ['tcd:222777', 'soas:330251']
+  verified: true
+  published_edition: https://soas-repository.worktribe.com/output/330251
+  source_state: usable
+  note: Published Munich lexicon witness available, introduction and lexicon not yet comprehensively mapped.
+tcd:267634:
+  records: ['tcd:267634', 'soas:419577']
+  verified: true
+  published_edition: https://soas-repository.worktribe.com/output/419577
+  source_state: usable
+  map: hill-2023-causative-allomorph
+  note: Local Histories of Tibet offprint starts the chapter at printed p. 109, discussion ends at 112 and references are on 113; profiles cite 106–114.
 medieval-tibeto-burman-iv:
   records: ['tcd:262236', 'soas:330082']
   verified: true
@@ -195,9 +217,9 @@ hill-2012-las-nas-bas:
   authors: Nathan W. Hill
   title: Tibetan -las, -nas and -bas
   published_edition: https://doi.org/10.1163/1960602812X00014
-  source_state: usable manuscript
+  source_state: usable scan
   map: hill-2012-las-nas-bas
-  note: Cahiers de Linguistique Asie Orientale 41(1), 3–38. Persée exposes the page index, but its PDF route and the SOAS file returned HTTP 403; anchors use author-manuscript pagination.
+  note: Cahiers de Linguistique Asie Orientale 41(1), 3–38. Local published scan supersedes the author manuscript for anchor pagination.
 hill-2010-yod-pa-red:
   records: ['tcd:222799', 'soas:330367']
   verified: true
@@ -218,9 +240,9 @@ hill-2012-burmese-vowels:
   verified: true
   authors: Nathan W. Hill
   published_edition: https://doi.org/10.1111/j.1467-968X.2011.01282.x
-  source_state: usable proof
+  source_state: usable
   map: hill-2012-burmese-vowels
-  note: Transactions of the Philological Society 110(1), 64–79. Local second proof matches published pagination; its extraction drops some Chinese forms.
+  note: Transactions of the Philological Society 110(1), 64–79. Final offprint preserves the second proof's folios.
 hill-2012-wylie:
   records: ['tcd:222803', 'soas:330092']
   verified: true
@@ -234,26 +256,26 @@ hill-2013-burmish-affricates:
   verified: true
   authors: Nathan W. Hill
   published_edition: https://soas-repository.worktribe.com/output/329469
-  source_state: usable typeset witness
+  source_state: usable
   map: hill-2013-burmish-affricates
-  note: SOAS Working Papers in Linguistics 16 (2013), 334–345. Merge c/č title variants; the local typeset witness adds an unnumbered opening page.
+  note: SOAS Working Papers in Linguistics 16 (2013), 334–345. The issue offprint has the same unnumbered opening leaf and anchor folios as the prior typeset witness.
 hill-2015-sku-bla:
   records: ['tcd:222789', 'soas:420215']
   verified: true
   authors: Nathan W. Hill
   title: The sku bla Rite in Imperial Tibetan Religion
   published_edition: https://doi.org/10.3406/asie.2015.1313
-  source_state: usable proof
+  source_state: usable scan
   map: hill-2015-sku-bla
-  note: Cahiers d’Extrême-Asie 24, 49–58 (issue year 2015). Map uses proof pagination; do not substitute the author-posted earlier version.
+  note: Cahiers d’Extrême-Asie 24, 49–58 (issue year 2015). Printed scan interleaves extracts from facing pages; read the rendered pages.
 hill-2017-bailang:
   records: ['tcd:222774', 'soas:419931']
   verified: true
   authors: Nathan W. Hill
   published_edition: https://doi.org/10.3406/befeo.2017.6257
-  source_state: usable proof
+  source_state: usable
   map: hill-2017-bailang
-  note: BEFEO 103 (2017), 386–429. The local typeset witness starts at 345 and is not the archival pagination.
+  note: BEFEO 103 (2017), 386–429. Local Persée offprint supersedes the proof starting at 345.
 hill-2022-accusative:
   records: ['tcd:242757']
   verified: true
@@ -269,7 +291,7 @@ hill-2022-honorifics:
   published_edition: https://doi.org/10.30184/BCL.202212_15.0032
   source_state: usable proof
   map: hill-2022-honorifics
-  note: Bulletin of Chinese Linguistics 15, 479–483 (issue year 2022). Local March 2023 proof has pages 1–5 and a blank trailing production page.
+  note: Bulletin of Chinese Linguistics 15, 479–483 (issue year 2022). Supplied copy is byte-identical to the March 2023 proof. Publisher, SOAS 419493 and indexed Academia final upload return HTTP 403 for direct acquisition.
 hill-2011-alternances:
   records: ['tcd:222801', 'soas:330215']
   authors: Nathan W. Hill
@@ -309,9 +331,9 @@ hill-2016-black-headed:
   verified: true
   authors: Nathan W. Hill
   published_edition: https://soas-repository.worktribe.com/output/420166
-  source_state: usable manuscript
+  source_state: usable
   map: hill-2016-black-headed
-  note: Zentralasiatische Studien 45, 203–216. The author upload is indexed, but clean journal bytes were not recovered. The pinned manuscript and the 2013 printed chapter share the restoration, divine descent and apocalyptic inversion; the chapter remains a distinct publication, not an independent article.
+  note: Zentralasiatische Studien 45, 203–216. Local final offprint confirms core argument also present in the manuscript and 2013 proceedings chapter; do not treat the chapter as an edition of this article.
 hill-2019-present-prefix:
   records: ['tcd:222769', 'soas:419840']
   verified: true
@@ -326,9 +348,9 @@ hill-2012-six-vowels:
   authors: Nathan W. Hill
   title: The Six Vowel Hypothesis of Old Chinese in Comparative Context
   published_edition: https://doi.org/10.1163/2405478X-90000100
-  source_state: usable manuscript
+  source_state: usable scan
   map: hill-2012-six-vowels
-  note: Bulletin of Chinese Linguistics 6(2), 1–69. The HKUST issue sample is incomplete and Brill and CORE returned 403; anchors use a complete author manuscript.
+  note: Bulletin of Chinese Linguistics 6(2), 1–69. The complete local journal scan supersedes the author manuscript; OCR can corrupt forms and tables.
 hill-2021-envoys:
   records: ['tcd:233254', 'soas:382493']
   verified: true
@@ -395,9 +417,9 @@ hill-2016-chinese-final-r:
   verified: true
   authors: Nathan W. Hill
   published_edition: https://doi.org/10.1163/2405478X-00902003
-  source_state: usable proof
+  source_state: usable
   map: hill-2016-chinese-final-r
-  note: Bulletin of Chinese Linguistics 9(2), 190–204 (2016 issue). The local corrected proof carries a 2017 imprint and a trailing author query.
+  note: Bulletin of Chinese Linguistics 9(2), 190–204 (2016 issue). Final offprint removes proof material and retains the earlier witness separately.
 hill-2017-singular-pronouns:
   records: ['tcd:222810', 'soas:419951']
   verified: true
@@ -419,17 +441,17 @@ hill-2023-passive:
   verified: true
   authors: Nathan W. Hill
   published_edition: https://soas-repository.worktribe.com/output/419466
-  source_state: usable proof
+  source_state: usable
   map: hill-2023-passive
-  note: Bulletin of Tibetology 54(1), 213–228. Map uses proof pages 9–24, not the author-posted journal pagination.
+  note: Bulletin of Tibetology 54(1), 213–228. Local offprint with journal folios supersedes proof pp. 9–24.
 hill-2013-laufer:
   records: ['tcd:222805', 'soas:329750']
   authors: Nathan W. Hill
-  source_state: usable proof
+  source_state: usable
   published_edition: https://sealang.net/archives/ltba/pdf/LTBA-36.1.57.pdf
   verified: true
   map: hill-2013-laufer
-  note: Journal archive identifies LTBA 36(1), 57–72 (2013), but its endpoint could not be authenticated and CORE returned 403. Map uses the complete typeset proof with provisional 35(1)/2012 masthead.
+  note: Local printed offprint verifies LTBA 36(1), 57–72 (2013) against the divergent provisional proof masthead.
 hill-2005-write:
   records: ['tcd:222792', 'soas:330573']
   verified: true
@@ -478,9 +500,9 @@ tcd:222758:
   records: ['tcd:222758', 'soas:330147']
   verified: true
   published_edition: https://doi.org/10.1017/S1356186311000332
-  source_state: usable manuscript
+  source_state: usable scan
   map: hill-2011-inventory
-  note: JRAS 21(4), 441–457. JSTOR returned a challenge and the repository did not provide usable journal bytes; anchors use the complete author manuscript.
+  note: JRAS 21(4), 441–457. Local printed scan supersedes author-manuscript anchors; check forms against page images.
 tcd:222807:
   records: ['tcd:222807', 'soas:421005']
   verified: true
@@ -491,16 +513,16 @@ tcd:222812:
   records: ['tcd:222812', 'soas:420796']
   verified: true
   published_edition: https://soas-repository.worktribe.com/output/420796
-  source_state: usable proof
+  source_state: usable
   map: hill-mongolian-indirect
-  note: Central Asiatic Journal 56, 11–18. Anchors use the marked proof, pp. 1–8.
+  note: Central Asiatic Journal 56, 11–18. JSTOR dates the volume 2012/2013; profiles record 2014. Local JSTOR offprint supersedes the marked proof.
 tcd:222746:
   records: ['tcd:222746', 'soas:420709']
   verified: true
   published_edition: https://doi.org/10.1163/19606028-00432p02
-  source_state: usable proof
+  source_state: usable
   map: hill-2014-chinese-codas
-  note: Publisher and author-posted links returned HTTP 403. Anchors use the complete Brill proof.
+  note: Local Brill offprint, pp. 91–109, supersedes the proof; anchor pagination increases by 90.
 tcd:222813:
   records: ['tcd:222813', 'soas:420817']
   verified: true

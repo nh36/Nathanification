@@ -1,0 +1,26 @@
+holdouts: [hill-2007-aspiration, hill-2009-tibetan-initial, hill-2010-synchronic]
+reviews:
+  hill-2006-fox:
+    dimensions: [passages, evidence, scholarship, confidence, paragraphs, sentences, connections]
+    reading: MULTIDIMENSIONAL_READING.md#one-correction-across-three-scales
+  hill-2011-inventory:
+    dimensions: [passages, scholarship, confidence, paragraphs, sentences, connections]
+    reading: MULTIDIMENSIONAL_READING.md#what-a-survey-leaves-behind
+  hill-2013-laufer:
+    dimensions: [edition, passages, scholarship, confidence, apparatus, paragraphs, sentences, connections]
+    reading: MULTIDIMENSIONAL_READING.md#one-correction-across-three-scales
+  hill-2016-black-headed:
+    dimensions: [edition, passages, apparatus, paragraphs, sentences, connections]
+    reading: MULTIDIMENSIONAL_READING.md#a-formula-reversed-not-a-lexeme-repeated
+  hill-2019-historical-phonology:
+    dimensions: [contribution, exposition, opening_close, apparatus, connections]
+    reading: MULTIDIMENSIONAL_READING.md#book-and-chapter-architecture
+  hill-2019-historical-phonology-tibetan:
+    dimensions: [passages, exposition, evidence, apparatus, paragraphs, sentences, connections]
+    reading: MULTIDIMENSIONAL_READING.md#book-and-chapter-architecture
+  hill-2023-passive:
+    dimensions: [edition, passages, confidence, paragraphs, sentences, connections]
+    reading: MULTIDIMENSIONAL_READING.md#a-roadmap-after-the-problem
+  hill-2023-causative-allomorph:
+    dimensions: [edition, passages, evidence, scholarship, confidence, apparatus, paragraphs, sentences, connections]
+    reading: MULTIDIMENSIONAL_READING.md#from-a-paradigm-to-independent-textual-evidence

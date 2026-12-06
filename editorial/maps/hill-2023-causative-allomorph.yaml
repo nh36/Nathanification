@@ -1,0 +1,36 @@
+version: 1
+source:
+  id: hill-2023-causative-allomorph
+  title: Origin of the r- Allomorph of the Tibetan Causative s-
+  authors: Nathan W. Hill
+  genre: Sole-authored book chapter
+  venue: Histories of Tibet, Wisdom Publications (2023), substantive text pp. 109–112
+  edition: Published chapter offprint with volume front matter; https://soas-repository.worktribe.com/output/419577
+  locator: pages
+  sha256: 51a6c38ec7a248e3fa7fcff1f9eaf0e8fc1a44a755724d17a46e7b2405e2d3b7
+review: {method: Close reading of published chapter and notes, reviewer: Copilot, state: candidate for author review}
+anchors:
+  gap: {pages: [109, 109], cue: regular causative and Hahn’s explanation of written s- and z-}
+  paired: {pages: [109, 110], cue: paired ‘pour’ and ‘turn’ paradigms}
+  moon: {pages: [110, 110], cue: nominal moon tests the unconditioned change}
+  derivation: {pages: [110, 111], cue: two analogical models and the restriction to contexts after b-}
+  inscription: {pages: [111, 112], cue: dates of the two faces at Zhwa’i lha-khang and their limits}
+  witnesses: {pages: [112, 112], cue: Kanjur variants and harder reading}
+  close: {pages: [112, 112], cue: tentative extension to voiced resonants and n. 13}
+nodes:
+  task: {kind: question, status: posed, attribution: Hill, statement: "Why is the causative r- found alongside the s- and z- spellings before lateral roots?", anchors: [gap, paired]}
+  outside: {kind: evidence, status: observed, attribution: Hill, statement: The predicted nominal form for ‘moon’ is unattested and the actual noun is outside the proposed analogical repair., anchors: [moon]}
+  paradigm: {kind: evidence, status: observed, attribution: Hill, statement: The inherited vowel alternation assumed for ‘turn’ distinguishes later leveling in opposite directions; ‘pour’ does not independently reveal the same ordering., anchors: [paired, derivation]}
+  change: {kind: hypothesis, status: argued, attribution: Hill, statement: A regular change restricted to the cluster with b- and subsequent analogy account for both the split paradigms and the absence of bzl- in nominal forms., anchors: [derivation]}
+  wider: {kind: hypothesis, status: conditional, attribution: Hill, statement: Inscriptional variation and Kanjur readings lend different kinds of support to extending the change to other voiced resonants., anchors: [inscription, witnesses, close]}
+steps:
+  - {id: rule-out-ungoverned-repair-domain, premises: [outside], target: change, relation: motivates, reading: explicit, anchors: [moon], reasoning: A noun outside the analogical domain provides a test independent of the verbal paradigms being explained.}
+  - {id: infer-condition-from-split-paradigm, premises: [paradigm], target: change, relation: supports, reading: explicit, anchors: [derivation], reasoning: Derive the two analogies from different stems to locate where the regular change must apply.}
+  - {id: compare-other-diagnostics-without-pooling, premises: [change], target: wider, relation: motivates, reading: explicit, anchors: [inscription, witnesses, close], reasoning: Seek comparable outcomes in independent texts but keep chronology consistent with, not demonstrative of, the analogical account.}
+sequence:
+  - {anchors: [gap, paired, moon], nodes: [task, outside], function: Begin with the familiar prefix and narrow the task to the unaccounted-for allomorph.}
+  - {anchors: [paired, derivation], nodes: [paradigm, change], function: Follow each predicted renewed stem back to its different base and locate the conditioned change.}
+  - {anchors: [inscription, witnesses, close], nodes: [wider], function: Change from paradigm modelling to textual and inscriptional checks before generalizing conditionally.}
+opening: {anchors: [gap], nodes: [task]}
+ending: {anchors: [close], nodes: [change, wider]}
+opening_to_ending: An apparent irregular variant becomes a conditioned phonological hypothesis plus independent analogies with unequal support.

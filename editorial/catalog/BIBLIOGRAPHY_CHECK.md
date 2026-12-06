@@ -8,7 +8,8 @@ Numbers are ORCID put codes. Disposition uses DOI, title variants, printed bylin
 
 | ORCID put codes | Disposition |
 |---|---|
-| 131018311, 110577698, 164190766, 164190747, 164190759, 164190741, 164190769 | Existing 2019–23 sole-authored research articles: transcription, Ersuic, accusative alignment, *Envoys*, copulas with adjectives, present prefix and zero nominalization. |
+| 131018311, 110577698, 164190766, 164190747, 164190741, 164190769 | Existing 2019–23 sole-authored research articles: transcription, Ersuic, accusative alignment, *Envoys*, present prefix and zero nominalization. |
+| 164190759 | *Share the sweets* (`tcd:223008`), jointly authored by Sonam Dugdak and Nathan W. Hill as confirmed by the offprint. |
 | 36456199, 164190740, 36456195, 36456200, 36456198, 36456196, 164190742, 164190761, 164190729, 164190770, 11752859, 164190757, 164190772 | Existing sole-authored articles: *yod-pa-red*, stop coda, letter འ, Laufer, Tibetan initial, *vwa*, voicing, grammar-conditioned change, Dempsey, Rkong Po, ‘fire’, laterals and Mongolian indirect speech. |
 | 164190758, 164190732, 164190743, 164190767, 164190744, 164190764, 164190763, 164190753, 164190733 | Existing sole-authored articles: Wylie, Burmese vowels, the English title for *Alternances*, inventory, Tibetan *o*, synchronic phonology, converb, Ḥphags-pa and aspiration. |
 | 164190756, 10306270 | Two presentations of the same *Mirativity* article, *Linguistic Typology* 16(3), 389–433. Do not count twice. |
@@ -27,7 +28,7 @@ Checking the remaining ORCID types found a second listing of the already registe
 ## Decisions that change the denominator or interpretation
 
 - **2018 personal pronouns** (`soas:419882`): printed p. 114 credits Gu ru skyabs as translator from English. A visual and OCR comparison identifies the same *Shiji* comparison, speaker switch, imperial oath, legal passage and final Mi la comparison as the 2010 *Journal Asiatique* study. This is a separate publication event, not an independent argument.
-- **Mythic formula (2013 and 2016)**: the printed Lumbini proceedings chapter and the manuscript pinned under the 2016 journal record share the restoration scene, divine descent, human/yak parallel and final apocalyptic inversion. Preserve the chapter and journal citations; do not use the chapter to authenticate the 2016 folios or count them as two research articles. The 2016 map is a manuscript reading, not a line-by-line edition collation.
+- **Mythic formula (2013 and 2016)**: the printed Lumbini proceedings chapter and the 2016 journal offprint share the restoration scene, divine descent, human/yak parallel and final apocalyptic inversion. Preserve the chapter and journal citations; do not count them as two research articles. The [new holdings comparison](PUBLISHED_HOLDINGS.md) describes the 2016 repin.
 - **Tibetan \*-as > -os**: the local issue and article header agree on 165–175 (2015 [2016]), against 163–173 in both institutional records. Cite the edition actually read; the discrepancy is retained.
 - **Working-paper-series and hybrid publications**: retain the substantive, separately issued Burmish affricate study in the existing research-article scope and *Envoys* as a research article with a critical edition. The journal note on a still-viable historical possibility also stays in scope. Reviews, book chapters, translations, talks and the separately mapped Latin reply remain distinct. Bibliographic genre does not imply the absence of original scholarship.
 

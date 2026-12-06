@@ -5,25 +5,24 @@ source:
   authors: Nathan W. Hill
   genre: Comparative historical phonology article
   venue: Cahiers de Linguistique Asie Orientale 43(2) (2014), 91–109
-  edition: "Local Brill proof CLAO_043_02_2-Hill.pdf, 26 May 2014, proof pp. 1–19; version-of-record DOI 10.1163/19606028-00432p02, final PDF not accessible"
+  edition: Local Brill offprint, pp. 91–109; https://doi.org/10.1163/19606028-00432p02
   locator: pages
-  sha256: "842ea0cc7c6c88e1f7380abbb1544ba4\
-    54a30d02afedcebd8fa84c812b57e612"
+  sha256: d9c961a140f92383bea703bd4335d8748acefd98be93f40b2fbbc9c098509bac
 review:
-  method: Close reading of typeset proof, checking tables and relevant notes; publisher final PDF and author-posted PDF lead returned HTTP 403
+  method: Proof reading collated with the published offprint, including tables, notes and summary
   reviewer: Copilot
   state: candidate for author review
 anchors:
-  mixed-series: {pages: [1, 2], cue: "斤 kjɨn and 肵 gjɨj"}
-  grades: {pages: [2, 3], cue: "five grades"}
-  initial-test: {pages: [4, 5], cue: "Expected correspondences"}
-  lateral: {pages: [5, 7], cue: "a convenient index"}
-  open-burmese: {pages: [7, 8], cue: "Burmese presents open syllables"}
-  glide: {pages: [8, 10], cue: "6. Chi. *aj :: Bur. -ay"}
-  conditioning: {pages: [10, 12], cue: "series of sequential changes (and n. 12)"}
-  vowel-test: {pages: [13, 14], cue: "7. Chi. *-əj :: Tib. -e :: Bur. -i"}
-  exceptions: {pages: [14, 16], cue: "At least four explanations"}
-  summary: {pages: [16, 17], cue: "Table 6; Proposed sound changes"}
+  mixed-series: {pages: [91, 92], cue: "斤 kjɨn and 肵 gjɨj"}
+  grades: {pages: [92, 93], cue: "five grades"}
+  initial-test: {pages: [94, 95], cue: "Expected correspondences"}
+  lateral: {pages: [95, 97], cue: "a convenient index"}
+  open-burmese: {pages: [97, 98], cue: "Burmese presents open syllables"}
+  glide: {pages: [98, 100], cue: "6. Chi. *aj :: Bur. -ay"}
+  conditioning: {pages: [100, 102], cue: "series of sequential changes (and n. 12)"}
+  vowel-test: {pages: [103, 104], cue: "7. Chi. *-əj :: Tib. -e :: Bur. -i"}
+  exceptions: {pages: [104, 106], cue: "At least four explanations"}
+  summary: {pages: [106, 107], cue: "Table 6; Proposed sound changes"}
 nodes:
   question:
     kind: question

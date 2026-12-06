@@ -4,6 +4,8 @@ Give every paper its own edition-bound argument map. The map records the questio
 
 The [publication register](catalog/README.md) tracks work identity, edition and reading coverage. The [model-assisted workflow](WORKFLOW.md) uses the [function-indexed precedents](precedents.yaml) to propose and verify changes. The [decision record](feedback-template.yaml) captures responses to interpretations and proposals. The [evaluation](EVALUATION.md) records the current passage exercise and the design for independent review.
 
+Use the [common analytical standard](ANALYTICAL_STANDARD.md) and [dimension register](dimension-coverage.tsv) to distinguish mapped material from reviewed prose and other dimensions. The [targeted rereadings](MULTIDIMENSIONAL_READING.md) include a first book spine and chapter map.
+
 ## Per-paper workflow
 
 1. **Identify the edition.** Record the author order, genre, venue and edition link. Hash the exact source. Use printed pages for publications (counting from page one when the supplied advance PDF is unnumbered) and source lines for Markdown. Use a short locating cue with each range. Record missing or damaged source components in the reading.

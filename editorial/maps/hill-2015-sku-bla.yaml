@@ -5,18 +5,18 @@ source:
   authors: Nathan W. Hill
   genre: Sole-authored research article
   venue: Cahiers d’Extrême-Asie 24, 49–58 (2015)
-  edition: Local corrected proof, proof pages 1–9 (not printed pagination); version of record https://doi.org/10.3406/asie.2015.1313
+  edition: Local scan of published offprint, pp. 49–58; https://doi.org/10.3406/asie.2015.1313
   locator: pages
-  sha256: 0586d3e67accca9a18bb795fb29bbfc3d827d46bc3a6785096dd9d0a76c82824
-review: {method: Close reading of local proof, reviewer: Copilot, state: candidate for author review}
+  sha256: 3a2093bad2481c0ecbf7e504a1c062438595809236152eed4090062bf847fb36
+review: {method: Proof reading with anchor and ending collation against the printed offprint; extracted text interleaves facing pages, reviewer: Copilot, state: candidate for author review}
 anchors:
-  dispute: {pages: [1, 3], cue: Two views of the sku bla cult and its place in imperial Tibetan religion}
-  dates: {pages: [3, 4], cue: New Year and first month of summer}
-  actors: {pages: [4, 6], cue: the envoys ask the lord of Dmu to authorize the rite}
-  silence: {pages: [6, 7], cue: An obvious suggestion for why observance is lacking in the Old Tibetan Annals}
-  silence-paragraph: {pages: [6, 6], cue: An obvious suggestion followed by the contrast between vassals and court}
-  distinctions: {pages: [7, 9], cue: "De mo, sku lha, the Shangshu paraphrase, and the mountains"}
-  ending: {pages: [9, 9], cue: the spiritual counterpart of the Tibetan emperor}
+  dispute: {pages: [49, 51], cue: Two views of the sku bla cult and its place in imperial Tibetan religion}
+  dates: {pages: [51, 52], cue: New Year and first month of summer}
+  actors: {pages: [52, 54], cue: the envoys ask the lord of Dmu to authorize the rite}
+  silence: {pages: [54, 56], cue: An obvious suggestion for why observance is lacking in the Old Tibetan Annals}
+  silence-paragraph: {pages: [55, 55], cue: An obvious suggestion followed by the contrast between vassals and court}
+  distinctions: {pages: [55, 57], cue: "De mo, sku lha, the Shangshu paraphrase, and the mountains"}
+  ending: {pages: [57, 58], cue: the spiritual counterpart of the Tibetan emperor}
 nodes:
   prior: {kind: hypothesis, status: reported, attribution: Rolf Stein and Ariane Macdonald, statement: Both scholars treat the sku bla as a mountain deity but disagree on the rite's centrality and origin., anchors: [dispute]}
   evidence: {kind: evidence, status: observed, attribution: Hill, statement: The envoys request performance and the lord of Dmu authorizes it; the central annals omit observance while provincial and other witnesses mention it., anchors: [actors, silence]}

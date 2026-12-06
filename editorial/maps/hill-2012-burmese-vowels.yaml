@@ -5,10 +5,10 @@ source:
   authors: Nathan W. Hill
   genre: Sole-authored research article
   venue: Transactions of the Philological Society 110(1), 64–79 (2012)
-  edition: Local second proof, paginated 64–79; version of record https://doi.org/10.1111/j.1467-968X.2011.01282.x
+  edition: Local journal offprint, pp. 64–79; https://doi.org/10.1111/j.1467-968X.2011.01282.x
   locator: pages
-  sha256: 32849b05ce7fe2126c49507afb4378e177059f1afe527c85a42b16d4e8cfada0
-review: {method: Close reading of local proof, reviewer: Copilot, state: candidate for author review}
+  sha256: ae1e34675514e08650168c0ce511bb4de36871c0ff924988c1650cbd37bee28d
+review: {method: Proof reading collated against final offprint with unchanged anchor folios, reviewer: Copilot, state: candidate for author review}
 anchors:
   intervention: {pages: [64, 65], cue: Burling's exclusion of written evidence and the example ‘snake’}
   opening-turn: {pages: [64, 65], cue: the paragraph that turns the criticism of Burling on its proponents}

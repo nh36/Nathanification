@@ -5,16 +5,17 @@ source:
   authors: Nathan W. Hill
   genre: Sole-authored research article
   venue: Bulletin of Tibetology 54(1), 213–228 (2023)
-  edition: Local typeset proof pp. 9–24, not published pagination; https://soas-repository.worktribe.com/output/419466
+  edition: Local journal offprint with repository cover, pp. 213–228; https://soas-repository.worktribe.com/output/419466
   locator: pages
-  sha256: a7233baf0aaf56b519bd64500621e0910fa18e6d237e1ec2b479274887ce7a8d
-review: {method: Close reading of local proof, reviewer: Copilot, state: candidate for author review}
+  sha256: be1aa13a2fbc869a065a4697e0c4bf1ac8bbdcb8261da2906f18813697a26450
+review: {method: Proof reading and targeted collation against printed text, reviewer: Copilot, state: candidate for author review}
 anchors:
-  poles: {pages: [9, 12], cue: recalled alignment result and example 3}
-  roadmap: {pages: [12, 12], cue: filling in a range of intermediate phenomena}
-  bridge: {pages: [14, 18], cue: explicit perception verbs and free indirect discourse}
-  inverse: {pages: [18, 22], cue: the letter and the objection about animacy}
-  return: {pages: [22, 23], cue: return to the sea and the king's order}
+  poles: {pages: [213, 216], cue: recalled alignment result and example 3}
+  roadmap: {pages: [216, 216], cue: filling in a range of intermediate phenomena}
+  bridge: {pages: [218, 222], cue: explicit perception verbs and free indirect discourse}
+  inverse: {pages: [222, 226], cue: the letter and the objection about animacy}
+  concession: {pages: [216, 216], cue: roadmap distinguishes inverse continuity from an omitted perception verb}
+  return: {pages: [226, 227], cue: return to the sea and the king's order}
 nodes:
   anomaly: {kind: question, status: posed, attribution: Hill, statement: "Why does -nas still occur where the argument identified by case or transitivity as the subject does not carry forward?", anchors: [poles]}
   continuity: {kind: evidence, status: observed, attribution: Hill, statement: An experiencer may continue as protagonist with overt or contextually supplied perceptions., anchors: [bridge]}

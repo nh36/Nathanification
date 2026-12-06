@@ -1,5 +1,7 @@
 # What the full article register shows
 
+This is the synthesis at the close of the first article campaign. Its witness counts and proof/manuscript locators describe that campaign, not the current edition pins. For current folios and collation, use the [maps](maps/) and [published holdings update](catalog/PUBLISHED_HOLDINGS.md).
+
 All 51 verified sole-authored research articles have candidate close readings, including the held-out aspiration article. This closes the article queue in the [reconciled register](catalog/README.md), not an exhaustive search of all possible publications. The final 22 readings below broaden the sample in phonology, Tibetan syntax and discourse, Mongolian typology, historical comparison, transcription, and textual interpretation. The [earlier readings](PUBLICATION_READINGS_II.md) and [argument comparisons](PUBLICATION_READINGS_III.md) remain part of the evidence. A map separates attributed claims and their warrants from the order in which a reader encounters them; this synthesis adds the work done by passages and contrasts among articles. Locators labeled proof or manuscript refer to the pinned witness, not journal folios.
 
 ## Passage readings

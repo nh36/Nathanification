@@ -5,10 +5,10 @@ source:
   authors: Nathan W. Hill
   genre: Sole-authored research article
   venue: SOAS Working Papers in Linguistics 16, 334–345 (2013)
-  edition: Local typeset witness with printed pages 334–345 and unnumbered opening page; repository record https://soas-repository.worktribe.com/output/329469
+  edition: Local issue offprint with printed pp. 334–345 and unnumbered opening page; https://soas-repository.worktribe.com/output/329469
   locator: pages
-  sha256: c82edb39b1356c57bfc48405bdd88a73965e48778fe78211fa4b3d26daab3edc
-review: {method: Close reading of local typeset witness, reviewer: Copilot, state: candidate for author review}
+  sha256: 4ce6e98179e42ee8d2cf1218d4e0f8a99e13805ed63ce85eeb83bf74f53bfbf9
+review: {method: Earlier typeset reading collated against the supplied issue offprint, reviewer: Copilot, state: candidate for author review}
 anchors:
   tree: {pages: [334, 334], cue: Gothic and Akkadian as limits on the priority of early witnesses}
   predecessors: {pages: [335, 339], cue: Burling and Matisoff and Table 6}

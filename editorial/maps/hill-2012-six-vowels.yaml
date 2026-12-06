@@ -5,16 +5,16 @@ source:
   authors: Nathan W. Hill
   genre: Sole-authored research article
   venue: Bulletin of Chinese Linguistics 6(2), 1–69 (2012)
-  edition: Local author manuscript with internal pagination; journal edition at https://doi.org/10.1163/2405478X-90000100
+  edition: Local scan of journal offprint with cover; printed pp. 1–69; https://doi.org/10.1163/2405478X-90000100
   locator: pages
-  sha256: c98b6978a01b05c9c674a1fb7582685569a1948e071946d001983e4e42ec6495
-review: {method: Close reading of local author manuscript, reviewer: Copilot, state: candidate for author review}
+  sha256: 6db6aac0b3ae520bc222792a47574197225024bc0d63233b1487791b18cad80b
+review: {method: Close reading of manuscript and targeted collation with printed article, reviewer: Copilot, state: candidate for author review}
 anchors:
-  audit: {pages: [1, 4], cue: the replacement of Gong’s Chinese inputs and summary of Burmese changes}
-  bow: {pages: [5, 5], cue: the Old Tibetan Rāma story’s spelling of ‘bow’}
-  patterns: {pages: [21, 31], cue: Table 18 against Tables 26 and 32 and the rejected or unique correspondences}
-  limits: {pages: [31, 32], cue: six-vowel result and remaining gaps before the rule summary}
-  crosswalk: {pages: [40, 48], cue: concordance back to Gong’s example numbers}
+  audit: {pages: [1, 6], cue: the replacement of Gong’s Chinese inputs and summary of Burmese changes}
+  bow: {pages: [8, 8], cue: the Old Tibetan Rāma story’s spelling of ‘bow’}
+  patterns: {pages: [30, 44], cue: Table 18 against Tables 26 and 32 and the rejected or unique correspondences}
+  limits: {pages: [44, 45], cue: six-vowel result and remaining gaps before the rule summary}
+  crosswalk: {pages: [54, 64], cue: concordance back to Gong’s example numbers}
 nodes:
   inquiry: {kind: question, status: posed, attribution: Hill, statement: "What remains of Gong’s comparison when Chinese forms are reconstructed using a six-vowel analysis?", anchors: [audit]}
   recheck: {kind: evidence, status: observed, attribution: Hill, statement: An earlier Tibetan spelling can repair a previously puzzling comparison while other sets must be rejected or retained as apparent exceptions., anchors: [bow, patterns]}

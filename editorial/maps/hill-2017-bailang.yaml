@@ -5,19 +5,19 @@ source:
   authors: Nathan W. Hill
   genre: Sole-authored research article
   venue: Bulletin de l’École française d’Extrême-Orient 103, 386–429 (2017)
-  edition: Local typeset proof with its own pagination starting at 345; version of record https://doi.org/10.3406/befeo.2017.6257
+  edition: Local Persée offprint with repository cover; https://doi.org/10.3406/befeo.2017.6257
   locator: pages
-  sha256: b69b1fa5d830f6dfa473b102689022b8083b32d0ec01e81c2ef1fd91db83c5b3
-review: {method: Close reading of local typeset proof, reviewer: Copilot, state: candidate for author review}
+  sha256: 31fc0c591b38654a85e9006529b7a9523e7edbd94aa6baa82a1d0a13a96a0211
+review: {method: Proof reading collated against final offprint with new folios, reviewer: Copilot, state: candidate for author review}
 anchors:
-  witnesses: {pages: [347, 348], cue: Li Xian on the order of transcription and translation}
-  rimes: {pages: [351, 353], cue: the second poem fares equally well or poorly and note 20}
-  display: {pages: [353, 354], cue: The Bailang version and its display conventions}
-  entries: {pages: [359, 380], cue: Etymological commentary keyed to song coordinates}
-  early-late: {pages: [370, 370], cue: tentative conclusions about the transcriptional dialect}
-  rhyme-restraint: {pages: [381, 383], cue: End rhyme in the Bailang songs and the danger of assuming a clear pattern}
-  chinese: {pages: [383, 383], cue: paired lists of changes already and not yet undergone}
-  family: {pages: [383, 384], cue: '“hundred”, “home”, “heart” and “wood”'}
+  witnesses: {pages: [387, 388], cue: Li Xian on the order of transcription and translation}
+  rimes: {pages: [391, 393], cue: the second poem fares equally well or poorly and note 20}
+  display: {pages: [393, 394], cue: The Bailang version and its display conventions}
+  entries: {pages: [399, 420], cue: Etymological commentary keyed to song coordinates}
+  early-late: {pages: [410, 410], cue: tentative conclusions about the transcriptional dialect}
+  rhyme-restraint: {pages: [421, 423], cue: End rhyme in the Bailang songs and the danger of assuming a clear pattern}
+  chinese: {pages: [423, 423], cue: paired lists of changes already and not yet undergone}
+  family: {pages: [423, 424], cue: '“hundred”, “home”, “heart” and “wood”'}
 nodes:
   task: {kind: question, status: posed, attribution: Hill, statement: "What can an explicit re-transcription tell us about the Chinese scribe's dialect and about Bailang?", anchors: [witnesses]}
   text: {kind: evidence, status: observed, attribution: Hill, statement: The surviving source alternates transcription and translation; Li Xian reports that the earlier source gave the Bailang text priority., anchors: [witnesses]}

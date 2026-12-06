@@ -1,0 +1,32 @@
+version: 1
+source:
+  id: hill-2019-historical-phonology-tibetan
+  title: Tibetan (chapter 1 of The Historical Phonology of Tibetan, Burmese, and Chinese)
+  authors: Nathan W. Hill
+  genre: Monograph chapter
+  venue: Cambridge University Press (2019), pp. 3–45
+  edition: Published Cambridge PDF; https://doi.org/10.1017/9781316550939
+  locator: pages
+  sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+review: {method: Chapter-level architecture and targeted reading of explanatory and transitional passages, reviewer: Copilot, state: candidate for author review}
+anchors:
+  inputs: {pages: [3, 8], cue: distinguish Old and Classical Tibetan from the related Bodish witnesses}
+  prefix: {pages: [10, 11], cue: regular prefix loss contrasted with six verbs falsifying the extension to g-}
+  labial: {pages: [20, 21], cue: §§21–22 respecify Laufer’s law and qualify Bodish chronology}
+  reprise: {pages: [21, 22], cue: the first reprise reverses the discovery order for the Bodish stage}
+  second: {pages: [44, 45], cue: second chronological reprise and explicit limitations on imperative comparison (p. 44)}
+  docket: {pages: [45, 45], cue: §43 regroups anomalous forms after the forward reprise}
+nodes:
+  frame: {kind: evidence, status: observed, attribution: Hill, statement: Old Tibetan is earlier evidence but does not exhaust what can be inferred from related Bodish varieties., anchors: [inputs, labial]}
+  prefix: {kind: claim, status: argued, attribution: Hill, statement: The success of a lost-prefix account in two environments does not license extending it to explain present-stem o-ablaut independently of counterexamples., anchors: [prefix]}
+  chronology: {kind: hypothesis, status: conditional, attribution: Hill, statement: Chinese comparisons support reframing the Tibetan change; the few Kurtöp examples offer only weak grounds for its dating relative to Proto-Bodish., anchors: [labial]}
+  result: {kind: claim, status: argued, attribution: Hill, statement: Keep the stage-specific derivations and their unresolved cases distinct for subsequent three-language comparison., anchors: [reprise, second, docket]}
+steps:
+  - {id: test-the-familiar-explanatory-form, premises: [frame], target: prefix, relation: motivates, reading: reviewer_inference, anchors: [inputs, prefix], reasoning: The available Tibetan paradigms invite testing a class-level explanation rather than projecting it back from a selected regular subset.}
+  - {id: keep-chronology-relative-to-its-evidence, premises: [chronology], target: result, relation: qualifies, reading: explicit, anchors: [labial, reprise], reasoning: A plausible but weakly dated change is not the same as a tightly ordered one.}
+sequence:
+  - {anchors: [inputs, prefix, labial], nodes: [frame, prefix, chronology], function: Introduce the witnesses and work from an attested stage toward an intermediate reconstruction, rebuilding rather than assuming the paradigms.}
+  - {anchors: [reprise, second, docket], nodes: [result], function: Repeat the reverse-to-forward presentation at each horizon, then put anomalies back into view before the book compares branches.}
+opening: {anchors: [inputs], nodes: [frame]}
+ending: {anchors: [docket], nodes: [result]}
+opening_to_ending: A layered witness history makes reconstruction possible without making the chapter’s residual counterexamples disappear.

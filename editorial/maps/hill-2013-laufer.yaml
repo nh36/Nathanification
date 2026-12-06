@@ -5,16 +5,18 @@ source:
   authors: Nathan W. Hill
   genre: Sole-authored research article
   venue: Linguistics of the Tibeto-Burman Area 36(1), 57–72 (2013)
-  edition: Local typeset proof with provisional 35(1)/2012 header; proof pages 1–15; journal edition at https://sealang.net/archives/ltba/pdf/LTBA-36.1.57.pdf
+  edition: Local published journal offprint; https://sealang.net/archives/ltba/pdf/LTBA-36.1.57.pdf
   locator: pages
-  sha256: 608fe4697fd30b278d223b15d95b6cb6ae7efc70c3ba3c6c4a30becfa70716a2
-review: {method: Close reading of local typeset proof, reviewer: Copilot, state: candidate for author review}
+  sha256: 721f78e0989fb6e81faea1780fb8a1cf877d5ea4b3ea4396a91f0ea687eb75c4
+review: {method: Close reading of proof and targeted collation with printed article, reviewer: Copilot, state: candidate for author review}
 anchors:
-  survey: {pages: [1, 2], cue: the standard correspondence and a roadmap by problem}
-  recant: {pages: [2, 3], cue: open-syllable examples against the author’s earlier restriction}
-  burmese: {pages: [4, 7], cue: Myazedi and early Old Burmese medial o}
-  initial: {pages: [7, 12], cue: initial wa and labio-uvular comparisons}
-  close: {pages: [12, 13], cue: four changes and the residual ‘come’ ‘bear’ ‘space’}
+  survey: {pages: [57, 58], cue: the standard correspondence and a roadmap by problem}
+  recant: {pages: [58, 59], cue: open-syllable examples against the author’s earlier restriction}
+  headline-correction: {pages: [58, 58], cue: first-person past account followed by the open-syllable examples in Table 1}
+  burmese: {pages: [60, 63], cue: Myazedi and early Old Burmese medial o}
+  initial: {pages: [63, 68], cue: initial wa and labio-uvular comparisons}
+  close: {pages: [68, 69], cue: four changes and the residual ‘come’ ‘bear’ ‘space’}
+  production: {pages: [69, 69], cue: footnote 17 lists three follow-up studies published during production}
 nodes:
   common: {kind: hypothesis, status: reported, attribution: Earlier comparative literature, statement: "The Tibetan o : Burmese wa correspondence reflects a single inherited *wa changed in Tibetan.", anchors: [survey]}
   open: {kind: evidence, status: observed, attribution: Hill, statement: Tibetan open syllables participate in the correspondence the author previously tried to restrict to closed syllables., anchors: [recant]}

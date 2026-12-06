@@ -4,25 +4,25 @@ source:
   title: A Typological Perspective on Classical Mongolian Indirect Speech
   authors: Nathan W. Hill
   genre: Research article in linguistic typology
-  venue: Central Asiatic Journal 56 (2014), 11–18
-  edition: "Local marked scan Hill_proofs.pdf (proof pp. 1–8; PDF page 9 is a correction sheet); not the journal pagination"
+  venue: Central Asiatic Journal 56, 11–18 (issue dated 2012/2013 on JSTOR; profiles record 2014)
+  edition: Local JSTOR offprint with cover and printed pages 11–18
   locator: pages
-  sha256: e456774cbad50394c7cdb05b4002f74eabc4fea1127edb96b0bab14277a04354
+  sha256: f2b4be5723cadc3bd525ca02fdcf3873c8ffe79b9645fcfab30b76ca92137785
 review:
-  method: Close reading of scanned proofs using page images and OCR, cross-checked with local author text for forms; no version-of-record collation
+  method: Marked proof reading with printed loci and conclusions rechecked against the journal offprint
   reviewer: Copilot
   state: candidate for author review
 anchors:
-  parameters: {pages: [1, 2], cue: "Background: A typology of Indirect Speech"}
-  japhug: {pages: [2, 3], cue: "the verb ‘think’"}
-  lhasa: {pages: [3, 4], cue: "Lhasa Tibetan does not have person agreement"}
-  poppe: {pages: [4, 5], cue: "Indirect Discourse in Classical Mongolian"}
-  imperative: {pages: [5, 5], cue: "32r.12–32r.16"}
-  plural: {pages: [5, 6], cue: "38v.9–38v.10"}
-  coordination: {pages: [6, 6], cue: "36v.8–36v.10"}
-  inventory: {pages: [6, 7], cue: "Several approaches are possible"}
-  classification: {pages: [7, 7], cue: "epistemic moods or person agreement"}
-  references: {pages: [8, 8], cue: "References"}
+  parameters: {pages: [11, 12], cue: "Background: A typology of Indirect Speech"}
+  japhug: {pages: [12, 13], cue: "the verb ‘think’"}
+  lhasa: {pages: [13, 14], cue: "Lhasa Tibetan does not have person agreement"}
+  poppe: {pages: [14, 15], cue: "Indirect Discourse in Classical Mongolian"}
+  imperative: {pages: [15, 15], cue: "32r.12–32r.16"}
+  plural: {pages: [16, 16], cue: "38v.9–38v.10"}
+  coordination: {pages: [16, 16], cue: "36v.8–36v.10"}
+  inventory: {pages: [16, 17], cue: "Several approaches are possible"}
+  classification: {pages: [17, 18], cue: the unresolved comparison with Lhasa and Japhug}
+  references: {pages: [18, 18], cue: "References"}
 nodes:
   question:
     kind: question

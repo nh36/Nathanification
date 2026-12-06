@@ -28,6 +28,9 @@ functions:
   test-formula-by-inversion: Compare the patterned reversal of several roles rather than relying on recurrence of a single expression.
   separate-grammar-from-annotation: Record a practical annotation choice without presenting it as a resolved grammatical analysis.
   recast-an-earlier-analysis: Acknowledge a flaw in an earlier analysis and show the evidence that changes it.
+  change-subject-to-change-burden: Use a shift in grammatical subject to move from reporting an earlier judgment to assessing concrete evidence.
+  use-two-orders-for-two-tasks: Present how a reconstruction is reached separately from the forward sequence it predicts.
+  qualify-inside-the-transition: State the limit of the mechanism while the prose carries its useful result into the next stage.
 precedents:
   - id: incompatible-effects
     work: hill-2016-stop-coda
@@ -220,7 +223,7 @@ precedents:
     passage: roadmap
     functions: [revisit-opening-anomaly, make-paragraph-hinge]
     move: Show the hard case before the roadmap, order intermediate cases by what they let the reader infer, and return to the same example with a revised analysis.
-    preserve: Perception, affected-party continuity and the passive interpretation are distinct; proof pages are not final issue pages.
+    preserve: Perception, affected-party continuity and the passive interpretation are distinct.
   - id: keep-reading-replace-error
     work: hill-2005-write
     passage: readings
@@ -304,10 +307,34 @@ precedents:
     step: test-formula-by-inversion
     functions: [test-formula-by-inversion, revisit-opening-anomaly]
     move: Align the origin, people and conduct of the ruler with the opening model and interpret the systematic reversal.
-    preserve: The inversion is better evidence than the opaque divination line; locator is to the pinned manuscript.
+    preserve: The inversion is better evidence than the opaque divination line.
   - id: return-with-a-controlled-contrast
     work: hill-2007-milarepa-pronouns
     passage: controlled-switches
     functions: [compare-within-context, introduce-evidence-in-use, credit-and-redirect]
     move: Isolate addressee inclusion in near-identical words used by one speaker before revisiting an ambiguous interpretation.
     preserve: Do not promote the four less diagnostic tokens to the same status as the controlled contrast.
+  - id: own-the-inference-let-examples-test-it
+    work: hill-2013-laufer
+    passage: headline-correction
+    functions: [change-subject-to-change-burden, recast-an-earlier-analysis]
+    move: Use first-person past to own the prior inference; set the counterexamples as the grammatical subject of the following diagnostic sentence.
+    preserve: Retain the observations that made the earlier analysis plausible and the distinct status of the proposed new history.
+  - id: work-back-and-verify-forward
+    work: hill-2019-historical-phonology
+    passage: direction
+    functions: [use-two-orders-for-two-tasks, design-for-two-readings]
+    move: Explain why discovery and verification require opposite orders before giving readers the division of the book.
+    preserve: A forward reprise cannot turn a reconstructed input into an observed fact.
+  - id: concessive-roadmap
+    work: hill-2023-passive
+    passage: concession
+    functions: [qualify-inside-the-transition, make-paragraph-hinge]
+    move: Carry forward the relevant continuity while a concessive clause blocks a claim that the same syntactic mechanism persists.
+    preserve: The inverse analysis is related to the previous cases without requiring omission of a perception verb.
+  - id: test-outside-the-repair-domain
+    work: hill-2023-causative-allomorph
+    step: rule-out-ungoverned-repair-domain
+    functions: [test-collateral-predictions, refute-explanation]
+    move: Give an independent prediction for a form beyond the domain of a proposed analogical repair.
+    preserve: Refuting the unconditioned change does not establish the new environment without the paradigm argument.
