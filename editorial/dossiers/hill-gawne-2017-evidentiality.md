@@ -1,6 +1,6 @@
 # The contribution of Tibetan languages to the study of evidentiality
 
-[Argument map and edition pin](../maps/hill-gawne-2017-evidentiality.yaml) · [Edited volume](evidential-systems.md) · [Precedents](../precedents.yaml)
+[Argument map and edition pin](../maps/hill-gawne-2017-evidentiality.yaml) · [Edited volume](evidential-systems.md) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-gawne-2017-evidentiality-prose.md)
 
 **Witness.** Nathan W. Hill and Lauren Gawne, in Lauren Gawne and Nathan W. Hill (eds.), *Evidential Systems of Tibetan Languages* (De Gruyter Mouton, 2017), chapter 1, 1–38, DOI `10.1515/9783110473742-001`, `tcd:262234` / `soas:420114`. The exact witness is `corpus/07 final published/Hill bk 2017 with Gawne Evidential systems.pdf`, SHA-256 `3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1`. Printed folios are six below the one-based PDF page numbers in this chapter. The typesetting is legible; use the page layout rather than plain text for numbered examples, referent subscripts and multilingual citations. No separate chapter witness or version comparison is assumed. Argument and prose observations refer to the jointly signed chapter, not independently to either author.
 

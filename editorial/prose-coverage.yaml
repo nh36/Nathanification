@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2017-perfect-experiential
-  witness: corpus/07 final published/Hill bk 2017 with Gawne Evidential systems.pdf
-  sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
-  locus: Chapter 5, printed pp. 131–159 (PDF leaves 137–165).
-  remaining: Read the method, composed interpretation and comparative controls in the chapter, distinguishing it from the later review citing it.
+  map: hill-2013-testimonial
+  witness: corpus/06 work published/2013 hdug in classical/hdug in classical.pdf
+  sha256: 88b4f12fc83ad54431135e79e7abe397654be1b113ba6ed74d5cf6ec3436e724
+  locus: Printed pp. 1–16 after the repository cover; not the published-folder offprint.
+  remaining: Read how speaker access, temporal depth and increasing rarity change the strength of each historical claim.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -103,6 +103,14 @@ records:
     status: substantially complete
     reading: dossiers/hill-review-egophoricity-prose.md
     sha256: 18968ce3a443d44897cfa0bf88833ceba298254facc088db19686caab528ce28
+  hill-2017-perfect-experiential:
+    status: substantially complete
+    reading: dossiers/hill-2017-perfect-experiential-prose.md
+    sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
+  hill-gawne-2017-evidentiality:
+    status: substantially complete
+    reading: dossiers/hill-gawne-2017-evidentiality-prose.md
+    sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
   hill-2014-kuki-chin:
     status: substantially complete
     reading: dossiers/hill-2014-kuki-chin-prose.md

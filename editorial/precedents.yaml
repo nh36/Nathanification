@@ -475,6 +475,12 @@ precedents:
     functions: [compare-within-context, qualify-at-point-of-use]
     move: Compare the possible evidential interpretations at a fixed temporal value before attributing a reading to a separate grammatical category.
     preserve: The test has the scope of the contrasts actually attested.
+  - id: look-for-missing-ongoing-context
+    work: hill-2017-perfect-experiential
+    passage: kashaya
+    functions: [test-collateral-predictions, qualify-at-point-of-use]
+    move: Hold the sensory channel constant and vary whether the event is ongoing or already leaves a result before attributing an inference to the evidential alone.
+    preserve: A proposed contrast not found in the available description is an outstanding test, not a negative speaker judgment.
   - id: support-divinity-independently
     work: hill-review-walter
     step: support-divinity-independently

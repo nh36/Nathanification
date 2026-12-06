@@ -1,6 +1,6 @@
 # Perfect experiential constructions: the inferential semantics of direct evidence
 
-[Argument map and edition pin](../maps/hill-2017-perfect-experiential.yaml) · [Edited volume](evidential-systems.md) · [Precedents](../precedents.yaml)
+[Argument map and edition pin](../maps/hill-2017-perfect-experiential.yaml) · [Edited volume](evidential-systems.md) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2017-perfect-experiential-prose.md)
 
 **Witness.** Nathan W. Hill, in Lauren Gawne and Nathan W. Hill (eds.), *Evidential Systems of Tibetan Languages* (De Gruyter Mouton, 2017), chapter 5, 131–159, DOI `10.1515/9783110473742-005`, `tcd:222749` / `soas:420097`. The exact witness is `corpus/07 final published/Hill bk 2017 with Gawne Evidential systems.pdf`, SHA-256 `3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1`. Printed folios are six below the one-based PDF page numbers in this chapter. Rendered pages are legible; read table cells, Japanese quotations and segmented interlinear examples in layout, since extraction can flatten them. No earlier chapter version is compared. Chapter prose is Hill’s; the grammars and examples cited retain the attributions below.
 
