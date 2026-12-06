@@ -1,6 +1,6 @@
 # Love Songs of the Sixth Dalai Lama (2013 anthology)
 
-[Map](../maps/tsangyang-hill-fee-2013-love-songs.yaml) · [2008 bilingual witness](tsangyang-hill-fee-2008-love-poems.md) · [Precedents](../precedents.yaml)
+[Map](../maps/tsangyang-hill-fee-2013-love-songs.yaml) · [Version 2 reading](tsangyang-hill-fee-2013-love-songs-prose.md) · [2008 bilingual witness](tsangyang-hill-fee-2008-love-poems.md) · [Precedents](../precedents.yaml)
 
 The printed Columbia anthology, edited by Kurtis R. Schaeffer, Matthew T. Kapstein and Gray Tuttle, presents the item at 557–559. The source line names Tsangyang Gyatso, credits Hill and Fee as translators, and cites *The Harvard Advocate*, Winter 2008, 80–91. The institutional listings identify one anthology event, not two. The scan shows all twelve poem numbers (1, 2, 4, 25, 34, 36, 43, 49, 50, 52, 57, 65) in the earlier order. The edition change is therefore not a reduction or expansion of the numbered sequence. This collation does not certify every word or punctuation mark unchanged.
 

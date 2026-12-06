@@ -1,6 +1,6 @@
 # Love Poems of the Sixth Dalai Lama (2008 co-translation)
 
-[Map](../maps/tsangyang-hill-fee-2008-love-poems.yaml) · `tcd:267994` / `soas:330592`
+[Map](../maps/tsangyang-hill-fee-2008-love-poems.yaml) · [Version 2 reading](tsangyang-hill-fee-2008-love-poems-prose.md) · `tcd:267994` / `soas:330592`
 
 **Edition and roles.** *The Harvard Advocate*, Translation Issue (Winter 2008), 80–91. The cover and contents date and locate the item; p. 81 names Tsangyang Gyatso and credits “Translated by Nathan Hill with Toby Fee,” as does the contents credit for the translators. The pinned local final file is `Hill tr 2008 with Fee, Translation of the Love poems of the sixth Dalai Lama.pdf`, SHA-256 `9119550f3aa50b990fbb7bbd5191e3fcaba5254d160fff9abc3f77ce91d60715`. PDF leaves 1–2 are the cover and contents; leaves 3–8 are rotated spreads: Tibetan on the even folios, English on the odd ones. This is not the later book selection, *Love Songs of the Sixth Dalai Lama*, listed at 557 in *Sources of Tibetan Tradition* (2013).
 

@@ -1,12 +1,20 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: tsangyang-hill-fee-2008-love-poems
-  witness: corpus/07 final published/Hill tr 2008 with Fee, Translation of the Love poems of the sixth Dalai Lama.pdf
-  sha256: 9119550f3aa50b990fbb7bbd5191e3fcaba5254d160fff9abc3f77ce91d60715
-  locus: Facing-page selection, printed pp. 80–91.
-  remaining: Read the Tibetan and English spreads with attention to clause progression, shifts of voice and the limits of joint translator attribution.
+  map: hill-gu-ru-skyabs-2018-personal-pronouns
+  witness: corpus/07 final published/Hill ar 2018 Pronouns Tib.pdf
+  sha256: 06264674e22ed4c0513b0f62caa5fa70c381db22a8def56cf19dd9b05a15116d
+  locus: Tibetan journal translation, printed pp. 114–125.
+  remaining: Compare the scope and sequencing of quoted diagnostics with the 2010 English article and distinguish author, translator and journal apparatus.
 records:
+  tsangyang-hill-fee-2013-love-songs:
+    status: substantially complete
+    reading: dossiers/tsangyang-hill-fee-2013-love-songs-prose.md
+    sha256: 679194ad1d77d785ba1df3f887262930877c7484858f6627a6301379eb41fe0a
+  tsangyang-hill-fee-2008-love-poems:
+    status: substantially complete
+    reading: dossiers/tsangyang-hill-fee-2008-love-poems-prose.md
+    sha256: 9119550f3aa50b990fbb7bbd5191e3fcaba5254d160fff9abc3f77ce91d60715
   pa-tshab-hill-2007-khrom-chen:
     status: substantially complete
     reading: dossiers/pa-tshab-hill-2007-khrom-chen-prose.md
