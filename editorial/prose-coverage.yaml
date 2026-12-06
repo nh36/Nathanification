@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2016-chinese-final-r
-  witness: corpus/07 final published/Hill ar 2016 evidence for r.pdf
-  sha256: b9543f6738758f153072f62a7fdf088e8e002480503033fde05c52f42dba3eb8
-  locus: Published pp. 190–204.
-  remaining: Read the transfer limits across rhyme, phonetic series and comparative evidence and the split verdict on category versus members.
+  map: hill-2016-stop-coda
+  witness: corpus/07 final published/Hill ar 2016 Song refutation.pdf
+  sha256: 88d624fe49aba8317f006eeb45656ea708734875af83e9a54c8408ae86fb7f67
+  locus: Published pp. 270–281.
+  remaining: Read the reciprocal diagnoses, distribution of objections, and how the last contrast limits the refutation's claim.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -75,6 +75,14 @@ records:
     status: substantially complete
     reading: dossiers/hill-2013-laufer-prose.md
     sha256: 721f78e0989fb6e81faea1780fb8a1cf877d5ea4b3ea4396a91f0ea687eb75c4
+  hill-2016-chinese-final-r:
+    status: substantially complete
+    reading: dossiers/hill-2016-chinese-final-r-prose.md
+    sha256: b9543f6738758f153072f62a7fdf088e8e002480503033fde05c52f42dba3eb8
+  hill-2021-envoys:
+    status: substantially complete
+    reading: dossiers/hill-2021-envoys-prose.md
+    sha256: 88d9b7d2b235717fc7c6090f40ed5724d05789ffdddbb256411004618ea2baa1
   hill-2014-kuki-chin:
     status: substantially complete
     reading: dossiers/hill-2014-kuki-chin-prose.md

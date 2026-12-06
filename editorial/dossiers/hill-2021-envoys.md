@@ -1,6 +1,6 @@
 # The Envoys of Phywa to Dmu (PT 126)
 
-[Map and edition pin](../maps/hill-2021-envoys.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2021-envoys.yaml) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2021-envoys-prose.md)
 
 The edition assessed is Hill's *Revue d’Etudes Tibétaines* 60, 84–143 (2021). Keep this publication witness separate from the incomplete Dunhuang scroll whose latter portion it edits. On 92 Hill specifies that the reading was from high-resolution images, not physical inspection. Note 2 gives the long history of collective readings and acknowledges suggestions not individually credited; publication under one byline does not establish who originated each reading.
 

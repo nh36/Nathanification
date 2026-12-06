@@ -1,6 +1,6 @@
 # The evidence for Chinese *-r
 
-[Map](../maps/hill-2016-chinese-final-r.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2016-chinese-final-r.yaml) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2016-chinese-final-r-prose.md)
 
 **Witness.** Nathan W. Hill, *Bulletin of Chinese Linguistics* 9(2), 190–204 (issue year 2016), DOI `10.1163/2405478X-00902003`; first-page copyright imprint 2017. Local final offprint `corpus/07 final published/Hill ar 2016 evidence for r.pdf`, SHA-256 `b9543f6738758f153072f62a7fdf088e8e002480503033fde05c52f42dba3eb8`. Not the earlier corrected proof retained in the corpus. Locators are printed pp. 190–204; flattened extraction is unsafe for reading strings of superscripts or rare graphs as continuous text.
 
