@@ -21,6 +21,13 @@ functions:
   reopen-sample: Identify what an earlier analysis left out and assess what the recovered cases can actually decide.
   turn-result-into-next-question: Reuse an established finding as a premise for the next stage of inquiry.
   distinguish-attestation-from-emergence: Separate the first secure witness to a use from the date that use actually developed.
+  expose-partial-order: Display supported chronological constraints without deciding unconstrained orderings.
+  test-collateral-predictions: Test a proposal on consequences outside the examples that motivated it.
+  establish-textual-continuity: Recover a join across a formal break by showing what a later passage presupposes.
+  design-for-two-readings: Make an edition or display usable both with and without specialist apparatus.
+  test-formula-by-inversion: Compare the patterned reversal of several roles rather than relying on recurrence of a single expression.
+  separate-grammar-from-annotation: Record a practical annotation choice without presenting it as a resolved grammatical analysis.
+  recast-an-earlier-analysis: Acknowledge a flaw in an earlier analysis and show the evidence that changes it.
 precedents:
   - id: incompatible-effects
     work: hill-2016-stop-coda
@@ -226,3 +233,81 @@ precedents:
     functions: [distinguish-attestation-from-emergence, audit-evidence-provenance, qualify-at-point-of-use]
     move: Distinguish a compatible example from a diagnostic one and a text's date of composition from the date of its surviving witnesses.
     preserve: Late copies cannot safely date the linguistic use; the early non-testimonial uses support an existential reading, not necessarily a posture verb.
+  - id: positions-instead-of-lexemes
+    work: hill-2011-alternances
+    passage: positions
+    functions: [make-paragraph-hinge, reopen-sample]
+    move: Re-sort the lexical evidence by position and explain why one position was obscured by the earlier unit of analysis.
+    preserve: The early shared change and later possibly parallel outcomes are distinct.
+  - id: keep-speaker-change-occasion
+    work: hill-2013-contextual-semantics
+    passage: identity
+    functions: [compare-within-context, introduce-evidence-in-use]
+    move: Put the same speaker in a self-introduction and in a photograph-identification scene before discussing different default choices.
+    preserve: Constructed diagnostics probe felicity; they are not naturally observed frequencies or blanket claims about ethnicity.
+  - id: table-of-constraints
+    work: hill-2013-laterals
+    passage: closure
+    functions: [expose-partial-order, design-evidence-display, relative-chronology]
+    move: Use the table to show where the proposed changes must be ordered and the prose to give alternatives no unique order is known to resolve.
+    preserve: Common placement is not simultaneity, and an unplaced rhotic development is not a gap to fill by guesswork.
+  - id: independent-ltos
+    work: hill-tibetan-as-os
+    step: test-proposal-outside-motivating-forms
+    functions: [test-collateral-predictions, compare-reconstructions]
+    move: After establishing a parallel paradigm, ask what an account predicts for an independently motivated form.
+    preserve: The independent Tibetan test and potentially supportive Kurtöp timing carry different burdens.
+  - id: request-becomes-precondition
+    work: hill-2021-envoys
+    step: prove-continuity-across-break
+    functions: [establish-textual-continuity, design-evidence-display]
+    move: Align the requests and show that what is sought before the break is presupposed afterwards.
+    preserve: The join does not recover the exact lost dialogue or the narrative ending.
+  - id: apparatus-to-original
+    work: hill-2021-envoys
+    passage: conventions
+    functions: [design-for-two-readings, design-evidence-display]
+    move: Attach apparatus to the object being checked so a translation remains usable independently.
+    preserve: Keep editorial interventions and earlier divisions transparent to the source reader.
+  - id: classification-not-required
+    work: hill-mongolian-indirect
+    passage: imperative
+    functions: [establish-existence, qualify-at-point-of-use]
+    move: Pair shifted pronouns with an embedded construction that resists direct quotation before classifying its morphology.
+    preserve: Existence of indirect reporting does not decide agreement versus mood or how widespread the device is.
+  - id: annotation-is-not-resolution
+    work: hill-2015-pos-conundrums
+    passage: ambiguity
+    functions: [separate-grammar-from-annotation, qualify-at-point-of-use]
+    move: Establish each parse independently before returning to an example where both apply and state what the project does in practice.
+    preserve: The annotation is a reproducible convention, not a verdict on the historical string.
+  - id: three-notational-views
+    work: hill-2015-chinese-transcription
+    passage: display
+    functions: [design-for-two-readings, design-evidence-display]
+    move: Give narrow transcription, broader reconstruction and translation separate jobs in the same specimen.
+    preserve: Neither the reconstruction nor the translation substitutes for the graphical distinctions at issue.
+  - id: turn-a-survey-into-a-docket
+    work: hill-2011-inventory
+    passage: mysteries
+    functions: [turn-result-into-next-question, allocate-evidential-weight]
+    move: Collect the residual sets after the regularities rather than let them disappear in separate inspections.
+    preserve: An unexplained exception is not in itself evidence for inherited variation.
+  - id: author-answers-earlier-self
+    work: hill-2013-laufer
+    passage: recant
+    functions: [recast-an-earlier-analysis, separate-refutation-from-successor]
+    move: Put the author’s earlier restriction alongside the open-syllable examples that it cannot accommodate before advancing a new history.
+    preserve: A stronger medial history does not decide the initial cases or all residual etymologies.
+  - id: a-formula-read-backwards
+    work: hill-2016-black-headed
+    step: test-formula-by-inversion
+    functions: [test-formula-by-inversion, revisit-opening-anomaly]
+    move: Align the origin, people and conduct of the ruler with the opening model and interpret the systematic reversal.
+    preserve: The inversion is better evidence than the opaque divination line; locator is to the pinned manuscript.
+  - id: return-with-a-controlled-contrast
+    work: hill-2007-milarepa-pronouns
+    passage: controlled-switches
+    functions: [compare-within-context, introduce-evidence-in-use, credit-and-redirect]
+    move: Isolate addressee inclusion in near-identical words used by one speaker before revisiting an ambiguous interpretation.
+    preserve: Do not promote the four less diagnostic tokens to the same status as the controlled contrast.

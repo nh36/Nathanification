@@ -1,0 +1,32 @@
+version: 1
+source:
+  id: hill-2013-laufer
+  title: Three notes on Laufer's law
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Linguistics of the Tibeto-Burman Area 36(1), 57–72 (2013)
+  edition: Local typeset proof with provisional 35(1)/2012 header; proof pages 1–15; journal edition at https://sealang.net/archives/ltba/pdf/LTBA-36.1.57.pdf
+  locator: pages
+  sha256: 608fe4697fd30b278d223b15d95b6cb6ae7efc70c3ba3c6c4a30becfa70716a2
+review: {method: Close reading of local typeset proof, reviewer: Copilot, state: candidate for author review}
+anchors:
+  survey: {pages: [1, 2], cue: the standard correspondence and a roadmap by problem}
+  recant: {pages: [2, 3], cue: open-syllable examples against the author’s earlier restriction}
+  burmese: {pages: [4, 7], cue: Myazedi and early Old Burmese medial o}
+  initial: {pages: [7, 12], cue: initial wa and labio-uvular comparisons}
+  close: {pages: [12, 13], cue: four changes and the residual ‘come’ ‘bear’ ‘space’}
+nodes:
+  common: {kind: hypothesis, status: reported, attribution: Earlier comparative literature, statement: "The Tibetan o : Burmese wa correspondence reflects a single inherited *wa changed in Tibetan.", anchors: [survey]}
+  open: {kind: evidence, status: observed, attribution: Hill, statement: Tibetan open syllables participate in the correspondence the author previously tried to restrict to closed syllables., anchors: [recant]}
+  medial: {kind: evidence, status: observed, attribution: Hill, statement: Early inscriptional readings give Burmese medial o where later forms have wa., anchors: [burmese]}
+  division: {kind: claim, status: argued, attribution: Hill, statement: The apparent correspondence mixes changes involving medial Burmese forms and Tibetan wa with a distinct initial Burmese correspondence., anchors: [initial, close]}
+  remaining: {kind: limitation, status: unresolved, attribution: Hill, statement: The labio-uvular account proposed for one initial series does not securely reconstruct each of three residual items., anchors: [initial, close]}
+steps:
+  - {id: correct-previous-conditioning, premises: [open], target: common, relation: qualifies, reading: explicit, anchors: [recant], reasoning: The author withdraws a restriction he once used to accommodate the surface distribution.}
+  - {id: use-earlier-witness-to-reverse-direction, premises: [medial], target: division, relation: supports, reading: explicit, anchors: [burmese], reasoning: Distinguish positions and recover the direction from earlier forms rather than the relative complexity of the received spellings.}
+sequence:
+  - {anchors: [survey, recant, burmese], nodes: [common, open, medial], function: Introduce the conventional equation and use separate notes to change what it must explain.}
+  - {anchors: [initial, close], nodes: [division, remaining], function: Treat initial wa separately and conclude with differentiated changes and a named residue.}
+opening: {anchors: [survey], nodes: [common]}
+ending: {anchors: [close], nodes: [division, remaining]}
+opening_to_ending: A single named equation becomes several testable histories with different levels of support.

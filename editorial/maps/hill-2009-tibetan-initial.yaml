@@ -1,0 +1,46 @@
+version: 1
+source:
+  id: hill-2009-tibetan-initial
+  title: Tibetan <ḥ-> as a plain initial and its place in Old Tibetan phonology
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Linguistics of the Tibeto-Burman Area 32(1), 115–140 (April 2009)
+  edition: Local journal PDF (04-Hill-Dialect-reflexes-of-Tib-v.pdf), matching initial.txt; repository record https://soas-repository.worktribe.com/output/330443
+  locator: pages
+  sha256: 5ea495d1001ed5ba053a77d3fc0cf366fe3e2868a63ddcaa6cc4b39fd7c0a7f3
+review: {method: Close reading of printed article and layout extract; phonetic symbols and the direction of change checked against the argument, reviewer: Copilot, state: candidate for author review}
+anchors:
+  traditions: {pages: [115, 117], cue: From de Kőrös's fricative tradition to Jäschke's smooth onset analysis}
+  witnesses: {pages: [117, 123], cue: Four lexical dossiers for milk, light, fox and colt}
+  plain-tests: {pages: [123, 127], cue: Merger with ཨ, retention of clusters in fox, competing uvular and labiovelar accounts, and intervocalic k}
+  crossing: {pages: [127, 128], cue: Two intersections of plausible reflexes and the shift from Common Tibetan sound to Old Tibetan phoneme}
+  alphabet: {pages: [128, 128], cue: Table 1 and the voiced-fricative row opposite h}
+  positions: {pages: [128, 129], cue: Distribution across simple onset, cluster-initial and final position}
+  developments: {pages: [129, 131], cue: Prenasalization and compensatory lengthening; second subsection numbered 4.3 and note 16}
+  onset-limit: {pages: [131, 132], cue: Rare q spellings and the absence of widely attested native controls}
+  rebuttal: {pages: [132, 134], cue: Clauson and Yoshitake's four classes of evidence}
+  end: {pages: [134, 135], cue: Conclusion and the comparative consequences for Baxter and Gong}
+nodes:
+  rival: {kind: hypothesis, status: reported, attribution: Jäschke, Clauson and Yoshitake, and later exponents as assessed by Hill, statement: In simple onset ḥ represents vocalic ingress rather than a consonant; the other written positions can be assigned separate functions., anchors: [traditions, developments, rebuttal]}
+  reflexes: {kind: evidence, status: observed, attribution: Hill collecting published lexical records, statement: "The four spellings yield different onsets across varieties; [ɣ] and [ɦ] occur across all four word sets, and [ɣw] and [ʁw] preserve the cluster in fox.", anchors: [witnesses, plain-tests, crossing]}
+  merger: {kind: warrant, status: argued, attribution: Hill, statement: Varieties with glottal or vowel onset have merged the reflexes of འ and ཨ; one innovation is preferable to independent splits that repeatedly restore the same lexical contrast., anchors: [plain-tests]}
+  common: {kind: claim, status: argued, attribution: Hill, statement: A voiced velar fricative is the best-supported Common Tibetan plain-initial reconstruction, not merely an arbitrary choice among modern reflexes., anchors: [plain-tests, crossing]}
+  structure: {kind: evidence, status: observed, attribution: Hill's alphabetic and distributional analysis, statement: The alphabet aligns ḥ with voiced fricatives and its syllable positions resemble those of ordinary voiced consonants; it contrasts with h in simple onset., anchors: [alphabet, positions]}
+  old: {kind: claim, status: argued, attribution: Hill, statement: Old Tibetan ḥ represents a single voiced velar fricative phoneme across positions, with conditioned devoicing possible., anchors: [positions, developments, end]}
+  changes: {kind: hypothesis, status: argued, attribution: Hill developing de Roerich's account, statement: From Old to Common Tibetan a cluster-initial fricative yielded a homorganic nasal and a final fricative was lost with compensatory lengthening., anchors: [developments, end]}
+  q: {kind: limitation, status: unresolved, attribution: Hill, statement: The graph ཨ is the candidate for a zero onset if one is needed, but the lack of broadly attested inherited q-initial comparanda prevents the straightforward lexical test., anchors: [onset-limit]}
+  rival-test: {kind: warrant, status: argued, attribution: Hill, statement: Graphic origin, restricted modern reports, interpretations of grammarians, and another language's alphabet adaptation do not jointly establish an Old Tibetan zero initial., anchors: [rebuttal]}
+steps:
+  - {id: intersect-two-diagnostics, premises: [reflexes, merger], target: common, relation: supports, reading: explicit, anchors: [plain-tests, crossing], reasoning: "Cross-item recurrence favors velar or glottal frication; preservation of the fox cluster favors velar or uvular frication. Their overlap favors [ɣ]."}
+  - {id: bridge-reconstruction-to-old-phoneme, premises: [common, structure], target: old, relation: supports, reading: explicit, anchors: [crossing, alphabet, positions], reasoning: The paragraph on p. 127 does not equate comparative reconstruction with a phonemic analysis of an earlier written stage; two independent structural diagnostics supply the bridge.}
+  - {id: make-positional-history-explanatory, premises: [old, changes], target: rival, relation: challenges, reading: explicit, anchors: [positions, developments], reasoning: A unitary original segment plus explicit sound changes explains both the early structural symmetry and later disparate reflexes.}
+  - {id: withhold-unnecessary-zero-contrast, premises: [q], target: old, relation: qualifies, reading: explicit, anchors: [onset-limit], reasoning: The result does not require demonstrating whether q represents phonemic zero or glottal stop, or whether native vowel-initial words are attested.}
+  - {id: audit-the-rival-in-its-own-categories, premises: [rival-test], target: rival, relation: challenges, reading: explicit, anchors: [rebuttal], reasoning: Keep the shape of a graph, the reports of modern pronunciation, and the phonetic value inferred from a derived script separate.}
+sequence:
+  - {anchors: [traditions, witnesses], nodes: [rival, reflexes], function: Set out the two scholarly lineages before replacing impressionistic examples with four comparative dossiers.}
+  - {anchors: [plain-tests, crossing], nodes: [reflexes, merger, common], function: Test each competing reflex, allow uncertainty about reported k, and converge by intersecting two criteria rather than counting records.}
+  - {anchors: [alphabet, positions, developments, onset-limit], nodes: [structure, old, changes, q], function: Reopen the question at the Old Tibetan level and use structural evidence and directional change to bridge the stages.}
+  - {anchors: [rebuttal, end], nodes: [rival-test, rival, old, changes], function: Stress-test the positive result against the strongest historical alternative and end by identifying two downstream comparative consequences.}
+opening: {anchors: [traditions], nodes: [rival]}
+ending: {anchors: [end], nodes: [old, changes]}
+opening_to_ending: The opening disagreement over one onset becomes an account of one Old Tibetan phoneme across positions, without projecting its later positional reflexes backward.

@@ -1,0 +1,30 @@
+version: 1
+source:
+  id: hill-2016-black-headed
+  title: Come as lord of the black-headed — an Old Tibetan mythic formula
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Zentralasiatische Studien 45, 203–216 (2016)
+  edition: Related local author manuscript with internal pagination; correspondence to the printed article not verified line for line
+  locator: pages
+  sha256: 8bb6210cd419672f98946b7793a6499e933e97d052c958f6282826710e32440f
+review: {method: Close reading of local author manuscript, reviewer: Copilot, state: candidate for author review}
+anchors:
+  narrative: {pages: [1, 5], cue: the Chronicle’s restoration episode read against the descent of the first ruler}
+  pair: {pages: [5, 8], cue: black-headed people and maned yaks as paired groups}
+  dossier: {pages: [9, 14], cue: governance examples and the difficult divination passage}
+  inversion: {pages: [15, 16], cue: Decline of the Good Age reverses the ruler’s origin and conduct}
+nodes:
+  echo: {kind: claim, status: argued, attribution: Hill, statement: The restoration language invokes narratives in which a divine ruler first comes to govern humans and their animals., anchors: [narrative, pair]}
+  burden: {kind: limitation, status: unresolved, attribution: Hill, statement: Not every local sense is equally recoverable; the divination passage may contain other formulaic images still to be explained., anchors: [dossier]}
+  inverse: {kind: evidence, status: observed, attribution: Hill, statement: The final comparison substitutes an earthly ruler who enslaves his subjects for a divine ruler who safeguards them., anchors: [inversion]}
+  proposal: {kind: claim, status: argued, attribution: Hill, statement: A surviving element can recall the pattern even where the entire formula is absent or inverted., anchors: [pair, inversion]}
+steps:
+  - {id: test-formula-by-inversion, premises: [echo, inverse], target: proposal, relation: supports, reading: explicit, anchors: [inversion], reasoning: Read the systematic reversal across multiple narrative roles instead of making a claim from the epithet alone.}
+  - {id: keep-opaque-use-opaque, premises: [burden], target: proposal, relation: qualifies, reading: reviewer_inference, anchors: [dossier], reasoning: Reuse of the image does not ensure that every occurrence can be interpreted in full.}
+sequence:
+  - {anchors: [narrative, pair], nodes: [echo], function: Start with a puzzling echo in a single scene then make the recurring roles visible across versions.}
+  - {anchors: [dossier, inversion], nodes: [burden, inverse, proposal], function: Move through less complete uses to a pointed reversal that supports the proposed sense.}
+opening: {anchors: [narrative], nodes: [echo]}
+ending: {anchors: [inversion], nodes: [proposal]}
+opening_to_ending: The initial scene becomes a model for reading a dispersed formula, with a strong inversion and less determinate fragmentary cases.

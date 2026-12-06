@@ -1,0 +1,136 @@
+version: 1
+source:
+  id: hill-mongolian-indirect
+  title: A Typological Perspective on Classical Mongolian Indirect Speech
+  authors: Nathan W. Hill
+  genre: Research article in linguistic typology
+  venue: Central Asiatic Journal 56 (2014), 11–18
+  edition: "Local marked scan Hill_proofs.pdf (proof pp. 1–8; PDF page 9 is a correction sheet); not the journal pagination"
+  locator: pages
+  sha256: e456774cbad50394c7cdb05b4002f74eabc4fea1127edb96b0bab14277a04354
+review:
+  method: Close reading of scanned proofs using page images and OCR, cross-checked with local author text for forms; no version-of-record collation
+  reviewer: Copilot
+  state: candidate for author review
+anchors:
+  parameters: {pages: [1, 2], cue: "Background: A typology of Indirect Speech"}
+  japhug: {pages: [2, 3], cue: "the verb ‘think’"}
+  lhasa: {pages: [3, 4], cue: "Lhasa Tibetan does not have person agreement"}
+  poppe: {pages: [4, 5], cue: "Indirect Discourse in Classical Mongolian"}
+  imperative: {pages: [5, 5], cue: "32r.12–32r.16"}
+  plural: {pages: [5, 6], cue: "38v.9–38v.10"}
+  coordination: {pages: [6, 6], cue: "36v.8–36v.10"}
+  inventory: {pages: [6, 7], cue: "Several approaches are possible"}
+  classification: {pages: [7, 7], cue: "epistemic moods or person agreement"}
+  references: {pages: [8, 8], cue: "References"}
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors: [parameters, poppe]
+    statement: Does Classical Mongolian have indirect discourse, and which elements shift to the reporting context?
+  criterion:
+    kind: warrant
+    status: argued
+    attribution: Hill
+    anchors: [parameters, japhug, lhasa]
+    statement: Pronoun realignment is a minimal diagnostic; tense, agreement and speaker-oriented morphology must be tested separately. Russian retains tense, Japhug can retain true agreement with ‘think’, and Lhasa Tibetan retains an epistemic category, not agreement.
+  poppe-reading:
+    kind: hypothesis
+    status: reported
+    attribution: Poppe as interpreted by Hill
+    anchors: [poppe]
+    statement: Alongside direct and apparently indirect reports, a retained first-person voluntative may reflect direct quotation with a stylistically omitted subject. An English indirect translation does not establish the syntax.
+  direct-only:
+    kind: hypothesis
+    status: rejected
+    attribution: Hill's test of Poppe's sample
+    anchors: [poppe, imperative, plural, coordination]
+    statement: Supplying a quote boundary and an omitted subject makes the ambiguous examples compatible with direct quotation alone; the Milaraspa evidence does not allow the same procedure.
+  attestations:
+    kind: evidence
+    status: observed
+    attribution: Hill citing the Mongolian Milaraspa biography via Bosson
+    anchors: [imperative, plural, coordination]
+    statement: The three reports contain the recipient nadur with imperative ilege, the object čimayi with first-plural voluntative alay-a, and namaluγ-a in the coordinated material leading to the final verb of the mother's reported intention.
+  syntax:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors: [imperative, plural, coordination]
+    statement: The first two reports put matrix-adjusted pronouns under source-oriented verbs; in the third, subordination and coordination block the apparent escape of inserting a quotation boundary before the retained verb.
+  three-way:
+    kind: hypothesis
+    status: conditional
+    attribution: Hill's elaboration of Poppe
+    anchors: [inventory]
+    statement: Direct, fully realigned indirect, and hybrid reporting could be listed as three categories, but the evidence for a separate fully realigned category is non-diagnostic.
+  two-way:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors: [inventory, classification]
+    statement: A two-way inventory suffices. In indirect reports pronouns realign but verb forms are retained; person-neutral iremüi can occur with either person, so its mere presence does not show realignment.
+  limit:
+    kind: limitation
+    status: unresolved
+    attribution: Hill
+    anchors: [parameters, classification]
+    statement: The restriction of overt person implications to modal forms suggests, without settling, a closer analogy to Tibetan than Japhug. Note 3 excludes adverbial deixis from the conclusions; the cited narrative cases establish existence, not frequency.
+steps:
+  - id: unsettle-first-sample
+    premises: [direct-only]
+    target: poppe-reading
+    relation: challenges
+    reading: explicit
+    anchors: [poppe]
+    reasoning: A different parse accounts for the apparently indirect form without requiring a second reporting construction on those examples alone.
+  - id: syntactic-diagnostic
+    premises: [attestations, criterion]
+    target: syntax
+    relation: supports
+    reading: explicit
+    anchors: [imperative, plural, coordination]
+    reasoning: The governed pronoun or connected clause material already takes its perspective from the matrix, while the imperative or voluntative still makes sense from the original speech event.
+  - id: reject-direct-only
+    premises: [syntax]
+    target: direct-only
+    relation: challenges
+    reading: explicit
+    anchors: [imperative, plural, coordination]
+    reasoning: The proposed cure would split dependency relations or place an already shifted expression inside supposedly unshifted speech.
+  - id: simplify-inventory
+    premises: [syntax, two-way]
+    target: three-way
+    relation: challenges
+    reading: explicit
+    anchors: [inventory]
+    reasoning: The marked and apparently unmarked indirect examples can share retention; the neutral verb does not require a third term.
+  - id: separate-pattern-from-category
+    premises: [criterion, limit]
+    target: two-way
+    relation: qualifies
+    reading: reviewer_inference
+    anchors: [japhug, lhasa, classification]
+    reasoning: The construction can be recognized without settling which grammatical category makes the retained verb source-oriented.
+sequence:
+  - anchors: [parameters, japhug, lhasa]
+    nodes: [question, criterion, limit]
+    function: Start with parallel European examples, then use Russian, Japhug and Lhasa to show why the individual realignments should not be collapsed into one feature.
+  - anchors: [poppe]
+    nodes: [poppe-reading, direct-only]
+    function: Read Poppe on his own examples first; a paragraph granting the simpler direct-only parse sets up the need for a better attestation.
+  - anchors: [imperative, plural, coordination]
+    nodes: [attestations, syntax]
+    function: Alternate each text example and translation with a paragraph testing where the putative embedded quotation could actually start.
+  - anchors: [inventory, classification]
+    nodes: [three-way, two-way, limit]
+    function: Return to Poppe's ambiguous examples, collapse two non-distinct indirect styles, then separate the established pattern from its unsettled typological placement.
+opening:
+  anchors: [parameters, japhug, lhasa, poppe]
+  nodes: [question, criterion, poppe-reading]
+ending:
+  anchors: [inventory, classification]
+  nodes: [two-way, limit]
+opening_to_ending: A typology of separate adjustments becomes a concrete quote-boundary test. The result concerns pronouns and verb retention, not all dimensions introduced at the start; the conclusion explicitly leaves the status of modal person implications open.

@@ -1,0 +1,31 @@
+version: 1
+source:
+  id: hill-tibetan-as-os
+  title: Tibetan *-as > -os
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: International Journal of Diachronic Linguistics and Linguistic Reconstruction 12 (2015 [2016]), 165–175 in the reading witness
+  edition: Local issue offprint with frontmatter and printed pp. 165–175; repositories cite 163–173
+  locator: pages
+  sha256: 5deea5db0babca7a9e766e535eef01b3250f25c16e56c66635ce5ec55aac528b
+review: {method: Close reading of local issue witness, reviewer: Copilot, state: candidate for author review}
+anchors:
+  anomaly: {pages: [165, 166], cue: the past of ‘eat’ reverses common ablaut}
+  chew: {pages: [166, 168], cue: the Kanjur imperative and parallel ‘chew’ paradigm}
+  diagnose: {pages: [168, 170], cue: extra consequences of u-suffix proposals and the independent ltos test}
+  transfer: {pages: [170, 172], cue: Kurtöp forms and an inventory of renewed paradigms}
+  close: {pages: [171, 172], cue: the proposed inherited paradigms and later analogical renewals}
+nodes:
+  issue: {kind: question, status: posed, attribution: Hill, statement: "Is zos an isolated innovation or a surviving regular outcome later obscured by analogy?", anchors: [anomaly]}
+  parallel: {kind: evidence, status: observed, attribution: Hill, statement: Textual attestations establish the ‘chew’ paradigm and its parallel with ‘eat’ independently of the earlier dictionaries., anchors: [chew]}
+  scope: {kind: evidence, status: observed, attribution: Hill, statement: A change without the proposed u suffix explains the surviving ltos and may help explain further separated forms and comparative material., anchors: [diagnose, transfer]}
+  result: {kind: hypothesis, status: argued, attribution: Hill, statement: Zos and chos preserve regular *as > os while analogical renewal erased the result from most paradigms., anchors: [diagnose, close]}
+steps:
+  - {id: verify-parallel-stem-in-text, premises: [parallel], target: result, relation: supports, reading: explicit, anchors: [chew], reasoning: An independently established paradigm reduces reliance on the apparent exceptional behavior of one lexeme.}
+  - {id: test-proposal-outside-motivating-forms, premises: [scope], target: result, relation: supports, reading: explicit, anchors: [diagnose, transfer], reasoning: Ask what else the proposed sound change explains and what additional sound changes a rival requires.}
+sequence:
+  - {anchors: [anomaly, chew], nodes: [issue, parallel], function: Introduce the puzzle and give a second well-attested paradigm before comparing explanations.}
+  - {anchors: [diagnose, transfer, close], nodes: [scope, result], function: Test collateral predictions then lay out a broader but unevenly evidenced history of analogous verbs.}
+opening: {anchors: [anomaly], nodes: [issue]}
+ending: {anchors: [close], nodes: [result]}
+opening_to_ending: An apparent exception becomes a diagnostic residue of a regular change and subsequent analogical renewal.

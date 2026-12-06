@@ -1,0 +1,31 @@
+version: 1
+source:
+  id: hill-2012-las-nas-bas
+  title: Tibetan -las, -nas and -bas
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Cahiers de Linguistique Asie Orientale 41(1), 3–38 (2012)
+  edition: Local author manuscript with internal pagination; journal edition at https://doi.org/10.1163/1960602812X00014
+  locator: pages
+  sha256: 603cca0e69d4439c14bedd51e3070a0bda8964f64f46342c561600475e27b10e
+review: {method: Close reading of local author manuscript, reviewer: Copilot, state: candidate for author review}
+anchors:
+  setup: {pages: [1, 7], cue: distribution as a criterion for case and the received conflations}
+  source: {pages: [9, 18], cue: graves and rivers contrasted with a surface or side of departure}
+  scene: {pages: [28, 31], cue: the sea god’s repeated challenge and the cleric’s answers}
+  diagnostics: {pages: [31, 35], cue: government versus comparative distribution and suffixes after nouns or verbs}
+  close: {pages: [35, 36], cue: final graded distinctions and tenth case}
+nodes:
+  problem: {kind: question, status: posed, attribution: Hill, statement: "Which syntactic and semantic distinctions are lost when the three markers are conflated?", anchors: [setup]}
+  boundary: {kind: claim, status: argued, attribution: Hill, statement: The elative suggests crossing from within a boundary while the ablative suggests departure from a surface or side., anchors: [source, close]}
+  patterns: {kind: evidence, status: observed, attribution: Hill, statement: Both suffixes in the comparison debate occur in one narrative; negative predicates and governed ablatives must be distinguished from the characteristic distributions of -bas., anchors: [scene, diagnostics]}
+  comparative: {kind: claim, status: argued, attribution: Hill, statement: The comparison markers overlap but -bas has its own distribution and meets the criteria for an additional case., anchors: [diagnostics, close]}
+steps:
+  - {id: contrast-path-profiles, premises: [boundary], target: problem, relation: supports, reading: explicit, anchors: [source, close], reasoning: Distinguish the conceptual source region rather than treating the shared English preposition as decisive.}
+  - {id: inspect-repeated-scene-before-generalizing, premises: [patterns], target: comparative, relation: supports, reading: explicit, anchors: [scene, diagnostics], reasoning: Repeated challenges and answers expose comparable propositions while government checks whether a token really diagnoses comparison.}
+sequence:
+  - {anchors: [setup, source], nodes: [problem, boundary], function: Define the category and establish the two source meanings before considering comparative clauses.}
+  - {anchors: [scene, diagnostics, close], nodes: [patterns, comparative], function: Use repeated dialogue to expose the distribution and return to the distinction between case and other suffixes.}
+opening: {anchors: [setup], nodes: [problem]}
+ending: {anchors: [close], nodes: [boundary, comparative]}
+opening_to_ending: Related translations neither erase a spatial contrast nor make overlapping comparative distributions identical.

@@ -1,0 +1,57 @@
+version: 1
+source:
+  id: hill-2015-pos-conundrums
+  title: "Tibetan Part-of-speech Conundrums: maṅ and yun riṅ"
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Rocznik Orientalistyczny 68(2), 65–72 (2015)
+  edition: https://soas-repository.worktribe.com/output/420273
+  locator: pages
+  sha256: d5f42f6169af6769d67c7ea730fb1f678d1408672e70a03f09946af3f9f977c5
+review: {method: Close reading of the local printed article, reviewer: Copilot, state: candidate for author review}
+anchors:
+  tagging: {pages: [65, 65], cue: the tagged corpus must fix word boundaries and classes}
+  known-man: {pages: [65, 66], cue: maṅ-po adjective and finite and subordinate maṅ}
+  compounds: {pages: [66, 67], cue: lo-maṅ and dge-sloṅ-maṅ before the Marpa examples}
+  genitive: {pages: [67, 67], cue: the genitive before maṅ dag in example 8}
+  other: {pages: [67, 68], cue: gźan dag analogy, Lhasa lexicalization and note 8}
+  local-policy: {pages: [68, 68], cue: project solution for maṅ dag}
+  case-baseline: {pages: [68, 69], cue: four cases of yun riṅ-po and the polarity observations with lon}
+  verbal-ring: {pages: [70, 71], cue: imperfective converb, transitive morphology and parallel indirect infinitives}
+  ambiguity: {pages: [70, 71], cue: example 25 and 26 revisited after nominal examples 29–32}
+  nominal-ring: {pages: [71, 71], cue: indefinite marker on yun-riṅ and riṅ and bare adverbial uses}
+  closing: {pages: [71, 71], cue: the two tag sequences and note 12}
+nodes:
+  goal: {kind: question, status: posed, attribution: Hill, statement: "How can a tagged corpus assign word boundaries and classes to two expressions whose interpretation does not require that explicit decision?", anchors: [tagging]}
+  man-control: {kind: evidence, status: observed, attribution: Hill, statement: maṅ-po modifies a noun; bare maṅ appears as a finite intransitive and in an indirect infinitive., anchors: [known-man]}
+  governed-phrase: {kind: evidence, status: observed, attribution: Hill, statement: "In example 4 lo maṅ źig is the nominal governed by lon; example 5 supplies another noun followed directly by maṅ.", anchors: [compounds]}
+  compound-reading: {kind: claim, status: argued, attribution: Hill, statement: "Read lo-maṅ as a compound rather than noun plus verb or adjective; compounds followed by plural dag are initially plausible for examples 6 and 7.", anchors: [compounds]}
+  adjective-policy: {kind: warrant, status: reported, attribution: Tibetan in Digital Communication project, statement: The scheme disallows monosyllabic adjectives rather than generating an unmotivated alternation between bare maṅ and maṅ-po., anchors: [compounds]}
+  blocking-genitive: {kind: evidence, status: observed, attribution: Hill, statement: In example 8 the genitive precedes maṅ dag and rules out taking that maṅ as either a compound member or a verb., anchors: [genitive]}
+  general-determiner: {kind: hypothesis, status: conditional, attribution: Hill, statement: The gźan dag analogy could license a general determiner analysis for maṅ or suggest a fixed expression, but the analogy is incomplete., anchors: [other]}
+  imperfect-analogy: {kind: evidence, status: observed, attribution: Hill, statement: Classical gźan combines with several markers; Lhasa gźan-dag is lexicalized, and nominal gźan-po does not parallel adjectival maṅ-po., anchors: [other]}
+  man-tag: {kind: claim, status: argued, attribution: Hill, statement: "The project keeps dag transparent and tags maṅ as a determiner specifically in maṅ dag; maṅ is otherwise a verb or a compound member and maṅ-po is adjectival.", anchors: [local-policy]}
+  case-controls: {kind: evidence, status: observed, attribution: Hill, statement: "Transparent yun riṅ-po takes several cases; absolutive duration with lon must be distinguished from adverbial absolutive, and the tendency for negative lon to take terminative is not exceptionless.", anchors: [case-baseline]}
+  verbal-controls: {kind: evidence, status: observed, attribution: Hill, statement: Verbal-only -źiṅ diagnoses riṅ as a verb in examples 22–23; example 24 has a transitive form without an obvious meaning change, and che and maṅ supply parallels for the indirect infinitive., anchors: [verbal-ring]}
+  nominal-controls: {kind: evidence, status: observed, attribution: Hill, statement: "Indefinite źig selects a nominal in examples 29–30; examples 31–32 plausibly use an absolutive noun as an adjunct.", anchors: [nominal-ring]}
+  indirect-infinitive: {kind: hypothesis, status: conditional, attribution: Hill, statement: In examples 25–26 yun is a noun and riṅ is a subordinate intransitive with terminative converb du., anchors: [verbal-ring, ambiguity]}
+  marked-compound: {kind: hypothesis, status: conditional, attribution: Hill, statement: In the same examples yun-riṅ can instead be a nominal compound marked by terminative case du., anchors: [ambiguity, closing]}
+  underdetermined: {kind: claim, status: argued, attribution: Hill, statement: Both parses are licensed by independent evidence and the target construction admits both boundary and tag analyses., anchors: [ambiguity, closing]}
+  operational-choice: {kind: limitation, status: reported, attribution: Hill and Tibetan in Digital Communication project, statement: The corpus uses the case-marked nominal consistently by stipulation; tagging does not settle the grammar., anchors: [closing]}
+steps:
+  - {id: exclude-competing-categories, premises: [man-control, governed-phrase, adjective-policy], target: compound-reading, relation: supports, reading: explicit, anchors: [compounds], reasoning: The governed noun phrase excludes the verbal analysis in example 4; the no-monosyllabic-adjective decision is a separate premise for preferring the compound.}
+  - {id: genitive-defeats-extension, premises: [blocking-genitive], target: compound-reading, relation: qualifies, reading: explicit, anchors: [genitive], reasoning: The genitive blocks extending the compound parse to all attestations of maṅ dag.}
+  - {id: bound-analogy, premises: [imperfect-analogy], target: general-determiner, relation: qualifies, reading: explicit, anchors: [other], reasoning: The shared surface frame offers a comparison but different -po categories undermine global parallelism.}
+  - {id: localize-determiner, premises: [blocking-genitive, imperfect-analogy], target: man-tag, relation: supports, reading: explicit, anchors: [genitive, other, local-policy], reasoning: Restricted determiner tagging preserves the plural marker without giving bare maṅ a determiner analysis in every context.}
+  - {id: establish-verbal-parse, premises: [verbal-controls], target: indirect-infinitive, relation: supports, reading: explicit, anchors: [verbal-ring, ambiguity], reasoning: A diagnostic for verbal status elsewhere and independent construction parallels make the verbal parse available, not compulsory.}
+  - {id: establish-nominal-parse, premises: [case-controls, nominal-controls], target: marked-compound, relation: supports, reading: explicit, anchors: [case-baseline, nominal-ring, closing], reasoning: The indefinite marker establishes the compound independently and the case controls make a duration adjunct with terminative plausible.}
+  - {id: return-to-same-string, premises: [indirect-infinitive, marked-compound], target: underdetermined, relation: supports, reading: explicit, anchors: [ambiguity, closing], reasoning: Changing the presumed boundary also changes the tag for du, without changing the attested string or requiring a different translation.}
+  - {id: distinguish-decision-from-result, premises: [operational-choice], target: underdetermined, relation: qualifies, reading: reviewer_inference, anchors: [closing], reasoning: The footnote supplies a reproducible annotation decision, not an additional morphosyntactic diagnostic.}
+sequence:
+  - {anchors: [tagging, known-man, compounds], nodes: [goal, man-control, governed-phrase, compound-reading, adjective-policy], function: Set a practical annotation problem then establish easy categories before testing compounds.}
+  - {anchors: [genitive, other, local-policy], nodes: [blocking-genitive, general-determiner, imperfect-analogy, man-tag], function: Use a counterexample to narrow the analysis and let a note carry a substantive reason not to generalize it.}
+  - {anchors: [case-baseline], nodes: [case-controls], function: Establish a transparent case baseline and delimit an independent case alternation before the ambiguous form.}
+  - {anchors: [verbal-ring, ambiguity, nominal-ring, closing], nodes: [verbal-controls, indirect-infinitive, nominal-controls, marked-compound, underdetermined, operational-choice], function: Give each parse its own uncontested environments and then place both analyses over the same target string; record the operational tie-break in a note.}
+opening: {anchors: [tagging], nodes: [goal]}
+ending: {anchors: [local-policy, closing], nodes: [man-tag, underdetermined, operational-choice]}
+opening_to_ending: The practical demand for a unique tag leads to an expression-specific compromise for maṅ and a consistent but arbitrary choice for yun-riṅ-du, not a unique grammatical analysis of the latter.

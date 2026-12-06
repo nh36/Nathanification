@@ -1,0 +1,36 @@
+version: 1
+source:
+  id: hill-2021-envoys
+  title: The Envoys of Phywa to Dmu (PT 126)
+  authors: Nathan W. Hill
+  genre: Sole-authored research article and critical edition
+  venue: Revue d’Etudes Tibétaines 60, 84–143 (2021)
+  edition: Published journal PDF, Revue d’Etudes Tibétaines 60
+  locator: pages
+  sha256: 88d9b7d2b235717fc7c6090f40ed5724d05789ffdddbb256411004618ea2baa1
+review: {method: Close reading of journal PDF, reviewer: Copilot, state: candidate for author review}
+anchors:
+  division: {pages: [84, 86], cue: earlier account split between an event and the meaning of the participants’ names}
+  kin: {pages: [87, 88], cue: wedding protocol comparisons and the lord’s switch to inclusive ‘we’}
+  parallels: {pages: [89, 92], cue: otherworld and funerary parallels with limits on the reconstruction}
+  continuation: {pages: [92, 94], cue: seeing the god’s face moves from request to precondition}
+  conventions: {pages: [94, 95], cue: apparatus attached to the original rather than the translation}
+  apparatus: {pages: [131, 133], cue: comparison with earlier readings and explicit uncertainty about several choices}
+  supplemental: {pages: [134, 135], cue: OL Tib J 747 verso and its translation}
+nodes:
+  compound: {kind: hypothesis, status: reported, attribution: Earlier scholarship, statement: Phywa and Dmu name clans and the encounter concerns marriage., anchors: [division]}
+  kinship: {kind: claim, status: argued, attribution: Hill, statement: The wedding parallels illuminate the social protocol but the text does not narrate a marriage; the inclusive pronoun supports admitting the visitors into a shared relation., anchors: [kin]}
+  open: {kind: limitation, status: unresolved, attribution: Hill, statement: A parallel involving access to another world does not establish the lost ending or equate the sku-bla encounter with a funeral., anchors: [parallels]}
+  before_after: {kind: evidence, status: observed, attribution: Hill, statement: "Two parallel requests differ: seeing the face is requested in the first and presupposed in the second.", anchors: [continuation]}
+  unity: {kind: claim, status: argued, attribution: Hill, statement: The second text-like opening nevertheless resumes the dialogue and supplies the next stage of the same encounter., anchors: [continuation]}
+  edition: {kind: claim, status: argued, attribution: Hill, statement: The text and apparatus should work together for readers checking the Tibetan while the translation should stand on its own., anchors: [conventions, apparatus, supplemental]}
+steps:
+  - {id: prove-continuity-across-break, premises: [before_after], target: unity, relation: supports, reading: explicit, anchors: [continuation], reasoning: Align the two requests and use their grammatical and pragmatic asymmetry to recover the sequence of events.}
+  - {id: limit-analogy-to-what-it-explains, premises: [open], target: kinship, relation: qualifies, reading: reviewer_inference, anchors: [kin, parallels], reasoning: Parallel social or ritual actions illuminate the encounter without supplying missing narrative facts.}
+sequence:
+  - {anchors: [division, kin, parallels], nodes: [compound, kinship, open], function: Separate the inherited bundle and compare the scene with several kinds of practice rather than force one identification.}
+  - {anchors: [continuation, conventions], nodes: [before_after, unity, edition], function: Make the structural decision legible before exposing the apparatus and translation to different audiences.}
+  - {anchors: [apparatus, supplemental], nodes: [edition, open], function: Keep local choices traceable and close with supplemental evidence rather than a single synthetic conclusion.}
+opening: {anchors: [division], nodes: [compound]}
+ending: {anchors: [apparatus, supplemental], nodes: [edition, open]}
+opening_to_ending: The initial interpretive disagreement yields both a reading of the encounter and a separately usable edition.

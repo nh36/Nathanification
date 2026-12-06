@@ -1,0 +1,30 @@
+version: 1
+source:
+  id: hill-2011-alternances
+  title: Alternances entre ḥ et b en tibétain ancien et dans les langues tibétaines modernes
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Revue d’Etudes Tibétaines 20, 115–122 (2011)
+  edition: https://d1i1jdw69xsqx0.cloudfront.net/digitalhimalaya/collections/journals/ret/pdf/ret_20_04.pdf
+  locator: pages
+  sha256: 871b8ec76ccc3357b87c5518a8f27f8c7ada9b5cb247db7074ebbe372d824494
+review: {method: Close reading of printed edition, reviewer: Copilot, state: candidate for author review}
+anchors:
+  alternation: {pages: [115, 115], cue: diminutive -bu and -ḥu beside four lexical examples}
+  reflexes: {pages: [115, 118], cue: ‘seed’ and ‘hare’ across the modern varieties}
+  positions: {pages: [118, 119], cue: segment positions and the critique of monosyllabic analysis}
+  stages: {pages: [119, 120], cue: early intervocalic weakening and possible independent delabialization}
+nodes:
+  problem: {kind: question, status: posed, attribution: Hill, statement: "How do the written alternations and modern reflexes of intervocalic b fit together?", anchors: [alternation]}
+  data: {kind: evidence, status: observed, attribution: Hill, statement: The lexical series combines Old Tibetan graphic variation with geographically differentiated modern reflexes., anchors: [reflexes]}
+  proposal: {kind: hypothesis, status: argued, attribution: Hill, statement: Early intervocalic b weakened to w; before rounded vowels a later development could yield a velar fricative., anchors: [positions, stages]}
+  limit: {kind: limitation, status: unresolved, attribution: Hill, statement: Later reflexes need not all represent a single inherited change and can be complicated by borrowing., anchors: [stages]}
+steps:
+  - {id: recover-intervocalic-position, premises: [data], target: proposal, relation: supports, reading: explicit, anchors: [positions, stages], reasoning: Classifying by phonetic position makes the overlooked intervocalic environment visible.}
+  - {id: distinguish-shared-and-parallel, premises: [limit], target: proposal, relation: qualifies, reading: explicit, anchors: [stages], reasoning: A common first step does not require the same local history for every later outcome.}
+sequence:
+  - {anchors: [alternation, reflexes], nodes: [problem, data], function: Start with a recognizable alternation and expand to lexical families and dialect reflexes.}
+  - {anchors: [positions, stages], nodes: [proposal, limit], function: Regroup by phonetic position before proposing a two-stage history and an articulatory interpretation.}
+opening: {anchors: [alternation], nodes: [problem]}
+ending: {anchors: [stages], nodes: [proposal, limit]}
+opening_to_ending: A familiar spelling alternation makes an overlooked phonetic environment and more than one historical stage visible.

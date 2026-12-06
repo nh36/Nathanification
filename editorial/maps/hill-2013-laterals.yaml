@@ -1,0 +1,31 @@
+version: 1
+source:
+  id: hill-2013-laterals
+  title: Relative Ordering of Tibetan Sound Changes Affecting Laterals
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Language and Linguistics 14(1), 193–209 (2013)
+  edition: https://www.ling.sinica.edu.tw/item/zh-tw?act=journal&code=download&article_id=419
+  locator: pages
+  sha256: 9072248a6af2a7055df8a8c2ebe77340866954710dcf77444f7e6906bc928da5
+review: {method: Close reading of journal PDF, reviewer: Copilot, state: candidate for author review}
+anchors:
+  question: {pages: [193, 194], cue: three independently proposed laws and the strong verb paradigms}
+  survival: {pages: [195, 197], cue: ‘flea’ and remaining laterals after the palatal changes}
+  alternatives: {pages: [198, 203], cue: evaluating Jacques’s additional clusters}
+  closure: {pages: [204, 205], cue: Bodish comparanda and Table 2}
+nodes:
+  issue: {kind: question, status: posed, attribution: Hill, statement: "Which changes affecting laterals can actually be ordered against one another?", anchors: [question]}
+  retained: {kind: evidence, status: observed, attribution: Hill, statement: The comparative reconstruction of ‘flea’ requires a lateral and palatalization but its Tibetan form does not show the ordinary Benedict outcome., anchors: [survival]}
+  order: {kind: claim, status: argued, attribution: Hill, statement: Conrady and Bodman precede Benedict and the latter precedes Dempsey; Conrady and Bodman cannot be ordered by direct interaction., anchors: [survival, closure]}
+  branch: {kind: claim, status: argued, attribution: Hill, statement: Kurtöp and Monpa help place Houghton and Schiefner before the Tibetan-internal lateral changes., anchors: [closure]}
+  open: {kind: limitation, status: unresolved, attribution: Hill, statement: The rhotic-plus-palatal outcome can be accounted for before or after Benedict under different segmental histories., anchors: [alternatives, closure]}
+steps:
+  - {id: infer-order-from-escaped-change, premises: [retained], target: order, relation: supports, reading: explicit, anchors: [survival], reasoning: A prior change must have removed the relevant sequence from the later conditioning environment.}
+  - {id: mark-unordered-alternatives, premises: [open], target: order, relation: qualifies, reading: explicit, anchors: [closure], reasoning: A tabular phase is not a claim that all listed events were simultaneous or can be ordered completely.}
+sequence:
+  - {anchors: [question, survival], nodes: [issue, retained, order], function: Test individual laws and use escaping forms to make dependencies observable.}
+  - {anchors: [alternatives, closure], nodes: [open, branch, order], function: Appraise further proposals and display the resulting partial ordering across the branch boundary.}
+opening: {anchors: [question], nodes: [issue]}
+ending: {anchors: [closure], nodes: [branch, order, open]}
+opening_to_ending: The article turns a list of proposed changes into a chronology without hiding the places where interaction supplies no order.

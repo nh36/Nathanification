@@ -6,6 +6,8 @@ These readings cover sole-authored articles and a reply, a co-authored article a
 
 [The third batch](PUBLICATION_READINGS_III.md) adds thirteen sole-authored publications and compares what different evidential burdens license authors to conclude.
 
+[The completed article-register synthesis](PUBLICATION_READINGS_IV.md) adds the final twenty-two readings and compares argument types, ways of closing, and variation by intellectual task and audience across the full register.
+
 | Paper | Architecture and argumentative development |
 |---|---|
 | [Hill 2016, stop codas](maps/hill-2016-stop-coda.yaml) | Seven flat sections support a refutation. The opening identifies Song's account and the empirical problem it addresses (p. 270). Separate stretches of argument address what Tibetan written forms and Sino-Japanese evidence can support (§§4–5). The last section addresses lexical diffusion and serves as the closing move. [Publication](https://doi.org/10.1075/ijchl.3.2.04hil) |

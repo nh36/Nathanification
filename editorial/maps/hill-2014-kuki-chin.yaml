@@ -1,0 +1,189 @@
+version: 1
+source:
+  id: hill-2014-kuki-chin
+  title: Proto-Kuki-Chin initials according to Toru Ohno and Kenneth VanBik
+  authors: Nathan W. Hill
+  genre: Comparative historical phonology article and critical survey
+  venue: Journal of the Southeast Asian Linguistics Society 7 (May 2014), 11–30
+  edition: https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/24693dc2-9ad7-4351-9502-c96e5cb80295/content
+  locator: pages
+  sha256: 3cd3fd681fc1d56043fda14ff63b272df5e675b69072f1ff3448f683747bfb7f
+review:
+  method: Close reading of the ANU repository publication PDF, including checks of printed table notation and witness distinctions
+  reviewer: Copilot
+  state: candidate for author review
+anchors:
+  introduction: {pages: [11, 11], cue: "1 Introduction"}
+  ohno: {pages: [12, 12], cue: "Table 1"}
+  vanbik: {pages: [13, 14], cue: "Table 2"}
+  hinge: {pages: [14, 14], cue: "A close look at Mizo developments"}
+  palatal: {pages: [14, 15], cue: "The source of Mizo z-"}
+  labiodental: {pages: [15, 17], cue: "The source of Mizo f-; Table 3"}
+  sibilants: {pages: [17, 18], cue: "Tables 4 and 5; ‘star’ and ‘hot’"}
+  velar-clusters: {pages: [18, 19], cue: "The preservation of kl- and khl- in Asho"}
+  labial-clusters: {pages: [19, 22], cue: "Tables 8–12"}
+  laws: {pages: [22, 24], cue: "Archaic languages and named sound laws"}
+  new-initials: {pages: [24, 25], cue: "Proposals not considered by Ohno or VanBik"}
+  residual: {pages: [25, 27], cue: "Remaining mysteries; Tables 13–16"}
+  appendix: {pages: [29, 30], cue: "Appendix: primary sources used by Ohno (1965)"}
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors: [introduction, hinge]
+    statement: Which Proto-Kuki-Chin initials survive a re-examination of Ohno's and VanBik's correspondence sets, and where does the evidence not settle a phonetic value or a split?
+  inventories:
+    kind: evidence
+    status: reported
+    attribution: Ohno and VanBik as compared by Hill
+    anchors: [ohno, vanbik, appendix]
+    statement: VanBik retains Ohno's correspondence sets, extends their language coverage and adds sets, but can assign a different phonetic reconstruction to an agreed set. Khumi-O and Khumi-V denote separately sourced data.
+  warrant:
+    kind: warrant
+    status: argued
+    attribution: Hill
+    anchors: [hinge, laws]
+    statement: Author agreement has no independent evidential weight. Use well-described, relatively conservative Mizo as a point of entry and reconstruct with evidence from other varieties wherever Mizo has merged outcomes.
+  palatal-evidence:
+    kind: evidence
+    status: reported
+    attribution: Hill synthesizing reports by Ohno, Benedict, Peterson, Button, Naylor and VanBik
+    anchors: [palatal]
+    statement: Some Kuki-Chin languages retain y-, external cognates have y-, and differently dated reports from Thado and Sizang point to a change rather than uniformly inherited z-.
+  palatal-history:
+    kind: claim
+    status: argued
+    attribution: Hill, with diffusion proposed by Peterson
+    anchors: [palatal]
+    statement: Reconstruct *y- rather than inferring *z- from its numerical majority; *y > z can spread by diffusion and is not by itself a subgroup diagnostic.
+  f-rivals:
+    kind: hypothesis
+    status: reported
+    attribution: Ohno and VanBik as evaluated by Hill
+    anchors: [labiodental]
+    statement: Ohno's *ź- and VanBik's *θ- assign different phonetic values to the correspondence containing Mizo f-. The latter is a viable sound-change account and may describe an intermediate stage even if the proto-initial was *dz-.
+  f-evidence:
+    kind: evidence
+    status: argued
+    attribution: Hill using the comparative tables
+    anchors: [labiodental]
+    statement: Several varieties merge the f-set with the *ts-set; none merges it with Ohno's *ś-set in the comparison. The Tibetan evidence does not independently separate Benedict's broader *z- and *dz- rows.
+  f-preference:
+    kind: claim
+    status: argued
+    attribution: Hill following Löffler's reconstruction
+    anchors: [labiodental]
+    statement: Prefer *dz- for the f-set on internal correspondences and affricate-series symmetry, not because a more remote family-level reconstruction determines the Proto-Kuki-Chin segment.
+  s-distinction:
+    kind: claim
+    status: argued
+    attribution: Hill developing VanBik's distinction
+    anchors: [sibilants]
+    statement: Keep two correspondence sets despite Mizo s- in both. Mindat Cho, Chinbok and Daai distinguish secure assignments; lack of these data is not affirmative evidence for plain *s-. The pronunciation of the other proto-initial remains uncertain, with a slight preference for Ohno's *ś- as its label.
+  cluster-data:
+    kind: evidence
+    status: argued
+    attribution: Hill using Asho and Kaang data and comparing Solnit, Button and VanBik
+    anchors: [velar-clusters, labial-clusters]
+    statement: Asho preserves velar lateral clusters and Kaang has rhotic velar clusters, though Kaang also merges lateral velars into the rhotic reflex. Asho and Mindat Cho separate some labial laterals from velar laterals; the rhotic labial examples show less consistent reflexes.
+  presyllable:
+    kind: hypothesis
+    status: reported
+    attribution: Button as discussed by Hill
+    anchors: [labial-clusters, residual]
+    statement: A bilabial pre-syllable can explain at least some apparently labial members rather than requiring inherited labial clusters in every such set.
+  cluster-verdict:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors: [labial-clusters]
+    statement: Accept *pl- but do not give equally secure status to its aspirated counterpart or the proposed labial rhotics. Table 12 parenthesizes pr- and does not list phr-.
+  named-laws:
+    kind: claim
+    status: argued
+    attribution: Hill crediting Ohno and Shafer; subgroup proposal attributed to Peterson
+    anchors: [laws]
+    statement: Ohno's law groups the Mizo cluster changes that erase historical distinctions; Shafer's *r > g is useful for subgrouping, not for deriving Mizo, which keeps r-. Peterson's peripheral grouping also uses morphology.
+  extensions:
+    kind: claim
+    status: argued
+    attribution: Hill evaluating Peterson and Button
+    anchors: [new-initials]
+    statement: The copula comparison with Old Burmese strengthens *yh- and suggests a direction of change into Central Chin without fitting every reflex. Button's tentative labio-velars lack itemized reconstructions and the distribution of the glide does not single out velars in the evidence reviewed.
+  limits:
+    kind: limitation
+    status: unresolved
+    attribution: Hill
+    anchors: [residual]
+    statement: The *r- splits in Sizang, Ngawn, Chinbok and Khumi, plus other cluster and sibilant splits, require conditioning or a revised inventory. For Khumi, high-back-vowel and pre-syllable analyses compete; better Southern-Plains data could discriminate.
+steps:
+  - id: compare-sets-not-authorities
+    premises: [inventories, warrant]
+    target: question
+    relation: motivates
+    reading: explicit
+    anchors: [hinge]
+    reasoning: A juxtaposition of inventories identifies the tests to make but cannot decide whether the shared or divergent answers are right.
+  - id: weight-retention-and-time
+    premises: [palatal-evidence]
+    target: palatal-history
+    relation: supports
+    reading: explicit
+    anchors: [palatal]
+    reasoning: Retentions, external cognates and reports of an ongoing or recent shift outweigh a simple count of current z- reflexes.
+  - id: prefer-affricate
+    premises: [f-evidence, f-rivals]
+    target: f-preference
+    relation: supports
+    reading: explicit
+    anchors: [labiodental]
+    reasoning: Patterning with affricates discriminates among plausible sound paths more directly than the presence of a comparable modern Burmese sound.
+  - id: audit-default
+    premises: [warrant]
+    target: s-distinction
+    relation: supports
+    reading: reviewer_inference
+    anchors: [hinge, sibilants]
+    reasoning: The reassignment of ‘star’ and ‘hot’ shows what goes wrong when a Mizo merger and incomplete sampling are treated as a secure positive label.
+  - id: compare-cluster-evidence
+    premises: [cluster-data, presyllable]
+    target: cluster-verdict
+    relation: supports
+    reading: explicit
+    anchors: [velar-clusters, labial-clusters]
+    reasoning: Independent distinctions support the plain labial lateral, while limited and irregular rhotic examples leave competing parses in play.
+  - id: separate-reconstruction-and-subgrouping
+    premises: [cluster-data, warrant]
+    target: named-laws
+    relation: motivates
+    reading: explicit
+    anchors: [velar-clusters, laws]
+    reasoning: A merger must be reversed using other languages to reconstruct Mizo prehistory, whereas a geographically distributed innovation has a different evidential role.
+  - id: keep-inventory-revisable
+    premises: [limits, extensions]
+    target: cluster-verdict
+    relation: qualifies
+    reading: reviewer_inference
+    anchors: [labial-clusters, new-initials, residual]
+    reasoning: The tabulated result is a working inventory, not a decision that uncertainty in other correspondence sets can be suppressed.
+sequence:
+  - anchors: [introduction, ohno, vanbik, hinge]
+    nodes: [question, inventories, warrant]
+    function: Present both predecessor systems in separate displays, then turn their overlap and divergences into questions that Mizo and other evidence can test.
+  - anchors: [palatal, labiodental, sibilants]
+    nodes: [palatal-evidence, palatal-history, f-rivals, f-evidence, f-preference, s-distinction]
+    function: Move from the source of z- to f- and s-, keeping separate the membership of a correspondence set, the phonetics assigned to it, and the history of its spread.
+  - anchors: [velar-clusters, labial-clusters, laws]
+    nodes: [cluster-data, presyllable, cluster-verdict, named-laws]
+    function: Compare the actual cluster reflexes before Table 12; switch from inventory construction to methods for reversing mergers and identifying possible shared innovations.
+  - anchors: [new-initials, residual, appendix]
+    nodes: [extensions, limits, inventories]
+    function: Test two proposals beyond the paired survey, close the argument with concrete split problems, and append Ohno's primary-source list as a separate research aid.
+opening:
+  anchors: [introduction, hinge]
+  nodes: [question, inventories, warrant]
+ending:
+  anchors: [new-initials, residual]
+  nodes: [extensions, limits]
+opening_to_ending: The initial state-of-the-question survey yields a revised inventory and two named changes, but the closing prose returns authority to the data by spelling out what remains unexplained and where better evidence could change the table.

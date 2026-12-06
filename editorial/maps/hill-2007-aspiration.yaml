@@ -1,0 +1,48 @@
+version: 1
+source:
+  id: hill-2007-aspiration
+  title: Aspirated and Unaspirated Voiceless Consonants in Old Tibetan
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Language and Linguistics 8(2), 471–493 (2007)
+  edition: Local journal PDF (LL8.2-04-Hill 20070414.pdf), matching aspiration.txt; repository record https://soas-repository.worktribe.com/output/330631
+  locator: pages
+  sha256: b9293fb123fbac3a0b6622a90112abe0db82571ac3d5c5081e350c55e6012261
+review: {method: Close reading of printed article and layout extract; held out of precedent retrieval, reviewer: Copilot, state: candidate for author review}
+anchors:
+  frame: {pages: [471, 472], cue: Two-series reconstruction and restrictions on aspirated versus unaspirated clusters}
+  prior: {pages: [472, 475], cue: Shafer and Benedict followed by Beyer's minimal pairs}
+  sample: {pages: [475, 479], cue: Li and Coblin inscription inventory grouped by initial; exclusion of names and Chinese transcriptions}
+  domain: {pages: [479, 481], cue: Three kinds of morpheme and khol versus gnam-kol}
+  kun: {pages: [481, 481], cue: Zhwavi Lha-khang line 25 and the unattested prediction for substantive khun}
+  ci: {pages: [481, 482], cue: Unaspirated prefix ci and comparison with German ge}
+  comparanda: {pages: [482, 486], cue: Zho-ngu rope and strap forms; Japhug borrowing table}
+  eligibility: {pages: [486, 489], cue: Written Tibetan candidates and earlier spu-smo in IO56 line 1}
+  end: {pages: [489, 489], cue: Earlier allophony, contrast emerging with loanwords, and materials still to be checked}
+nodes:
+  question: {kind: question, status: posed, attribution: Hill, statement: "Can the three written series be derived from a two-series system rather than assumed to reflect Proto-Tibeto-Burman contrast?", anchors: [frame]}
+  rival: {kind: hypothesis, status: reported, attribution: Beyer as assessed by Hill, statement: Pairs such as ka and kha establish a syllable-onset contrast for Classical Tibetan; using them for Old Tibetan requires establishing that the relevant forms belong to that period., anchors: [prior, eligibility]}
+  distribution: {kind: evidence, status: observed, attribution: Hill's inscription inventory from Li and Coblin, statement: Most simplex voiceless unaspirates belong to bound morphemes or noninitial compound members; several apparent exceptions have variant readings or spellings, and kyong is obscure and otherwise unattested., anchors: [sample, domain]}
+  word: {kind: claim, status: argued, attribution: Hill, statement: The phonetic word rather than the written syllable predicts earlier aspiration of simplex initials; spelling can generalize a morpheme's frequent variant to other environments., anchors: [domain, comparanda]}
+  substantive: {kind: evidence, status: observed, attribution: Hill interpreting the Zhwavi Lha-khang inscription, statement: The spelling kun also occurs in a substantive use, not only in an attributive context where deaspiration might follow directly from attachment., anchors: [kun]}
+  analogy: {kind: hypothesis, status: conditional, attribution: Hill, statement: Frequent unaspirated kun was generalized in writing to substantive use; substantive khun would strengthen the inference., anchors: [kun]}
+  clitic: {kind: hypothesis, status: argued, attribution: Hill, statement: The consistently unaspirated ci points to attachment to the preceding phonetic word despite its prefixing grammatical role., anchors: [ci]}
+  checks: {kind: evidence, status: observed, attribution: Hill drawing on dialect descriptions and borrowing studies, statement: Some modern Tibetan varieties and Tibetan loans in Japhug preserve a difference between initial and internal syllables even when spelling obscures it., anchors: [comparanda]}
+  chronology: {kind: warrant, status: argued, attribution: Hill, statement: A dictionary form must be dated and its origins investigated before it counts as inherited Old Tibetan evidence; spu-smo is an earlier witness against projecting pus-mo unchanged into the old inventory., anchors: [prior, eligibility]}
+  contrast: {kind: claim, status: argued, attribution: Hill, statement: Earlier aspiration may have been noncontrastive, but the oldest written stage already shows incipient contrast in loans and Written Tibetan has a real third series., anchors: [sample, end]}
+  limit: {kind: limitation, status: unresolved, attribution: Hill, statement: The inscription study is preliminary and requires Dunhuang and Tabo materials, newer inscriptions, and transcription evidence., anchors: [end]}
+steps:
+  - {id: establish-phonetic-domain, premises: [distribution, checks], target: word, relation: supports, reading: explicit, anchors: [sample, domain, comparanda], reasoning: Positional alternation is the positive test; variant spellings alone are not the basis for inferring word-medial pronunciation.}
+  - {id: rule-out-simple-enclisis, premises: [substantive, word], target: analogy, relation: motivates, reading: explicit, anchors: [kun], reasoning: The syntactic function of the attested substantive blocks an easy distributional answer and creates a separate analogical prediction.}
+  - {id: separate-grammatical-from-phonetic-host, premises: [word], target: clitic, relation: supports, reading: explicit, anchors: [ci], reasoning: Morphological prefixing would otherwise predict aspiration; the proposed phonetic attachment is leftward.}
+  - {id: date-individual-counterexamples, premises: [chronology], target: rival, relation: qualifies, reading: explicit, anchors: [prior, eligibility], reasoning: Classical minimal pairs are accepted on their own terms. Plausible borrowing is not a substitute for individual etymology.}
+  - {id: retain-loans-for-synchronic-claim, premises: [word, analogy, clitic, chronology], target: contrast, relation: qualifies, reading: explicit, anchors: [prior, sample, domain, kun, ci, end], reasoning: Excluding loans from an inherited-distribution test does not erase them from the attested synchronic system.}
+  - {id: bound-epigraphic-result, premises: [limit], target: contrast, relation: qualifies, reading: explicit, anchors: [end], reasoning: A narrower native inscriptional result is not equivalent to proof for all period sources.}
+sequence:
+  - {anchors: [frame, prior], nodes: [question, rival], function: State the comparative burden and concede the Classical contrast before changing the evidential set.}
+  - {anchors: [sample, domain], nodes: [distribution, word], function: Group inscriptional spellings, infer the phonetic domain, then flag unresolved alternations rather than suppressing them.}
+  - {anchors: [kun, ci, comparanda], nodes: [substantive, analogy, clitic, checks], function: Give the strongest exceptions separate mechanisms and check the word-domain analysis against phonetic evidence outside the inscriptions.}
+  - {anchors: [eligibility, end], nodes: [chronology, contrast, limit], function: Revisit lexical candidates one by one, then distinguish inherited distribution, emerging contrast, and the later inventory.}
+opening: {anchors: [frame, prior], nodes: [question, rival]}
+ending: {anchors: [end], nodes: [contrast, limit]}
+opening_to_ending: A comparative premise becomes a dated, domain-specific account; the loanword qualification keeps the conclusion from claiming categorical noncontrast for the attested period.

@@ -1,0 +1,31 @@
+version: 1
+source:
+  id: hill-2013-contextual-semantics
+  title: Contextual semantics of ‘Lhasa’ Tibetan evidentials
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: SKASE Journal of Theoretical Linguistics 10(3), 47–54 (2013)
+  edition: https://www.skase.sk/Volumes/JTL24/pdf_doc/03.pdf
+  locator: pages
+  sha256: 96cd9e5ae097810168bdf60316ca9f7fcd323ce8a6fdfe17353b2ecd2975bc5a
+review: {method: Close reading of journal PDF, reviewer: Copilot, state: candidate for author review}
+anchors:
+  premise: {pages: [47, 48], cue: DeLancey on depiction and the two readings of illness}
+  yaks: {pages: [48, 50], cue: false news report and the livestock owner}
+  identity: {pages: [50, 51], cue: self-introduction versus pointing at a group photograph}
+  typology: {pages: [51, 52], cue: the consequences of omitting two copulas}
+nodes:
+  model: {kind: hypothesis, status: reported, attribution: Scott DeLancey, statement: Availability of generic or personal knowledge prevents selection of direct evidence in the salient cases., anchors: [premise, yaks]}
+  cases: {kind: evidence, status: observed, attribution: Hill, statement: Constructed contexts motivate direct evidence among several available sources and personal knowledge independently of a speaker’s ethnicity., anchors: [yaks, identity]}
+  semantics: {kind: claim, status: argued, attribution: Hill, statement: A speaker chooses which evidential relation to foreground; licensing a form does not make it the default in every context., anchors: [yaks, identity]}
+  projection: {kind: claim, status: argued, attribution: Hill, statement: Typological conclusions based on a two-term account should be reconsidered given the three-term distinction., anchors: [typology]}
+steps:
+  - {id: reconstruct-context-for-rejected-form, premises: [cases], target: model, relation: challenges, reading: explicit, anchors: [yaks, identity], reasoning: Retain the target proposition while changing the speaker’s communicative purpose.}
+  - {id: separate-licensing-from-default, premises: [cases], target: semantics, relation: supports, reading: explicit, anchors: [yaks, identity], reasoning: Distinguish what a speaker can choose from what normally sounds apt without a special context.}
+  - {id: trace-local-confusion-to-typology, premises: [semantics], target: projection, relation: supports, reading: explicit, anchors: [typology], reasoning: An incomplete description affects which cross-language generalizations the system is taken to support.}
+sequence:
+  - {anchors: [premise, yaks], nodes: [model, cases], function: Apply a predecessor’s own methodological distinction to concrete usage judgments.}
+  - {anchors: [identity, typology], nodes: [semantics, projection], function: Vary the speech occasion and then trace implications of the revised description for typology.}
+opening: {anchors: [premise], nodes: [model]}
+ending: {anchors: [typology], nodes: [semantics, projection]}
+opening_to_ending: Revising the relation between meaning and context in one system changes what the system can be used to claim typologically.

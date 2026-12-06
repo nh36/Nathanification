@@ -76,6 +76,7 @@ hill-2007-aspiration:
   authors: Nathan W. Hill
   published_edition: https://soas-repository.worktribe.com/output/330631
   source_state: usable
+  map: hill-2007-aspiration
   note: Baseline held-out publication for forward evaluation. Local PDF has printed pages 471–493.
 hill-review-modern-tibetan-literature:
   records: ['tcd:222763', 'tcd:267673', 'soas:330276']
@@ -145,6 +146,7 @@ hill-2005-letter:
   title: Once more on the letter འ
   published_edition: https://soas-repository.worktribe.com/output/330557
   source_state: extraction needs repair
+  map: hill-2005-letter
   note: Printed issue 28(2), 111–141. The profile titles use different representations of the letter.
 hill-2006-fox:
   records: ['tcd:222794', 'soas:330613']
@@ -168,24 +170,34 @@ hill-2009-tibetan-initial:
   title: Tibetan ḥ- as a plain initial and its place in Old Tibetan phonology
   published_edition: https://soas-repository.worktribe.com/output/330443
   source_state: extraction needs repair
+  map: hill-2009-tibetan-initial
   note: Title from the local printed witness 32(1), 115–140. The SOAS title field is empty.
 hill-tibetan-as-os:
   records: ['tcd:235489', 'soas:420198']
   title: Tibetan *-as > -os
   authors: Nathan W. Hill
   published_edition: https://hdl.handle.net/2262/102202
-  note: Institutional records agree on pages 163–173.
+  verified: true
+  source_state: usable
+  map: hill-tibetan-as-os
+  note: The issue contents and article agree on 165–175 (2015 [2016]); both profiles give 163–173. Map uses the printed folios.
 hill-phags-pa:
   records: ['tcd:222796', 'soas:330422']
   authors: Nathan W. Hill
-  note: Institutional records agree on pages 183–205. Verify volume against the journal.
+  verified: true
+  published_edition: https://soas-repository.worktribe.com/output/330422
+  source_state: usable scan
+  map: hill-phags-pa
+  note: Central Asiatic Journal 53(2), 183–205.
 hill-2012-las-nas-bas:
   records: ['tcd:222716', 'soas:330021']
   verified: true
   authors: Nathan W. Hill
   title: Tibetan -las, -nas and -bas
   published_edition: https://doi.org/10.1163/1960602812X00014
-  note: The malformed Trinity title and the SOAS title identify the same volume 41(1), 3–38.
+  source_state: usable manuscript
+  map: hill-2012-las-nas-bas
+  note: Cahiers de Linguistique Asie Orientale 41(1), 3–38. Persée exposes the page index, but its PDF route and the SOAS file returned HTTP 403; anchors use author-manuscript pagination.
 hill-2010-yod-pa-red:
   records: ['tcd:222799', 'soas:330367']
   verified: true
@@ -261,13 +273,19 @@ hill-2022-honorifics:
 hill-2011-alternances:
   records: ['tcd:222801', 'soas:330215']
   authors: Nathan W. Hill
+  verified: true
+  published_edition: https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_20_04.pdf
+  source_state: usable
+  map: hill-2011-alternances
   note: Same journal 20 and pages 115–122; retain both title witnesses for the transliteration variant.
 hill-2013-laterals:
   records: ['tcd:222804', 'soas:329990']
   verified: true
   authors: Nathan W. Hill
   title: Relative Ordering of Tibetan Sound Changes Affecting Laterals
-  published_edition: https://soas-repository.worktribe.com/OutputFile/330003
+  published_edition: https://www.ling.sinica.edu.tw/item/zh-tw?act=journal&code=download&article_id=419
+  source_state: usable
+  map: hill-2013-laterals
   note: Printed Language and Linguistics 14(1), 193–209 reconciles order and ordering titles.
 hill-2015-chinese-transcription:
   records: ['tcd:222785', 'soas:420368']
@@ -275,19 +293,25 @@ hill-2015-chinese-transcription:
   authors: Nathan W. Hill
   title: Proposal for a Transcription of Chinese Characters in the Study of Early Chinese Language and Literature
   published_edition: https://doi.org/10.1163/2405478X-00801003
+  source_state: usable
+  map: hill-2015-chinese-transcription
   note: English-only and bilingual institutional titles identify the same Bulletin of Chinese Linguistics 8(1) article.
 hill-2015-pos-conundrums:
   records: ['tcd:222809', 'soas:420273']
   verified: true
   authors: Nathan W. Hill
   published_edition: https://soas-repository.worktribe.com/output/420273
+  source_state: usable
+  map: hill-2015-pos-conundrums
   note: Rocznik Orientalistyczny 68(2), 65–72 reconciles the indexed title with and without dotted letters.
 hill-2016-black-headed:
   records: ['tcd:222808', 'soas:420166']
   verified: true
   authors: Nathan W. Hill
   published_edition: https://soas-repository.worktribe.com/output/420166
-  note: Zentralasiatische Studien 45, 203–216. The 2013 proceedings chapter has separate pagination; compare the texts before asserting a version relationship.
+  source_state: usable manuscript
+  map: hill-2016-black-headed
+  note: Zentralasiatische Studien 45, 203–216. The author upload is indexed, but clean journal bytes were not recovered. The pinned manuscript and the 2013 printed chapter share the restoration, divine descent and apocalyptic inversion; the chapter remains a distinct publication, not an independent article.
 hill-2019-present-prefix:
   records: ['tcd:222769', 'soas:419840']
   verified: true
@@ -302,14 +326,17 @@ hill-2012-six-vowels:
   authors: Nathan W. Hill
   title: The Six Vowel Hypothesis of Old Chinese in Comparative Context
   published_edition: https://doi.org/10.1163/2405478X-90000100
-  note: Bulletin of Chinese Linguistics 6(2); comparison with the 2012 Burmese vowel article requires reading the two published arguments separately.
+  source_state: usable manuscript
+  map: hill-2012-six-vowels
+  note: Bulletin of Chinese Linguistics 6(2), 1–69. The HKUST issue sample is incomplete and Brill and CORE returned 403; anchors use a complete author manuscript.
 hill-2021-envoys:
   records: ['tcd:233254', 'soas:382493']
   verified: true
   authors: Nathan W. Hill
   published_edition: https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_60_04.pdf
   source_state: usable
-  note: Revue d’études tibétaines 60, 84–143. Exact journal issue PDF recovered via the Digital Himalaya mirror; close reading pending. The earlier sku bla article is not an edition of this work.
+  map: hill-2021-envoys
+  note: Revue d’études tibétaines 60, 84–143. Exact journal issue PDF recovered via Digital Himalaya. The earlier sku bla article is not an edition of this work.
 hill-2026-e-grade-stems:
   records: ['tcd:289285', 'soas:953016']
   authors: Nathan W. Hill
@@ -398,10 +425,11 @@ hill-2023-passive:
 hill-2013-laufer:
   records: ['tcd:222805', 'soas:329750']
   authors: Nathan W. Hill
-  source_state: edition unresolved
+  source_state: usable proof
   published_edition: https://sealang.net/archives/ltba/pdf/LTBA-36.1.57.pdf
   verified: true
-  note: Journal archive identifies LTBA 36(1), 57–72 (2013), but a clean download was unavailable. Local typeset copy has a conflicting 35(1)/2012 masthead and provisional pages; not counted as read.
+  map: hill-2013-laufer
+  note: Journal archive identifies LTBA 36(1), 57–72 (2013), but its endpoint could not be authenticated and CORE returned 403. Map uses the complete typeset proof with provisional 35(1)/2012 masthead.
 hill-2005-write:
   records: ['tcd:222792', 'soas:330573']
   verified: true
@@ -419,3 +447,142 @@ hill-2013-testimonial:
   source_state: usable
   map: hill-2013-testimonial
   note: Himalayan Linguistics 12(1), 1–16. Local eScholarship PDF is the published article with a repository cover.
+tcd:222795:
+  records: ['tcd:222795', 'soas:330652']
+  verified: true
+  published_edition: https://soas-repository.worktribe.com/output/330652
+  source_state: usable
+  map: hill-2007-milarepa-pronouns
+  note: Zentralasiatische Studien 36, 277–287 (2007).
+tcd:222760:
+  records: ['tcd:222760', 'soas:330329']
+  verified: true
+  published_edition: https://doi.org/10.1111/j.1467-968x.2010.01234.x
+  source_state: usable
+  map: hill-2010-synchronic
+tcd:222800:
+  records: ['tcd:222800', 'soas:330233']
+  verified: true
+  published_edition: https://soas-repository.worktribe.com/output/330233
+  source_state: usable
+  map: hill-2010-personal-pronouns
+  note: Journal Asiatique 298(2), 549–571. See also the 2018 Tibetan translation (soas:419882).
+soas:419882:
+  records: ['soas:419882']
+  verified: true
+  genre: translation
+  source_state: usable scan
+  published_edition: https://soas-repository.worktribe.com/output/419882
+  note: Tibetan translation of tcd:222800 by Gu ru skyabs, named on p. 114. Shared examples, ordering and reasoning, not a separate research argument.
+tcd:222758:
+  records: ['tcd:222758', 'soas:330147']
+  verified: true
+  published_edition: https://doi.org/10.1017/S1356186311000332
+  source_state: usable manuscript
+  map: hill-2011-inventory
+  note: JRAS 21(4), 441–457. JSTOR returned a challenge and the repository did not provide usable journal bytes; anchors use the complete author manuscript.
+tcd:222807:
+  records: ['tcd:222807', 'soas:421005']
+  verified: true
+  published_edition: https://www.skase.sk/Volumes/JTL24/pdf_doc/03.pdf
+  source_state: usable
+  map: hill-2013-contextual-semantics
+tcd:222812:
+  records: ['tcd:222812', 'soas:420796']
+  verified: true
+  published_edition: https://soas-repository.worktribe.com/output/420796
+  source_state: usable proof
+  map: hill-mongolian-indirect
+  note: Central Asiatic Journal 56, 11–18. Anchors use the marked proof, pp. 1–8.
+tcd:222746:
+  records: ['tcd:222746', 'soas:420709']
+  verified: true
+  published_edition: https://doi.org/10.1163/19606028-00432p02
+  source_state: usable proof
+  map: hill-2014-chinese-codas
+  note: Publisher and author-posted links returned HTTP 403. Anchors use the complete Brill proof.
+tcd:222813:
+  records: ['tcd:222813', 'soas:420817']
+  verified: true
+  published_edition: https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/24693dc2-9ad7-4351-9502-c96e5cb80295/content
+  source_state: usable
+  map: hill-2014-kuki-chin
+soas:420691:
+  records: ['soas:420691']
+  verified: true
+  authors: Nathan W. Hill and Abel Zadoks
+  published_edition: https://doi.org/10.1017/S1356186314000455
+  source_state: usable
+  note: Local published offprint confirms both authors. ORCID 164190738 is the note; 164190771 is its correction.
+soas:420828:
+  records: ['soas:420828']
+  verified: true
+  source_state: usable
+  published_edition: https://soas-repository.worktribe.com/output/420828
+  note: Printed Lumbini proceedings have the same main narrative evidence and closing inversion as the manuscript mapped under hill-2016-black-headed. Retain both publication events.
+tcd:267996:
+  records: ['tcd:267996']
+  verified: true
+  genre: translation
+  authors: Anonymous; translated by Nathan W. Hill
+  published_edition: https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_10.pdf
+  source_state: usable
+  note: RET 10, 89–101. It presents itself as a preliminary annotated translation, not an independent research article.
+tcd:222790:
+  records: ['tcd:222790', 'soas:419780']
+  verified: true
+  genre: review
+  title: Review of Egophoricity
+  note: Same Linguistic Typology 24(1), 201–208. ORCID 164190750 uses the reviewed book’s title.
+tcd:267675:
+  records: ['tcd:267675', 'soas:330518']
+  verified: true
+  genre: review article
+  note: Same Language and Linguistics 10(1), 173–195; retain the substantial review separately from research articles.
+tcd:226855:
+  records: ['tcd:226855', 'soas:330128']
+  verified: true
+  note: Same BSOAS 75(1), 190–192; ORCID indexes the reviewed book’s title.
+tcd:222754:
+  records: ['tcd:222754', 'soas:329807']
+  verified: true
+  note: Same BSOAS 76(1), 148–150.
+tcd:222791:
+  records: ['tcd:222791', 'soas:420803']
+  verified: true
+  note: Same JRAS 25(2), 366–368.
+tcd:267669:
+  records: ['tcd:267669', 'soas:420088']
+  verified: true
+  note: Same Archiv Orientální 85(1), 135–140.
+tcd:267676:
+  records: ['tcd:267676', 'soas:419994']
+  verified: true
+  genre: review article
+  note: Same Archiv Orientální 85(2), 305–315. ORCID 164190730 indexes the title of the reviewed collection.
+soas:380545:
+  records: ['tcd:289216', 'soas:380545']
+  authors: Congjun Long and Nathan W. Hill
+  verified: true
+  published_edition: https://doi.org/10.1145/3453692
+  note: Same ACM TALIP 20(2), 1–3. Trinity places both authors in the title field.
+tcd:267995:
+  records: ['tcd:267995', 'soas:330461']
+  verified: true
+  genre: translation
+  note: Same Tibet Journal 32(3), 3–9; SOAS credits the original author.
+tcd:267993:
+  records: ['tcd:267993', 'soas:330402']
+  verified: true
+  genre: translation
+  note: Same Tibet Journal 33(2), 3–19; SOAS credits the original author.
+tcd:267994:
+  records: ['tcd:267994', 'soas:330592']
+  verified: true
+  genre: translation
+  note: Same Harvard Advocate Winter 2008, 80–91. Distinct from the later book selection.
+tcd:267990:
+  records: ['tcd:267990', 'soas:419981']
+  verified: true
+  genre: translation
+  note: Same JSEALS 10(2), 1–10; SOAS credits the original author.

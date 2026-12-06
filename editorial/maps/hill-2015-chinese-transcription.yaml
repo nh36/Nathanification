@@ -1,0 +1,144 @@
+version: 1
+source:
+  id: hill-2015-chinese-transcription
+  title: Proposal for a Transcription of Chinese Characters in the Study of Early Chinese Language and Literature
+  authors: Nathan W. Hill
+  genre: Philological article and transcription proposal
+  venue: Bulletin of Chinese Linguistics 8(1) (2015), 48–60
+  edition: "Local published PDF Hill 2015 Transcription of Chinese.pdf, DOI 10.1163/2405478X-00801003; not BCL_008_01_05_Hill.pdf (marked proof, pp. 64–79)"
+  locator: pages
+  sha256: d597d22bf910a70bef3a0e1bb7e746af84b5a01b05f963289add2087dce75a23
+review:
+  method: Close reading of published page images and text; checked the same Chu discussion at final p. 56 and at p. 75 of the annotated, crop-marked proof. Publisher DOI metadata confirms 48–60.
+  reviewer: Copilot
+  state: candidate for author review
+anchors:
+  practice: {pages: [48, 50], cue: "1 Current Practice"}
+  purposes: {pages: [48, 49], cue: "three purposes; Ḫattušaš"}
+  bronze: {pages: [49, 49], cue: "Shaughnessy … 1c"}
+  chu: {pages: [49, 50], cue: "Galambos … the Chu character"}
+  transition: {pages: [50, 51], cue: "2 Proposed Transcription"}
+  scheme: {pages: [51, 53], cue: "刀 TAW; Table 1"}
+  competing-series: {pages: [53, 55], cue: "Karlgren’s series 0929; the series based around 酉"}
+  temporal: {pages: [54, 56], cue: "莫 MMAK; 正 … both valid options"}
+  chu-return: {pages: [56, 56], cue: "used to exhibit the pitfalls"}
+  display: {pages: [56, 58], cue: "Ode 256; Narrow transcription; Broad transcription"}
+  appendix: {pages: [58, 60], cue: "Appendix: Transcriptions of a Few Chinese Characters"}
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors: [practice, transition]
+    statement: How can an edition of early Chinese make its analysis readable without treating modern standard graphs or modern morpheme identifications as evidence for what ancient readers saw?
+  existing-method:
+    kind: hypothesis
+    status: reported
+    attribution: Hill's characterization of standard practice; Shaughnessy as a concrete case
+    anchors: [practice, bronze]
+    statement: A more or less interpretive kǎishū equivalent is a practical reading aid; ever stricter equivalence is a plausible documentary response, but still projects a later script onto the witness.
+  three-goals:
+    kind: warrant
+    status: argued
+    attribution: Hill, with the Hittite comparison drawn from Fortson
+    anchors: [purposes]
+    statement: Typographic conversion, exposing a script's structure and abstracting the underlying language are different tasks. A narrow Hittite notation and a broad linguistic representation are complementary, not interchangeable.
+  witness:
+    kind: evidence
+    status: reported
+    attribution: Hill citing Shaughnessy and Galambos
+    anchors: [bronze, chu]
+    statement: The bronze example has a graphic rendering and increasingly interpretive kǎishū equivalents; the Chu graph conventionally read as 仁 displays nested component relationships that the conventional modern equivalent conceals.
+  critique:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors: [practice, bronze, chu]
+    statement: Kǎishū substitution can conflate distinct graphs or add alien distinctions and does not by itself identify early phonetics, script structure or language. A graphic reproduction is preferable for documenting shape alone.
+  mechanism:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors: [transition, scheme, display]
+    statement: >-
+      Use separately legible layers in the Roman notation: series-level phonetic information, capitalized series heads, superscript semantic labels with placement marks, and small-cap Latin paraphrases for graphs without a phonetic key. The labels are not translations of the whole word.
+  division:
+    kind: evidence
+    status: argued
+    attribution: Hill, comparing Karlgren, Schuessler and Miyake
+    anchors: [competing-series, temporal]
+    statement: Alternative readings of series membership or subdivision produce different transcriptions, as with 或/國 and 酉. Some features are unresolved, whereas later analogical uses in the 莫 series should not erase an older informative phonetic.
+  reader-model:
+    kind: warrant
+    status: conditional
+    attribution: Hill
+    anchors: [temporal, chu-return]
+    statement: The notation models cues available to readers at a given time and place. Earlier graphic ancestry alone does not show that later readers still analyzed the graph that way, or that every component functioned as a productive semantic determiner.
+  operational-result:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors: [display, appendix]
+    statement: The Ode puts modern-script representation, narrow graphic analysis, broad phonological reconstruction and translation side by side; the appendix then provides additional character-level examples.
+  latitude:
+    kind: limitation
+    status: argued
+    attribution: Hill
+    anchors: [scheme, competing-series, chu-return]
+    statement: Latin labels and individual symbol choices are dispensable; the distinction between phonetic and semantic analysis is not. No single mechanical output is promised for disputed graphs, and narrow notation cannot replace a graphic witness or be read as an exact pronunciation.
+steps:
+  - id: measure-current-practice
+    premises: [three-goals, existing-method, witness]
+    target: critique
+    relation: supports
+    reading: explicit
+    anchors: [purposes, bronze, chu]
+    reasoning: Tightening modern equivalents cannot simultaneously preserve historical shape, make the old script structure explicit and represent the earlier language.
+  - id: derive-separately-visible-layers
+    premises: [three-goals, critique]
+    target: mechanism
+    relation: motivates
+    reading: explicit
+    anchors: [transition, scheme]
+    reasoning: The direct Roman scheme solves a different task from either graph reproduction or the assignment of a complete phonological reading.
+  - id: put-disagreement-in-output
+    premises: [division]
+    target: mechanism
+    relation: supports
+    reading: explicit
+    anchors: [competing-series, temporal]
+    reasoning: A change in the analyst's account changes the displayed series or components, allowing readers to see the decision rather than inheriting it silently.
+  - id: reopen-chu-example
+    premises: [witness, reader-model]
+    target: mechanism
+    relation: qualifies
+    reading: explicit
+    anchors: [chu, chu-return]
+    reasoning: Two plausible ancient analyses of the same graph produce different narrow renderings; a visible subcomponent alone does not decide which one to use.
+  - id: demonstrate-complementarity
+    premises: [three-goals, mechanism, latitude]
+    target: operational-result
+    relation: supports
+    reading: reviewer_inference
+    anchors: [purposes, display, appendix]
+    reasoning: The four views keep distinct what the reader can learn from the script, from the historical phonological analysis and from an interpretation of the passage.
+sequence:
+  - anchors: [practice, purposes, bronze, chu]
+    nodes: [question, existing-method, three-goals, witness, critique]
+    function: Begin with the assumptions of standard practice, set out separate criteria, then move from competing bronze readings to nested Chu graphics and an Old English analogy.
+  - anchors: [transition, scheme]
+    nodes: [mechanism, latitude]
+    function: Use familiar kǎishū shapes as teaching material rather than historical targets; the 刀 series and determiner table turn the proposal into visible operations.
+  - anchors: [competing-series, temporal, chu-return]
+    nodes: [division, reader-model, latitude]
+    function: Progress from relatively clear series splits through ambiguous values and changing script histories to the opening Chu example, where the two accounts must be stated conditionally.
+  - anchors: [display, appendix]
+    nodes: [mechanism, operational-result]
+    function: Summarize the rules and demonstrate them on a connected passage instead of appending a doctrinal conclusion; specimen transcriptions remain available after the references.
+opening:
+  anchors: [practice, purposes, bronze, chu]
+  nodes: [question, existing-method, three-goals, witness, critique]
+ending:
+  anchors: [chu-return, display, appendix]
+  nodes: [reader-model, latitude, operational-result]
+opening_to_ending: The Chu graph first shows what a modern equivalent obscures and later what an honest narrow analysis must leave conditional. The Ode makes the opening distinction of purposes operational without claiming that one rendering exhausts the evidence.

@@ -1,0 +1,56 @@
+version: 1
+source:
+  id: hill-2007-milarepa-pronouns
+  title: Personalpronomina in der Lebensbeschreibung des Mi la ras pa, Kapitel III
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Zentralasiatische Studien 36, 277–287 (2007)
+  edition: https://soas-repository.worktribe.com/output/330652
+  locator: pages
+  sha256: 5074b88fb5e2d9af07005faebfbac6993df73191a7416af007aed7120d72c5a4
+review: {method: Close reading of the local printed article, reviewer: Copilot, state: candidate for author review}
+anchors:
+  remit: {pages: [277, 278], cue: Einleitung and the apparently synonymous pronouns}
+  contrast-sets: {pages: [278, 279], cue: nged and rang-re in narration and direct speech}
+  controlled-switches: {pages: [279, 280], cue: the mother's thought and rebuke followed by the friends' speech and her letter}
+  village: {pages: [280, 281], cue: example 13 and Lhalungpa's exclusive reading}
+  sparse: {pages: [281, 281], cue: the mother's advice and the hunters in examples 14–17}
+  humility: {pages: [282, 284], cue: bdag before lamas and the two versions of Mila's appeal in example 22}
+  witnesses: {pages: [282, 283], cue: notes 7 and 8 on the blockprints and speech boundary}
+  number: {pages: [284, 285], cue: the two pairs of students and the threat to a group}
+  marked-singular: {pages: [285, 286], cue: the friend's alternating address in examples 26 and 27}
+  chronology: {pages: [285, 285], cue: French analogy and the conjectural plural ending}
+  result: {pages: [286, 286], cue: Fazit}
+nodes:
+  remit: {kind: question, status: posed, attribution: Hill, statement: "How does chapter III distribute apparently synonymous first- and second-person pronouns?", anchors: [remit]}
+  plural-attestations: {kind: evidence, status: observed, attribution: Hill, statement: Only nged occurs in the narrative frame; both forms occur in speech. The mother uses nged in thought but rang-re in a near-identical complaint to Mila; the friends and the mother's letter also alternate the forms., anchors: [contrast-sets, controlled-switches]}
+  clusivity: {kind: claim, status: argued, attribution: Hill, statement: "nged excludes the addressee, whereas rang-re includes the addressee in the first-person group.", anchors: [contrast-sets, controlled-switches, result]}
+  rival-village: {kind: claim, status: reported, attribution: Lhalungpa, statement: In the elders' warning the threatened collective opposes the uncle rather than including him., anchors: [village]}
+  village-reading: {kind: claim, status: argued, attribution: Hill, statement: "The elders threaten a fight among the villagers that includes the uncle; this reading is preferred, not forced by the scene alone.", anchors: [village]}
+  u-cag-sample: {kind: evidence, status: observed, attribution: Hill, statement: Four apparently inclusive instances of ’u-cag occur in dialogue; three are concentrated in one exchange and the hunters' speech has no comparable sample., anchors: [sparse]}
+  u-cag-open: {kind: limitation, status: unresolved, attribution: Hill, statement: The attestations do not establish obligatory inclusivity or how ’u-cag differs from the other forms; dialect remains possible., anchors: [sparse, result]}
+  lama-speech: {kind: evidence, status: observed, attribution: Hill, statement: bdag occurs only in dialogue to lamas; Mila's bdag becomes nga when a lama retells his appeal to pupils., anchors: [humility]}
+  text-limits: {kind: limitation, status: conditional, attribution: Hill and Abel Zadoks, statement: "One bdag reading varies by edition; moving the quotation boundary in the apparent ngas exception leaves the form in narration, outside the address to the lama.", anchors: [witnesses]}
+  humble-first: {kind: claim, status: argued, attribution: Hill, statement: bdag marks the speaker's humility while nga is unmarked for humility., anchors: [humility, result]}
+  honor-only: {kind: hypothesis, status: reported, attribution: Traditional grammatical account, statement: khyed is the honorific counterpart of khyod., anchors: [number]}
+  address-evidence: {kind: evidence, status: observed, attribution: Hill, statement: khyed addresses two students in two cases and a group being mocked in another; the same friend addresses Mila alone both with khyod and with khyed., anchors: [number, marked-singular]}
+  number-and-honor: {kind: claim, status: argued, attribution: Hill, statement: khyed serves as a neutral plural as well as an honorific singular, rather than marking respect alone., anchors: [number, marked-singular, result]}
+  plural-first: {kind: hypothesis, status: conditional, attribution: Hill, statement: "khyed was likely plural before acquiring an honorific singular use; the possible plural ending -ed is weak morphological corroboration, not an established etymology.", anchors: [chronology, result]}
+steps:
+  - {id: same-speaker-switch, premises: [plural-attestations], target: clusivity, relation: supports, reading: explicit, anchors: [controlled-switches], reasoning: Participants and wording can stay nearly constant while the addressee moves into or out of the group referred to.}
+  - {id: interpret-recalcitrant-case, premises: [clusivity], target: village-reading, relation: supports, reading: explicit, anchors: [village], reasoning: The independently supported distribution favors an inclusive reading where the plot alone admits the rival.}
+  - {id: limit-four-tokens, premises: [u-cag-sample], target: u-cag-open, relation: supports, reading: explicit, anchors: [sparse], reasoning: Token frequency overstates independent contexts and the sample lacks a contrasting use.}
+  - {id: replay-the-appeal, premises: [lama-speech], target: humble-first, relation: supports, reading: explicit, anchors: [humility], reasoning: Repeating the content with a changed speech situation isolates the deference contrast better than unrelated tokens.}
+  - {id: delimit-ngas-exception, premises: [text-limits], target: humble-first, relation: qualifies, reading: explicit, anchors: [witnesses], reasoning: The distribution depends on whose words the reader assigns the forms to and which reading is adopted.}
+  - {id: test-honor-only, premises: [address-evidence], target: honor-only, relation: challenges, reading: explicit, anchors: [number], reasoning: The threat and the two pairs make shared plural reference a better explanation than honor alone.}
+  - {id: retain-singular, premises: [address-evidence], target: number-and-honor, relation: supports, reading: explicit, anchors: [number, marked-singular], reasoning: A strictly plural account cannot explain the friend's singular address; honorific use is preserved rather than discarded.}
+  - {id: separate-use-from-origin, premises: [number-and-honor], target: plural-first, relation: motivates, reading: explicit, anchors: [chronology], reasoning: The distribution motivates a French-like extension from number to honor but does not by itself order the two uses.}
+sequence:
+  - {anchors: [remit, contrast-sets], nodes: [remit, plural-attestations, clusivity], function: State the sampling boundary and introduce a proposed contrast before the example groups.}
+  - {anchors: [controlled-switches, village], nodes: [plural-attestations, clusivity, rival-village, village-reading], function: Move from clear distributions to near-parallel utterances and only then adjudicate a difficult translation.}
+  - {anchors: [sparse], nodes: [u-cag-sample, u-cag-open], function: Change from a contrast demonstrated in varying contexts to a form too sparsely contextualized to classify securely.}
+  - {anchors: [humility, witnesses], nodes: [lama-speech, text-limits, humble-first], function: Contrast a retold utterance with its original address while the notes carry witness and segmentation issues.}
+  - {anchors: [number, chronology, marked-singular, result], nodes: [honor-only, address-evidence, number-and-honor, plural-first], function: Challenge the received explanation with plural cases, sketch a history and then report the awkward singular alternation.}
+opening: {anchors: [remit], nodes: [remit]}
+ending: {anchors: [result], nodes: [clusivity, humble-first, number-and-honor, plural-first, u-cag-open]}
+opening_to_ending: A narrowly defined narrative sample yields different axes of contrast, while the sparse third plural form and the historical direction of the second-person extension remain distinct from the strongest contextual findings.

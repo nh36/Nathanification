@@ -1,0 +1,76 @@
+version: 1
+source:
+  id: hill-2010-personal-pronouns
+  title: Personal Pronouns in Old Tibetan
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Journal Asiatique 298(2), 549–571 (2010)
+  edition: https://doi.org/10.2143/JA.298.1.2062444
+  locator: pages
+  sha256: 94edcc8d89f42c7e3cb705e3ea082bb83a9c728521b5b254edc23c6d672fac48
+review: {method: Close reading of the local printed article, reviewer: Copilot, state: candidate for author review}
+anchors:
+  scope: {pages: [549, 550], cue: modern descriptions, Mi la and the choice of dialogue and legal texts}
+  neutral: {pages: [550, 552], cue: domestic speech, lord and vassal, and rival generals}
+  quotation: {pages: [552, 553], cue: Chronicle lines 21–26 and the speaker interpreting omens}
+  humility: {pages: [553, 554], cue: three requests and an oath}
+  shiji: {pages: [554, 556], cue: the campaign dispute and Pingyuanjun's self-reference}
+  ned: {pages: [556, 557], cue: the lord of Dmu and the possible majestic plural}
+  bdag-cag: {pages: [557, 558], cue: the Phywa messengers and Dbyi-tshab speaking for himself and his kinsmen}
+  inclusive: {pages: [559, 559], cue: incorporation of the Phywa messengers and the switch to ’o-skol}
+  khyod: {pages: [559, 561], cue: neutral singular across families, conspirators and enemies}
+  calque: {pages: [561, 562], cue: the rare singular and Takeuchi's comparison to xiansheng}
+  oath: {pages: [562, 563], cue: Dbyi-tshab alone versus with his clansmen}
+  honorific: {pages: [563, 564], cue: earlier descriptions and the two Mi la examples}
+  narrative-third: {pages: [564, 565], cue: kho-na and its feminine counterpart in the Chronicle}
+  accused: {pages: [565, 566], cue: hunting law provisions with singular accused and the noun for plaintiff}
+  group-preambles: {pages: [566, 567], cue: khon-ta with groups of officials in PT 1071}
+  reflexive: {pages: [567, 569], cue: magical weapons, Zu-tse and the scope qualification}
+  close: {pages: [568, 569], cue: Conclusion and comparison with the Mi la ras pa rnam thar}
+nodes:
+  remit: {kind: question, status: posed, attribution: Hill, statement: "What is the Old Tibetan pronominal system, as a basis for diachronic comparison?", anchors: [scope]}
+  sample: {kind: warrant, status: reported, attribution: Hill, statement: "First and second persons favor dialogue, motivating PT 1287 and PT 0216, while PT 1071 supplies numerous explicit third persons.", anchors: [scope]}
+  neutral-contexts: {kind: evidence, status: observed, attribution: Hill, statement: First-person ṅa spans domestic speech, downward address and exchanges between enemies; khyod likewise occurs across a range of relations., anchors: [neutral, khyod]}
+  unmarked: {kind: claim, status: argued, attribution: Hill, statement: ṅa and khyod are the unmarked first- and second-person singulars respectively., anchors: [neutral, khyod, close]}
+  omen-attestation: {kind: evidence, status: observed, attribution: Hill, statement: The Chronicle's omen passage contains ṅa without a speech verb marking either boundary of a quotation., anchors: [quotation]}
+  identify-speech: {kind: claim, status: conditional, attribution: Hill, statement: "First-person singular in the omen passage identifies direct speech and excludes a joint reference to both conspirators; its exact boundary and speaker remain open.", anchors: [quotation]}
+  upward-first: {kind: evidence, status: observed, attribution: Hill, statement: "All four Chronicle passages with bdag are vassals addressing the emperor; the request passages independently mark the status relation with gsol.", anchors: [humility]}
+  deferential-first: {kind: claim, status: argued, attribution: Hill, statement: bdag expresses humility or lower status relative to the addressee., anchors: [humility, close]}
+  kho-bo-contexts: {kind: evidence, status: observed, attribution: Hill and Tsuguhito Takeuchi, statement: Chronicle kho-bo occurs seven times in two passages among peers; the dispute adapts a Shiji story, but the Chinese parallel has no matching pronoun and uses a name where one self-reference aligns., anchors: [shiji]}
+  kho-bo-open: {kind: limitation, status: unresolved, attribution: Hill, statement: Haughtiness or indignation is possible but the sample does not distinguish kho-bo from ṅa or isolate a stable pragmatic value., anchors: [shiji, close]}
+  dmu-before: {kind: evidence, status: observed, attribution: Hill, statement: The lord of Dmu uses ṅed four times before incorporating the Phywa envoys; his role allows both a reference to the polity and a majestic reading., anchors: [ned, inclusive]}
+  lower-plural: {kind: evidence, status: observed, attribution: Hill, statement: The envoys use bdag-cag before the lord; Dbyi-tshab shifts from bdag for himself to bdag-cag for his kinsmen and himself in the same appeal to the emperor., anchors: [bdag-cag]}
+  inclusivity-switch: {kind: evidence, status: observed, attribution: Hill, statement: The same lord uses ’o-skol twice in the exchange in which the messengers become part of the community., anchors: [inclusive]}
+  first-plural: {kind: claim, status: argued, attribution: Hill, statement: "ṅed and bdag-cag are exclusive plurals corresponding to ṅa and bdag; ’o-skol is inclusive. A majestic ṅed remains plausible rather than demonstrated.", anchors: [ned, bdag-cag, inclusive, close]}
+  title-calque: {kind: hypothesis, status: reported, attribution: Tsuguhito Takeuchi, statement: The rare address form khyo(n)-’da’ in the adapted dispute is a calque of Chinese xiansheng., anchors: [calque]}
+  rare-evidence: {kind: evidence, status: observed, attribution: Hill, statement: A separate Chronicle occurrence of the variant khyon-’da’ has no known Chinese model; both settings have a disdainful or haughty tone., anchors: [calque]}
+  rare-singular: {kind: claim, status: conditional, attribution: Hill, statement: "The form is second-person singular and may be indigenous and related to khyod; two passages cannot establish disdain as an inherent meaning.", anchors: [calque, close]}
+  number-switch: {kind: evidence, status: observed, attribution: Hill, statement: The emperor addresses Dbyi-tshab with khyod alone and khyed when others are included within the same oath episode., anchors: [oath]}
+  honor-only: {kind: hypothesis, status: reported, attribution: Grammatical descriptions including Stephan Beyer, statement: khyed is the honorific counterpart of khyod without a distinct plural function., anchors: [honorific]}
+  second-history: {kind: claim, status: conditional, attribution: Hill, statement: "Old Tibetan khyed appears to function only as a neutral plural, unlike Mi la, where khyed is also attested as an honorific singular.", anchors: [oath, honorific, close]}
+  narrative-gender: {kind: evidence, status: observed, attribution: Hill, statement: "Two Chronicle kho-na tokens and one feminine mo-na token supply a narrative contrast outside the lawsuit vocabulary.", anchors: [narrative-third]}
+  legal-distribution: {kind: evidence, status: observed, attribution: Hill, statement: "In PT 1071 kho-na refers to the individual accused (the plaintiff takes a noun), while khon-ta appears in preambles with plural antecedents.", anchors: [accused, group-preambles]}
+  legal-number: {kind: claim, status: conditional, attribution: Hill, statement: "Number is the proposed principal distinction between kho-na and khon-ta, pending checks in other legal texts and against other pronominal variants.", anchors: [group-preambles, close]}
+  legal-confound: {kind: limitation, status: unresolved, attribution: Reviewer, statement: The law contrasts different legal roles and formulaic environments as well as number; repeated formulas do not supply independent crossed tests., anchors: [accused, group-preambles]}
+  reflexive-uses: {kind: evidence, status: observed, attribution: Hill, statement: "raṅ can refer to humans and objects; the available examples do not decide whether it can take first- or second-person antecedents.", anchors: [reflexive]}
+steps:
+  - {id: range-establishes-defaults, premises: [neutral-contexts], target: unmarked, relation: supports, reading: explicit, anchors: [neutral, khyod], reasoning: The attested relations make obligatory deference or contempt untenable for the neutral forms.}
+  - {id: grammar-tests-quotation, premises: [unmarked, omen-attestation], target: identify-speech, relation: supports, reading: explicit, anchors: [quotation], reasoning: A singular self-reference requires a speaker and grammatically rules out the two men together without identifying one.}
+  - {id: independent-status-marker, premises: [upward-first], target: deferential-first, relation: supports, reading: explicit, anchors: [humility], reasoning: The speech verb corroborates the direction of status independently of the pronoun under analysis.}
+  - {id: audit-source-dispute, premises: [kho-bo-contexts], target: kho-bo-open, relation: supports, reading: explicit, anchors: [shiji, close], reasoning: The Vorlage does not explain the pronoun choice but removing that explanation does not determine the Tibetan pragmatic contrast.}
+  - {id: track-group-membership, premises: [dmu-before, lower-plural, inclusivity-switch, deferential-first], target: first-plural, relation: supports, reading: explicit, anchors: [ned, bdag-cag, inclusive], reasoning: Two internal comparisons distinguish singular from humble plural and exclusion from inclusion without requiring a majestic reading.}
+  - {id: test-local-calque, premises: [rare-evidence], target: title-calque, relation: challenges, reading: explicit, anchors: [calque], reasoning: A second context without known Chinese inspiration weakens an explanation limited to copying the Shiji passage.}
+  - {id: constrain-rare-form, premises: [rare-evidence], target: rare-singular, relation: supports, reading: explicit, anchors: [calque], reasoning: Singular reference is secure in the two passages but the same tense interpersonal setting prevents isolating the semantic value.}
+  - {id: hold-addressee-constant, premises: [number-switch], target: honor-only, relation: challenges, reading: explicit, anchors: [oath, honorific], reasoning: The individual addressee and speaker stay constant; the switch tracks the inclusion of others rather than a change of social standing.}
+  - {id: distinguish-attestation-from-emergence, premises: [number-switch], target: second-history, relation: supports, reading: explicit, anchors: [oath, honorific, close], reasoning: Old and later samples support the proposed extension without dating when it began or proving absolute absence in Old Tibetan.}
+  - {id: compare-legal-distributions, premises: [narrative-gender, legal-distribution], target: legal-number, relation: supports, reading: explicit, anchors: [narrative-third, accused, group-preambles], reasoning: The law provides repeated examples with different numbers while separate narrative tokens corroborate singular kho-na.}
+  - {id: do-not-count-formulas-as-controls, premises: [legal-confound], target: legal-number, relation: qualifies, reading: reviewer_inference, anchors: [accused, group-preambles], reasoning: A plural accused or a singular preamble antecedent would help distinguish number from genre-internal role and position.}
+sequence:
+  - {anchors: [scope, neutral, quotation], nodes: [remit, sample, neutral-contexts, unmarked, omen-attestation, identify-speech], function: Justify samples by discourse and then turn the first distributional result into a reading of an unresolved speech boundary.}
+  - {anchors: [humility, shiji], nodes: [upward-first, deferential-first, kho-bo-contexts, kho-bo-open], function: Contrast independently indexed hierarchy with a rare form whose literary borrowing can be assessed without settling its meaning.}
+  - {anchors: [ned, bdag-cag, inclusive], nodes: [dmu-before, lower-plural, inclusivity-switch, first-plural], function: Give the ambiguous royal plural before contrasting humble reference and then use a change in community membership to diagnose inclusion.}
+  - {anchors: [khyod, calque, oath, honorific], nodes: [unmarked, title-calque, rare-evidence, rare-singular, number-switch, honor-only, second-history], function: Establish the singular baseline and handle a possible calque before exposing the difference between number and honor with a paired scene.}
+  - {anchors: [narrative-third, accused, group-preambles, reflexive, close], nodes: [narrative-gender, legal-distribution, legal-number, reflexive-uses, second-history, kho-bo-open], function: Change documentary genre to test third persons, add the reflexive and conclude by comparing only categories represented in the earlier Mi la study.}
+opening: {anchors: [scope], nodes: [remit, sample]}
+ending: {anchors: [close], nodes: [unmarked, deferential-first, kho-bo-open, first-plural, rare-singular, second-history, legal-number, reflexive-uses]}
+opening_to_ending: The opening promises a synchronic baseline for historical comparison. The closing distinguishes stable contrasts from rare or genre-limited results and proposes changes relative to Mi la without making that earlier chapter sample a complete historical control.

@@ -1,0 +1,49 @@
+version: 1
+source:
+  id: hill-phags-pa
+  title: The Ḥphags-pa letter ḥ and laryngeal phenomena in Mongolian and Chinese
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Central Asiatic Journal 53(2), 183–205 (2009)
+  edition: Local published scan (Hill 2009 The letter h in Mong and Ch.pdf), matching phags.txt; cover and contents precede the article; repository record https://soas-repository.worktribe.com/output/330422
+  locator: pages
+  sha256: d193c633447fe6eaac8abd2047748b950c841c9a0e356eaa5c841cc8acf7694e
+review: {method: Close reading from OCR of the pinned scanned article pages; the supplied text yields only cover and contents, reviewer: Copilot, state: candidate for author review}
+anchors:
+  opening: {pages: [183, 184], cue: 1269 script introduction and Svantesson and colleagues' stop-or-hiatus interpretation}
+  onset: {pages: [184, 186], cue: Ligeti's initial examples and their distribution before i and ii}
+  dialect-test: {pages: [186, 189], cue: Ramstedt and Bese compared with Hattori and Nomura on what is actually glottal}
+  medial: {pages: [189, 192], cue: Intervocalic cognates and the successive hiatus, glottal stop, and length accounts}
+  transcription-test: {pages: [192, 195], cue: Sinograph transcriptions with y and w, Arabic evidence, and Persian loans}
+  dialect-bridge: {pages: [195, 196], cue: Shift from Old Tibetan to the presumed speech of the thirteenth-century inventor}
+  mongolian-result: {pages: [196, 197], cue: Near-complementary distribution of the two laryngeal graphs and the Anlaut and Inlaut conclusion}
+  ying: {pages: [197, 200], cue: Karlgren's reconstruction, Korean transcription, and Pulleyblank's tonal-register argument}
+  fricative-option: {pages: [200, 201], cue: Voicing reversal in stops, its limits for fricatives, and the voiceless glottal proposal}
+  stop-option: {pages: [201, 203], cue: Alternative values of the second onset sign and reuse of a surplus letter}
+  ending: {pages: [203, 203], cue: Two unsatisfactory Chinese proposals immediately before Bibliography}
+nodes:
+  rival: {kind: hypothesis, status: reported, attribution: Svantesson and colleagues, Ligeti, and Poppe as distinguished by Hill, statement: The Mongolian letter could represent a glottal stop or a hiatus marker; related accounts treat certain medial spellings as evidence of length., anchors: [opening, onset, medial]}
+  initial-tokens: {kind: evidence, status: observed, attribution: Ligeti's examples assessed by Hill, statement: Initial ḥ in the available Ḥphags-pa material is restricted to i and ii, in forms that generally have vowel onset in Written Mongolian; some spellings omit the graph., anchors: [onset]}
+  dialects: {kind: warrant, status: argued, attribution: Hill, statement: Descriptions of turbulence or aspiration before high front vowels should not be conflated with reported glottal stops distributed before most or all vowels., anchors: [dialect-test]}
+  medial-tokens: {kind: evidence, status: observed, attribution: Hill drawing on Poppe, Miller, Saitō and others, statement: Intervocalic ḥ regularly corresponds to Old Mongolian h; alongside bare vowel sequences, foreign witnesses have consonantal spellings including y and w and Persian h., anchors: [medial, transcription-test]}
+  bridge: {kind: hypothesis, status: conditional, attribution: Hill, statement: "The script maker's own Tibetan probably had a voiced glottal reflex, so Mongolian [ɦ] need not reproduce the earlier Tibetan velar articulation.", anchors: [dialect-bridge]}
+  mongolian: {kind: claim, status: argued, attribution: Hill, statement: "Mongolian ḥ writes [ɦ] intervocalically and initially before i and ii, an allophone of /h/ otherwise realized initially as [h]; the distributions are near-complementary in the available material.", anchors: [mongolian-result]}
+  chinese-rival: {kind: hypothesis, status: reported, attribution: Karlgren and subsequent analysts as assessed by Hill, statement: The yǐng initial and its Ḥphags-pa representative are glottal stops., anchors: [ying]}
+  register: {kind: warrant, status: argued, attribution: Hill assessing Karlgren, Korean evidence, and Pulleyblank, statement: Distinct transcription can preserve a rhyme-book category without identifying its articulation; tonal-register behavior supports voicelessness but does not decide stop versus fricative., anchors: [ying, fricative-option]}
+  chinese-h: {kind: hypothesis, status: conditional, attribution: Hill, statement: "Chinese ḥ may write [h], reconciling a voiceless Chinese category with the Mongolian voiced fricative, although the stop voicing reversal cannot simply be generalized to fricatives.", anchors: [fricative-option, ending]}
+  chinese-stop: {kind: hypothesis, status: conditional, attribution: Hill, statement: "Chinese ḥ may instead write [ʔ] through reassignment of the Mongolian fricative letter if the Chinese system lacked [ɦ]; other readings of the onset signs weaken that account.", anchors: [stop-option, ending]}
+steps:
+  - {id: distinguish-local-from-general-onset, premises: [initial-tokens, dialects], target: rival, relation: challenges, reading: explicit, anchors: [onset, dialect-test], reasoning: Written Mongolian zero can reflect loss; a phonetically different dialect onset distributed across many vowels does not validate the restricted historical reading.}
+  - {id: test-hiatus-against-nonzero-witnesses, premises: [medial-tokens], target: rival, relation: challenges, reading: explicit, anchors: [medial, transcription-test], reasoning: Bare-vowel spellings do not exhaust the evidence, and modern vowel length does not date merger to the written Middle Mongolian stage.}
+  - {id: converge-on-mongolian-fricative, premises: [initial-tokens, dialects, medial-tokens, bridge], target: mongolian, relation: supports, reading: explicit, anchors: [dialect-test, transcription-test, dialect-bridge, mongolian-result], reasoning: The paragraph on the inventor limits the historical comparator; distribution then reduces the need for two contrastive laryngeals without claiming exceptionless spelling.}
+  - {id: separate-voicing-from-manner, premises: [register], target: chinese-rival, relation: qualifies, reading: explicit, anchors: [ying, fricative-option], reasoning: The strongest positive Chinese evidence is compatible with either voiceless manner; the Korean category match does not constitute independent phonetic proof.}
+  - {id: reconsider-chinese-articulation, premises: [register, mongolian], target: chinese-h, relation: motivates, reading: explicit, anchors: [mongolian-result, fricative-option], reasoning: Rather than importing a direct chronological continuity, test an adaptation to the receiving system.}
+  - {id: test-reassignment-as-fallback, premises: [chinese-rival, mongolian], target: chinese-stop, relation: motivates, reading: explicit, anchors: [stop-option, ending], reasoning: Grant the rival manner provisionally, then specify what must be true of the other onset sign and the Chinese inventory for reassignment to work.}
+sequence:
+  - {anchors: [opening, onset, dialect-test], nodes: [rival, initial-tokens, dialects], function: Open with the script's intended use, assemble initial attestations, and divide reports of modern glottal phenomena by their phonetics and distribution.}
+  - {anchors: [medial, transcription-test], nodes: [rival, medial-tokens], function: Give the medial hypotheses separate treatment before using the foreign evidence to discriminate between them.}
+  - {anchors: [dialect-bridge, mongolian-result], nodes: [bridge, mongolian], function: Resolve the apparent Tibetan mismatch by selecting the time-appropriate comparator, then turn phonetic resemblance into a positional analysis.}
+  - {anchors: [ying, fricative-option, stop-option, ending], nodes: [chinese-rival, register, chinese-h, chinese-stop], function: Carry only the established Mongolian result across the language boundary and end with two explicitly imperfect Chinese branches.}
+opening: {anchors: [opening], nodes: [rival]}
+ending: {anchors: [mongolian-result, ending], nodes: [mongolian, chinese-h, chinese-stop]}
+opening_to_ending: A graphic mismatch yields a positive Mongolian phonological proposal without forcing the same degree of confidence or even the same articulation in Chinese.

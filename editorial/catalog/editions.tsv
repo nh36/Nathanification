@@ -1,4 +1,7 @@
 work_id	edition_role	url	note
+tcd:222800	translation	https://soas-repository.worktribe.com/output/419882	2018 Tibetan translation by Gu ru skyabs; separately indexed as soas:419882
+hill-2016-black-headed	related publication	https://soas-repository.worktribe.com/output/420828	2013 proceedings chapter with the same core narrative argument; not the 2016 journal edition
+soas:420691	version of record	https://doi.org/10.1017/S1356186314000455	Co-authored note; do not treat ORCID 164190771, its 2016 correction, as a second article
 tibetan-mongolian-ner	preprint	https://doi.org/10.33774/coe-2021-xhw9l	Initial preprint witness
 tibetan-mongolian-ner	preprint revision	https://doi.org/10.33774/coe-2021-xhw9l-v2	Second preprint witness
 transcription-elpis	version of record	https://aclanthology.org/2021.computel-1.7	Workshop proceedings

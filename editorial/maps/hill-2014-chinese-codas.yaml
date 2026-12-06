@@ -1,0 +1,162 @@
+version: 1
+source:
+  id: hill-2014-chinese-codas
+  title: Cognates of Old Chinese *-n, *-r, and *-j in Tibetan and Burmese
+  authors: Nathan W. Hill
+  genre: Comparative historical phonology article
+  venue: Cahiers de Linguistique Asie Orientale 43(2) (2014), 91–109
+  edition: "Local Brill proof CLAO_043_02_2-Hill.pdf, 26 May 2014, proof pp. 1–19; version-of-record DOI 10.1163/19606028-00432p02, final PDF not accessible"
+  locator: pages
+  sha256: "842ea0cc7c6c88e1f7380abbb1544ba4\
+    54a30d02afedcebd8fa84c812b57e612"
+review:
+  method: Close reading of typeset proof, checking tables and relevant notes; publisher final PDF and author-posted PDF lead returned HTTP 403
+  reviewer: Copilot
+  state: candidate for author review
+anchors:
+  mixed-series: {pages: [1, 2], cue: "斤 kjɨn and 肵 gjɨj"}
+  grades: {pages: [2, 3], cue: "five grades"}
+  initial-test: {pages: [4, 5], cue: "Expected correspondences"}
+  lateral: {pages: [5, 7], cue: "a convenient index"}
+  open-burmese: {pages: [7, 8], cue: "Burmese presents open syllables"}
+  glide: {pages: [8, 10], cue: "6. Chi. *aj :: Bur. -ay"}
+  conditioning: {pages: [10, 12], cue: "series of sequential changes (and n. 12)"}
+  vowel-test: {pages: [13, 14], cue: "7. Chi. *-əj :: Tib. -e :: Bur. -i"}
+  exceptions: {pages: [14, 16], cue: "At least four explanations"}
+  summary: {pages: [16, 17], cue: "Table 6; Proposed sound changes"}
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors: [mixed-series, grades, initial-test]
+    statement: What correspondence sets emerge if Old Chinese *-n, *-r and *-j are kept distinct when comparing Tibetan and Burmese?
+  chinese-data:
+    kind: evidence
+    status: reported
+    attribution: Hill reporting Starostin and Baxter and Sagart
+    anchors: [mixed-series]
+    statement: Some phonetic series mix Middle Chinese -n and -j (and a single graph can have both readings); rhymes and foreign transcriptions supply other tests. A short unmixed series is not strong negative evidence against *-r.
+  dialect-reading:
+    kind: hypothesis
+    status: reported
+    attribution: Starostin and Baxter and Sagart as presented by Hill
+    anchors: [mixed-series]
+    statement: Mixed series can combine dominant-dialect -n with borrowed eastern -j reflexes of *-r; earlier comparative work that did not distinguish this *-r grouped the evidence differently.
+  evidence-grades:
+    kind: warrant
+    status: conditional
+    attribution: Hill
+    anchors: [grades, summary]
+    statement: Hill's *-{r} explicitly marks a Baxter–Sagart *-[n] candidate chosen for fit with Tibetan -r or -l, not a new secure Chinese-internal determination. The assumed fit must ultimately be tested in Chinese.
+  baseline:
+    kind: hypothesis
+    status: argued
+    attribution: Hill
+    anchors: [initial-test]
+    statement: Start from matching Chinese and Tibetan *-n and *-r and from Chinese *-j corresponding to Tibetan -l, testing first where the main vowel is *a.
+  sets:
+    kind: evidence
+    status: argued
+    attribution: Hill
+    anchors: [initial-test, lateral, open-burmese, glide, conditioning, vowel-test]
+    statement: The candidate sets add Chinese *-r with Tibetan -l, and Chinese *-j with Burmese -y and a Tibetan open syllable. Burmese often has zero both where Tibetan has -r and where it has -l; non-*a sets support shared -n and show a restricted Burmese -y reflex beside Tibetan -l.
+  reconstruct:
+    kind: hypothesis
+    status: argued
+    attribution: Hill
+    anchors: [lateral, conditioning, summary]
+    statement: Provisionally distinguish family-level *-n, *-r, *-l, *-rl and *-j. The *-rl label starts as an index for Chinese *-r with Tibetan -l; the Burmese analysis merges *-rl into *-l before *ul becomes -uy and remaining final *-l disappears. In the summary, Tibetan loses *-j and Burmese loses *-r.
+  chronology:
+    kind: warrant
+    status: conditional
+    attribution: Hill
+    anchors: [conditioning]
+    statement: The ‘spittle’ and ‘shell’ derivations in note 12 require *ow to become *u before *ul can become -uy, given the adopted vowel histories.
+  shared-merger:
+    kind: hypothesis
+    status: reported
+    attribution: Handel as discussed by Hill
+    anchors: [vowel-test]
+    statement: The Burmese and Tibetan merger of earlier *a and *ə can be taken as a shared innovation supporting a Tibeto-Burman subgroup.
+  split-reflexes:
+    kind: evidence
+    status: argued
+    attribution: Hill
+    anchors: [glide, vowel-test]
+    statement: Burmese -ay versus -i distinguishes the proposed earlier *aj and *əj, even though Tibetan sometimes has -e in both sets. ‘Fire’ has a competing Chinese comparison, and the conditions for the Tibetan vowel development remain uncertain.
+  subgroup:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors: [vowel-test, summary]
+    statement: The vowel merger cannot serve as this particular shared subgrouping innovation; Burmese still had distinct vowels at a relevant earlier stage. This does not rule out the subgroup on other evidence.
+  limits:
+    kind: limitation
+    status: unresolved
+    attribution: Hill
+    anchors: [exceptions, summary]
+    statement: Mismatches may reflect unidentified changes, incorrect Chinese reconstruction, look-alikes or additional proto-finals. Some Chinese -n cases may be suffixal. Min and early Han Buddhist transcriptions of Indic words are priority independent tests.
+steps:
+  - id: motivate-distinction
+    premises: [chinese-data]
+    target: dialect-reading
+    relation: supports
+    reading: explicit
+    anchors: [mixed-series]
+    reasoning: A distinction obscured in the principal Middle Chinese outcome can survive in mixed phonetic series and be checked with other Chinese evidence.
+  - id: expand-baseline
+    premises: [sets]
+    target: baseline
+    relation: qualifies
+    reading: explicit
+    anchors: [initial-test, lateral, glide]
+    reasoning: The starting alignments are real candidates but neither Tibetan -l nor Chinese *-j has just one historical equation.
+  - id: develop-reconstruction
+    premises: [sets, chronology]
+    target: reconstruct
+    relation: supports
+    reading: explicit
+    anchors: [lateral, conditioning, summary]
+    reasoning: The distribution over vowels and across the three languages motivates separate sets and orders the proposed Burmese reductions rather than treating all zero or glide reflexes alike.
+  - id: test-merger
+    premises: [split-reflexes]
+    target: shared-merger
+    relation: challenges
+    reading: explicit
+    anchors: [glide, vowel-test]
+    reasoning: Divergent Burmese outcomes under the same following glide are evidence that the vowels had not yet merged there.
+  - id: delimit-subgroup-result
+    premises: [split-reflexes]
+    target: subgroup
+    relation: supports
+    reading: explicit
+    anchors: [vowel-test]
+    reasoning: The comparison tests this proposed innovation rather than every potential ground for the subgroup.
+  - id: avoid-double-counting
+    premises: [evidence-grades, limits]
+    target: reconstruct
+    relation: qualifies
+    reading: reviewer_inference
+    anchors: [grades, exceptions, summary]
+    reasoning: Comparatively motivated readings cannot also count as independent confirmation of the comparison; test them against Chinese evidence and retain the residual classes.
+sequence:
+  - anchors: [mixed-series, grades]
+    nodes: [question, chinese-data, dialect-reading, evidence-grades]
+    function: Establish the historical distinction and qualify the input before the lexical lists; the notation note distinguishes inherited and author-supplied reconstructions.
+  - anchors: [initial-test, lateral, open-burmese, glide]
+    nodes: [baseline, sets, reconstruct]
+    function: Start with plausible pairs in *a, add the cross-cutting lateral set, and widen the displays to Burmese when it becomes informative.
+  - anchors: [conditioning, vowel-test]
+    nodes: [sets, reconstruct, chronology, shared-merger, split-reflexes, subgroup]
+    function: Change the vowel context to test the rows, use note 12 to warrant ordering, and turn the new Burmese contrast into a focused subgrouping argument.
+  - anchors: [exceptions, summary]
+    nodes: [limits, evidence-grades, reconstruct]
+    function: Put the competing explanations for residual sets before the final table so its question marks remain integral to the proposal.
+opening:
+  anchors: [mixed-series, grades, initial-test]
+  nodes: [question, dialect-reading, evidence-grades, baseline]
+ending:
+  anchors: [vowel-test, exceptions, summary]
+  nodes: [subgroup, reconstruct, limits]
+opening_to_ending: The starting Old Chinese distinction enables a wider reconstruction, not independent proof of every Chinese final; the paper closes by showing which comparisons still need Chinese-internal confirmation and which proposed subgrouping diagnostic does not hold.

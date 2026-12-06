@@ -1,0 +1,31 @@
+version: 1
+source:
+  id: hill-2012-six-vowels
+  title: The Six Vowel Hypothesis of Old Chinese in Comparative Context
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Bulletin of Chinese Linguistics 6(2), 1–69 (2012)
+  edition: Local author manuscript with internal pagination; journal edition at https://doi.org/10.1163/2405478X-90000100
+  locator: pages
+  sha256: c98b6978a01b05c9c674a1fb7582685569a1948e071946d001983e4e42ec6495
+review: {method: Close reading of local author manuscript, reviewer: Copilot, state: candidate for author review}
+anchors:
+  audit: {pages: [1, 4], cue: the replacement of Gong’s Chinese inputs and summary of Burmese changes}
+  bow: {pages: [5, 5], cue: the Old Tibetan Rāma story’s spelling of ‘bow’}
+  patterns: {pages: [21, 31], cue: Table 18 against Tables 26 and 32 and the rejected or unique correspondences}
+  limits: {pages: [31, 32], cue: six-vowel result and remaining gaps before the rule summary}
+  crosswalk: {pages: [40, 48], cue: concordance back to Gong’s example numbers}
+nodes:
+  inquiry: {kind: question, status: posed, attribution: Hill, statement: "What remains of Gong’s comparison when Chinese forms are reconstructed using a six-vowel analysis?", anchors: [audit]}
+  recheck: {kind: evidence, status: observed, attribution: Hill, statement: An earlier Tibetan spelling can repair a previously puzzling comparison while other sets must be rejected or retained as apparent exceptions., anchors: [bow, patterns]}
+  result: {kind: claim, status: argued, attribution: Hill, statement: The examined sets support a six-vowel reconstruction with conditioned developments and several Chinese mergers of reconstructed rimes., anchors: [patterns, limits]}
+  scope: {kind: limitation, status: unresolved, attribution: Hill, statement: Confusable Chinese vowels in particular environments and atypical Tibetan outcomes remain open; wider corroboration must examine initials and codas and more languages., anchors: [limits]}
+steps:
+  - {id: re-audit-under-new-reconstruction, premises: [recheck], target: result, relation: supports, reading: explicit, anchors: [bow, patterns, limits], reasoning: Recheck the entries individually rather than using the changed reconstruction as an automatic endorsement or rejection.}
+  - {id: constrain-reuse-of-vowel-only-result, premises: [scope], target: result, relation: qualifies, reading: explicit, anchors: [limits], reasoning: Compatibility in one part of a form cannot validate the entire cognate set.}
+sequence:
+  - {anchors: [audit, bow], nodes: [inquiry, recheck], function: State changed assumptions and establish how rich witnesses can correct a misleading later form.}
+  - {anchors: [patterns, limits, crosswalk], nodes: [recheck, result, scope], function: Separate regular and exceptional sets before giving branch-specific changes and an audit trail.}
+opening: {anchors: [audit], nodes: [inquiry]}
+ending: {anchors: [limits, crosswalk], nodes: [result, scope]}
+opening_to_ending: A systematic reanalysis changes confidence item by item and retains the concordance needed to check the resulting reconstruction.

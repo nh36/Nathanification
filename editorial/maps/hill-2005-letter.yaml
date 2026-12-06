@@ -1,0 +1,48 @@
+version: 1
+source:
+  id: hill-2005-letter
+  title: Once more on the letter འ
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Linguistics of the Tibeto-Burman Area 28(2), 111–141 (Fall 2005)
+  edition: Local publication-layout PDF (The letter achung.pdf), matching letter.txt; repository record https://soas-repository.worktribe.com/output/330557
+  locator: pages
+  sha256: 450931ae31cb9eb32ae19da770c115819e7a053b336c30ce4dd1799fea17c2a1
+review: {method: Close reading of the matching layout extract against printed pagination; the alternate issue scan is not pinned, reviewer: Copilot, state: candidate for author review}
+anchors:
+  question: {pages: [111, 112], cue: Abstract and introduction contrast Coblin's analysis of v with the older positional account}
+  other-letter: {pages: [112, 113], cue: Digression on ཨ and the three arguments attributed to Zhang}
+  simple: {pages: [114, 118], cue: Voiced-fricative reflexes and the possibility of secondary frication; vod and vwa}
+  clusters: {pages: [118, 119], cue: Nasal reflexes in Golok and Kham and in Mongour loans}
+  final-count: {pages: [119, 121], cue: Zhol and Annals tokens; ten line breaks and six shad contexts among the 24 Annals examples}
+  final-test: {pages: [121, 122], cue: bkavs versus bkas and the paragraph proposing retention of an archaic spelling}
+  transcription: {pages: [122, 127], cue: Foreign transcription series and the discussion of the Tibetan transcribers' phonology}
+  economy: {pages: [127, 129], cue: Economy of symbolization, aspiration spellings, and the proposed graphic origins}
+  alternatives: {pages: [130, 130], cue: Eastern Kiranti analogy and two possible origins of the positional system}
+  lateral: {pages: [130, 131], cue: ldug and ldog in the discussion of the change from fricative to nasal}
+  appendix: {pages: [132, 134], cue: Annals citations and displayed boundary contexts at the start of the appendix}
+nodes:
+  device: {kind: hypothesis, status: reported, attribution: Coblin as discussed by Hill, statement: The symbol does not have a phonetic value of its own and can serve diverse orthographic functions; as a plain initial it marks smooth onset., anchors: [question, simple, transcription, economy]}
+  onset: {kind: claim, status: argued, attribution: Hill, statement: ཨ is the better candidate for writing vocalic onset; conservative reflexes and the alphabet instead favor a voiced fricative for plain འ, probably velar rather than glottal., anchors: [other-letter, simple]}
+  nasal: {kind: evidence, status: observed, attribution: Hill reporting dialect descriptions and loans, statement: Before stops the letter has homorganic nasal reflexes in conservative varieties and in Mongour borrowings., anchors: [clusters]}
+  finals: {kind: evidence, status: observed, attribution: Hill's inventory, statement: Sporadic Annals and inscriptional spellings cluster at boundaries but also occur away from them; some inscriptions retain the letter before suffixal s., anchors: [final-count, final-test, appendix]}
+  coda: {kind: hypothesis, status: conditional, attribution: Hill, statement: An earlier final fricative may have been lost, with spelling retained unevenly, especially where a graphic motivation favored the older form., anchors: [final-test]}
+  loans: {kind: warrant, status: argued, attribution: Hill, statement: Approximation through the transcriber's own phonology can explain heterogeneous foreign correspondences without making native uses phonetically empty; foreign voicing alone does not reliably predict the spelling., anchors: [transcription, economy]}
+  unity: {kind: claim, status: argued, attribution: Hill, statement: The shared graph and complementary positions make a single phoneme a reasonable analysis, but do not decide how that distribution originated., anchors: [economy, alternatives]}
+  history: {kind: hypothesis, status: conditional, attribution: Hill, statement: Either formerly distinct sounds converged distributionally, or an earlier uniform fricative developed positional reflexes; the paper explores the latter, including a lateral development preceding general cluster nasalization., anchors: [alternatives, lateral]}
+  limit: {kind: limitation, status: unresolved, attribution: Hill, statement: Comparative work on poorly documented close relatives is needed to choose between the prehistories., anchors: [alternatives, lateral]}
+steps:
+  - {id: separate-onset-letters, premises: [onset], target: device, relation: challenges, reading: explicit, anchors: [other-letter, simple], reasoning: Secondary frication is possible, but preservation of consonantal clusters and the independent onset letter count against interpreting both graphs as vowels.}
+  - {id: infer-coda-with-retention, premises: [finals], target: coda, relation: supports, reading: explicit, anchors: [final-count, final-test, appendix], reasoning: A paragraph counts boundary environments before the next tests the spelling before suffixal s; neither a boundary preference nor variable writing alone establishes a coda.}
+  - {id: resist-generalization-from-loans, premises: [loans], target: device, relation: challenges, reading: explicit, anchors: [transcription, economy], reasoning: A special transcription practice need not generalize to inherited vocabulary.}
+  - {id: combine-positional-distributions, premises: [onset, nasal, coda], target: unity, relation: supports, reading: explicit, anchors: [clusters, final-test, alternatives], reasoning: Positional complementarity motivates unity independently of a uniform original articulation.}
+  - {id: distinguish-history-from-analysis, premises: [unity], target: history, relation: motivates, reading: explicit, anchors: [alternatives, lateral], reasoning: The lateral present stems test the nasal reconstruction under the usual present-prefix analysis; typological parallels make nasalization possible but do not establish that it happened here.}
+  - {id: comparison-still-needed, premises: [limit], target: history, relation: qualifies, reading: explicit, anchors: [alternatives, lateral], reasoning: Internal reconstruction explores one route; outside comparisons would have to discriminate it from convergence.}
+sequence:
+  - {anchors: [question, other-letter, simple, clusters], nodes: [device, onset, nasal], function: Establish the alternative onset graph before testing the plain and cluster environments separately.}
+  - {anchors: [final-count, final-test], nodes: [finals, coda], function: Move from an irregular corpus distribution to a historical reading that accommodates graphic conditioning.}
+  - {anchors: [transcription, economy], nodes: [loans, device, unity], function: Answer the rival first in its strongest transcriptional domain and then at the level of its general orthographic principle.}
+  - {anchors: [alternatives, lateral, appendix], nodes: [unity, history, limit, finals], function: Separate the historical alternatives, test one with verbal morphology, and put the Annals audit trail after the argument.}
+opening: {anchors: [question], nodes: [device, onset, nasal]}
+ending: {anchors: [alternatives, lateral], nodes: [unity, history, limit]}
+opening_to_ending: The positional tests narrow the device account without turning the proposed history of the unified phoneme into an established result.

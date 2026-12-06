@@ -1,0 +1,28 @@
+version: 1
+source:
+  id: hill-2011-inventory
+  title: An Inventory of Tibetan Sound Laws
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Journal of the Royal Asiatic Society 21(4), 441–457 (2011)
+  edition: Local author manuscript with internal pagination; journal edition at https://doi.org/10.1017/S1356186311000332
+  locator: pages
+  sha256: c080c5f2685f12e0ea5f65b99fc17fbbf8a7725ba1d1e5a683f4b6a2de5de180
+review: {method: Close reading of local author manuscript, reviewer: Copilot, state: candidate for author review}
+anchors:
+  practice: {pages: [1, 2], cue: convention for names and difference between rules and laws}
+  synchronic: {pages: [2, 4], cue: the status of aspiration and of gy versus g.y}
+  revision: {pages: [15, 17], cue: Simon’s law and individual reconsidered comparisons}
+  mysteries: {pages: [23, 24], cue: Diachronic mysteries and collected exceptions}
+nodes:
+  proposal: {kind: claim, status: argued, attribution: Hill, statement: An inventory should distinguish analyses of the Tibetan writing system from historical changes and preserve provenance for the individual proposals., anchors: [practice, synchronic]}
+  tests: {kind: evidence, status: observed, attribution: Hill, statement: Checking phonology and meanings removes some earlier comparisons without erasing the viable core of a proposed sound correspondence., anchors: [revision]}
+  gaps: {kind: claim, status: argued, attribution: Hill, statement: Assembling exceptions gives researchers tractable targets rather than attributing every residue to unspecified proto-variation., anchors: [mysteries]}
+steps:
+  - {id: make-inventory-generate-questions, premises: [proposal, tests], target: gaps, relation: motivates, reading: explicit, anchors: [mysteries], reasoning: Organizing known regularities makes specific recalcitrant sets visible and testable.}
+sequence:
+  - {anchors: [practice, synchronic], nodes: [proposal], function: Set up the naming convention and establish what counts as a synchronic rule before discussing changes.}
+  - {anchors: [revision, mysteries], nodes: [tests, gaps], function: Evaluate the proposals through comparanda and finish by organizing the residue instead of restating the inventory.}
+opening: {anchors: [practice], nodes: [proposal]}
+ending: {anchors: [mysteries], nodes: [gaps]}
+opening_to_ending: The reference work is built to expose both usable regularities and the data that a later account must improve.
