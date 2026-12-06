@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2010-verb-stem-lexicon
-  witness: corpus/07 final published/Hill bk 2010 A lexicon of Tibetan verb stems as reported by the grammatical tradition.pdf
-  sha256: 85b7d4b6ca38a88f7802a7a37444b9863a1e965173d5f67509e5b3a75b8ae7cc
-  locus: Front matter, morphology introduction and sampled lexicon/index entries; map uses PDF leaves.
-  remaining: Read the volume at book level and distinguish the authored analytical frame from entry conventions and inherited reports.
+  map: hill-2015-chinese-transcription
+  witness: corpus/07 final published/Hill ar 2015 Transcription of Chinese.pdf
+  sha256: d597d22bf910a70bef3a0e1bb7e746af84b5a01b05f963289add2087dce75a23
+  locus: Printed pp. 48–60.
+  remaining: Read the distinct graphic-analysis goals, local teaching steps and marked-proof versus issue loci.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -43,6 +43,10 @@ records:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#synchronic-phonology-a-reference-inventory-can-show-where-its-categories-come-from
     sha256: 9350d011248e6d88a078de2147a1511cf14e7184eaa96c589657bb33504769d0
+  hill-2010-verb-stem-lexicon:
+    status: substantially complete
+    reading: dossiers/hill-2010-verb-stem-lexicon-prose.md
+    sha256: 85b7d4b6ca38a88f7802a7a37444b9863a1e965173d5f67509e5b3a75b8ae7cc
   hill-2012-wylie:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#wylie-assess-a-convention-against-what-it-is-meant-to-do
@@ -67,6 +71,10 @@ records:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#passive-keep-the-comparison-while-changing-the-explanation
     sha256: be1aa13a2fbc869a065a4697e0c4bf1ac8bbdcb8261da2906f18813697a26450
+  hill-2023-transcription:
+    status: substantially complete
+    reading: dossiers/hill-2023-transcription-prose.md
+    sha256: bc0341b99e699bfc2ad6911d359fd82818e567b41b60eec919681c22acb69420
   hill-2019-historical-phonology:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#historical-phonology-provide-different-orders-for-different-kinds-of-reading

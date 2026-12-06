@@ -1,6 +1,6 @@
 # A Lexicon of Tibetan Verb Stems
 
-[Map and edition pin](../maps/hill-2010-verb-stem-lexicon.yaml) · [Register](../catalog/coverage.tsv)
+[Map and edition pin](../maps/hill-2010-verb-stem-lexicon.yaml) · [Version 2 prose reading](hill-2010-verb-stem-lexicon-prose.md) · [Register](../catalog/coverage.tsv)
 
 This book builds an instrument for recovering what the Tibetan grammatical tradition reports. It does not argue that the tradition's categories give an exhaustive account of usage. The preface sets the compilation scope and coding, the brief morphology overview explains the starting distinctions, the excluded lists mark material that the main body cannot simply absorb, and the lexicon and index implement different lookup paths. The main text begins with printed p. 1 and the index with p. 311. The map uses PDF leaves so the Roman-numbered front matter is addressable. Tibetan text extraction damages the display of forms; use rendered pages when checking an entry.
 

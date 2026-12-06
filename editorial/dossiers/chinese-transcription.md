@@ -14,7 +14,7 @@ The [comparative reading](../MULTIDIMENSIONAL_READING.md#what-a-parallel-display
 
 ## 2023: compatible notation for Middle Chinese categories
 
-[Map and exact edition](../maps/hill-2023-transcription.yaml) · [Precedents](../precedents.yaml)
+[Map and exact edition](../maps/hill-2023-transcription.yaml) · [Version 2 prose reading](hill-2023-transcription-prose.md) · [Precedents](../precedents.yaml)
 
 The legible local publisher PDF for *Cahiers de Linguistique Asie Orientale* 52, 40–50, matches the pin. No distinct earlier witness has been used here. The starting problem is not identification of graphs or reconstruction of a category: the same phonetic value can have different symbols, and the same symbol different values, across neighbouring systems in one comparative work. Baxter's categories are retained. The proposed change concerns how readers encounter them, and the success standard is modest compatibility rather than replacement of all established systems.
 
