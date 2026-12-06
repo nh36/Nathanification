@@ -322,9 +322,9 @@ precedents:
   - id: recover-the-mark-then-test-its-function
     work: miles-miyake-hill-2018-pyu-imaging
     step: test-function-after-identification
-    functions: [audit-evidence-provenance, introduce-evidence-in-use]
-    move: Vary illumination to identify a mark, then test what the recovered distinction does in comparable textual positions.
-    preserve: Recovering the mark is not by itself a phonological analysis.
+    functions: [audit-evidence-provenance, introduce-evidence-in-use, test-evidential-sufficiency]
+    move: Vary illumination to identify a mark, then test its proposed function with conditional comparative predictions about the particular consonants.
+    preserve: A readable mark is not an independent proof of cognacy or phonological function.
   - id: mask-an-attested-reflex-not-a-lost-form
     work: list-et-al-2022-sigtyp
     step: substitute-checkable-mask-for-loss
@@ -1171,3 +1171,9 @@ precedents:
     functions: [test-evidential-sufficiency, qualify-at-point-of-use]
     move: In the note on p. 94 name the locally disputed assignments and then state what the following sentence establishes under either reading.
     preserve: Later narrative continuity is not evidence that decides the earlier grammatical subject; the inherited narrative and Hill's annotation are separate voices.
+  - id: test-copy-excess-on-surviving-surface
+    work: miles-miyake-hill-2018-pyu-imaging
+    passage: copy-audit
+    functions: [audit-evidence-provenance, qualify-at-point-of-use]
+    move: Compare the same line in old and new witnesses, distinguishing recovered, misidentified and apparently absent candidates before counting matches.
+    preserve: A blank in an intact surface differs from a blank at a break where earlier text might have been lost.

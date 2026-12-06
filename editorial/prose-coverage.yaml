@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: clackson-hill-working-with-dead-languages
-  witness: corpus/07 final published/Hill ch 2026 Dead Languages.pdf
-  sha256: e8899afe7752a3b89299a20c3eb29a843ebf98fc292c157ef2bb20b06b74f653
-  locus: Printed pp. 1–15.
-  remaining: Read the joint prose and align documented draft and proof stages without assigning individual authorship from the examples.
+  map: hill-2014-chinese-codas
+  witness: corpus/07 final published/Hill ar 2014 OChi r n.pdf
+  sha256: d9c961a140f92383bea703bd4335d8748acefd98be93f40b2fbbc9c098509bac
+  locus: Printed pp. 91–109.
+  remaining: Read the distinct refutation and historical-comparative burdens, the table-driven progression and limits on the conclusion.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -15,6 +15,10 @@ records:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#elpis-distinguish-software-delivery-from-a-change-in-practice
     sha256: b72890b97d44723aedfdf06bede05fc32e4f838e4ef6a45aee0ce7fa83990dda
+  clackson-hill-working-with-dead-languages:
+    status: substantially complete
+    reading: dossiers/clackson-hill-working-with-dead-languages-prose.md
+    sha256: e8899afe7752a3b89299a20c3eb29a843ebf98fc292c157ef2bb20b06b74f653
   hill-2006-fox:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#fox-strong-local-judgment-open-comparative-proposal
@@ -47,6 +51,10 @@ records:
     status: substantially complete
     reading: dossiers/hill-2012-burmese-vowels-prose.md
     sha256: ae1e34675514e08650168c0ce511bb4de36871c0ff924988c1650cbd37bee28d
+  hill-2014-kuki-chin:
+    status: substantially complete
+    reading: dossiers/hill-2014-kuki-chin-prose.md
+    sha256: 3cd3fd681fc1d56043fda14ff63b272df5e675b69072f1ff3448f683747bfb7f
   hill-2023-passive:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#passive-keep-the-comparison-while-changing-the-explanation
@@ -71,6 +79,10 @@ records:
     status: substantially complete
     reading: dossiers/hill-2019-historical-phonology-chinese-prose.md
     sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+  miles-miyake-hill-2018-pyu-imaging:
+    status: substantially complete
+    reading: dossiers/miles-miyake-hill-2018-pyu-imaging-prose.md
+    sha256: fd40e83f1b23647552c6b417c06eda5731ce2e56a0fc35746c8dfef2974841d7
   nishi-hill-2016-written-burmese-ac:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#nishis-written-burmese--ac-give-an-editorial-objection-its-own-voice

@@ -1,6 +1,6 @@
 # Working with Dead Languages
 
-[Map](../maps/clackson-hill-working-with-dead-languages.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/clackson-hill-working-with-dead-languages.yaml) · [Version 2 prose reading](clackson-hill-working-with-dead-languages-prose.md) · [Precedents](../precedents.yaml)
 
 The local Wiley publication runs to 15 pages and credits James Clackson and Nathan W. Hill. Crossref gives April 2026 and DOI `10.1002/9781119898023.wbcdl061`. The final copy carries the copyright and publication statement, removes proof apparatus, and retains the proof folios and the substantive examples at the anchors checked; the closing cross-references are resolved and reordered. The distinct second-proof hash is `df3ce8f6d3f3715fcd72846a0c73d81bdcd83cedcc168fb895e40f5ce8c648c9`. Neither the byline nor the changes of language in the examples identify who composed a given passage.
 
