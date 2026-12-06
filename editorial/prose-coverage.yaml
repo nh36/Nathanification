@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: meelen-roux-hill-2021-actib
-  witness: corpus/07 final published/Meleen et al 2021 AcTib.pdf
-  sha256: edc545d9506145d72de7c783be42427b0a81c03b6c0b75fd34395b113810824e
-  locus: Publisher PDF, article 7, pp. 1–11.
-  remaining: Read how system improvement is separated from added data, how diagnostic examples complement reported comparisons, and how the error analysis informs an alternative workflow.
+  map: meelen-hill-2017-memory-based-tagger
+  witness: corpus/07 final published/Hill ar 2017 Meleen seg and post.pdf
+  sha256: f6309778d8a6b98471eb5cf9f4e4e268255231f83bf6b6ae41ac1596dac68141
+  locus: Published journal PDF with cover, printed pp. 64–89.
+  remaining: Trace the order of linguistic definitions, annotation constraints and held-out tests; compare the scope of the scores with the later ACTib end-to-end benchmark.
 records:
+  meelen-roux-hill-2021-actib:
+    status: substantially complete
+    reading: dossiers/meelen-roux-hill-2021-actib-prose.md
+    sha256: edc545d9506145d72de7c783be42427b0a81c03b6c0b75fd34395b113810824e
   barnett-et-al-2021-newspaper-ner:
     status: substantially complete
     reading: dossiers/barnett-et-al-2021-newspaper-ner-prose.md

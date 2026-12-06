@@ -1,6 +1,6 @@
 # Meelen, Roux, and Hill’s optimisation of ACTib
 
-[Version 1 map](../maps/meelen-roux-hill-2021-actib.yaml) · Register work `tcd:225646`
+[Version 1 map](../maps/meelen-roux-hill-2021-actib.yaml) · [Version 2 prose reading](meelen-roux-hill-2021-actib-prose.md) · Register work `tcd:225646`
 
 Marieke Meelen, Élie Roux, and Nathan Hill (published ACM byline), “Optimisation of the Largest Annotated Tibetan Corpus Combining Rule-based, Memory-based, and Deep-learning Methods,” *ACM Transactions on Asian and Low-Resource Language Information Processing* 20(1), article 7, 11 pages (March 2021), DOI `10.1145/3409488`. Published witness: `corpus/07 final published/Meleen et al 2021 AcTib.pdf`, SHA-256 `edc545d9506145d72de7c783be42427b0a81c03b6c0b75fd34395b113810824e`. Map page integers follow PDF leaves 1–11 and the suffixes of printed article pagination (`7:2`–`7:11`; the opening leaf identifies article 7 without a `:1`). PDF text extraction drops some Tibetan-script examples, for which the PDF display takes priority. The optimisation and its argument belong to the three coauthors.
 
