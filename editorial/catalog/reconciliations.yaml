@@ -1,4 +1,47 @@
 # A work gets a stable ID. Each institutional record is assigned once.
+tcd:257193:
+  records: ['tcd:257193', 'soas:419533']
+  verified: true
+  authors: Julien Baley, Nathan W. Hill and Ernest Caldwell
+  genre: data paper
+  published_edition: https://doi.org/10.5334/johd.110
+  source_state: usable
+tcd:259545:
+  records: ['tcd:259545', 'soas:419449']
+  verified: true
+  authors: Shihua Li and Nathan W. Hill
+  genre: data paper
+  published_edition: https://doi.org/10.5334/johd.119
+  source_state: usable
+tcd:223004:
+  records: ['tcd:223004', 'soas:420651']
+  verified: true
+  authors: Edward Garrett, Nathan W. Hill and Abel Zadoks
+  source_state: usable scan
+  note: Bulletin of Tibetology 49(2); local scan contains the issue front matter.
+tcd:223005:
+  records: ['tcd:223005', 'soas:420671']
+  verified: true
+  authors: Edward Garrett, Nathan W. Hill and Abel Zadoks
+  published_edition: https://escholarship.org/uc/item/5jv3r0rn
+  source_state: usable
+tcd:223006:
+  records: ['tcd:223006', 'soas:420593']
+  verified: true
+  authors: Edward Garrett, Nathan W. Hill, Adam Kilgarriff, Ravikiran Vadlapudi and Abel Zadoks
+  source_state: usable
+  note: Five-author article; not the separate Garrett and Hill chapter on Tibetan lexicography.
+tcd:223007:
+  records: ['tcd:223007', 'soas:419865']
+  verified: true
+  authors: Johann-Mattis List, Nathan W. Hill and Christopher J. Foster
+  source_state: usable
+tcd:267637:
+  records: ['tcd:267637']
+  verified: true
+  authors: Nathan W. Hill
+  source_state: usable
+  note: Hill's French review of the Hackett lexicon, not a review of Hill's own lexicon.
 hill-2014-voicing:
   records: ['tcd:222753', 'soas:420941']
   verified: true

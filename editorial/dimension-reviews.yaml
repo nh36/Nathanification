@@ -31,6 +31,27 @@ reviews:
       standard: 1
       sha256: 721f78e0989fb6e81faea1780fb8a1cf877d5ea4b3ea4396a91f0ea687eb75c4
       judgment: Three notes and differentiated conclusion assessed with inscriptional, comparative, textual and production evidence kept separate.
+  hill-2010-yod-pa-red:
+    dimensions: *all
+    reading: dossiers/hill-2010-yod-pa-red.md
+    completion:
+      standard: 1
+      sha256: 6ecbdafb9c7e8b600abb92afd98fa4be2bdd7279452edb92563a92e3baf53f19
+      judgment: Complete note, comparative display, source notes and unsuccessful regional diagnostic assessed.
+  hill-2013-fire:
+    dimensions: *all
+    reading: dossiers/hill-2013-fire.md
+    completion:
+      standard: 1
+      sha256: 37afb09b021e9ca79d8a144f0c2b3c0e60f6d10490f452b9d17e947ebddfddf4
+      judgment: Lexical contrasts, variant evidence, editorial transmission, figures and scope of the Chinese conclusion assessed.
+  hill-2022-ersuic:
+    dimensions: *all
+    reading: dossiers/hill-2022-ersuic.md
+    completion:
+      standard: 1
+      sha256: 8a9a1d2f3da6913db753deea30d78a9cfdf41d2186181e0c27919c5424e97c30
+      judgment: Both notes, all three data displays and the graded account of shared and local changes assessed.
   hill-2014-voicing:
     dimensions: *all
     reading: dossiers/hill-2014-voicing.md
@@ -63,8 +84,12 @@ reviews:
     dimensions: [contribution, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
     reading: dossiers/hill-2015-tangut-review.md
   hill-2016-black-headed:
-    dimensions: [edition, passages, apparatus, paragraphs, sentences, connections]
-    reading: MULTIDIMENSIONAL_READING.md#a-formula-reversed-not-a-lexeme-repeated
+    dimensions: *all
+    reading: dossiers/hill-2016-black-headed.md
+    completion:
+      standard: 1
+      sha256: a2872bb9033c99d4ce86ab98223d04a2086fb318c08a865cc5b762bda44eca53
+      judgment: Opening anomaly, role comparisons, fragmentary uses, inversion and lexical ending assessed on the printed witness.
   hill-2019-historical-phonology:
     dimensions: [contribution, exposition, opening_close, apparatus, connections]
     reading: dossiers/hill-2019-historical-phonology.md
@@ -81,8 +106,12 @@ reviews:
     dimensions: [inference, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
     reading: dossiers/hill-2019-historical-phonology.md#trans-himalayan-not-all-incompleteness-is-the-same
   hill-2023-passive:
-    dimensions: [edition, passages, confidence, paragraphs, sentences, connections]
-    reading: MULTIDIMENSIONAL_READING.md#a-roadmap-after-the-problem
+    dimensions: *all
+    reading: dossiers/hill-2023-passive.md
+    completion:
+      standard: 1
+      sha256: be1aa13a2fbc869a065a4697e0c4bf1ac8bbdcb8261da2906f18813697a26450
+      judgment: Baseline, overt and inferred perception, inverse objection and passive return assessed with edition and corpus limits.
   hill-2023-causative-allomorph:
     dimensions: *all
     reading: dossiers/hill-2023-causative-allomorph.md
