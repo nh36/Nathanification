@@ -25,6 +25,7 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | A Note on Voicing Alternation in the Tibetan Verbal System | [Full triplets and partial paradigms](hill-2014-voicing.md) |
 | Some Tibetan verb forms that violate Dempsey’s law | [Four analogical presents with unequal evidence](hill-2014-dempsey.md) |
 | Cognates of Old Chinese *-n, *-r, and *-j | [Evidence grades, sequential changes and subgrouping](hill-2014-chinese-codas.md) |
+| Proto-Kuki-Chin initials | [Merger diagnostics, credit and the residual splits](hill-2014-kuki-chin.md) |
 | Hare lõ: the touchstone of mirativity | [A reopened sample and an unperformed diagnostic](hill-2015-hare.md) |
 | Come as lord of the black-headed | [Formula, fragment and inversion](hill-2016-black-headed.md) |
 | A refutation of Song’s explanation of the stop coda problem | [An older solution and independent grounds for refutation](hill-2016-stop-coda.md) |

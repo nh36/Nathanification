@@ -36,6 +36,18 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: separate-default-from-diagnostic-set
+    work: hill-2014-kuki-chin
+    passage: sibilants
+    functions: [design-evidence-display, allocate-evidential-weight, reopen-sample]
+    move: Tabulate the cases with branch witnesses that discriminate two reconstructed sets independently of the items assigned to one of them by default.
+    preserve: An item cannot confirm an assignment if its available reflexes fit both sets; the correspondence distinction does not determine its phonetic realization.
+  - id: name-a-law-for-its-job
+    work: hill-2014-kuki-chin
+    passage: laws
+    functions: [credit-and-redirect, limit-conclusion]
+    move: Explain which innovation must be undone to reconstruct a lost contrast and which different innovation matters to subgrouping before addressing priority in their names.
+    preserve: Naming is not evidence, and importance to subgrouping is not the same as relevance to interpreting a reference language.
   - id: dialogue-before-government-check
     work: hill-2012-las-nas-bas
     step: inspect-repeated-scene-before-generalizing

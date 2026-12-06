@@ -7,6 +7,13 @@ reviews:
       standard: 1
       sha256: 38c9b92b62dcb255f9fdbbcc40cee6c55ffa8549ce23758ccc31c831625ce30a
       judgment: All three substantive proof pages and their notes reviewed; final production changes unknown.
+  hill-2014-kuki-chin:
+    dimensions: *all
+    reading: dossiers/hill-2014-kuki-chin.md
+    completion:
+      standard: 1
+      sha256: 3cd3fd681fc1d56043fda14ff63b272df5e675b69072f1ff3448f683747bfb7f
+      judgment: Parallel systems, divergent reconstruction burdens, loss of diagnostic information, priority, and residual correspondence displays assessed.
   hill-2006-fox:
     dimensions: *all
     reading: dossiers/hill-2006-fox.md
