@@ -264,12 +264,24 @@ precedents:
     functions: [make-paragraph-hinge, turn-result-into-next-question]
     move: Close the comparison of contexts and make its semantic result the starting point for the next section on multi-clause constructions.
     preserve: Unexpectedness is relative to a prior clause; it does not follow that the marker lexically encodes the speaker's surprise.
+  - id: test-a-reading-in-independent-genre
+    work: hill-2010-converb-las
+    passage: contract-test
+    functions: [test-evidential-sufficiency, audit-evidence-provenance]
+    move: Move from narrative to contracts, distinguish translations already compatible with the reading from proposed revisions, and state the unstated expectation in a difficult case.
+    preserve: The independent genre tests portability but does not establish overall frequency; the proposed translation still depends on a contextual inference.
   - id: synthesis-table-and-appendices
     work: hill-2011-multiple-o
     passage: final
     functions: [design-evidence-display, qualify-at-point-of-use]
     move: Give rival correspondence tables at the outset, replace them with a synthesis at the close, and put branch-by-branch rules in a separate appendix.
     preserve: The proposed correspondence partition and the tentative subgrouping consequence have different evidential status.
+  - id: predict-a-second-reflex
+    work: hill-2011-multiple-o
+    passage: velars
+    functions: [test-evidential-sufficiency, design-evidence-display]
+    move: Derive a prediction for a second Tibetan vowel from the proposed lowering in Burmese, then display the target, the positive control and the direction-of-change evidence separately.
+    preserve: Predicting the second reflex supports the local change; it does not by itself establish the value of the ancestor or the membership of a subgroup.
   - id: grant-effect-dispute-encoding
     work: hill-2012-mirativity
     passage: contrast

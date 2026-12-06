@@ -1,10 +1,11 @@
 # A work gets a stable ID. Each institutional record is assigned once.
 tcd:222772:
-  records: ['tcd:222772']
+  records: ['tcd:222772', 'soas:419963']
   verified: true
   authors: Marieke Meelen and Nathan W. Hill
+  published_edition: https://doi.org/10.5070/H916234501
   source_state: usable
-  note: Himalayan Linguistics 16(2), 64–89, with 2017 on the published PDF rather than the profile year 2018.
+  note: Himalayan Linguistics 16(2), 64–89 (2017) per the published PDF, which also corrects the reversed SOAS byline and abbreviated page span.
 soas:420023:
   records: ['soas:420023']
   verified: true

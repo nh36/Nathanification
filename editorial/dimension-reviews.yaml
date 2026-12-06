@@ -21,6 +21,20 @@ reviews:
       standard: 1
       sha256: a2cf22504e55c9e00f2a1a6ac8a60ab984a8b71880052f81553b4094197e6c2e
       judgment: Rules and laws, ordered evidential dependencies, representative successive tests, apparatus and closing research docket assessed on the printed witness.
+  hill-2011-multiple-o:
+    dimensions: *all
+    reading: dossiers/hill-2011-multiple-o.md
+    completion:
+      standard: 1
+      sha256: cceac900362efa2570f1fcd6c70d83c950b66cd6b9fa154c4b11ffd110503277
+      judgment: Rival starting tables, branch controls, residual uncertainty, staged displays, and both appendices assessed.
+  hill-2010-converb-las:
+    dimensions: *all
+    reading: dossiers/hill-2010-converb-las.md
+    completion:
+      standard: 1
+      sha256: 0c1ffd39fc7e94f8e2aed991dc1dbb8e7d9a1d3acc1560682e2bdd8f7d255b73
+      judgment: Narrative groupings, independent contract test, repeated and three-clause constructions, later witnesses and translation apparatus assessed.
   hill-2015-pos-conundrums:
     dimensions: *all
     reading: dossiers/hill-2015-pos-conundrums.md

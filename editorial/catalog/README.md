@@ -4,7 +4,7 @@ Start with [coverage.tsv](coverage.tsv), which has one row per reconciled work o
 
 ## Current coverage
 
-The two institutional lists supply 267 records, reconciled to 158 work rows. The register contains **51 verified sole-authored research articles, all mapped**, plus 27 co-authored article rows. The sole-authored denominator fell from 52 because the 2018 Tibetan pronoun study is a translation of the 2010 article. The new holdings resolved a further joint-article duplicate. See the [author-bibliography concordance](BIBLIOGRAPHY_CHECK.md) for scope decisions and discovery limits.
+The two institutional lists supply 267 records, reconciled to 155 work rows. The register contains **51 verified sole-authored research articles, all mapped**. The sole-authored denominator fell from 52 because the 2018 Tibetan pronoun study is a translation of the 2010 article. The new holdings also resolve joint-article duplicates, including institutional listings with different dates and byline orders. See the [author-bibliography concordance](BIBLIOGRAPHY_CHECK.md) for scope decisions and discovery limits.
 
 Of the 51 article maps, **50 now use published witnesses**, including scans and imperfect extracts. The honorifics article still uses a proof: the copy in the new folder is byte-identical. The [holdings reconciliation](PUBLISHED_HOLDINGS.md) records the comparisons and where the earlier readings differ. No eligible registered article is unread. A separately classified reply and a co-authored article also have maps. All maps are candidate analyst readings, not author endorsements.
 

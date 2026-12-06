@@ -12,6 +12,7 @@ review: {method: Close reading, reviewer: Copilot, state: candidate for author r
 anchors:
   opening: {pages: [245, 245], cue: grammars and the meaning of -las}
   range: {pages: [246, 254], cue: changes of direction and pleasant surprises}
+  contract-test: {pages: [252, 254], cue: narrative corpus contrasted with independent contracts and the field agreement}
   hinge: {pages: [255, 255], cue: Syntactic constructions involving the converb -las}
   use: {pages: [255, 259], cue: reduplication and the three-clause pattern with -kyis}
   close: {pages: [259, 259], cue: Conclusion before the Tibetan text references}

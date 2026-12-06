@@ -7,8 +7,10 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | The Verb ‘bri “to write” in Old Tibetan | [Reading, paradigm and late graphic differentiation](hill-2005-write.md) |
 | Tibetan vwa ‘fox’ | [Refutation and separate replacement](hill-2006-fox.md) |
 | A note on the phonetic evolution of yod-pa-red in Central Tibet | [Dates and speaker provenance](hill-2010-yod-pa-red.md) |
+| The converb -las in Old Tibetan | [Expectation, independent genres and larger constructions](hill-2010-converb-las.md) |
 | An Inventory of Tibetan Sound Laws | [Rules, laws and the residual docket](hill-2011-inventory.md) |
 | Alternances entre ḥ et b | [Lexical cases, segment positions and separate historical stages](hill-2011-alternances.md) |
+| Multiple Origins of Tibetan o | [Conditioning, positive controls and staged synthesis](hill-2011-multiple-o.md) |
 | A note on the history and future of the ‘Wylie’ system | [Requirements, priority and use](hill-2012-wylie.md) |
 | Evolution of the Burmese Vowel System | [Witness choice, comparative tests and inventory gaps](hill-2012-burmese-vowels.md) |
 | Tibetan -las, -nas and -bas | [Source construal, comparison and government](hill-2012-las-nas-bas.md) |
