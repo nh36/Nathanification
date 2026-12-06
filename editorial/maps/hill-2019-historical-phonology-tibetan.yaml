@@ -15,6 +15,7 @@ anchors:
   labial: {pages: [20, 21], cue: §§21–22 respecify Laufer’s law and qualify Bodish chronology}
   reprise: {pages: [21, 22], cue: the first reprise reverses the discovery order for the Bodish stage}
   second: {pages: [44, 45], cue: second chronological reprise and explicit limitations on imperative comparison (p. 44)}
+  potentialis: {pages: [43, 44], cue: §41c and the competing accounts of the potentialis and imperative stem}
   docket: {pages: [45, 45], cue: §43 regroups anomalous forms after the forward reprise}
 nodes:
   frame: {kind: evidence, status: observed, attribution: Hill, statement: Old Tibetan is earlier evidence but does not exhaust what can be inferred from related Bodish varieties., anchors: [inputs, labial]}

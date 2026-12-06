@@ -234,11 +234,19 @@ reviews:
     dimensions: [contribution, exposition, opening_close, apparatus, connections]
     reading: dossiers/hill-2019-historical-phonology.md
   hill-2019-historical-phonology-tibetan:
-    dimensions: [passages, exposition, evidence, apparatus, paragraphs, sentences, connections]
-    reading: MULTIDIMENSIONAL_READING.md#book-and-chapter-architecture
+    dimensions: *all
+    reading: dossiers/hill-2019-historical-phonology.md#tibetan-two-horizons-and-two-kinds-of-limit
+    completion:
+      standard: 1
+      sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+      judgment: Witness and subgroup reasoning, both comparative horizons, multiple rule tests, morphological limits, forward reprises and exception docket assessed.
   hill-2019-historical-phonology-burmese:
-    dimensions: [inference, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
+    dimensions: *all
     reading: dossiers/hill-2019-historical-phonology.md#burmese-what-a-reprise-is-allowed-to-order
+    completion:
+      standard: 1
+      sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+      judgment: Attested and reconstructed inputs, external tonal diagnostics, both reconstructive horizons, sequence conditions, cross-branch coda tests and exception docket assessed.
   hill-2019-historical-phonology-chinese:
     dimensions: [inference, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
     reading: dossiers/hill-2019-historical-phonology.md#chinese-turn-a-reference-system-into-a-readers-workflow

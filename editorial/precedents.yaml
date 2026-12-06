@@ -36,6 +36,18 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: move-the-evidence-not-the-burden
+    work: hill-2019-historical-phonology
+    passage: appendix
+    functions: [design-for-two-readings, audit-evidence-provenance, retest-diagnostic-after-concession]
+    move: Keep a compact comparison in the main argument, use a numbered appendix for the full sets, and preserve item-level questions about attestation and what the forms can diagnose.
+    preserve: A list of comparisons is not necessarily a set of proven cognates, and even a cognacy can fail to diagnose the proposed change.
+  - id: grant-parallel-shift-without-saving-comparison
+    work: hill-2019-historical-phonology-tibetan
+    passage: potentialis
+    functions: [retest-diagnostic-after-concession, test-evidential-sufficiency]
+    move: Grant that a later meaning could have arisen independently, then ask whether the earlier meanings still provide a positive reason to compare the morphemes.
+    preserve: A comparison not ruled out is not thereby well motivated; keep the source reading separate from the chronology inferred from it.
   - id: separate-default-from-diagnostic-set
     work: hill-2014-kuki-chin
     passage: sibilants

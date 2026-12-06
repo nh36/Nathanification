@@ -1,4 +1,77 @@
 # A work gets a stable ID. Each institutional record is assigned once.
+tcd:222764:
+  records: ['tcd:222764', 'soas:419756']
+  verified: true
+  title: "Computer-Assisted Language Comparison: State of the Art"
+  authors: Mei-Shin Wu, Nathanael E. Schweikhard, Timotheus A. Bodt, Nathan W. Hill and Johann-Mattis List
+  published_edition: https://doi.org/10.5334/johd.12
+  source_state: usable
+  note: Journal of Open Humanities Data 6 (2020), article 2; local citation block resolves the extraneous W in the SOAS title.
+tcd:268019:
+  records: ['tcd:268019', 'soas:380556']
+  verified: true
+  title: "Introduction to BCL Forum: Research of PRC Scholars on Selected Topics in Chinese Historical Linguistics"
+  authors: Nathan W. Hill and Yunfan Lai
+  genre: editorial introduction
+  published_edition: https://doi.org/10.1163/2405478X-01401002
+  source_state: usable
+  note: Bulletin of Chinese Linguistics 14(1), 55–56 (2021); the journal-only profile title is not a work title.
+tcd:244738:
+  records: ['tcd:244738', 'soas:419614']
+  verified: true
+  authors: Johann-Mattis List, Ekaterina Vylomova, Robert Forkel, Nathan W. Hill and Ryan D. Cotterell
+  genre: conference paper
+  published_edition: https://doi.org/10.18653/v1/2022.sigtyp-1.7
+  source_state: usable
+  note: SIGTYP 2022 proceedings, 52–62, confirmed by local byline and proceedings footer.
+tcd:225646:
+  records: ['tcd:225646']
+  verified: true
+  authors: Marieke Meelen, Élie Roux and Nathan W. Hill
+  published_edition: https://doi.org/10.1145/3409488
+  source_state: usable
+  note: ACM citation and byline checked on the local published article.
+tcd:222770:
+  records: ['tcd:222770']
+  verified: true
+  authors: James Miles, Marc Miyake and Nathan W. Hill
+  published_edition: https://doi.org/10.1016/j.ara.2018.09.001
+  source_state: usable
+  note: Archaeological Research in Asia 16 (2018), 130–138; local DOI-bearing copy has an advance citation footer.
+tcd:249965:
+  records: ['tcd:249965']
+  verified: true
+  authors: Alexander James O’Neill and Nathan W. Hill
+  genre: data paper
+  published_edition: https://doi.org/10.5334/johd.90
+  source_state: usable
+  note: Journal of Open Humanities Data 8 (2022), article 26, 1–6, per local citation block.
+tcd:226848:
+  records: ['tcd:226848', 'soas:420404']
+  verified: true
+  authors: Nathan W. Hill
+  source_state: usable
+  note: Brill’s Encyclopedia of Buddhism, 917–924 (2015); the local offprint starts on 917.
+tcd:226849:
+  records: ['tcd:226849', 'soas:420489']
+  verified: true
+  authors: Camille Simon and Nathan W. Hill
+  source_state: usable
+  note: Edinburgh Handbook of Evaluative Morphology, 381–388 (2015); joint byline on local chapter, distinct from the sole-authored encyclopedia entry.
+tcd:222773:
+  records: ['tcd:222773']
+  verified: true
+  authors: Johann-Mattis List, Jananan Sylvestre Pathmanathan, Nathan W. Hill, Eric Bapteste and Philippe Lopez
+  published_edition: https://doi.org/10.1186/s40655-017-0021-8
+  source_state: usable
+  note: Published byline and DOI checked on the local witness.
+tcd:226852:
+  records: ['tcd:226852', 'soas:420743']
+  verified: true
+  authors: Charles Manson and Nathan W. Hill
+  genre: chapter
+  source_state: usable scan
+  note: Begins on p. 83 in Epigraphic Evidence in the Pre-modern Buddhist World, ed. Kurt Tropper (Vienna, 2014); checked on the local volume title, contents and chapter byline.
 tcd:222772:
   records: ['tcd:222772', 'soas:419963']
   verified: true
