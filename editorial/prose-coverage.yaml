@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: garrett-hill-2015-constraint-grammar
-  witness: outputs/reading/constraint-grammar/003.pdf
-  sha256: d1eb18e06fdd37e245a979a08b342424a29bc9e48aef41613b52ba447646771d
-  locus: Printed pp. 19–22.
-  remaining: Read how the workshop paper connects uncertain tagging choices, rule examples and the scope of its performance claim.
+  map: hay-canterbury
+  witness: outputs/hay-canterbury.md
+  sha256: 6acea75f48512efc357a1d4d85e314f8867644744eed04e5d478ca8fb6df98bb
+  locus: Markdown lines 1–1221; argument-map anchors delimit the diagnostic passages.
+  remaining: Read the draft as a comparator with unstated authorship, not as a published stylistic exemplar.
 records:
+  garrett-hill-2015-constraint-grammar:
+    status: substantially complete
+    reading: dossiers/garrett-hill-2015-constraint-grammar-prose.md
+    sha256: d1eb18e06fdd37e245a979a08b342424a29bc9e48aef41613b52ba447646771d
   garrett-hill-2015-constituent-order:
     status: substantially complete
     reading: dossiers/garrett-hill-2015-constituent-order-prose.md

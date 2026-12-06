@@ -1,6 +1,6 @@
 # A Constraint Grammar POS-Tagger for Tibetan
 
-[Map](../maps/garrett-hill-2015-constraint-grammar.yaml) · [Published workshop paper](https://ep.liu.se/ecp/113/003/ecp15113003.pdf) · [Precedents](../precedents.yaml)
+[Map](../maps/garrett-hill-2015-constraint-grammar.yaml) · [Version 2 reading](garrett-hill-2015-constraint-grammar-prose.md) · [Published workshop paper](https://ep.liu.se/ecp/113/003/ecp15113003.pdf) · [Precedents](../precedents.yaml)
 
 The published four-page NoDaLiDa workshop offprint bears the authors' names and pp. 19–22. It cites the [2014 rule-based tagger](garrett-et-al-2014-rule-based-tagger.md) rather than being a new edition of it. Neither authorship order nor the distribution of Tibetan and formal examples attributes individual prose.
 
