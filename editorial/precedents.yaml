@@ -198,6 +198,12 @@ precedents:
     functions: [make-paragraph-hinge, credit-and-redirect]
     move: After explaining why Burling's restricted project was coherent, turn the same objection on a different practice and give a lexical example of the cost.
     preserve: Deliberate exclusion of written evidence and reliance on a later written standard are distinct methodological choices.
+  - id: name-the-scope-of-blank-cells
+    work: hill-2012-burmese-vowels
+    step: read-blank-cells
+    functions: [design-evidence-display, limit-conclusion]
+    move: Follow an inventory with the specific classes it does not recover and explain which inquiry failed to produce evidence for them.
+    preserve: A gap in the reconstruction is not a historical claim that the proto-language lacked that rime.
   - id: both-markers-one-scene
     work: hill-2022-accusative
     passage: demonstration

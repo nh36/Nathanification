@@ -10,9 +10,11 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | An Inventory of Tibetan Sound Laws | [Rules, laws and the residual docket](hill-2011-inventory.md) |
 | Alternances entre ḥ et b | [Lexical cases, segment positions and separate historical stages](hill-2011-alternances.md) |
 | A note on the history and future of the ‘Wylie’ system | [Requirements, priority and use](hill-2012-wylie.md) |
+| Evolution of the Burmese Vowel System | [Witness choice, comparative tests and inventory gaps](hill-2012-burmese-vowels.md) |
 | Relative Ordering of Tibetan Sound Changes Affecting Laterals | [Competing orders and unequal analogical burdens](hill-2013-laterals.md) |
 | Three notes on Laufer’s law | [Four histories behind one surface correspondence](hill-2013-laufer.md) |
 | Old Chinese *sm- and the Old Tibetan Word for ‘Fire’ | [Lexical evidence and a contested graph](hill-2013-fire.md) |
+| The merger of Proto-Burmish *ts and *č in Burmese | [Merger, non-merger and the residual data](hill-2013-burmish-affricates.md) |
 | A Typological Perspective on Classical Mongolian Indirect Speech | [Construction, category and unresolved classification](hill-mongolian-indirect.md) |
 | A Note on Voicing Alternation in the Tibetan Verbal System | [Full triplets and partial paradigms](hill-2014-voicing.md) |
 | Some Tibetan verb forms that violate Dempsey’s law | [Four analogical presents with unequal evidence](hill-2014-dempsey.md) |
@@ -32,3 +34,5 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | The Contribution of Tangut to Trans-Himalayan Comparative Linguistics | [Review article and comparative extension](hill-2015-tangut-review.md) |
 
 The map remains the machine-readable authority for inference, exposition and anchors. A dossier adds source-critical and prose judgments and points to the indexed passages; it need not transcribe the map. Use the [comparative readings](../MULTIDIMENSIONAL_READING.md) for questions across works and the [common standard](../ANALYTICAL_STANDARD.md) for the meaning of each coverage stage.
+
+**Campaign queue.** For remaining sole-authored articles, filter the register for verified sole articles, join its `work_id` to the dimension report, and retain rows not marked `substantially complete`. The next published-witness readings are `hill-2012-las-nas-bas` and `hill-2014-chinese-codas`; their collated extracts are in local reading holdings. Preserve the three exceptions in [the evaluation design](../EVALUATION.md): aspiration is calibration, and Tibetan initial and synchronic phonology are scored targets. Do not promote or index them while that design is frozen. For other genres, the same report gives incomplete mapped units, including the monograph chapters; verified register rows with no map are the remaining mapping queue, and nonverified rows are the identity queue. Edition and independent-review status remain separate from analytical completion.

@@ -21,6 +21,20 @@ reviews:
       standard: 1
       sha256: a2cf22504e55c9e00f2a1a6ac8a60ab984a8b71880052f81553b4094197e6c2e
       judgment: Rules and laws, ordered evidential dependencies, representative successive tests, apparatus and closing research docket assessed on the printed witness.
+  hill-2012-burmese-vowels:
+    dimensions: *all
+    reading: dossiers/hill-2012-burmese-vowels.md
+    completion:
+      standard: 1
+      sha256: ae1e34675514e08650168c0ce511bb4de36871c0ff924988c1650cbd37bee28d
+      judgment: Witness choice, staged inventories, the retention and innovation cases, and the closing inventory and its gaps assessed.
+  hill-2013-burmish-affricates:
+    dimensions: *all
+    reading: dossiers/hill-2013-burmish-affricates.md
+    completion:
+      standard: 1
+      sha256: 4ce6e98179e42ee8d2cf1218d4e0f8a99e13805ed63ce85eeb83bf74f53bfbf9
+      judgment: Witness hierarchy, correspondence and chronology displays, residual research questions and both appendices assessed.
   hill-2021-envoys:
     dimensions: *all
     reading: dossiers/hill-2021-envoys.md
