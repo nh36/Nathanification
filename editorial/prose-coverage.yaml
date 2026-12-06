@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-list-2019-character-formation-graphs
-  witness: corpus/07 final published/Hill ar 2019 (with List) Character Formation Graphs.pdf
-  sha256: 8da533eb0f59d01bac74591bb6449045881318302390f7d8c1fe0a9d4b46dab9
-  locus: Brill PDF, printed pp. 186–200.
-  remaining: Read immediate graph edges versus flat series, reported simulation conditions, and what the tests permit about contrasts rather than phonetic values.
+  map: list-et-al-2017-vowel-purity
+  witness: corpus/07 final published/List et al 2017 vowel purit.pdf
+  sha256: 4bd240c5f2320178a1d64df83a68e4b70b004125061cbb63fc33584e2884a147
+  locus: Publisher PDF, article pp. 1–17.
+  remaining: Read the uneven evidential force of network fit, direct and indirect rhyming and shuffled controls, preserving the explicit contribution statement.
 records:
+  hill-list-2019-character-formation-graphs:
+    status: substantially complete
+    reading: dossiers/hill-list-2019-character-formation-graphs-prose.md
+    sha256: 8da533eb0f59d01bac74591bb6449045881318302390f7d8c1fe0a9d4b46dab9
   hill-list-2017-burmish-annotation:
     status: substantially complete
     reading: dossiers/hill-list-2017-burmish-annotation-prose.md

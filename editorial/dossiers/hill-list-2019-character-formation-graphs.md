@@ -1,6 +1,6 @@
 # Testing historical phonology with character formation graphs
 
-[Version 1 map](../maps/hill-list-2019-character-formation-graphs.yaml) · Register work `soas:419741` (also `tcd:222765`)
+[Version 1 map](../maps/hill-list-2019-character-formation-graphs.yaml) · [Version 2 prose reading](hill-list-2019-character-formation-graphs-prose.md) · Register work `soas:419741` (also `tcd:222765`)
 
 **Edition and responsibility.** Nathan W. Hill and Johann-Mattis List, “Using Chinese Character Formation Graphs to Test Proposals in Chinese Historical Phonology,” *Bulletin of Chinese Linguistics* 12(2), 186–200, [DOI `10.1163/2405478X-01202008`](https://doi.org/10.1163/2405478X-01202008). Pin the printed 2019 Brill edition at `corpus/07 final published/Hill ar 2019 (with List) Character Formation Graphs.pdf`, SHA-256 `8da533eb0f59d01bac74591bb6449045881318302390f7d8c1fe0a9d4b46dab9`; the working-folder copy has identical bytes. The 2020 download stamp and Trinity’s 2020 dating do not change the printed date. Verify graph directions, Chinese glyphs and table notation in rendered pages; extracted text can space out characters and distort operators. The supplementary TSV, code and output PDFs are separately linked at [Zenodo](https://doi.org/10.5281/zenodo.3246392); they were not rerun. The acknowledgments report joint development at the 2017 symposium and distinguish the authors’ grants, not allocation of the individual analyses.
 
