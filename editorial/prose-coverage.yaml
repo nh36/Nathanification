@@ -1,6 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
+next:
+  map: hill-2019-historical-phonology-tibetan
+  witness: corpus/07 final published/Hill bk 2019 hist phon of tib bur and chi.pdf
+  sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+  locus: Printed pp. 3–45; PDF leaves 17–59.
+  remaining: Complete the chapter-scale analysis of the two reconstructive horizons, changing diagnostics and their forward reprises. Then continue with the Burmese and Chinese chapters on the same edition.
 records:
+  adams-et-al-2021-elpis:
+    status: substantially complete
+    reading: PROSE_READINGS_V2.md#elpis-distinguish-software-delivery-from-a-change-in-practice
+    sha256: b72890b97d44723aedfdf06bede05fc32e4f838e4ef6a45aee0ce7fa83990dda
   hill-2006-fox:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#fox-strong-local-judgment-open-comparative-proposal
@@ -10,12 +20,12 @@ records:
     reading: PROSE_READINGS_V2.md#tea-war-a-shift-of-grammatical-subject-can-clarify-or-misattribute-agency
     sha256: 2141d815f9835d00a76b911341724f7ebedf07be5965642cbe048ea8211c2f73
   hill-2009-tibetan-initial:
-    status: passage sampled
-    reading: PROSE_READINGS_V2.md
+    status: substantially complete
+    reading: PROSE_READINGS_V2.md#tibetan-initial-change-the-subject-because-the-question-has-changed
     sha256: 5ea495d1001ed5ba053a77d3fc0cf366fe3e2868a63ddcaa6cc4b39fd7c0a7f3
   hill-2010-synchronic:
-    status: passage sampled
-    reading: PROSE_READINGS_V2.md
+    status: substantially complete
+    reading: PROSE_READINGS_V2.md#synchronic-phonology-a-reference-inventory-can-show-where-its-categories-come-from
     sha256: 9350d011248e6d88a078de2147a1511cf14e7184eaa96c589657bb33504769d0
   hill-2012-wylie:
     status: substantially complete
@@ -25,11 +35,15 @@ records:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#passive-keep-the-comparison-while-changing-the-explanation
     sha256: be1aa13a2fbc869a065a4697e0c4bf1ac8bbdcb8261da2906f18813697a26450
+  hill-2019-historical-phonology:
+    status: substantially complete
+    reading: PROSE_READINGS_V2.md#historical-phonology-provide-different-orders-for-different-kinds-of-reading
+    sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
   hill-2019-historical-phonology-trans-himalayan:
-    status: passage sampled
-    reading: PROSE_READINGS_V2.md
+    status: substantially complete
+    reading: PROSE_READINGS_V2.md#trans-himalayan-synthesis-make-the-residuals-legible
     sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
   nishi-hill-2016-written-burmese-ac:
-    status: passage sampled
-    reading: PROSE_READINGS_V2.md
+    status: substantially complete
+    reading: PROSE_READINGS_V2.md#nishis-written-burmese--ac-give-an-editorial-objection-its-own-voice
     sha256: a884ec830fc56e45604a7ac85b8e36d1bbf9efad092da8d79f43765b0a1e6d23

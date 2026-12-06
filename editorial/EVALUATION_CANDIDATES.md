@@ -14,7 +14,7 @@ The following records preserve the substantive output in compact form, including
 
 1. “The blue exemplar independently establishes that copying continued in the east; the direction of borrowing has not been tested.” The distinction between established and untested claims survives.
 2. “West argued that the series ended in 1780, but a signed receipt securely records a copy belonging to the series in 1782. The series therefore extended at least to 1782. No catalogue survives from 1783, and the available evidence does not establish when the series ended.”
-3. Outline: connect the unrelated attestation to whether the apparent absence counts against the inventory. State where the item is damaged and that the complete witness preserves *L*. Legend: the blank marks damage at the expected position, not attested absence. The complete witness does not prove what the damaged one originally read.
+3. Outline: connect the unrelated attestation to whether the apparent absence counts against the inventory. State where the item is damaged and that the complete witness preserves *L* (Table 2). Legend: the blank marks damage at the expected position, not attested absence. The complete witness does not prove what the damaged one originally read.
 4. Keep the two-paragraph introduction, separate dating and readings sections, and qualified conclusion. Existing openings explain each section's purpose; the headings let readers find the dated list.
 5. Leave chapter 1 unchanged; keep the backward argument and closing forward derivation. The closing example tests only the subset supported in chapter 3.
 

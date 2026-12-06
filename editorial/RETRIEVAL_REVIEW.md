@@ -12,6 +12,8 @@ Exact function search retrieves indexed passages, not a relevance ranking. To ex
 
 **Operational finding:** broad tags are useful for discovery but a top-three cutoff at current ordering would miss the preferred analogues in these four cases. Narrow tags help where they exist. For coupled problems, use one precedent for the evidential relation and another for its representation, rather than retrieving two that repeat the same generality. The controlled comparison did not show that this process beats the source-only editor across tasks. No new ranking algorithm is warranted by these cases alone.
 
+The [published-source comparison](EVALUATION.md#retrospective-four-arm-comparison-on-published-passages) exposes a separate limit: knowing that a book needs distinct discovery and verification routes did not make a second explanation of those routes helpful. The useful alternative was a precise pointer to a later test. Record whether the diagnosis calls for new reasoning, an expression of an existing warrant, or simply a better way to find it.
+
 ## Small packet for another editor
 
 Supply only the pinned local passage with its neighbouring evidence, the scale and diagnosis, the claim and qualification that must survive, and at most two precedents. Each precedent needs a work/edition and locus, one sentence explaining the shared mechanism, and one restriction on transfer. Include a locatable display when the display itself is being changed. Require a no-change outcome when the warrant is already visible. Do not send whole dossiers when two passages suffice.

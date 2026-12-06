@@ -13,15 +13,15 @@ anchors:
   frame: {pages: [97, 98], cue: editorial credit and separate reasons to recover an overlooked argument}
   distinction: {pages: [98, 101], cue: "early spellings, morphological groups and a contrast to test rather than assume"}
   comparisons: {pages: [100, 112], cue: "Burmese and Akha comparisons, residual cases and scope of alternative etyma"}
-  notes: {pages: [108, 129], cue: Nishi's retained notes and marked newer bibliographic annotations}
+  notes: {pages: [108, 129], cue: Nishi's retained notes and marked newer references and objections}
 nodes:
   division: {kind: claim, status: argued, attribution: Yoshio Nishi, anchors: [distinction, comparisons], statement: "Written Burmese -ac need not have a single earlier source, and evidence from Akha helps to distinguish cases the spelling alone cannot settle."}
-  access: {kind: claim, status: argued, attribution: JSEALS editorial framing, anchors: [frame, notes], statement: An unavailable precursor argument can change the comparison; editorial annotations furnish further tests without rewriting the earlier inference.}
+  access: {kind: claim, status: argued, attribution: JSEALS editorial framing, anchors: [frame, notes], statement: An unavailable precursor argument can change the comparison; editorial annotations furnish further tests and objections without incorporating them into the 1974 argument.}
 steps:
-  - {id: keep-a-recovered-argument-distinct-from-new-apparatus, premises: [division], target: access, relation: supports, reading: reviewer_inference, anchors: [frame, notes], reasoning: Use editor-marked footnotes to show where later literature enters while the source argument and its endnotes remain identifiable.}
+  - {id: keep-a-recovered-argument-distinct-from-new-apparatus, premises: [division], target: access, relation: supports, reading: reviewer_inference, anchors: [frame, notes], reasoning: Mark later references and objections explicitly even when they appear within the original notes.}
 sequence:
   - {anchors: [frame, distinction], nodes: [access, division], function: Distinguish the case for publication from the comparative question posed by the source work.}
   - {anchors: [comparisons, notes], nodes: [division, access], function: Test the competing sources and make old and new apparatus separately traceable.}
 opening: {anchors: [frame], nodes: [access]}
 ending: {anchors: [comparisons, notes], nodes: [division, access]}
-opening_to_ending: The case for reissuing an inaccessible argument is realized by making both its original reasoning and the later editor's references inspectable.
+opening_to_ending: The case for reissuing an inaccessible argument is realized by making its original reasoning and the later editor's independent interventions inspectable.
