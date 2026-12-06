@@ -1,4 +1,41 @@
 # A work gets a stable ID. Each institutional record is assigned once.
+tcd:222772:
+  records: ['tcd:222772']
+  verified: true
+  authors: Marieke Meelen and Nathan W. Hill
+  source_state: usable
+  note: Himalayan Linguistics 16(2), 64–89, with 2017 on the published PDF rather than the profile year 2018.
+soas:420023:
+  records: ['soas:420023']
+  verified: true
+  authors: Nathan W. Hill and Johann-Mattis List
+  published_edition: https://doi.org/10.1515/yplm-2017-0003
+  source_state: usable
+  note: Yearbook of the Poznań Linguistic Meeting 3 (2017), 47–76; local issue header and byline.
+tcd:242398:
+  records: ['tcd:242398', 'soas:419639']
+  verified: true
+  authors: Nathan W. Hill and Edward Garrett
+  source_state: usable
+  note: Local chapter byline; distinct from the five-author 2015 article about corpus-based Tibetan lexicography.
+tcd:223008:
+  records: ['tcd:223008', 'soas:419790']
+  verified: true
+  authors: Sonam Dugdak and Nathan W. Hill
+  source_state: usable
+  note: Revue d’Etudes Tibétaines 52 (2019), 185–192; local citation block.
+tcd:223012:
+  records: ['tcd:223012', 'soas:330191']
+  verified: true
+  authors: Nathan W. Hill
+  source_state: usable scan
+  note: Chapter beginning on p. 3 in New Studies of the Old Tibetan Documents (2011); local volume title and contents.
+tcd:222752:
+  records: ['tcd:222752', 'soas:329584']
+  verified: true
+  authors: Nathan W. Hill
+  source_state: usable scan
+  note: Chapter in Tibetan Inscriptions (2013); distinct from the sole-authored journal article on the orthography of the same inscription.
 tcd:257193:
   records: ['tcd:257193', 'soas:419533']
   verified: true

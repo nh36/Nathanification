@@ -354,6 +354,12 @@ precedents:
     functions: [compare-within-context, introduce-evidence-in-use]
     move: Put the same speaker in a self-introduction and in a photograph-identification scene before discussing different default choices.
     preserve: Constructed diagnostics probe felicity; they are not naturally observed frequencies or blanket claims about ethnicity.
+  - id: trace-reused-typological-description
+    work: hill-2013-contextual-semantics
+    passage: typology
+    functions: [audit-evidence-provenance, compare-within-context]
+    move: Juxtapose successive formulations of a typological description, identify a missing contrast in the source inventory, then separate the consequences of restoring it from objections that hold even under the typologist's account.
+    preserve: Reappearance in a later publication is not independent confirmation, and an internal critique is not itself the positive replacement analysis.
   - id: table-of-constraints
     work: hill-2013-laterals
     passage: closure

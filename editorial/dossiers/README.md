@@ -16,6 +16,9 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | Three notes on Laufer’s law | [Four histories behind one surface correspondence](hill-2013-laufer.md) |
 | Old Chinese *sm- and the Old Tibetan Word for ‘Fire’ | [Lexical evidence and a contested graph](hill-2013-fire.md) |
 | The merger of Proto-Burmish *ts and *č in Burmese | [Merger, non-merger and the residual data](hill-2013-burmish-affricates.md) |
+| Contextual semantics of ‘Lhasa’ Tibetan evidentials | [Felicity, available knowledge and the typological inventory](hill-2013-contextual-semantics.md) |
+| ḥdug as a testimonial marker in Classical and Old Tibetan | [Diagnostic voices, lexical exceptions and dating](hill-2013-testimonial.md) |
+| Tibetan Part-of-speech Conundrums | [Diagnostic contexts and annotation tie-breaks](hill-2015-pos-conundrums.md) |
 | A Typological Perspective on Classical Mongolian Indirect Speech | [Construction, category and unresolved classification](hill-mongolian-indirect.md) |
 | A Note on Voicing Alternation in the Tibetan Verbal System | [Full triplets and partial paradigms](hill-2014-voicing.md) |
 | Some Tibetan verb forms that violate Dempsey’s law | [Four analogical presents with unequal evidence](hill-2014-dempsey.md) |

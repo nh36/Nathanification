@@ -21,6 +21,27 @@ reviews:
       standard: 1
       sha256: a2cf22504e55c9e00f2a1a6ac8a60ab984a8b71880052f81553b4094197e6c2e
       judgment: Rules and laws, ordered evidential dependencies, representative successive tests, apparatus and closing research docket assessed on the printed witness.
+  hill-2015-pos-conundrums:
+    dimensions: *all
+    reading: dossiers/hill-2015-pos-conundrums.md
+    completion:
+      standard: 1
+      sha256: d5f42f6169af6769d67c7ea730fb1f678d1408672e70a03f09946af3f9f977c5
+      judgment: Both dilemmas traced from independent diagnostics to local tagging policy, with clause design and apparatus assessed.
+  hill-2013-contextual-semantics:
+    dimensions: *all
+    reading: dossiers/hill-2013-contextual-semantics.md
+    completion:
+      standard: 1
+      sha256: 96cd9e5ae097810168bdf60316ca9f7fcd323ce8a6fdfe17353b2ecd2975bc5a
+      judgment: Worked contextual pairs, checked-example provenance, default-versus-licensing argument and typological consequences assessed.
+  hill-2013-testimonial:
+    dimensions: *all
+    reading: dossiers/hill-2013-testimonial.md
+    completion:
+      standard: 1
+      sha256: 88b4f12fc83ad54431135e79e7abe397654be1b113ba6ed74d5cf6ec3436e724
+      judgment: Modern baseline, historical selection, local non-testimonial uses, contrasting early witnesses and construction appendix assessed.
   hill-2012-las-nas-bas:
     dimensions: *all
     reading: dossiers/hill-2012-las-nas-bas.md
