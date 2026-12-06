@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2007-milarepa-pronouns
-  witness: corpus/06 work published/2007 Personal Pronouns in Mila/Hill 2007 Personalpronomina.pdf
-  sha256: 5074b88fb5e2d9af07005faebfbac6993df73191a7416af007aed7120d72c5a4
-  locus: Printed pp. 277–287.
-  remaining: Read the German exposition and distinguish controlled local alternations from historical comparison; check the English working versions separately.
+  map: hill-2017-singular-pronouns
+  witness: outputs/reading/campaign3/pronouns.pdf
+  sha256: a295dd24d233fc4992b1aa63493a52758b35652e1eee985ebfea1d31aebc31ec
+  locus: Journal PDF, printed pp. 161–169; the same-title local final file has a different hash.
+  remaining: Read the controlled shifts of self-reference and the Kanjur collation; check the numbered or reviewed working witnesses without assigning changes from filenames.
 records:
+  hill-2007-milarepa-pronouns:
+    status: substantially complete
+    reading: dossiers/hill-2007-milarepa-pronouns-prose.md
+    sha256: 5074b88fb5e2d9af07005faebfbac6993df73191a7416af007aed7120d72c5a4
   hill-gu-ru-skyabs-2018-personal-pronouns:
     status: substantially complete
     reading: dossiers/hill-gu-ru-skyabs-2018-personal-pronouns-prose.md

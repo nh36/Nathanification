@@ -1,6 +1,6 @@
 # Personalpronomina in der Lebensbeschreibung des Mi la ras pa, Kapitel III
 
-[Map and edition pin](../maps/hill-2007-milarepa-pronouns.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2007-milarepa-pronouns.yaml) · [Version 2 reading](hill-2007-milarepa-pronouns-prose.md) · [Precedents](../precedents.yaml)
 
 Nathan W. Hill, *Zentralasiatische Studien* 36 (2007), 277–287. Read the published scan `corpus/07 final published/Hill ar 2007 Personalpronomina in der Lebensbeschreibung des Mi la ras pa, Kapitel III.pdf`, SHA-256 `5074b88fb5e2d9af07005faebfbac6993df73191a7416af007aed7120d72c5a4`. The scan is legible; OCR confuses forms and note markers, so check them on the page. Article folios and the page/line references to de Jong's 1959 edition are different coordinates. The discussion below assesses Hill's cited readings, not an independent collation of de Jong's blockprints.
 
