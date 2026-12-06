@@ -12,7 +12,7 @@ review: {method: "Read preface and conventions; sample plates, major texts and m
 anchors:
   preface: {pages: [5, 9], cue: "history of publication, new images, scope and signed preface"}
   transcription: {pages: [17, 19], cue: retain historic spelling but reunite split syllables; distinguish uncertain reading from supplement}
-  major: {pages: [68, 72], cue: documentation of the Treaty pillar and full text}
+  major: {pages: [70, 72], cue: documentation of the Treaty pillar followed by the start of the west-face text}
   minor: {pages: [122, 122], cue: "Gtam snyan and Dulan; separate location, date, condition, images and references"}
   closing: {pages: [136, 136], cue: "the last objects, one in a private collection"}
 nodes:

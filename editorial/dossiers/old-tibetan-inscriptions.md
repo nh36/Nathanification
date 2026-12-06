@@ -1,6 +1,6 @@
 # Old Tibetan Inscriptions
 
-[Map and edition pin](../maps/old-tibetan-inscriptions.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/old-tibetan-inscriptions.yaml) · [Precedents](../precedents.yaml) · [Version 2 volume reading](old-tibetan-inscriptions-prose.md)
 
 The local Tokyo edition (2009, OTDO Monograph Series II) names Kazushi Iwao, Nathan Hill and Tsuguhito Takeuchi as editors with Izumi Hoshi and Yoshiro Imaeda collaborating; the Japanese colophon lists all five. The preface is signed by Iwao and Hill. Attribution below is to that preface or the edition, not to Hill individually. The map counts PDF leaves to address the Roman-numbered material; the text itself uses printed folios and separately numbered inscriptions and lines.
 
