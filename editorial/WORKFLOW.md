@@ -23,6 +23,8 @@ python -m src.editorial.precedents make-paragraph-hinge
 
 [The index](precedents.yaml) links each precedent to either a reasoning `step` or a `passage` (an anchor in the argument map). Passage records describe what the presentation does from the reviewer's perspective, without treating that observation as part of the author's logical argument. Results give the edition, source hash, review state, and locator. Index order is editorial; there is no relevance score. Read the passage and its surrounding evidence before transferring the move. Match the kind of uncertainty or comparison involved. For example, the Ersuic case distinguishes primary from secondary vowels to assess apparent counterexamples, whereas the request case distinguishes correlated syntactic factors.
 
+For an actual intervention, start with the claim the edit must preserve and the scale of the problem. Use the [small editor packet and worked retrieval cases](RETRIEVAL_REVIEW.md) to pair complementary precedents or record why none is needed. Do not assume that the first few results are the closest.
+
 ## Author feedback
 
 Keep a separate entry for each decision. Copy [the record template](feedback-template.yaml) into the manuscript's review packet. Preserve Nathan's supplied reason verbatim if authorized, or link to a private source. A blank reason means none was supplied. Use `pending`, `accept`, `modify`, `defer` or `reject`. A modified decision records the actual correction or authorized wording.

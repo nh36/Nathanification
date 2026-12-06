@@ -33,6 +33,7 @@ functions:
   change-subject-to-change-burden: Use a shift in grammatical subject to move from reporting an earlier judgment to assessing concrete evidence.
   use-two-orders-for-two-tasks: Present how a reconstruction is reached separately from the forward sequence it predicts.
   qualify-inside-the-transition: State the limit of the mechanism while the prose carries its useful result into the next stage.
+  foreground-what-survives-a-concession: Put what remains independently warranted in the main clause and state the reservation without letting it obscure that result.
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
@@ -156,6 +157,12 @@ precedents:
     functions: [credit-and-redirect, change-subject-to-change-burden]
     move: Change the explanatory framework and then name what the historical documentation still establishes.
     preserve: Later theory is an analytical resource, not a work the earlier author ought to have cited.
+  - id: credit-after-reservation
+    work: hill-review-tea-war
+    passage: verdict
+    functions: [foreground-what-survives-a-concession]
+    move: Recover the book as matrix subject after a reservation, then make its specific documented achievement the subject of the next sentence.
+    preserve: The praise has its own empirical ground; it does not withdraw the objection to the explanation.
   - id: use-a-disordered-world-to-test-the-normal-role
     work: hill-2013-lumbini-black-headed
     step: use-a-disordered-world-to-test-the-normal-role
@@ -870,6 +877,12 @@ precedents:
     functions: [separate-refutation-from-successor, limit-conclusion]
     move: Let the evidence against the old conditioning stand on its own, then give the narrower replacement its own evidence and counterexamples.
     preserve: The proposed closed-syllable restriction may fail without restoring Benedict's explanation.
+  - id: resolve-the-old-question-in-the-matrix
+    work: hill-2006-fox
+    passage: residual
+    functions: [foreground-what-survives-a-concession]
+    move: Put the live alternatives for the replacement in the preceding comparison, then subordinate its fate while restoring the two secure results.
+    preserve: The decisive matrix clause closes the old account only; the new conditioning still faces comparative counterexamples.
   - id: enough-to-remain-possible
     work: hill-2022-honorifics
     step: stay-dismissal

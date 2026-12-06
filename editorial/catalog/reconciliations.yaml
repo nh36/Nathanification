@@ -26,7 +26,8 @@ soas:380573:
     Match the roster by author to DOI suffixes 3418061, 3389010, 3423324, 3424247, 3448216, 3447248,
     3392047 and 3418060 (prefix 10.1145/). The local TALLIP2002-19_LR.pdf is a proof of the
     separately mapped introduction. ACM contents and sampled PDF routes returned HTTP 403;
-    collect the eight full texts before judging the special section.
+    the alternate ACM front-matter and epdf routes also returned 403. Collect the eight
+    full texts through authorized holdings before judging the special section.
 soas:420618:
   records: ['soas:420618']
   verified: true
@@ -96,7 +97,8 @@ tcd:222751:
     The local Oxford scan contains the Chinese and Tibetan portions and the start of Part 3 on p. 630.
     Obtain the remainder of Sun's Rgyalrong part and chapter-specific apparatus from the same printed
     edition; an author-posted manuscript is indexed at https://www.academia.edu/4162490/Sino_Tibetan_Rgyalrong
-    but is not collated to that edition. See soas:420722 for the completed separately signed Tibetan section.
+    but its download returned 403 and it is not collated to that edition.
+    See soas:420722 for the completed separately signed Tibetan section.
 soas:420722:
   records: ['soas:420722']
   verified: true
@@ -643,7 +645,7 @@ hill-review-tea-war:
   records: ['tcd:257194', 'soas:419516']
   verified: true
   authors: Nathan W. Hill
-  source_state: usable
+  source_state: usable advance-online PDF, pp. 1–2
   map: hill-review-tea-war
   published_edition: https://doi.org/10.1017/S0041977X23000435
 hill-2005-letter:
@@ -1050,7 +1052,7 @@ tcd:222790:
   verified: true
   genre: review
   title: Review of Egophoricity
-  source_state: usable
+  source_state: usable advance-online PDF, pp. 1–8; not issue folios
   map: hill-review-egophoricity
   note: Same Linguistic Typology 24(1), 201–208. ORCID 164190750 uses the reviewed book’s title.
 tcd:267675:
@@ -1137,7 +1139,8 @@ tcd:267990:
   note: >
     The indexed JSEALS 10(2) (2017) header gives i–x, while the profile gives 1–10.
     It credits Nishi and names Hill in the translation credit.
-    SOAS OutputFile/419989 returned HTTP 403 and the Hawaiʻi bitstream URLs returned browser-verification HTML;
+    SOAS OutputFile/419989 returned HTTP 403, and both the Hawaiʻi bitstream URLs and the handle query
+    returned browser-verification HTML rather than the article;
     acquire the actual local or publisher PDF before mapping.
 tcd:267991:
   records: ['tcd:267991']

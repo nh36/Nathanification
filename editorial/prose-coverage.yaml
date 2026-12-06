@@ -1,0 +1,35 @@
+version: 2
+scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
+records:
+  hill-2006-fox:
+    status: substantially complete
+    reading: PROSE_READINGS_V2.md#fox-strong-local-judgment-open-comparative-proposal
+    sha256: 6bfbfc73d5581a58d84a8d4f863acff21c26ec38527da3105da5d319628ce154
+  hill-review-tea-war:
+    status: substantially complete
+    reading: PROSE_READINGS_V2.md#tea-war-a-shift-of-grammatical-subject-can-clarify-or-misattribute-agency
+    sha256: 2141d815f9835d00a76b911341724f7ebedf07be5965642cbe048ea8211c2f73
+  hill-2009-tibetan-initial:
+    status: passage sampled
+    reading: PROSE_READINGS_V2.md
+    sha256: 5ea495d1001ed5ba053a77d3fc0cf366fe3e2868a63ddcaa6cc4b39fd7c0a7f3
+  hill-2010-synchronic:
+    status: passage sampled
+    reading: PROSE_READINGS_V2.md
+    sha256: 9350d011248e6d88a078de2147a1511cf14e7184eaa96c589657bb33504769d0
+  hill-2012-wylie:
+    status: substantially complete
+    reading: PROSE_READINGS_V2.md#wylie-assess-a-convention-against-what-it-is-meant-to-do
+    sha256: 476fae59e7bbc1535b88d26ef4c6a33dd7dbb2d55365c875ea4b5208641545bb
+  hill-2023-passive:
+    status: substantially complete
+    reading: PROSE_READINGS_V2.md#passive-keep-the-comparison-while-changing-the-explanation
+    sha256: be1aa13a2fbc869a065a4697e0c4bf1ac8bbdcb8261da2906f18813697a26450
+  hill-2019-historical-phonology-trans-himalayan:
+    status: passage sampled
+    reading: PROSE_READINGS_V2.md
+    sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+  nishi-hill-2016-written-burmese-ac:
+    status: passage sampled
+    reading: PROSE_READINGS_V2.md
+    sha256: a884ec830fc56e45604a7ac85b8e36d1bbf9efad092da8d79f43765b0a1e6d23

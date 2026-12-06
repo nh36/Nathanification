@@ -6,6 +6,8 @@ The [publication register](catalog/README.md) tracks work identity, edition and 
 
 Use the [common analytical standard](ANALYTICAL_STANDARD.md) and [dimension register](dimension-coverage.tsv) to distinguish mapped material from reviewed prose and other dimensions. The [publication dossiers](dossiers/README.md) provide work-level entry points; [comparative readings](MULTIDIMENSIONAL_READING.md) track practices across works.
 
+The [version 2 prose standard](ANALYTICAL_STANDARD_V2.md) and [coverage ledger](prose-coverage.yaml) track the linguistic layer separately. See [source-first QA](QUALITY_ASSURANCE.md), [revision witnesses](REVISION_READINGS.md), and the [small retrieval packet](RETRIEVAL_REVIEW.md) for distinct kinds of evidence and practical use.
+
 ## Per-paper workflow
 
 1. **Identify the edition.** Record the author order, genre, venue and edition link. Hash the exact source. Use printed pages for publications (counting from page one when the supplied advance PDF is unnumbered) and source lines for Markdown. Use a short locating cue with each range. Record missing or damaged source components in the reading.
@@ -28,7 +30,7 @@ The numbered YAML format is checked by `map-check`. IDs identify the same argume
 | `sequence` | The order in which the source presents the material and what each move does. |
 | `opening`, `ending`, `opening_to_ending` | Questions and claims promised and delivered, and how the commitments change. |
 
-For a fresh paper, copy a record with the same locator kind and replace its content. Use a separate record if compare-and-review requires keeping both published and revised editions in view. Page ranges and their exact interpretation require review against the PDF. For Markdown, the checker verifies the edition hash and that each cue appears within the stated range, ignoring whitespace differences. Graph validation checks identifiers and references. Inference and philological correctness require the source reading.
+For a fresh paper, copy a record with the same locator kind and replace its content. Quote text containing commas in inline YAML mappings. Use a separate record if compare-and-review requires keeping both published and revised editions in view. Page ranges and their exact interpretation require review against the PDF. For Markdown, the checker verifies the edition hash and that each cue appears within the stated range, ignoring whitespace differences. Graph validation checks identifiers and references. Inference and philological correctness require the source reading.
 
 ```sh
 python -m src.cli architecture path/to/paper.md

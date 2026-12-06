@@ -18,3 +18,12 @@ These choices would meaningfully affect how precedents transfer; none asks for r
 - **Result first:** The *m-* of *mñel* could be reanalysed as the nasal form of *b-*, whether it was inherited as an honorific prefix or spread by analogy from common honorifics.
 
 The first lets a reader inspect the alternatives before seeing what they share; the second foregrounds the premise needed by the following paragraph. Assess which order better serves this argument separately from whether the paraphrases faithfully capture what remains unresolved. This is not evaluation material from either scored holdout.
+
+## Two alternate formulations for a signed review
+
+`tea-framework-agent` uses the [Mau paragraph, advance pp. 1–2](dossiers/hill-review-tea-war.md). These are newly proposed alternatives, presented without a production-method label; neither has been applied.
+
+- **A:** “In Mau's terms, the Wuyi growers relied on ideological power, while the Assam growers relied on the threat of violence.”
+- **B:** “Mau's framework distinguishes two kinds of compulsion here: ideological power in the Wuyi mountains and the threat of violence in Assam.”
+
+**Reading:** The framework is the reviewer's, not the growers', and the absence of economic compulsion is a further point made immediately after the comparison. **Proposal:** Prefer A, B, or the existing passage, with one reason if useful. Record the reading and wording decisions separately and keep them local to this review unless explicitly generalized. Both are pending.
