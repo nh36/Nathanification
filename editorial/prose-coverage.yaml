@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: garrett-et-al-2013-matrix-verbs
-  witness: corpus/07 final published/Hill ar 2013 Garrett et al 2013 matrix verbs.pdf
-  sha256: 7f46cbcb6f8e5caf37c37347bea9b48713c0d31d35fb44bd22f371e1f43961f5
-  locus: Printed pp. 35–44, PDF leaves 3–12.
-  remaining: Read the progression from a negative diagnostic to matrix-verb rules, and keep joint attribution and corpus overlap explicit.
+  map: garrett-et-al-2014-rule-based-tagger
+  witness: corpus/07 final published/Hill ar 2014 et al rule based.pdf
+  sha256: e6859b0870cf42a5ba38a9272e718eb604e4d2521840a0c90a75776db026cd58
+  locus: Numbered pp. 9–57, PDF leaves 3–51, with wrapper and abstract preceding.
+  remaining: Read the rule exposition, worked examples and results separately; distinguish joint attribution, training performance and the handling of ambiguity.
 records:
+  garrett-et-al-2013-matrix-verbs:
+    status: substantially complete
+    reading: dossiers/garrett-et-al-2013-matrix-verbs-prose.md
+    sha256: 7f46cbcb6f8e5caf37c37347bea9b48713c0d31d35fb44bd22f371e1f43961f5
   hill-2022-shave:
     status: substantially complete
     reading: dossiers/hill-2022-shave-prose.md

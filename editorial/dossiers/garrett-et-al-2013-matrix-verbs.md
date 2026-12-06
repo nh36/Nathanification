@@ -1,6 +1,6 @@
 # Disambiguating Tibetan verb stems with matrix verbs in the indirect infinitive construction
 
-[Version 1 map](../maps/garrett-et-al-2013-matrix-verbs.yaml) · Register work `tcd:223004` (`soas:420651`)
+[Version 1 map](../maps/garrett-et-al-2013-matrix-verbs.yaml) · [Version 2 reading](garrett-et-al-2013-matrix-verbs-prose.md) · Register work `tcd:223004` (`soas:420651`)
 
 **Edition and scope.** Edward Garrett, Nathan W. Hill and Abel Zadoks, *Bulletin of Tibetology* 49(2) (2013), 35–44. Local witness `corpus/07 final published/Hill ar 2013 Garrett et al 2013 matrix verbs.pdf`, SHA-256 `7f46cbcb6f8e5caf37c37347bea9b48713c0d31d35fb44bd22f371e1f43961f5`. Article folios 35–44 are PDF leaves 3–12; issue front matter and later contributor leaves are outside the reading. The printed issue year governs even though project dates in the text are in 2014. The scan is readable, but extraction misreads Tibetan transliteration and lineation; the p. 39 forms and allomorph contrast were checked against the image. This is a joint construction study, not the three authors’ tagger report, and no passage-level assignment to one author is warranted.
 
