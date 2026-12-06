@@ -1,6 +1,6 @@
 # The *la-don* cases in the Old Tibetan Annals
 
-[Version 1 map](../maps/hill-2011-la-don-annals.yaml) · Register work `tcd:223012` (`soas:330191`)
+[Version 1 map](../maps/hill-2011-la-don-annals.yaml) · [Version 2 reading](hill-2011-la-don-annals-prose.md) · Register work `tcd:223012` (`soas:330191`)
 
 Nathan W. Hill, “The allative, locative, and terminative cases (la-don) in the Old Tibetan Annals,” in Yoshiro Imaeda, Matthew T. Kapstein and Tsuguhito Takeuchi (eds.), *New Studies of the Old Tibetan Documents: Philology, History and Religion* (ILCAA, Tokyo University of Foreign Studies, 2011), 3–38. The witness is `corpus/07 final published/Hill ch 2011 The allative, locative, & terminative cases (la-don) in the Old Tibetan Annals.pdf`, SHA-256 `8828e0949aca3afbef8f78640af8ce295425a6e6667a1293d0ff40258a320bb9`. PDF leaves 4–39 correspond to printed pp. 3–38. Page 7 prints “P.t.1286, IOL Tib J 750”; the [Rkong po chapter](hill-2013-rkong-po-incipit.md) instead cites PT 1288 with IOL Tib J 750 for the Annals (p. 178). Treat the difference as a citation discrepancy, not evidence of an additional Annals sample. Note 5 of the pinned chapter explains its debt to Dotson’s edition and translation; the scan’s OCR is not an authority for the transliteration or its punctuation.
 

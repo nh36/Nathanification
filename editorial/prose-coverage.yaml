@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2011-la-don-annals
-  witness: "corpus/07 final published/Hill ch 2011 The allative, locative, & terminative cases (la-don) in the Old Tibetan Annals.pdf"
-  sha256: 8828e0949aca3afbef8f78640af8ce295425a6e6667a1293d0ff40258a320bb9
-  locus: Printed pp. 3–38.
-  remaining: Read the grammatical and discursive tests for case differentiation, including how the sample and displays limit the conclusions.
+  map: hill-2011-multiple-o
+  witness: corpus/07 final published/Hill ar 2011 Multiple origins of Tibetan o.pdf
+  sha256: cceac900362efa2570f1fcd6c70d83c950b66cd6b9fa154c4b11ffd110503277
+  locus: Printed pp. 707–721.
+  remaining: Read the grouping by historical input, relations between proposed changes and exceptions, and the consequences of reversing the direction of exposition.
 records:
+  hill-2011-la-don-annals:
+    status: substantially complete
+    reading: dossiers/hill-2011-la-don-annals-prose.md
+    sha256: 8828e0949aca3afbef8f78640af8ce295425a6e6667a1293d0ff40258a320bb9
   hill-2011-inventory:
     status: substantially complete
     reading: dossiers/hill-2011-inventory-prose.md
