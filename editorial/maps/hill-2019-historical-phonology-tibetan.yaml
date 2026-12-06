@@ -26,8 +26,8 @@ steps:
   - {id: test-the-familiar-explanatory-form, premises: [frame], target: prefix, relation: motivates, reading: reviewer_inference, anchors: [inputs, prefix], reasoning: The available Tibetan paradigms invite testing a class-level explanation rather than projecting it back from a selected regular subset.}
   - {id: keep-chronology-relative-to-its-evidence, premises: [chronology], target: result, relation: qualifies, reading: explicit, anchors: [labial, reprise], reasoning: A plausible but weakly dated change is not the same as a tightly ordered one.}
 sequence:
-  - {anchors: [inputs, prefix, labial], nodes: [frame, prefix, chronology], function: Introduce the witnesses and work from an attested stage toward an intermediate reconstruction, rebuilding rather than assuming the paradigms.}
-  - {anchors: [reprise, second, docket], nodes: [result], function: Repeat the reverse-to-forward presentation at each horizon, then put anomalies back into view before the book compares branches.}
+  - {anchors: [inputs, prefix, labial], nodes: [frame, prefix, chronology], function: "Introduce the witnesses and work from an attested stage toward an intermediate reconstruction, rebuilding rather than assuming the paradigms."}
+  - {anchors: [reprise, second, docket], nodes: [result], function: "Repeat the reverse-to-forward presentation at each horizon, then put anomalies back into view before the book compares branches."}
 opening: {anchors: [inputs], nodes: [frame]}
 ending: {anchors: [docket], nodes: [result]}
 opening_to_ending: A layered witness history makes reconstruction possible without making the chapter’s residual counterexamples disappear.

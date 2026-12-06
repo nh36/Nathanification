@@ -19,7 +19,7 @@ nodes:
   warrant: {kind: claim, status: argued, attribution: Owen-Smith and Hill, anchors: [mechanisms], statement: "Proposed subgroups need explicit shared innovations, and retained or borrowed resemblances do not establish them."}
   next: {kind: claim, status: argued, attribution: Owen-Smith and Hill, anchors: [documentation], statement: "Fresh description and community-oriented work matter independently of the external comparative use of the data."}
 steps:
-  - {id: shift-from-classification-to-data, premises: [warrant], target: next, relation: motivates, reading: explicit, anchors: [mechanisms, documentation], reasoning: Historical comparison requires detailed description, but data gathering also serves the speakers' own needs.}
+  - {id: shift-from-classification-to-data, premises: [warrant], target: next, relation: motivates, reading: explicit, anchors: [mechanisms, documentation], reasoning: "Historical comparison requires detailed description, but data gathering also serves the speakers' own needs."}
 sequence:
   - {anchors: [region, labels], nodes: [framing], function: Frame the region and explain naming without committing the volume to one classification.}
   - {anchors: [mechanisms, documentation], nodes: [warrant, next], function: Present live explanatory and classification problems before introducing the contributions that supply locally useful evidence.}

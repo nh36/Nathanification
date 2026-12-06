@@ -8,7 +8,7 @@ source:
   edition: Published Munich volume; anchors count PDF leaves to include Roman-numbered front matter
   locator: pages
   sha256: 85b7d4b6ca38a88f7802a7a37444b9863a1e965173d5f67509e5b3a75b8ae7cc
-review: {method: Read the editorial preface and morphology frame, then sample entry and index design, reviewer: Copilot, state: candidate for author review}
+review: {method: "Read the editorial preface and morphology frame, then sample entry and index design", reviewer: Copilot, state: candidate for author review}
 anchors:
   preface: {pages: [7, 10], cue: Preface and sources reporting any particular piece of information}
   source-silence: {pages: [9, 9], cue: some sources give da drag while others never report it}
@@ -25,7 +25,7 @@ steps:
   - {id: calibrate-absence-to-witness, premises: [marks], target: purpose, relation: qualifies, reading: explicit, anchors: [source-silence], reasoning: Interpret absence only after checking whether the source would normally record the relevant feature.}
   - {id: distinguish-reference-from-analysis, premises: [frame, access], target: purpose, relation: supports, reading: reviewer_inference, anchors: [morphology, entries, index], reasoning: Readers can use the organized reports without adopting the inherited grammar as a final analysis.}
 sequence:
-  - {anchors: [preface, source-silence, morphology], nodes: [purpose, marks, frame], function: Explain source selection, encoding and the limits of the initial morphological orientation.}
+  - {anchors: [preface, source-silence, morphology], nodes: [purpose, marks, frame], function: "Explain source selection, encoding and the limits of the initial morphological orientation."}
   - {anchors: [entries, index], nodes: [access], function: Supply two routes into source-attributed paradigms; the index is a change in access key rather than a terminal theorem.}
 opening: {anchors: [preface], nodes: [purpose]}
 ending: {anchors: [index], nodes: [access]}

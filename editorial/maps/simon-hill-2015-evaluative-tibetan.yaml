@@ -41,10 +41,10 @@ steps:
   - {id: distinguish-honorific-effect-from-attachment, premises: [nominal, verbal], target: conclusion, relation: qualifies, reading: reviewer_inference, anchors: [noun, verb, close], reasoning: The summary groups mechanisms by effect; it does not cancel the local rejection of suffix status for gnaṅ.}
 sequence:
   - {anchors: [scope], nodes: [question], function: Narrow language history and family context to evaluation in Lhasa.}
-  - {anchors: [bu, tsam, bdra, dim], nodes: [lexical, scale, scopecontrast, inventory], function: Move from fossilized diminutives to category-sensitive, productive and reduplicative constructions.}
+  - {anchors: [bu, tsam, bdra, dim], nodes: [lexical, scale, scopecontrast, inventory], function: "Move from fossilized diminutives to category-sensitive, productive and reduplicative constructions."}
   - {anchors: [suffix, simple, complex], nodes: [suffixes, inventory], function: Set productivity and category effects beside the dominant intensive and related uses of repetition.}
-  - {anchors: [noun, verb], nodes: [nominal, verbal], function: Separate nominal categorization, verbal replacement and serialization.}
-  - {anchors: [close, rule], nodes: [conclusion, boundary], function: Cross-classify the examples, then supply source and diagnostic notes.}
+  - {anchors: [noun, verb], nodes: [nominal, verbal], function: "Separate nominal categorization, verbal replacement and serialization."}
+  - {anchors: [close, rule], nodes: [conclusion, boundary], function: "Cross-classify the examples, then supply source and diagnostic notes."}
 opening: {anchors: [scope], nodes: [question]}
 ending: {anchors: [close, rule], nodes: [conclusion, boundary]}
 opening_to_ending: "The three-way semantic programme becomes a qualified cross-classification; its closing emphasis on syntactic effects is more specific than the opening inventory."

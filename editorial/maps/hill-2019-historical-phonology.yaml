@@ -8,7 +8,7 @@ source:
   edition: Published Cambridge PDF; https://doi.org/10.1017/9781316550939
   locator: pages
   sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
-review: {method: Book-spine reading of introduction, chapter joints, synthesis and appendix handoff, reviewer: Copilot, state: candidate for author review}
+review: {method: "Book-spine reading of introduction, chapter joints, synthesis and appendix handoff", reviewer: Copilot, state: candidate for author review}
 anchors:
   direction: {pages: [1, 2], cue: contrast the forward hero narrative with reverse chronological discovery}
   tibetan: {pages: [8, 9], cue: Tibetan diachronic phonology from attested Old Tibetan to Proto-Bodish}
@@ -27,12 +27,12 @@ nodes:
   eight: {kind: evidence, status: observed, attribution: Hill, statement: The three chains for ‘eight’ account for branch outcomes more explicitly than the earlier common reconstruction but do not converge on a single whole proto-form., anchors: [eight]}
   measure: {kind: claim, status: argued, attribution: Hill, statement: An explicitly limited result with checkable derivations is more informative than an undemonstrated unification; disagreements index where further explanation is needed., anchors: [residue, eight, appendix]}
 steps:
-  - {id: require-independent-branch-derivations, premises: [order, input], target: compare, relation: supports, reading: explicit, anchors: [direction, synthesis], reasoning: The comparison must inherit the evidential limits of its independently reconstructed inputs, not erase them.}
-  - {id: zoom-back-from-inventory-to-test-case, premises: [compare, eight], target: measure, relation: supports, reading: explicit, anchors: [residue, eight], reasoning: The closure identifies what can be generated and what cannot, using a concrete derivation rather than promising uniform completeness.}
+  - {id: require-independent-branch-derivations, premises: [order, input], target: compare, relation: supports, reading: explicit, anchors: [direction, synthesis], reasoning: "The comparison must inherit the evidential limits of its independently reconstructed inputs, not erase them."}
+  - {id: zoom-back-from-inventory-to-test-case, premises: [compare, eight], target: measure, relation: supports, reading: explicit, anchors: [residue, eight], reasoning: "The closure identifies what can be generated and what cannot, using a concrete derivation rather than promising uniform completeness."}
 sequence:
   - {anchors: [direction], nodes: [order], function: Explain the representational problem before proposing a method.}
   - {anchors: [tibetan, reprend, burmese, burmese-reprise, chinese], nodes: [input, order], function: Establish distinct branch histories with recurring discovery and verification passes; give Chinese more space because of its sources and audience.}
-  - {anchors: [synthesis, residue, eight, appendix], nodes: [compare, eight, measure], function: Compare the branch results, sort the remaining problems by layer, and end the argument with an answerable test before moving into reference materials.}
+  - {anchors: [synthesis, residue, eight, appendix], nodes: [compare, eight, measure], function: "Compare the branch results, sort the remaining problems by layer, and end the argument with an answerable test before moving into reference materials."}
 opening: {anchors: [direction], nodes: [order]}
 ending: {anchors: [residue, eight], nodes: [compare, measure]}
 opening_to_ending: The opening separates access to past forms from telling their history; the closing numeral shows precisely how that distinction prevents a falsely determinate common reconstruction.

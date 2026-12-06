@@ -38,8 +38,8 @@ steps:
   - {id: identify-the-ritual-office, premises: [office-parallels], target: ritual-owner, relation: supports, reading: explicit, anchors: [ritual-role], reasoning: Comparable uses of lha bdag motivate the office reading without demonstrating historical continuity of the practices.}
 sequence:
   - {anchors: [petition, rival-translations], nodes: [identity, form], function: Present the whole petition and an interpreted translation before narrowing to competing renderings of the incipit.}
-  - {anchors: [three-topics, tax-relief, chronicle], nodes: [three-figures, rhetoric, rival-witness], function: Argue for three figures from the local wording and petition, then test the superficially adverse Chronicle parallel.}
-  - {anchors: [rection, parse, ritual-role, recapitulation], nodes: [constructions, two-referents, office-parallels, ritual-owner], function: Reassign the grammatical participants, identify the ritual office and retell the story with the reassigned roles.}
+  - {anchors: [three-topics, tax-relief, chronicle], nodes: [three-figures, rhetoric, rival-witness], function: "Argue for three figures from the local wording and petition, then test the superficially adverse Chronicle parallel."}
+  - {anchors: [rection, parse, ritual-role, recapitulation], nodes: [constructions, two-referents, office-parallels, ritual-owner], function: "Reassign the grammatical participants, identify the ritual office and retell the story with the reassigned roles."}
 opening: {anchors: [petition], nodes: [identity, form]}
 ending: {anchors: [recapitulation], nodes: [three-figures, two-referents, ritual-owner]}
 opening_to_ending: The revised cast and ritual roles explain the petition's incipit without establishing the myth as political history or making the exact bshos rection directly attested.

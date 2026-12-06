@@ -28,6 +28,11 @@ def _text(record, key):
     return value
 
 
+def _check_fields(record, fields, label):
+    if set(record) - fields:
+        raise ValueError(f"Unexpected fields in {label}; quote text containing commas")
+
+
 def validate_map(path: Path, source_path: Path | None = None) -> dict:
     """Check record shape, graph references and optional source integrity."""
     try:
@@ -40,7 +45,9 @@ def validate_map(path: Path, source_path: Path | None = None) -> dict:
 def _validate(record: dict, source_path: Path | None) -> dict:
     if type(record["version"]) is not int or record["version"] != 1:
         raise ValueError("Unsupported argument map version")
-    for field in ("method", "reviewer", "state"):
+    review_fields = {"method", "reviewer", "state"}
+    _check_fields(record["review"], review_fields, "review")
+    for field in sorted(review_fields):
         _text(record["review"], field)
     source = record["source"]
     for field in ("id", "title", "authors", "genre", "venue", "edition"):
@@ -60,8 +67,7 @@ def _validate(record: dict, source_path: Path | None) -> dict:
 
     anchors = record["anchors"]
     for name, anchor in anchors.items():
-        if set(anchor) - {locator, "cue"}:
-            raise ValueError(f"Unexpected fields in anchor {name}; quote cues containing commas")
+        _check_fields(anchor, {locator, "cue"}, f"anchor {name}")
         first, last = anchor[locator]
         if type(first) is not int or type(last) is not int or first < 1 or last < first:
             raise ValueError(f"Invalid {locator} range in anchor {name}")
@@ -80,6 +86,9 @@ def _validate(record: dict, source_path: Path | None) -> dict:
             raise ValueError(f"{label} must list valid IDs")
 
     for name, node in nodes.items():
+        _check_fields(
+            node, {"kind", "status", "statement", "attribution", "anchors"}, f"node {name}"
+        )
         if node["kind"] not in KINDS or node["status"] not in STATUSES:
             raise ValueError(f"Unsupported kind or status for node {name}")
         for field in ("statement", "attribution"):
@@ -89,6 +98,10 @@ def _validate(record: dict, source_path: Path | None) -> dict:
     step_ids = set()
     for step in record["steps"]:
         step_id = _text(step, "id")
+        _check_fields(
+            step, {"id", "premises", "target", "relation", "reading", "reasoning", "anchors"},
+            f"step {step_id}",
+        )
         if step_id in step_ids:
             raise ValueError(f"Duplicate step ID {step_id}")
         step_ids.add(step_id)
@@ -100,7 +113,8 @@ def _validate(record: dict, source_path: Path | None) -> dict:
         _text(step, "reasoning")
         require_ids(step["anchors"], anchors, f"step {step_id} anchors")
 
-    for move in record["sequence"]:
+    for position, move in enumerate(record["sequence"], 1):
+        _check_fields(move, {"function", "anchors", "nodes"}, f"sequence move {position}")
         _text(move, "function")
         require_ids(move["anchors"], anchors, "sequence anchors")
         require_ids(move["nodes"], nodes, "sequence nodes")

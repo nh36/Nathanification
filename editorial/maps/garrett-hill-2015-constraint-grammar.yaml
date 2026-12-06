@@ -8,7 +8,7 @@ source:
   edition: "Published offprint: https://ep.liu.se/ecp/113/003/ecp15113003.pdf"
   locator: pages
   sha256: d1eb18e06fdd37e245a979a08b342424a29bc9e48aef41613b52ba447646771d
-review: {method: Read complete workshop paper and separate implementation, representation and evidence of performance, reviewer: Copilot, state: candidate for author review}
+review: {method: "Read complete workshop paper and separate implementation, representation and evidence of performance", reviewer: Copilot, state: candidate for author review}
 anchors:
   baseline: {pages: [19, 20], cue: "ambiguity alongside retained tags, training split and rewrite into a new grammar formalism"}
   position: {pages: [20, 20], cue: adaptation of 6+2 segmentation tags to attached Tibetan syllables}
@@ -17,13 +17,13 @@ anchors:
 nodes:
   prior: {kind: evidence, status: reported, attribution: Garrett and Hill, anchors: [baseline], statement: The earlier tagger deliberately retains ambiguity; translating its rules transfers the implementation without adding a performance result.}
   representation: {kind: claim, status: argued, attribution: Garrett and Hill, anchors: [position, rules], statement: A syllable cohort can preserve hypotheses about both parts of speech and word membership.}
-  benefit: {kind: claim, status: conditional, attribution: Garrett and Hill, anchors: [rationale], statement: Syllable-level analysis is motivated by the prospect of avoiding irreversible early errors, not improved current accuracy.}
+  benefit: {kind: claim, status: conditional, attribution: Garrett and Hill, anchors: [rationale], statement: "Syllable-level analysis is motivated by the prospect of avoiding irreversible early errors, not improved current accuracy."}
 steps:
   - {id: preserve-the-option-to-revisit-a-pipeline-boundary, premises: [prior, representation], target: benefit, relation: supports, reading: explicit, anchors: [rules, rationale], reasoning: Move to a representation that can carry both hypotheses before testing whether a later decision can inform the earlier one.}
 sequence:
   - {anchors: [baseline], nodes: [prior], function: Report the earlier tool and motivate translation to the new formalism.}
   - {anchors: [position, rules], nodes: [representation], function: Introduce positional tags and let parallel examples show what rules have to change.}
-  - {anchors: [rationale], nodes: [benefit], function: Concede the lack of improvement and explain a distinct, prospective architectural gain.}
+  - {anchors: [rationale], nodes: [benefit], function: "Concede the lack of improvement and explain a distinct, prospective architectural gain."}
 opening: {anchors: [baseline], nodes: [prior]}
 ending: {anchors: [rationale], nodes: [benefit]}
 opening_to_ending: A tool for assisting manual tagging becomes a means to investigate the dependency between segmentation and tagging.

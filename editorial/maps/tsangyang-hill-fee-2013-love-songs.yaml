@@ -8,7 +8,7 @@ source:
   edition: Local printed anthology scan with title page, contents and source credit
   locator: pages
   sha256: 679194ad1d77d785ba1df3f887262930877c7484858f6627a6301379eb41fe0a
-review: {method: Read item and compare sequence, framing and credit with the 2008 bilingual publication, reviewer: Copilot, state: candidate for author review}
+review: {method: "Read item and compare sequence, framing and credit with the 2008 bilingual publication", reviewer: Copilot, state: candidate for author review}
 anchors:
   frame: {pages: [557, 558], cue: editorial biography and approach to the lyrics}
   selection: {pages: [558, 559], cue: same twelve intermittently numbered lyrics as the 2008 edition}

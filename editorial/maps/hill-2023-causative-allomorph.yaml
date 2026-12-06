@@ -26,7 +26,7 @@ nodes:
 steps:
   - {id: rule-out-ungoverned-repair-domain, premises: [outside], target: change, relation: motivates, reading: explicit, anchors: [moon], reasoning: A noun outside the analogical domain provides a test independent of the verbal paradigms being explained.}
   - {id: infer-condition-from-split-paradigm, premises: [paradigm], target: change, relation: supports, reading: explicit, anchors: [derivation], reasoning: Derive the two analogies from different stems to locate where the regular change must apply.}
-  - {id: compare-other-diagnostics-without-pooling, premises: [change], target: wider, relation: motivates, reading: explicit, anchors: [inscription, witnesses, close], reasoning: Seek comparable outcomes in independent texts but keep chronology consistent with, not demonstrative of, the analogical account.}
+  - {id: compare-other-diagnostics-without-pooling, premises: [change], target: wider, relation: motivates, reading: explicit, anchors: [inscription, witnesses, close], reasoning: "Seek comparable outcomes in independent texts but keep chronology consistent with, not demonstrative of, the analogical account."}
 sequence:
   - {anchors: [gap, paired, moon], nodes: [task, outside], function: Begin with the familiar prefix and narrow the task to the unaccounted-for allomorph.}
   - {anchors: [paired, derivation], nodes: [paradigm, change], function: Follow each predicted renewed stem back to its different base and locate the conditioned change.}

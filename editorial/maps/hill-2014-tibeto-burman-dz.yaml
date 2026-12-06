@@ -8,7 +8,7 @@ source:
   edition: Local published offprint
   locator: pages
   sha256: 5bbbde7c1aaa688c83d4c9b22dc221765f81cf555dc5881d7cd907ac31e73821
-review: {method: Read signed offprint including correspondence blocks, chronological displays and notes, reviewer: Copilot, state: candidate for author review}
+review: {method: "Read signed offprint including correspondence blocks, chronological displays and notes", reviewer: Copilot, state: candidate for author review}
 anchors:
   oppose: {pages: [167, 169], cue: apparent reversal between earlier affrication and deaffrication proposals}
   split: {pages: [170, 172], cue: multiple historical sources of the same Tibetan fricative}

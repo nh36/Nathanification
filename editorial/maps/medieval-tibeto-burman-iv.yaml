@@ -17,7 +17,7 @@ nodes:
   scope: {kind: claim, status: argued, attribution: Hill, statement: "Historical linguistics benefits from readers crossing language and disciplinary boundaries instead of limiting comparison to words or specialties.", anchors: [programme]}
   routes: {kind: evidence, status: observed, attribution: Collection editor and contributors, statement: "The order moves through different languages, scripts and tasks without enforcing a single reconstruction.", anchors: [programme, methods, close]}
 steps:
-  - {id: vary-the-historical-question-with-the-witness, premises: [routes], target: scope, relation: supports, reading: reviewer_inference, anchors: [programme, methods, close], reasoning: Juxtapose historical, decipherment and orthographic work whose standards of evidence depend on the witnesses available to each contributor.}
+  - {id: vary-the-historical-question-with-the-witness, premises: [routes], target: scope, relation: supports, reading: reviewer_inference, anchors: [programme, methods, close], reasoning: "Juxtapose historical, decipherment and orthographic work whose standards of evidence depend on the witnesses available to each contributor."}
 sequence:
   - {anchors: [programme, methods], nodes: [scope, routes], function: State a common motivation and begin with different material-text cases.}
   - {anchors: [close], nodes: [routes], function: Close through documentary comparisons rather than a single editorial verdict.}

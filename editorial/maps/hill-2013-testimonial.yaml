@@ -25,10 +25,10 @@ nodes:
 steps:
   - {id: prefer-diagnostic-voices, premises: [classical], target: issue, relation: challenges, reading: explicit, anchors: [filter, classical], reasoning: In direct speech the witness and the speaker can coincide; a testimonial use refutes absence without identifying a full paradigm.}
   - {id: separate-non-testimonial-from-sit, premises: [distribution, sit], target: issue, relation: qualifies, reading: explicit, anchors: [local, early, close], reasoning: Absence of the later meaning is compatible with an earlier existential use rather than only with a lexical verb of posture.}
-  - {id: distinguish-attestation-and-emergence, premises: [distribution, classical], target: development, relation: supports, reading: explicit, anchors: [early, close], reasoning: The relative distribution suggests a trajectory, but one compatible early token and uncertain transmission do not date the innovation securely.}
+  - {id: distinguish-attestation-and-emergence, premises: [distribution, classical], target: development, relation: supports, reading: explicit, anchors: [early, close], reasoning: "The relative distribution suggests a trajectory, but one compatible early token and uncertain transmission do not date the innovation securely."}
 sequence:
   - {anchors: [setup, filter, classical], nodes: [issue, classical], function: Present rival historical claims and use modern analysis to motivate a deliberately restricted literary diagnostic.}
-  - {anchors: [local, early, close], nodes: [distribution, sit, development], function: Test the counterexamples, distinguish kinds of earlier witnesses and then infer a tentative historical trajectory.}
+  - {anchors: [local, early, close], nodes: [distribution, sit, development], function: "Test the counterexamples, distinguish kinds of earlier witnesses and then infer a tentative historical trajectory."}
 opening: {anchors: [setup], nodes: [issue]}
 ending: {anchors: [close], nodes: [classical, distribution, sit, development]}
 opening_to_ending: Demonstrate earlier testimonial uses and distinguish the still tentative chronology from both a complete grammatical system and a claim about the lexical source.

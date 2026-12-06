@@ -36,7 +36,7 @@ steps:
   - {id: require-a-witness-for-cross-slot-merging, premises: [strict], target: inspectable, relation: supports, reading: reviewer_inference, anchors: [cross-semantic, correspondences], reasoning: "Keep candidate grouping and subsequent correspondence clustering separate; both depend on upstream choices, and the merge is intentionally conservative."}
   - {id: recover-a-pattern-without-declaring-a-benchmark, premises: [inspectable, evaluation-limit, unresolved-counts], target: result, relation: qualifies, reading: reviewer_inference, anchors: [correspondences, evaluation, outlook], reasoning: "Local recovery and conditional checks show tractability; they cannot supply an end-to-end accuracy estimate or resolve conflicting counts."}
 sequence:
-  - {anchors: [assisted, sample], nodes: [problem, staging], function: Contrast automation and manual limits, then lay out the workflow and sample.}
+  - {anchors: [assisted, sample], nodes: [problem, staging], function: "Contrast automation and manual limits, then lay out the workflow and sample."}
   - {anchors: [normalize, partial, templates], nodes: [representation, chunks], function: Follow transformations of original records through explicit token and morpheme alignment.}
   - {anchors: [cross-semantic, correspondences], nodes: [strict, inspectable, unresolved-counts], function: Merge selected sets across slots and inspect patterns against a classical comparison.}
   - {anchors: [evaluation, outlook, audit], nodes: [evaluation-limit, result], function: Separate partial validation from unresolved reconstruction tasks and locate the reproduction materials.}

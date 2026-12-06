@@ -8,7 +8,7 @@ source:
   edition: "Local Project MUSE published copy, 2010 copyright and download; https://doi.org/10.1353/cri.2009.0051"
   locator: pages
   sha256: c5f60862ecc2bf62ed73359302c4961f3ff7c48852211169737d142b655ed432
-review: {method: Full review read against printed folios, including note and references, reviewer: Copilot, state: candidate for author review}
+review: {method: "Full review read against printed folios, including note and references", reviewer: Copilot, state: candidate for author review}
 anchors:
   appraisal: {pages: [185, 185], cue: "Venturino precedent, two parts, misplaced overview, four translated contributions"}
   disagreement: {pages: [185, 186], cue: "overviews versus single works, then Shakya and Lin on Don grub rgyal"}

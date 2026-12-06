@@ -17,17 +17,17 @@ anchors:
   finals: {pages: [254, 256], cue: §243 irregular finals against expected correspondences}
   close: {pages: [257, 258], cue: §§244–245 branch dockets and explicit derivations for eight}
 nodes:
-  comparison: {kind: claim, status: argued, attribution: Hill, anchors: [inventory], statement: Combine the results of the independent branch exercises, but treat the segmental inventory as schematic.}
-  unequal: {kind: limitation, status: argued, attribution: Hill, anchors: [manner, missing-diagnostic, finals], statement: Initial manner is unusually opaque, and the absence of a witness preserving a distinction can leave even individual etymologies underdetermined.}
+  comparison: {kind: claim, status: argued, attribution: Hill, anchors: [inventory], statement: "Combine the results of the independent branch exercises, but treat the segmental inventory as schematic."}
+  unequal: {kind: limitation, status: argued, attribution: Hill, anchors: [manner, missing-diagnostic, finals], statement: "Initial manner is unusually opaque, and the absence of a witness preserving a distinction can leave even individual etymologies underdetermined."}
   diagnostic: {kind: evidence, status: observed, attribution: Hill in response to Handel, anchors: [vowels], statement: The Burmese contrast in a specified environment prevents using a blanket merger of two vowels to diagnose a single non-Chinese branch.}
   benchmark: {kind: claim, status: argued, attribution: Hill, anchors: [close], statement: A reconstruction should explain attested reflexes; explicit branch derivations can improve accountability without yielding a unique proto-form.}
 steps:
-  - {id: separate-missing-from-negative, premises: [unequal, diagnostic], target: comparison, relation: qualifies, reading: reviewer_inference, anchors: [missing-diagnostic, vowels], reasoning: A missing contrast-preserving witness leaves alternatives open, whereas a surviving contrast in a stated environment rules out a universal merger.}
+  - {id: separate-missing-from-negative, premises: [unequal, diagnostic], target: comparison, relation: qualifies, reading: reviewer_inference, anchors: [missing-diagnostic, vowels], reasoning: "A missing contrast-preserving witness leaves alternatives open, whereas a surviving contrast in a stated environment rules out a universal merger."}
   - {id: test-inventory-at-a-single-etymon, premises: [comparison, unequal], target: benchmark, relation: motivates, reading: explicit, anchors: [inventory, close], reasoning: Use a concrete derivation to show where explicit comparison has advanced and where unification still lacks support.}
 sequence:
-  - {anchors: [inventory, manner], nodes: [comparison, unequal], function: State what is inherited from the earlier chapters, then qualify the inventory before adding detailed evidence.}
-  - {anchors: [missing-diagnostic, vowels, finals], nodes: [unequal, diagnostic], function: Move through initials, vowels and finals while distinguishing ambiguity, negative evidence and irregular outcomes.}
-  - {anchors: [close], nodes: [unequal, benchmark], function: Sort local and cross-branch unknowns, then test the work’s methodological contribution on one hard comparison.}
+  - {anchors: [inventory, manner], nodes: [comparison, unequal], function: "State what is inherited from the earlier chapters, then qualify the inventory before adding detailed evidence."}
+  - {anchors: [missing-diagnostic, vowels, finals], nodes: [unequal, diagnostic], function: "Move through initials, vowels and finals while distinguishing ambiguity, negative evidence and irregular outcomes."}
+  - {anchors: [close], nodes: [unequal, benchmark], function: "Sort local and cross-branch unknowns, then test the work’s methodological contribution on one hard comparison."}
 opening: {anchors: [inventory], nodes: [comparison]}
 ending: {anchors: [close], nodes: [unequal, benchmark]}
 opening_to_ending: The opening says why the independent reconstructions do not simply coincide; the ending shows what explicitness can achieve even without that convergence.

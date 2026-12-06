@@ -34,7 +34,7 @@ nodes:
   humble-first: {kind: claim, status: argued, attribution: Hill, statement: bdag marks the speaker's humility while nga is unmarked for humility., anchors: [humility, result]}
   honor-only: {kind: hypothesis, status: reported, attribution: Traditional grammatical account, statement: khyed is the honorific counterpart of khyod., anchors: [number]}
   address-evidence: {kind: evidence, status: observed, attribution: Hill, statement: khyed addresses two students in two cases and a group being mocked in another; the same friend addresses Mila alone both with khyod and with khyed., anchors: [number, marked-singular]}
-  number-and-honor: {kind: claim, status: argued, attribution: Hill, statement: khyed serves as a neutral plural as well as an honorific singular, rather than marking respect alone., anchors: [number, marked-singular, result]}
+  number-and-honor: {kind: claim, status: argued, attribution: Hill, statement: "khyed serves as a neutral plural as well as an honorific singular, rather than marking respect alone.", anchors: [number, marked-singular, result]}
   plural-first: {kind: hypothesis, status: conditional, attribution: Hill, statement: "khyed was likely plural before acquiring an honorific singular use; the possible plural ending -ed is weak morphological corroboration, not an established etymology.", anchors: [chronology, result]}
 steps:
   - {id: same-speaker-switch, premises: [plural-attestations], target: clusivity, relation: supports, reading: explicit, anchors: [controlled-switches], reasoning: Participants and wording can stay nearly constant while the addressee moves into or out of the group referred to.}
@@ -50,7 +50,7 @@ sequence:
   - {anchors: [controlled-switches, village], nodes: [plural-attestations, clusivity, rival-village, village-reading], function: Move from clear distributions to near-parallel utterances and only then adjudicate a difficult translation.}
   - {anchors: [sparse], nodes: [u-cag-sample, u-cag-open], function: Change from a contrast demonstrated in varying contexts to a form too sparsely contextualized to classify securely.}
   - {anchors: [humility, witnesses], nodes: [lama-speech, text-limits, humble-first], function: Contrast a retold utterance with its original address while the notes carry witness and segmentation issues.}
-  - {anchors: [number, chronology, marked-singular, result], nodes: [honor-only, address-evidence, number-and-honor, plural-first], function: Challenge the received explanation with plural cases, sketch a history and then report the awkward singular alternation.}
+  - {anchors: [number, chronology, marked-singular, result], nodes: [honor-only, address-evidence, number-and-honor, plural-first], function: "Challenge the received explanation with plural cases, sketch a history and then report the awkward singular alternation."}
 opening: {anchors: [remit], nodes: [remit]}
 ending: {anchors: [result], nodes: [clusivity, humble-first, number-and-honor, plural-first, u-cag-open]}
 opening_to_ending: A narrowly defined narrative sample yields different axes of contrast, while the sparse third plural form and the historical direction of the second-person extension remain distinct from the strongest contextual findings.

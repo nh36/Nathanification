@@ -8,17 +8,17 @@ source:
   edition: Published PDF; https://doi.org/10.1515/9783110473742
   locator: pages
   sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
-review: {method: Read volume framing, contents, transitions among groups, and index, reviewer: Copilot, state: candidate for author review}
+review: {method: "Read volume framing, contents, transitions among groups, and index", reviewer: Copilot, state: candidate for author review}
 anchors:
   contents: {pages: [5, 6], cue: introduction followed by three groups of chapters}
   rationale: {pages: [7, 9], cue: typological lacuna and reasons for a Tibetan-language family comparison}
   conventions: {pages: [36, 38], cue: "nomenclature and glossing, including contributors' own conventions"}
   index: {pages: [467, 470], cue: thematic index with see-also links among partly overlapping terms}
 nodes:
-  gap: {kind: claim, status: argued, attribution: Hill and Gawne, anchors: [rationale], statement: Broader access to Tibetan data can improve both documentation and typology, which had disproportionately relied on Lhasa Tibetan.}
-  organization: {kind: evidence, status: observed, attribution: Gawne and Hill (editors), anchors: [contents], statement: The volume places a joint introduction before thematic, Lhasa and diaspora, and other-language groups.}
+  gap: {kind: claim, status: argued, attribution: Hill and Gawne, anchors: [rationale], statement: "Broader access to Tibetan data can improve both documentation and typology, which had disproportionately relied on Lhasa Tibetan."}
+  organization: {kind: evidence, status: observed, attribution: Gawne and Hill (editors), anchors: [contents], statement: "The volume places a joint introduction before thematic, Lhasa and diaspora, and other-language groups."}
   terminology: {kind: limitation, status: reported, attribution: Hill and Gawne, anchors: [rationale, conventions], statement: The introduction facilitates comparison using common equivalents without making every chapter adopt the same glossing or grammatical categories.}
-  access: {kind: claim, status: argued, attribution: Gawne and Hill (editors), anchors: [contents, index], statement: Contents and index make contributions discoverable by language, approach or phenomenon without requiring a single reading order.}
+  access: {kind: claim, status: argued, attribution: Gawne and Hill (editors), anchors: [contents, index], statement: "Contents and index make contributions discoverable by language, approach or phenomenon without requiring a single reading order."}
 steps:
   - {id: align-terms-without-enforcing-analysis, premises: [organization, terminology], target: access, relation: supports, reading: reviewer_inference, anchors: [contents, conventions, index], reasoning: A term equivalence helps readers locate comparable phenomena without committing them to an identical analysis across chapters.}
 sequence:

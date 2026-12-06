@@ -16,12 +16,12 @@ anchors:
 nodes:
   unequal: {kind: claim, status: argued, attribution: Barnett and colleagues, anchors: [survey, tests], statement: Similar research needs across the two newspaper languages do not imply equivalent resources or experiments.}
   workflow: {kind: claim, status: argued, attribution: Barnett and colleagues, anchors: [tests, results], statement: Character-based Tibetan annotation bypasses obligatory early segmentation but needs independent checking for annotation consistency.}
-  limits: {kind: claim, status: argued, attribution: Dossier reading, anchors: [results], statement: Neither the Tibetan model score nor a dataset deposit establishes transfer to other scripts, historical newspapers or untagged classes.}
+  limits: {kind: claim, status: argued, attribution: Dossier reading, anchors: [results], statement: "Neither the Tibetan model score nor a dataset deposit establishes transfer to other scripts, historical newspapers or untagged classes."}
 steps:
-  - {id: change-the-review-order-without-changing-the-model, premises: [workflow], target: limits, relation: supports, reading: reviewer_inference, anchors: [results], reasoning: Grouping repeat terms exposes consistency problems in the annotation, a separate test from reporting the model score.}
+  - {id: change-the-review-order-without-changing-the-model, premises: [workflow], target: limits, relation: supports, reading: reviewer_inference, anchors: [results], reasoning: "Grouping repeat terms exposes consistency problems in the annotation, a separate test from reporting the model score."}
 sequence:
   - {anchors: [survey], nodes: [unequal], function: State shared newspaper research needs and survey resources separately.}
-  - {anchors: [tests, results], nodes: [workflow, limits], function: Show Tibetan diagnostics, then separate what was built, what was measured and what remains.}
+  - {anchors: [tests, results], nodes: [workflow, limits], function: "Show Tibetan diagnostics, then separate what was built, what was measured and what remains."}
 opening: {anchors: [survey], nodes: [unequal]}
 ending: {anchors: [results], nodes: [limits]}
 opening_to_ending: Two parallel resource questions end in intentionally asymmetric results and next tasks.

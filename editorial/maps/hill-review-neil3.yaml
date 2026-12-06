@@ -22,7 +22,7 @@ steps:
   - {id: disprove-majority-rule-with-a-recoverable-minority, premises: [failure], target: candidate, relation: motivates, reading: explicit, anchors: [majority], reasoning: A recoverable but sparsely surviving Germanic ending shows why a minority reflex merits testing.}
 sequence:
   - {anchors: [survey], nodes: [independent], function: Map the volume and give discriminating criticism rather than summarize by chapter number.}
-  - {anchors: [majority, transfer, endorsement], nodes: [failure, candidate], function: Contrast historical procedures, correct a transferred analysis and distinguish chapter criticism from evaluation of the series.}
+  - {anchors: [majority, transfer, endorsement], nodes: [failure, candidate], function: "Contrast historical procedures, correct a transferred analysis and distinguish chapter criticism from evaluation of the series."}
 opening: {anchors: [survey], nodes: [independent]}
 ending: {anchors: [transfer, endorsement], nodes: [candidate]}
 opening_to_ending: The review returns to an evaluation of the series after sharply discriminating among contributions.

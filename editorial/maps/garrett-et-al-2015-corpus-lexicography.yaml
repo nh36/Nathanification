@@ -8,7 +8,7 @@ source:
   edition: "tcd:223006 (soas:420593); local journal-layout published PDF"
   locator: pages
   sha256: c4e080c2357b691168f3d69a3f0813109c52f0757af42e44daad83653ff5a0f5
-review: {method: Close reading of the published article including linguistic examples, tables, software configurations and appendix, reviewer: Copilot, state: candidate for author review}
+review: {method: "Close reading of the published article including linguistic examples, tables, software configurations and appendix", reviewer: Copilot, state: candidate for author review}
 anchors:
   methods: {pages: [51, 51], cue: "heuristic of informal, traditional and modern methods"}
   informal: {pages: [51, 53], cue: "Goldstein, Zhang and the difference between inherited and traceable evidence"}
@@ -24,7 +24,7 @@ anchors:
   close: {pages: [76, 77], cue: "syllable-position segmentation, transfer challenges and appeal for digital resources"}
   apparatus: {pages: [77, 86], cue: alphabetical tag examples followed by bibliography}
 nodes:
-  task: {kind: question, status: posed, attribution: Garrett, Hill, Kilgarriff, Vadlapudi and Zadoks, anchors: [methods, search, scope], statement: "What would electronic corpus methods add to Tibetan dictionary compilation, and what infrastructure does the current project supply?"}
+  task: {kind: question, status: posed, attribution: "Garrett, Hill, Kilgarriff, Vadlapudi and Zadoks", anchors: [methods, search, scope], statement: "What would electronic corpus methods add to Tibetan dictionary compilation, and what infrastructure does the current project supply?"}
   baseline: {kind: claim, status: argued, attribution: Garrett et al., anchors: [informal, traditional], statement: "Reusable source-transparent compilation and attested examples improve on unsourced glossaries, but manual slips cannot readily measure frequency, representativeness and gaps."}
   problem: {kind: evidence, status: reported, attribution: Garrett et al., anchors: [search], statement: "Raw text permits counts and candidate collection but does not by itself separate homonymous functions or guarantee representative coverage."}
   prospects: {kind: evidence, status: reported, attribution: Garrett et al., anchors: [analogue], statement: "The English chair demonstration shows successive gains from finding inflected forms and filtering by POS, grouping collocations and comparing distributional neighbors; it is not a Tibetan experiment."}
@@ -38,12 +38,12 @@ steps:
   - {id: use-analogue-not-transfer-result, premises: [prospects], target: invitation, relation: supports, reading: explicit, anchors: [analogue, close], reasoning: A worked example in a mature corpus makes the prospective use precise without measuring success in Tibetan.}
   - {id: connect-policy-and-infrastructure, premises: [protocol], target: provision, relation: supports, reading: reviewer_inference, anchors: [scope, categories, pipeline], reasoning: Annotation decisions determine which phenomena corpus queries and evaluation can distinguish; the implementation makes those data accessible and comparable.}
   - {id: keep-evaluation-component-specific, premises: [upstream], target: metric, relation: qualifies, reading: explicit, anchors: [evaluation, close], reasoning: Held-out pages in one pilot do not eliminate the need for word boundaries or establish accuracy across texts and periods.}
-  - {id: turn-missing-components-into-prerequisites, premises: [provision, upstream], target: invitation, relation: supports, reading: explicit, anchors: [scope, close], reasoning: A useful subset is feasible now, but the full dictionary programme calls for additional work before deployment.}
+  - {id: turn-missing-components-into-prerequisites, premises: [provision, upstream], target: invitation, relation: supports, reading: explicit, anchors: [scope, close], reasoning: "A useful subset is feasible now, but the full dictionary programme calls for additional work before deployment."}
 sequence:
   - {anchors: [methods, informal, traditional, search, analogue], nodes: [task, baseline, problem, prospects], function: Diagnose current methods and move from raw search failures to a worked analogue.}
   - {anchors: [scope, categories, exceptions], nodes: [protocol, provision], function: Bound the project and establish pragmatic annotation policy with examples.}
-  - {anchors: [page-context, pipeline, evaluation], nodes: [provision, metric], function: Explain source alignment and configurable processing, then compare a particular stage.}
-  - {anchors: [close, apparatus], nodes: [upstream, invitation, protocol], function: Reopen upstream and transfer problems, recommend investment and leave a tag reference.}
+  - {anchors: [page-context, pipeline, evaluation], nodes: [provision, metric], function: "Explain source alignment and configurable processing, then compare a particular stage."}
+  - {anchors: [close, apparatus], nodes: [upstream, invitation, protocol], function: "Reopen upstream and transfer problems, recommend investment and leave a tag reference."}
 opening: {anchors: [methods, informal], nodes: [task, baseline]}
 ending: {anchors: [close], nodes: [upstream, invitation]}
 opening_to_ending: The initial gap in compilation methods becomes an actionable research programme; the paper supplies an annotation and infrastructure report, not a dictionary or an evaluation of the complete pipeline.

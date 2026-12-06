@@ -25,7 +25,7 @@ anchors:
   close: {pages: [9, 9], cue: "shift to the modern method"}
 nodes:
   question: {kind: question, status: posed, attribution: Hill and Garrett, anchors: [agenda], statement: "Why have the available Tibetan corpora not yet produced a corpus-based dictionary, and what would enable one?"}
-  collate: {kind: claim, status: argued, attribution: Hill and Garrett crediting Geyleg, Chilton and Tomlinson, anchors: [index], statement: "Traditional alphabetization compares functional graphic slots rather than surface character order; tailored Unicode collation can implement it, unlike default sorting."}
+  collate: {kind: claim, status: argued, attribution: "Hill and Garrett crediting Geyleg, Chilton and Tomlinson", anchors: [index], statement: "Traditional alphabetization compares functional graphic slots rather than surface character order; tailored Unicode collation can implement it, unlike default sorting."}
   units: {kind: limitation, status: argued, attribution: Hill and Garrett, anchors: [words], statement: "Syllable punctuation does not delimit lexical units; possible phonemic and syntactic words differ and page-oriented encoding complicates segmentation."}
   history: {kind: claim, status: argued, attribution: Hill and Garrett, anchors: [method, tradition], statement: "The heuristic distinguishes informal collecting, evidence organized as citations, and electronic-corpus compilation; citation methods were already in use but at publication the third type was not."}
   corpus: {kind: evidence, status: reported, attribution: Hill and Garrett, anchors: [holdings], statement: "The surveyed collections have sharply different holdings, encoding, access, text reliability and annotation; volume is not equivalent to lexicographic usability."}
@@ -40,11 +40,11 @@ steps:
   - {id: distinguish-collection-from-compilation, premises: [history, corpus], target: conclusion, relation: supports, reading: explicit, anchors: [method, tradition, holdings, close], reasoning: The chapter recognizes citation practice without inferring corpus-based compilation from the existence of machine-readable texts.}
   - {id: put-the-tagging-claim-to-work, premises: [ambiguity], target: conclusion, relation: supports, reading: explicit, anchors: [lookup, rules, close], reasoning: Contextual differentiation has a concrete use for retrieving candidate attestations.}
   - {id: keep-correct-possibility-apart-from-unique-answer, premises: [performance], target: conclusion, relation: qualifies, reading: explicit, anchors: [limits, close], reasoning: The reported retention rate concerns surviving correct tags; it does not measure unique decisions or rare-sense coverage.}
-  - {id: specify-treatment-before-scaling, premises: [units, lemma, segmentation, transfer], target: conclusion, relation: qualifies, reading: explicit, anchors: [words, lemma, segmentation, generalization, close], reasoning: These problems persist even after one has a large, partly disambiguated corpus.}
+  - {id: specify-treatment-before-scaling, premises: [units, lemma, segmentation, transfer], target: conclusion, relation: qualifies, reading: explicit, anchors: [words, lemma, segmentation, generalization, close], reasoning: "These problems persist even after one has a large, partly disambiguated corpus."}
 sequence:
   - {anchors: [agenda, index, words], nodes: [question, collate, units], function: Frame the project and distinguish graphical sorting from lexical analysis.}
-  - {anchors: [method, tradition, holdings], nodes: [history, corpus], function: Classify compilation methods, review achievements and enumerate candidate corpora.}
-  - {anchors: [lookup, rules, limits], nodes: [ambiguity, performance], function: Motivate, show and delimit a concrete annotation intervention.}
+  - {anchors: [method, tradition, holdings], nodes: [history, corpus], function: "Classify compilation methods, review achievements and enumerate candidate corpora."}
+  - {anchors: [lookup, rules, limits], nodes: [ambiguity, performance], function: "Motivate, show and delimit a concrete annotation intervention."}
   - {anchors: [lemma, segmentation, generalization, close], nodes: [lemma, segmentation, transfer, conclusion], function: Convert one partial solution into a prioritized research agenda.}
 opening: {anchors: [agenda], nodes: [question]}
 ending: {anchors: [close], nodes: [conclusion, transfer]}

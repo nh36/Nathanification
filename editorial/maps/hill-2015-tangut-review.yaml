@@ -22,11 +22,11 @@ nodes:
   subgroup: {kind: claim, status: argued, attribution: Hill responding to Handel, anchors: [vowel, added-comparisons], statement: A claimed universal non-Chinese merger fails as stated; that finding is separate from the support for particular alternative subgroups.}
   judgment: {kind: claim, status: argued, attribution: Hill, anchors: [appreciation, verifiability, close], statement: Specific access and presentation defects do not cancel the comparative contribution; a missing Chinese access route can partly be repaired by the review itself.}
 steps:
-  - {id: use-a-review-to-extend-a-diagnostic, premises: [strengths, contrast], target: subgroup, relation: supports, reading: explicit, anchors: [pronoun, vowel, added-comparisons], reasoning: Use the reviewed work’s results as evidence, then show what independent Burmese comparisons add without requiring identical outcomes.}
+  - {id: use-a-review-to-extend-a-diagnostic, premises: [strengths, contrast], target: subgroup, relation: supports, reading: explicit, anchors: [pronoun, vowel, added-comparisons], reasoning: "Use the reviewed work’s results as evidence, then show what independent Burmese comparisons add without requiring identical outcomes."}
   - {id: repair-reference-gap-in-review, premises: [strengths], target: judgment, relation: motivates, reading: reviewer_inference, anchors: [verifiability, close], reasoning: Retain credit for the scholarship while giving readers a concrete route to the previously unindexed comparisons.}
 sequence:
   - {anchors: [appreciation, pronoun], nodes: [strengths], function: Explain why the book matters and demonstrate its method on a deceptive similarity.}
-  - {anchors: [vowel, added-comparisons], nodes: [contrast, subgroup], function: Extend selected comparisons, challenge a subgrouping diagnostic and try additional analyses.}
+  - {anchors: [vowel, added-comparisons], nodes: [contrast, subgroup], function: "Extend selected comparisons, challenge a subgrouping diagnostic and try additional analyses."}
   - {anchors: [verifiability, close], nodes: [judgment], function: Separate problems of verifiability and use from the general assessment; supply an index in the review’s own back matter.}
 opening: {anchors: [appreciation], nodes: [strengths]}
 ending: {anchors: [close], nodes: [judgment]}

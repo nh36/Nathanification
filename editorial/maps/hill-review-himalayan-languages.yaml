@@ -8,7 +8,7 @@ source:
   edition: Published local offprint
   locator: pages
   sha256: 180a9c0091cc8a4c779d8bf0efff841b6c05f0fbdf83e27b084c173c011220cc
-review: {method: Read signed review including evidence, qualifications and references, reviewer: Copilot, state: candidate for author review}
+review: {method: "Read signed review including evidence, qualifications and references", reviewer: Copilot, state: candidate for author review}
 anchors:
   series: {pages: [200, 201], cue: expectations from the series and relation of prehistory to classification}
   documentation: {pages: [201, 203], cue: merits of new descriptions and distinguishable forms of weakness}

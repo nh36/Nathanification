@@ -22,7 +22,7 @@ steps:
   - {id: date-an-unknown-factor-by-its-required-output, premises: [input, test], target: residue, relation: qualifies, reading: explicit, anchors: [opacity, return], reasoning: "Use the surviving outcome to constrain when an unexplained operation would have to occur, without naming its cause."}
 sequence:
   - {anchors: [traditional, opacity], nodes: [input], function: Present the old account and establish which surface forms can witness inheritance.}
-  - {anchors: [onsets, return], nodes: [test, residue], function: Test distinct onset classes, then distinguish ranked findings from tentative further proposals.}
+  - {anchors: [onsets, return], nodes: [test, residue], function: "Test distinct onset classes, then distinguish ranked findings from tentative further proposals."}
 opening: {anchors: [traditional], nodes: [input]}
 ending: {anchors: [return], nodes: [test, residue]}
 opening_to_ending: The opening question about one suffix yields several separately justified results and unresolved parts of the history.

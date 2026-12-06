@@ -8,7 +8,7 @@ source:
   edition: Published PDF; https://doi.org/10.1515/9783110310832
   locator: pages
   sha256: 3fbd942d4a927f985e27a62522391de768573265c064eddb6fd45a54a6de413a
-review: {method: Read the introduction, contents, final chapter and index at volume scale, reviewer: Copilot, state: candidate for author review}
+review: {method: "Read the introduction, contents, final chapter and index at volume scale", reviewer: Copilot, state: candidate for author review}
 anchors:
   contents: {pages: [7, 8], cue: sequence from macrohistory and subgrouping to individual languages and an orthography}
   framework: {pages: [9, 12], cue: typological enclave compared with a genealogical grouping}
@@ -22,7 +22,7 @@ steps:
   - {id: locate-history-without-enforcing-one-classification, premises: [structure], target: scope, relation: supports, reading: reviewer_inference, anchors: [contents, framework, routes], reasoning: Organize work on a region without equating the regional scope with one genealogical grouping.}
 sequence:
   - {anchors: [framework, contents], nodes: [problem, scope], function: Establish geographic scope and show the range of questions it admits.}
-  - {anchors: [contribution, routes], nodes: [structure], function: Shift to local evidence, language work and reusable access without a synthetic verdict.}
+  - {anchors: [contribution, routes], nodes: [structure], function: "Shift to local evidence, language work and reusable access without a synthetic verdict."}
 opening: {anchors: [framework], nodes: [problem, scope]}
 ending: {anchors: [routes], nodes: [structure]}
 opening_to_ending: The volume closes by letting readers locate forms of work that the opening has refused to reduce to a single classification problem.

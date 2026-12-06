@@ -8,7 +8,7 @@ source:
   edition: "ACL Anthology proceedings PDF; https://doi.org/10.18653/v1/2022.lchange-1.9"
   locator: pages
   sha256: f2516f5b964957f1e9c437ccfba42c7529f9fea83f01f63eaf6dce71850004a4
-review: {method: Read proceedings PDF including workflow, worked alignment, table and appendix, reviewer: Copilot, state: candidate for author review}
+review: {method: "Read proceedings PDF including workflow, worked alignment, table and appendix", reviewer: Copilot, state: candidate for author review}
 anchors:
   setup: {pages: [89, 90], cue: difference between automated components and accessible tools}
   mismatch: {pages: [91, 92], cue: Latin ending with no independent column for its reflex}

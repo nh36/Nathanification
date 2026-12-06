@@ -8,7 +8,7 @@ source:
   edition: Typeset author's offprint with volume imprint
   locator: pages
   sha256: 4f45b42bb5552d74579141310c768ee533c9a0e9162c31078316b05b3f4b5108
-review: {method: Read complete entry, signature and citations in typeset offprint, reviewer: Copilot, state: candidate for author review}
+review: {method: "Read complete entry, signature and citations in typeset offprint", reviewer: Copilot, state: candidate for author review}
 anchors:
   career: {pages: [100, 100], cue: from Berlin institutions to London and career legacy}
   reception: {pages: [100, 101], cue: "coda revisions, comparative correspondences and pedagogy"}
@@ -20,7 +20,7 @@ steps:
   - {id: trace-influence-without-assuming-acceptance, premises: [profile], target: appraisal, relation: supports, reading: reviewer_inference, anchors: [reception, judgment], reasoning: Show acceptance and reinterpretation at the level of particular proposals rather than judging a whole career by one current reconstruction.}
 sequence:
   - {anchors: [career], nodes: [profile], function: Supply a life chronology and an archival trail.}
-  - {anchors: [reception, judgment], nodes: [appraisal], function: Restart the timeline in order to group research, reception and later bibliography.}
+  - {anchors: [reception, judgment], nodes: [appraisal], function: "Restart the timeline in order to group research, reception and later bibliography."}
 opening: {anchors: [career], nodes: [profile]}
 ending: {anchors: [judgment], nodes: [appraisal]}
 opening_to_ending: The opening locates a scholar in specific institutions; the close evaluates the scholarship with an explicit historical qualification.

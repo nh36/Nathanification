@@ -8,7 +8,7 @@ source:
   edition: Local published journal offprint in corpus/07 final published
   locator: pages
   sha256: af1b341402174066fff616157a250caf15d9cfea0f5d60c610ef203a8fea133d
-review: {method: Full review with printed-page anchors and visual checks of byline, section transitions and multilingual typography, reviewer: Copilot, state: candidate for author review}
+review: {method: "Full review with printed-page anchors and visual checks of byline, section transitions and multilingual typography", reviewer: Copilot, state: candidate for author review}
 anchors:
   expansion: {pages: [305, 305], cue: "Second edition, new languages and n. 1 on Kham"}
   retrieval-test: {pages: [305, 306], cue: "Hayu and Japhug success; Manange and Karbi barriers, nn. 2–3"}
@@ -30,8 +30,8 @@ nodes:
   implicit-tree: {kind: limitation, status: argued, attribution: Hill reading Thurgood and the volume contents, anchors: [architecture], statement: "A neutral cover term or a measured discussion does not make a contents hierarchy neutral; some named groups lack explicitly adduced shared innovations."}
   sound-correction: {kind: evidence, status: reported, attribution: Hill using VanBik and Post, anchors: [sound-law], statement: "VanBik distinguishes the reflex of *sy- from *th-; the Gongduk comparison is conditional rather than an established reconstruction."}
   loan-rival: {kind: hypothesis, status: argued, attribution: Hill, anchors: [loan-control], statement: "Tibetan contact can reproduce subgroup-like correspondences; Kho-Bwa ‘eight’ with epenthetic -g- is compatible with a loan or a Bodish subbranch."}
-  morphology-limit: {kind: claim, status: argued, attribution: Hill drawing on Snellgrove, Jacques and his 2009 review, anchors: [morphology], statement: "Jacques supplies a sound change accounting for loss of root m- in the ‘sniff’ form, and a full opening/separating paradigm deprives present -d of its apparent diagnostic force."}
-  recoverable-controls: {kind: evidence, status: argued, attribution: Hill drawing on inscriptions, dialects, manuscripts and scholarship, anchors: [dating-spelling, grammar-update, textual-provenance], statement: "Different evidence tests the attestation date, letter functions, number, prohibitions and verb stems; recovered citations reveal that ostensibly comparable classroom examples are chronologically distant."}
+  morphology-limit: {kind: claim, status: argued, attribution: "Hill drawing on Snellgrove, Jacques and his 2009 review", anchors: [morphology], statement: "Jacques supplies a sound change accounting for loss of root m- in the ‘sniff’ form, and a full opening/separating paradigm deprives present -d of its apparent diagnostic force."}
+  recoverable-controls: {kind: evidence, status: argued, attribution: "Hill drawing on inscriptions, dialects, manuscripts and scholarship", anchors: [dating-spelling, grammar-update, textual-provenance], statement: "Different evidence tests the attestation date, letter functions, number, prohibitions and verb stems; recovered citations reveal that ostensibly comparable classroom examples are chronologically distant."}
   graded-judgment: {kind: claim, status: argued, attribution: Hill, anchors: [graded-verdict, close], statement: "The ni/yaṅ discussion is valuable with a caveat, bo remains undocumented in the chapter, and the collection merits use alongside broader and more specialized resources."}
 steps:
   - {id: follow-a-citation-to-the-recording, premises: [access], target: scope, relation: qualifies, reading: explicit, anchors: [retrieval-test, coverage], reasoning: "Separate citation, archive discoverability and successful playback before counting auditable data; a failed attempt is not proof that a recording does not exist."}

@@ -8,14 +8,14 @@ source:
   edition: "Published PDF at https://hdl.handle.net/1885/107171; translation of Nishi 1974"
   locator: pages
   sha256: a884ec830fc56e45604a7ac85b8e36d1bbf9efad092da8d79f43765b0a1e6d23
-review: {method: Read the translation and distinguish the 1974 argument, English rendering and new cited apparatus, reviewer: Copilot, state: candidate for author review}
+review: {method: "Read the translation and distinguish the 1974 argument, English rendering and new cited apparatus", reviewer: Copilot, state: candidate for author review}
 anchors:
   frame: {pages: [97, 98], cue: editorial credit and separate reasons to recover an overlooked argument}
   distinction: {pages: [98, 101], cue: "early spellings, morphological groups and a contrast to test rather than assume"}
   comparisons: {pages: [100, 112], cue: "Burmese and Akha comparisons, residual cases and scope of alternative etyma"}
   notes: {pages: [108, 129], cue: Nishi's retained notes and marked newer bibliographic annotations}
 nodes:
-  division: {kind: claim, status: argued, attribution: Yoshio Nishi, anchors: [distinction, comparisons], statement: Written Burmese -ac need not have a single earlier source, and evidence from Akha helps to distinguish cases the spelling alone cannot settle.}
+  division: {kind: claim, status: argued, attribution: Yoshio Nishi, anchors: [distinction, comparisons], statement: "Written Burmese -ac need not have a single earlier source, and evidence from Akha helps to distinguish cases the spelling alone cannot settle."}
   access: {kind: claim, status: argued, attribution: JSEALS editorial framing, anchors: [frame, notes], statement: An unavailable precursor argument can change the comparison; editorial annotations furnish further tests without rewriting the earlier inference.}
 steps:
   - {id: keep-a-recovered-argument-distinct-from-new-apparatus, premises: [division], target: access, relation: supports, reading: reviewer_inference, anchors: [frame, notes], reasoning: Use editor-marked footnotes to show where later literature enters while the source argument and its endnotes remain identifiable.}

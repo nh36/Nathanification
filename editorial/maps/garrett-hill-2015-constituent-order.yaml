@@ -8,7 +8,7 @@ source:
   edition: "garrett-hill-2015-constituent-order (tcd:223009; soas:420421); local published issue-layout copy"
   locator: pages
   sha256: aab7641f3b91d8c2ddf768af6750c2acce26b89470de4ebe70c826bbb58cdd73
-review: {method: Close reading of text, query illustration, tables and appendices, reviewer: Copilot, state: candidate for author review}
+review: {method: "Close reading of text, query illustration, tables and appendices", reviewer: Copilot, state: candidate for author review}
 anchors:
   rival: {pages: [35, 35], cue: Beyer's seven positions and Hahn's evidence for both plural orders}
   inventory: {pages: [35, 37], cue: reference and extended corpora and modifier categories}
@@ -31,14 +31,14 @@ nodes:
   extra: {kind: claim, status: argued, attribution: Garrett and Hill, anchors: [contrasts, endpoints, boundaries], statement: "Proper names can take preceding as well as following modifiers; lack of adjective-plus-ordinal examples suggests possible incompatibility rather than proving it."}
 steps:
   - {id: refute-the-order-diagnostic, premises: [rebuttal], target: prior, relation: challenges, reading: explicit, anchors: [rival], reasoning: Both orders cancel the absolute ordering test without deciding whether there are two lexical classes.}
-  - {id: filter-before-formalizing, premises: [sample, cleanup], target: schema, relation: requires, reading: explicit, anchors: [window, reductions, boundaries, expansion], reasoning: A right edge identifies a window, not its left edge, and aggregation must be checked against examples.}
+  - {id: filter-before-formalizing, premises: [sample, cleanup], target: schema, relation: requires, reading: explicit, anchors: [window, reductions, boundaries, expansion], reasoning: "A right edge identifies a window, not its left edge, and aggregation must be checked against examples."}
   - {id: reject-automatic-combination, premises: [sample], target: schema, relation: qualifies, reading: explicit, anchors: [contrasts, expansion], reasoning: The missing plural-plural-demonstrative combination and the high-frequency demonstrative-plural outlier show why adjacent patterns cannot be freely merged.}
   - {id: rescue-a-distinction-with-new-evidence, premises: [schema], target: plurals, relation: motivates, reading: explicit, anchors: [contrasts], reasoning: Double-plural patterns invite a word-level check which supports a different classification from Beyer's.}
   - {id: separate-existence-from-absence, premises: [sample, cleanup], target: extra, relation: qualifies, reading: reviewer_inference, anchors: [contrasts, endpoints, boundaries], reasoning: Checked proper-name examples establish a possibility; a missing adjective-ordinal sequence in a filtered search supports only a tentative restriction.}
 sequence:
   - {anchors: [rival, inventory, window], nodes: [question, prior, rebuttal, sample], function: Replace a disputed order diagnostic with an explicit corpus and right-edge query.}
-  - {anchors: [summary, contrasts, endpoints], nodes: [schema, plurals, extra], function: Present the schematic outcome first and interpret contrasts, exceptions and absences.}
-  - {anchors: [reductions, boundaries, expansion, tables], nodes: [sample, cleanup, schema], function: Make the exclusions, residual ambiguities and supplementary examples recoverable in the appendices.}
+  - {anchors: [summary, contrasts, endpoints], nodes: [schema, plurals, extra], function: "Present the schematic outcome first and interpret contrasts, exceptions and absences."}
+  - {anchors: [reductions, boundaries, expansion, tables], nodes: [sample, cleanup, schema], function: "Make the exclusions, residual ambiguities and supplementary examples recoverable in the appendices."}
 opening: {anchors: [rival, inventory], nodes: [question, prior, rebuttal]}
 ending: {anchors: [endpoints], nodes: [plurals, extra]}
 opening_to_ending: A counterexample invalidates a particular order test, but the ending retains a revised lexical distinction and two other tentative structural observations rather than a complete slot grammar.
