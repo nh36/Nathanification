@@ -1,6 +1,6 @@
 # Tibetan e-grade present stems
 
-[Map](../maps/hill-2026-e-grade-stems.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2026-e-grade-stems.yaml) · [Version 2 reading](hill-2026-e-grade-stems-prose.md) · [Precedents](../precedents.yaml)
 
 TCD and SOAS both identify Hill's chapter in the 2026 Old Tibetan Studies proceedings. The complete local typeset text has a first folio inferred to be 155 and continues through the references on p. 161, although both profile citations end on p. 160. It lacks volume title pages, and the TCD handle returned HTTP 403 on retrieval. The judgment concerns the complete local text, not a publisher collation. It does not include the [2025 chapter](hill-2025-root-a.md), whose other ablaut patterns lie outside this paper's more detailed remit.
 

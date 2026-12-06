@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2026-e-grade-stems
-  witness: corpus/07 final published/Hill ch 2026 Tib e-grade present stems.pdf
-  sha256: 5ec8d095d348c79035c590a08367c9dea8bca6d1001d990d7dcfe98aa607332d
-  locus: Local typeset text, inferred pp. 155–161; verify actual folio markings.
-  remaining: Trace the movement from root-final tests to onset consequences, keeping analogical repair and uncertain labial evidence apart.
+  map: hill-2026-tiger
+  witness: outputs/reading/tiger/published.pdf
+  sha256: 10d3db59ba6f7081412c72f9aa21a7ad847ce644400e0bae5b6e0fab31fdd748
+  locus: Printed pp. 179–183.
+  remaining: Trace the transition from loan plausibility to phonological intermediaries and separate route from demonstrated history.
 records:
+  hill-2026-e-grade-stems:
+    status: substantially complete
+    reading: dossiers/hill-2026-e-grade-stems-prose.md
+    sha256: 5ec8d095d348c79035c590a08367c9dea8bca6d1001d990d7dcfe98aa607332d
   hill-2025-root-a:
     status: substantially complete
     reading: dossiers/hill-2025-root-a-prose.md
