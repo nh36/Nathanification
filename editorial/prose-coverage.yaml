@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-review-hackett
-  witness: "corpus/07 final published/Hill rv 2004 Compte rendu de Hackett 2003, A Tibetan verb lexicon.pdf"
-  sha256: 8037aba7a85f91cca853f6884b6b3a5de2b8e78e3cf7298d36e6b43c0710ef32
-  locus: Printed pp. 78–98, PDF leaves 1–21, first folio implicit.
-  remaining: Analyze French prose across the three critiques and the transition to salvageable lexicographical evidence; distinguish displays and quotations from Hill's own prose.
+  map: hill-review-himalayan-languages
+  witness: corpus/07 final published/Hill rv 2011 Zeisler and Turin Review.pdf
+  sha256: 180a9c0091cc8a4c779d8bf0efff841b6c05f0fbdf83e27b084c173c011220cc
+  locus: Printed pp. 200–206.
+  remaining: Read the transition from comparative prehistory to documentary and analytical judgments; compare the local alternate witness only where useful.
 records:
+  hill-review-hackett:
+    status: substantially complete
+    reading: dossiers/hill-review-hackett-prose.md
+    sha256: 8037aba7a85f91cca853f6884b6b3a5de2b8e78e3cf7298d36e6b43c0710ef32
   hill-review-turin:
     status: substantially complete
     reading: dossiers/hill-review-turin-prose.md

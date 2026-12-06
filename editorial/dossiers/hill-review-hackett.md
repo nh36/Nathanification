@@ -1,6 +1,6 @@
 # Hill’s review of Hackett, *A Tibetan Verb Lexicon*
 
-[Argument map](../maps/hill-review-hackett.yaml) · [Publication register](../catalog/coverage.tsv) (`tcd:267637`)
+[Argument map](../maps/hill-review-hackett.yaml) · [Version 2 reading](hill-review-hackett-prose.md) · [Publication register](../catalog/coverage.tsv) (`tcd:267637`)
 
 **Citation:** Nathan W. Hill. 2004. “Compte rendu de Paul G. Hackett, *A Tibetan Verb Lexicon*.” *Revue d’Etudes Tibétaines* 6: 78–98. The offprint opens under “Compte Rendu” with Nathan Hill, Cambridge, and the bibliographic entry for Hackett’s 2003 Snow Lion book.
 
