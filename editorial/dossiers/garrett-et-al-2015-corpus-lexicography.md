@@ -1,6 +1,6 @@
 # The contribution of corpus linguistics to lexicography and the future of Tibetan dictionaries
 
-[Version 1 map](../maps/garrett-et-al-2015-corpus-lexicography.yaml) · Register work `tcd:223006` (`soas:420593`)
+[Version 1 map](../maps/garrett-et-al-2015-corpus-lexicography.yaml) · [Version 2 reading](garrett-et-al-2015-corpus-lexicography-prose.md) · Register work `tcd:223006` (`soas:420593`)
 
 **Edition and scope.** Edward Garrett, Nathan W. Hill, Adam Kilgarriff, Ravikiran Vadlapudi and Abel Zadoks, *Revue d’Etudes Tibétaines* 32 (April 2015), 51–86. Local witness `corpus/07 final published/Hill ar 2015 Garrett et al tib dict.pdf`, SHA-256 `c4e080c2357b691168f3d69a3f0813109c52f0757af42e44daad83653ff5a0f5`. The opening citation supplies folio 51; PDF leaves 1–36 correspond to 51–86. Layout and displays are legible; plain extraction can render Tibetan ligatures with private-use characters and does not serve as a reliable transcription of the code or tag lists. The byline and affiliations identify a joint article, not a source for assigning particular passages or software decisions to individuals. It is neither the three-author rule manual nor the separate later handbook chapter.
 

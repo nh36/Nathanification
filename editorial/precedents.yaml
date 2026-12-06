@@ -1231,3 +1231,9 @@ precedents:
     functions: [design-for-two-readings]
     move: To a work filed by proto-form or gloss add a lookup path keyed by the daughter-language form.
     preserve: A route back to the cited locus is not an adjudication of the cited evidence.
+  - id: separate-the-contrast-from-item-predictions
+    work: hill-review-baxter-sagart
+    passage: uvular-comparison
+    functions: [test-evidential-sufficiency, limit-conclusion]
+    move: After showing that the stated rules do not predict individual assignments, use independent correspondence evidence to say exactly which system-level contrast remains supported.
+    preserve: Evidence for the contrast does not in turn validate the unexplained assignments or all their conditioning.

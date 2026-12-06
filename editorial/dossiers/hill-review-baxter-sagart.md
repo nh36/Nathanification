@@ -1,6 +1,6 @@
 # Hill’s review of Baxter and Sagart, *Old Chinese: A New Reconstruction*
 
-[Argument map and exact pin](../maps/hill-review-baxter-sagart.yaml) · [Register](../catalog/coverage.tsv) (`tcd:267669`; SOAS `420088`)
+[Argument map and exact pin](../maps/hill-review-baxter-sagart.yaml) · [Version 2 reading](hill-review-baxter-sagart-prose.md) · [Register](../catalog/coverage.tsv) (`tcd:267669`; SOAS `420088`)
 
 **Canonical citation:** Nathan W. Hill. 2017. “Old Chinese: A New Reconstruction.” Review of William H. Baxter and Laurent Sagart, *Old Chinese: A New Reconstruction* (Oxford University Press, 2014). *Archiv Orientální* 85(1): 135–140. [doi:10.47979/aror.j.85.1.135-140](https://doi.org/10.47979/aror.j.85.1.135-140).
 

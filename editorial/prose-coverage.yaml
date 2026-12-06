@@ -1,12 +1,20 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: garrett-et-al-2015-corpus-lexicography
-  witness: corpus/07 final published/Hill ar 2015 Garrett et al tib dict.pdf
-  sha256: c4e080c2357b691168f3d69a3f0813109c52f0757af42e44daad83653ff5a0f5
-  locus: Printed pp. 51–86, PDF leaves 1–36.
-  remaining: Read the shift from dictionary citation to corpus lookup and grammatical sketches; distinguish demonstrator, implemented workflow and future work.
+  map: hill-review-state-of-sino-tibetan
+  witness: corpus/07 final published/Hill rv 2017 ST review.pdf
+  sha256: af1b341402174066fff616157a250caf15d9cfea0f5d60c610ef203a8fea133d
+  locus: Printed pp. 305–315, PDF leaves 1–11.
+  remaining: Finish the published review and compare selected loci with the local working witness; distinguish reported access tests from verdicts on data and classification.
 records:
+  hill-review-baxter-sagart:
+    status: substantially complete
+    reading: dossiers/hill-review-baxter-sagart-prose.md
+    sha256: dab33c9604528d7305727d2c183b41bba87d9c8e6b106d0b77e1944ad904a86d
+  garrett-et-al-2015-corpus-lexicography:
+    status: substantially complete
+    reading: dossiers/garrett-et-al-2015-corpus-lexicography-prose.md
+    sha256: c4e080c2357b691168f3d69a3f0813109c52f0757af42e44daad83653ff5a0f5
   garrett-et-al-2014-rule-based-tagger:
     status: substantially complete
     reading: dossiers/garrett-et-al-2014-rule-based-tagger-prose.md
