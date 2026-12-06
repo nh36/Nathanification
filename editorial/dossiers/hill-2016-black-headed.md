@@ -1,6 +1,6 @@
 # Come as lord of the black-headed
 
-[Map and edition pin](../maps/hill-2016-black-headed.yaml) · [Earlier witness](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2016-black-headed.yaml) · [Earlier witness](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2016-black-headed-prose.md)
 
 The reading uses Nathan W. Hill's *Zentralasiatische Studien* 45, 203–216 (2016) offprint, collated at the pivotal passages against the earlier manuscript. The related 2013 chapter is a separate work. The printed article retains the repeated contrasts and the first-person evaluation at the key inversion; retention does not identify an editorial agent.
 

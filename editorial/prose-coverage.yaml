@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2016-black-headed
-  witness: corpus/07 final published/Hill ar 2016 black heads.pdf
-  sha256: a2872bb9033c99d4ce86ab98223d04a2086fb318c08a865cc5b762bda44eca53
-  locus: Published pp. 203–216.
-  remaining: Read the progression from a local formula to comparisons of changing actors, direction and purpose; distinguish recurring diction from structural inversion.
+  map: hill-review-egophoricity
+  witness: corpus/07 final published/Hill rv 2020 Egophoricity.pdf
+  sha256: 18968ce3a443d44897cfa0bf88833ceba298254facc088db19686caab528ce28
+  locus: Advance folios 1–8, not issue folios.
+  remaining: Read the opening dialogue, local hypothesis checks and constructive close; compare numbered review witnesses only where attribution is supportable.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -91,6 +91,14 @@ records:
     status: substantially complete
     reading: dossiers/hill-2013-fire-prose.md
     sha256: 37afb09b021e9ca79d8a144f0c2b3c0e60f6d10490f452b9d17e947ebddfddf4
+  hill-2016-black-headed:
+    status: substantially complete
+    reading: dossiers/hill-2016-black-headed-prose.md
+    sha256: a2872bb9033c99d4ce86ab98223d04a2086fb318c08a865cc5b762bda44eca53
+  hill-2015-sku-bla:
+    status: substantially complete
+    reading: dossiers/hill-2015-sku-bla-prose.md
+    sha256: 3a2093bad2481c0ecbf7e504a1c062438595809236152eed4090062bf847fb36
   hill-2014-kuki-chin:
     status: substantially complete
     reading: dossiers/hill-2014-kuki-chin-prose.md

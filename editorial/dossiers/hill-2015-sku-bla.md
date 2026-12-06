@@ -1,6 +1,6 @@
 # The *sku bla* Rite in Imperial Tibetan Religion
 
-[Map and edition pin](../maps/hill-2015-sku-bla.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2015-sku-bla.yaml) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2015-sku-bla-prose.md)
 
 Nathan W. Hill, *Cahiers d’Extrême-Asie* 24, 49–58 (2015). This reading follows the printed offprint, using the rendered folios and fresh local OCR to separate the body of each page from the facing-page strip. Raw extraction mixes the two. Locators are printed pages, not the earlier proof's page numbers; this is not a full proof-to-print collation or independent verification of the cited Tibetan documents.
 
