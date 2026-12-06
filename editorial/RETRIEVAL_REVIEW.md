@@ -14,6 +14,19 @@ Exact function search retrieves indexed passages, not a relevance ranking. To ex
 
 The [published-source comparison](EVALUATION.md#retrospective-four-arm-comparison-on-published-passages) exposes a separate limit: knowing that a book needs distinct discovery and verification routes did not make a second explanation of those routes helpful. The useful alternative was a precise pointer to a later test. Record whether the diagnosis calls for new reasoning, an expression of an existing warrant, or simply a better way to find it.
 
+## Failure replay: diagnose before requesting a precedent
+
+Re-reading the recorded candidates alongside their assessments isolates three different reasons the added material did not help. This is a retrospective mechanism audit, not another blinded run or evidence that the proposed routing would have won.
+
+| Recorded problem | Failure mechanism | What a diagnosed request would permit |
+|---|---|---|
+| 2009 shift from one position to a phoneme across positions | The guided edit protected the distinction the control presupposed, but repeated a question already visible at the transition. A better insertion than the control was still worse than the source. | Locate the source's own scope change first. If both burdens are visible, leave the passage alone and do not retrieve an analogue as a reason to add prose. |
+| *Tea War*: unclear assignment of the framework | The analytical packet emphasized preserving agency, but the guided candidate did not name a link the examples-only candidate made explicit. Recognizing the category of deficit did not supply all the manuscript's participants. | Follow the three roles in the target text first. Retrieve a short example only if it helps choose syntactic placement after that accounting; verify the three assignments against the target, not the precedent. |
+| Monograph: final worked derivation | The extra framework made an already established distinction salient again. The result explained rather than improving access. The examples-only pointer and the source-only case for retention are distinct plausible outcomes. | Try to locate the earlier preparation and actual test unaided. Retrieve no new justification unless an inferential gap is found; if only the locator is missing, assess a pointer against leaving it alone. |
+| 2010 glide-to-palatal navigation | The two automated graders disagreed about which orientation helped and one preferred the original to both. A ready analogue would obscure the unsettled diagnosis. | Record both interpretations of the reader's need. Unless a particular reading difficulty is evidenced, avoid treating either insertion as a required repair. |
+
+For the next timing comparison, hold examples and the available analytical leaves constant. Freeze each editor's independent diagnosis in the delayed condition before opening retrieval; allow a logged decision to request nothing. Record the diagnosis, selected excerpt or abstention, subsequent change, and an independent check on what the change repairs. Equal access does not require equal consumption. The comparison must distinguish an improvement in diagnosis from a tendency to produce more text; the four replay cases are already seen and cannot provide fresh scores for it.
+
 ## Small packet for another editor
 
 Supply only the pinned local passage with its neighbouring evidence, the scale and diagnosis, the claim and qualification that must survive, and at most two precedents. Each precedent needs a work/edition and locus, one sentence explaining the shared mechanism, and one restriction on transfer. Include a locatable display when the display itself is being changed. Require a no-change outcome when the warrant is already visible. Do not send whole dossiers when two passages suffice.

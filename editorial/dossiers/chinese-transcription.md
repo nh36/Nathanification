@@ -4,7 +4,7 @@ The two works are separately registered and edition-pinned. This dossier places 
 
 ## 2015: graphic analysis of early Chinese
 
-[Map and exact edition](../maps/hill-2015-chinese-transcription.yaml) · [Precedents](../precedents.yaml)
+[Map and exact edition](../maps/hill-2015-chinese-transcription.yaml) · [Version 2 prose reading](hill-2015-chinese-transcription-prose.md) · [Precedents](../precedents.yaml)
 
 The local published copy of *Bulletin of Chinese Linguistics* 8(1), 48–60, matches the pin. The earlier annotated proof has different pagination; the Chu locus can be identified in both (final p. 56, proof p. 75). No uncollated change is attributed to the author. This article keeps three goals of transcription distinct, then shows that Roman graphic analysis can address a goal orthographic normalization does not achieve. The argument is independent of the choice of a particular Latin shorthand. It does depend on how readers at the relevant time and place could have analysed a graph.
 
