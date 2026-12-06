@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: simon-hill-2015-evaluative-tibetan
-  witness: corpus/07 final published/Hill ch 2015 with Simon Tibetan.pdf
-  sha256: 927af630a32f958a414e98b6c546a372e12aa54afb70646b5a159a6137c109d1
-  locus: Printed pp. 381–388 plus selected handbook references.
-  remaining: Read how the handbook chapter distinguishes evaluative structure from mere form recurrence, with appropriate limits on joint authorship.
+  map: dugdak-hill-2019-share-the-sweets
+  witness: corpus/07 final published/Hill ar 2019 share the candy.pdf
+  sha256: e69b06d95127d7eadf8b678f28d674d4b788621079abfe69457630f97bb51f2b
+  locus: Printed pp. 185–192 (PDF leaves 1–8).
+  remaining: Read the joint exposition, the attributed introspective judgments, and the effect of narrative perspective on copula contrasts.
 records:
+  simon-hill-2015-evaluative-tibetan:
+    status: substantially complete
+    reading: dossiers/simon-hill-2015-evaluative-tibetan-prose.md
+    sha256: 927af630a32f958a414e98b6c546a372e12aa54afb70646b5a159a6137c109d1
   trans-himalayan-linguistics:
     status: substantially complete
     reading: dossiers/trans-himalayan-linguistics-prose.md

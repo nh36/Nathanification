@@ -1,6 +1,6 @@
 # Tibetan: evaluative morphology in Lhasa Tibetan
 
-[Version 1 map](../maps/simon-hill-2015-evaluative-tibetan.yaml) · Register work `tcd:226849` (`soas:420489`) · [Precedents](../precedents.yaml)
+[Version 1 map](../maps/simon-hill-2015-evaluative-tibetan.yaml) · [Version 2 reading](simon-hill-2015-evaluative-tibetan-prose.md) · Register work `tcd:226849` (`soas:420489`) · [Precedents](../precedents.yaml)
 
 **Edition.** Camille Simon and Nathan W. Hill, “Tibetan,” in Nicola Grandi and Lívia Körtvélyessy (eds.), *Edinburgh Handbook of Evaluative Morphology* (Edinburgh University Press, 2015), 381–388. The byline on the local scan is Simon first; this is neither a chapter with Zev Handel nor Hill's [sole-authored encyclopedia entry](hill-2015-languages-tibetan.md). Witness: `corpus/07 final published/Hill ch 2015 with Simon Tibetan.pdf`, SHA-256 `927af630a32f958a414e98b6c546a372e12aa54afb70646b5a159a6137c109d1`, byte-identical to `Simon and Hill 2015 Tibetan.pdf` in the project folder. PDF leaves 2–9 give the chapter (opening folio suppressed, counted as 381 from the register and following 382); the first leaf has no extractable text and subsequent leaves are selected pages of the handbook-wide references, not further chapter pages. Use the scan, rather than the OCR, for stacks, subscripts, tone and transliteration.
 
