@@ -1,6 +1,6 @@
 # Printed recognition of Chinese–IPA lexical lists
 
-[Version 1 map](../maps/li-hill-2023-chinese-ipa.yaml) · Register work `tcd:259545` (also `soas:419449`)
+[Version 1 map](../maps/li-hill-2023-chinese-ipa.yaml) · [Version 2 reading](li-hill-2023-chinese-ipa-prose.md) · Register work `tcd:259545` (also `soas:419449`)
 
 **Edition and responsibility.** Shihua Li and Nathan Hill, “Printed Text Recognition for Lexical Lists in Chinese-International Phonetic Alphabet (IPA) Glossing,” *Journal of Open Humanities Data* 9 (2023), article 15, 1–8, [DOI `10.5334/johd.119`](https://doi.org/10.5334/johd.119). The obliquely named local `corpus/07 final published/Li and Hill 2023 Tujia.pdf` is byte-identical to the journal’s linked `65291ff3bd5a3.pdf`: `82bcb6d39e720e393a313da7a3bca66f9edf59ac84609c030ec37e6ea84b056b`. Cite printed pages; colored region and baseline overlays and some glyphs require rendered checks. The data citation [`10.5281/zenodo.8325375`](https://doi.org/10.5281/zenodo.8325375) is a separate object. Li’s first-person context and acknowledgments fit the contribution statement: Li is dataset creator and credited with analysis, validation and original drafting; Hill with conceptualization, methodology and supervision. Hill and Cooper are the credited source of the digitized training lists, not the Tujia test text.
 

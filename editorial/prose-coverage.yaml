@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: li-hill-2023-chinese-ipa
-  witness: corpus/07 final published/Li and Hill 2023 Tujia.pdf
-  sha256: 82bcb6d39e720e393a313da7a3bca66f9edf59ac84609c030ec37e6ea84b056b
-  locus: Printed pp. 1–8.
-  remaining: Examine how the data paper distinguishes transcription, pair alignment, correction and validated reuse.
+  map: long-hill-2021-tibetan-nlp
+  witness: corpus/07 final published/Long & Hill 2021 intro.pdf
+  sha256: b19ece1a51a1fcb949c05435fa114681ced0a761dc41b9a32a1273de3f655c1e
+  locus: Article 19, pp. 1–3 (19, 19:2, 19:3).
+  remaining: Read the joint introduction’s changing subjects and standards; compare the 2016 introduction without treating the missing articles as read.
 records:
+  li-hill-2023-chinese-ipa:
+    status: substantially complete
+    reading: dossiers/li-hill-2023-chinese-ipa-prose.md
+    sha256: 82bcb6d39e720e393a313da7a3bca66f9edf59ac84609c030ec37e6ea84b056b
   jacques-2012-tibetan:
     status: substantially complete
     reading: dossiers/jacques-2012-tibetan-prose.md
