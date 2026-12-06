@@ -1,6 +1,6 @@
 # “Mirativity” does not exist: ḥdug in “Lhasa” Tibetan and other suspects
 
-[Map](../maps/hill-2012-mirativity.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2012-mirativity.yaml) · [Version 2 reading](hill-2012-mirativity-prose.md) · [Precedents](../precedents.yaml)
 
 **Witness.** Nathan W. Hill, *Linguistic Typology* 16(3), 389–433 (2012), DOI `10.1515/lingty-2012-0016`. Local journal PDF `corpus/07 final published/Hill ar 2012 mirativity does not exist.pdf`, SHA-256 `107b02568048cd68f484393f0161e0cc1a6266f30b454bc34f3d25618a47e809`. References below are printed folios. The institutional download footer is not part of the argument; example notation can degrade in extraction. This is the article, not another contribution to the journal debate. Note 7 is important: Hill harmonizes transliteration and phonetic transcription as well as making silent spelling corrections; the display is not a diplomatic transcription of each cited source.
 

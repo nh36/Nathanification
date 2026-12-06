@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2012-mirativity
-  witness: corpus/07 final published/Hill ar 2012 mirativity does not exist.pdf
-  sha256: 107b02568048cd68f484393f0161e0cc1a6266f30b454bc34f3d25618a47e809
-  locus: Printed pp. 389–433.
-  remaining: Compare language-specific challenges with the general conclusion, preserving the distinction between grammatical meaning and pragmatic inference.
+  map: hill-2012-tibetan-palatalization
+  witness: corpus/06 work published/2012 bk MTBL IV/MTBL complete text 157 full version.pdf
+  sha256: 4c81187a8ba35f3cdd2b5aa3edecb9d13b2bd1b93f0ae264a571ead43f2c0a51
+  locus: Numbered pp. 383–398 in the assembled production witness.
+  remaining: Compare the chapter's analysis of the graphic contrast with the sound-law inventory, and read the alternative analyses and exception handling in context.
 records:
+  hill-2012-mirativity:
+    status: substantially complete
+    reading: dossiers/hill-2012-mirativity-prose.md
+    sha256: 107b02568048cd68f484393f0161e0cc1a6266f30b454bc34f3d25618a47e809
   medieval-tibeto-burman-iv:
     status: substantially complete
     reading: dossiers/medieval-tibeto-burman-iv-prose.md
