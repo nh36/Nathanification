@@ -21,6 +21,27 @@ reviews:
       standard: 1
       sha256: a2cf22504e55c9e00f2a1a6ac8a60ab984a8b71880052f81553b4094197e6c2e
       judgment: Rules and laws, ordered evidential dependencies, representative successive tests, apparatus and closing research docket assessed on the printed witness.
+  hill-2012-las-nas-bas:
+    dimensions: *all
+    reading: dossiers/hill-2012-las-nas-bas.md
+    completion:
+      standard: 1
+      sha256: a551084648717af0300c036a7bda4ba0b868d78a88e89c92999968b72acde9fb
+      judgment: Distributional criteria, spatial profiles, comparison overlap, government and suffix classification assessed on the published scan.
+  hill-2014-chinese-codas:
+    dimensions: *all
+    reading: dossiers/hill-2014-chinese-codas.md
+    completion:
+      standard: 1
+      sha256: d9c961a140f92383bea703bd4335d8748acefd98be93f40b2fbbc9c098509bac
+      judgment: Evidence grades, staged correspondences, ordering, subgroup diagnostic and residual sets assessed.
+  hill-2015-hare:
+    dimensions: *all
+    reading: dossiers/hill-2015-hare.md
+    completion:
+      standard: 1
+      sha256: 89733f3a240bff662379c708096582de8611373ffd07741dbfc8031a39bcf6da
+      judgment: Changing category exemplar, reopened sample, provenance of hard cases and revised diagnostic assessed on the journal witness.
   hill-2012-burmese-vowels:
     dimensions: *all
     reading: dossiers/hill-2012-burmese-vowels.md

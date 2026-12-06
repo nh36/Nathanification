@@ -36,6 +36,24 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: dialogue-before-government-check
+    work: hill-2012-las-nas-bas
+    step: inspect-repeated-scene-before-generalizing
+    functions: [compare-within-context, test-evidential-sufficiency]
+    move: Compare repeated propositions in one dialogue, then test whether the predicates select the same marker outside comparison.
+    preserve: The scene establishes overlap, not a general frequency or a uniform comparative analysis.
+  - id: mark-comparatively-selected-readings
+    work: hill-2014-chinese-codas
+    passage: grades
+    functions: [design-evidence-display, audit-evidence-provenance]
+    move: Visibly distinguish candidates favored by comparison from similarly plausible readings supported by evidence internal to the language.
+    preserve: Comparative selection cannot independently confirm the correspondence used to make it.
+  - id: test-a-subgrouping-diagnostic
+    work: hill-2014-chinese-codas
+    step: delimit-subgroup-result
+    functions: [test-collateral-predictions, limit-conclusion]
+    move: Test the proposed shared merger in a context where independent reflexes would preserve a distinction if the merger was not shared.
+    preserve: Failure of one innovation as a diagnostic does not dispose of the subgroup.
   - id: recover-the-transcribers-key
     work: hill-2006-fox
     passage: expedition

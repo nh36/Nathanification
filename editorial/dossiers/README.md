@@ -11,6 +11,7 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | Alternances entre ḥ et b | [Lexical cases, segment positions and separate historical stages](hill-2011-alternances.md) |
 | A note on the history and future of the ‘Wylie’ system | [Requirements, priority and use](hill-2012-wylie.md) |
 | Evolution of the Burmese Vowel System | [Witness choice, comparative tests and inventory gaps](hill-2012-burmese-vowels.md) |
+| Tibetan -las, -nas and -bas | [Source construal, comparison and government](hill-2012-las-nas-bas.md) |
 | Relative Ordering of Tibetan Sound Changes Affecting Laterals | [Competing orders and unequal analogical burdens](hill-2013-laterals.md) |
 | Three notes on Laufer’s law | [Four histories behind one surface correspondence](hill-2013-laufer.md) |
 | Old Chinese *sm- and the Old Tibetan Word for ‘Fire’ | [Lexical evidence and a contested graph](hill-2013-fire.md) |
@@ -18,6 +19,8 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | A Typological Perspective on Classical Mongolian Indirect Speech | [Construction, category and unresolved classification](hill-mongolian-indirect.md) |
 | A Note on Voicing Alternation in the Tibetan Verbal System | [Full triplets and partial paradigms](hill-2014-voicing.md) |
 | Some Tibetan verb forms that violate Dempsey’s law | [Four analogical presents with unequal evidence](hill-2014-dempsey.md) |
+| Cognates of Old Chinese *-n, *-r, and *-j | [Evidence grades, sequential changes and subgrouping](hill-2014-chinese-codas.md) |
+| Hare lõ: the touchstone of mirativity | [A reopened sample and an unperformed diagnostic](hill-2015-hare.md) |
 | Come as lord of the black-headed | [Formula, fragment and inversion](hill-2016-black-headed.md) |
 | A refutation of Song’s explanation of the stop coda problem | [An older solution and independent grounds for refutation](hill-2016-stop-coda.md) |
 | The Derivation of the Tibetan Present Prefix g- from ḥ- | [Direction, conditioning and philological controls](hill-2019-present-prefix.md) |
@@ -35,4 +38,4 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 
 The map remains the machine-readable authority for inference, exposition and anchors. A dossier adds source-critical and prose judgments and points to the indexed passages; it need not transcribe the map. Use the [comparative readings](../MULTIDIMENSIONAL_READING.md) for questions across works and the [common standard](../ANALYTICAL_STANDARD.md) for the meaning of each coverage stage.
 
-**Campaign queue.** For remaining sole-authored articles, filter the register for verified sole articles, join its `work_id` to the dimension report, and retain rows not marked `substantially complete`. The next published-witness readings are `hill-2012-las-nas-bas` and `hill-2014-chinese-codas`; their collated extracts are in local reading holdings. Preserve the three exceptions in [the evaluation design](../EVALUATION.md): aspiration is calibration, and Tibetan initial and synchronic phonology are scored targets. Do not promote or index them while that design is frozen. For other genres, the same report gives incomplete mapped units, including the monograph chapters; verified register rows with no map are the remaining mapping queue, and nonverified rows are the identity queue. Edition and independent-review status remain separate from analytical completion.
+**Campaign queue.** For remaining sole-authored articles, filter the register for verified sole articles, join its `work_id` to the dimension report, and retain rows not marked `substantially complete`. Preserve the three reservations in [the evaluation design](../EVALUATION.md): aspiration is calibration, and Tibetan initial and synchronic phonology are scored targets. Complete their readings after evaluation, or keep them outside all resources exposed to it; do not index them in the exposed library while the design is frozen. For other genres, the same report gives incomplete mapped units, including the monograph chapters; verified register rows with no map are the remaining mapping queue, and nonverified rows are the identity queue. Edition and independent-review status remain separate from analytical completion.
