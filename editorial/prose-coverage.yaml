@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: long-hill-2021-tibetan-nlp
-  witness: corpus/07 final published/Long & Hill 2021 intro.pdf
-  sha256: b19ece1a51a1fcb949c05435fa114681ced0a761dc41b9a32a1273de3f655c1e
-  locus: Article 19, pp. 1–3 (19, 19:2, 19:3).
-  remaining: Read the joint introduction’s changing subjects and standards; compare the 2016 introduction without treating the missing articles as read.
+  map: manson-hill-2014-gter-ma-negatives
+  witness: corpus/07 final published/Hill ch 2014 Manson Gterma.pdf
+  sha256: d7a44a268c29afed76db22d720a8830c72548182b9360c60b137ec5a81c096fe
+  locus: Printed pp. 83–115, after the volume front matter.
+  remaining: Trace the transmission argument and test each attribution against the kind of witness it uses.
 records:
+  long-hill-2021-tibetan-nlp:
+    status: substantially complete
+    reading: dossiers/long-hill-2021-tibetan-nlp-prose.md
+    sha256: b19ece1a51a1fcb949c05435fa114681ced0a761dc41b9a32a1273de3f655c1e
   li-hill-2023-chinese-ipa:
     status: substantially complete
     reading: dossiers/li-hill-2023-chinese-ipa-prose.md

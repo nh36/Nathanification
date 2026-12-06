@@ -1,6 +1,6 @@
 # Recent Developments in Tibetan NLP
 
-[Argument map](../maps/long-hill-2021-tibetan-nlp.yaml) · [2016 introduction](hill-jiang-2016-nlp-introduction.md)
+[Argument map](../maps/long-hill-2021-tibetan-nlp.yaml) · [Version 2 reading](long-hill-2021-tibetan-nlp-prose.md) · [2016 introduction](hill-jiang-2016-nlp-introduction.md)
 
 **Edition and attribution.** Long Congjun (Congjun Long in the register) and Nathan W. Hill, *ACM Transactions on Asian and Low-Resource Language Information Processing* 20(2) (April 2021), article 19, 1–3, [DOI](https://doi.org/10.1145/3453692) (`soas:380545`, also `tcd:289216`). The two signatures after the references and ACM's first-page citation supply the byline; the introduction does not open with it. The local `corpus/07 final published/Long & Hill 2021 intro.pdf` is the legible three-page issue PDF, with a byte-identical project copy and a distinct four-page, line-numbered `TALLIP2002-19_LR.pdf` proof. SHA-256 `b19ece1a51a1fcb949c05435fa114681ced0a761dc41b9a32a1273de3f655c1e`. Anchors use article-relative pages: the opening carries article number 19, followed by 19:2–3. The editors' claims are joint and dated to 2021.
 
