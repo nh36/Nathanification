@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-jiang-2016-nlp-issue
-  witness: outputs/reading/tibetan-nlp/himalayan-linguistics-15-1-assembled.pdf
-  sha256: 01a7c9fc0f4a19670f18e5067eea3ce1fda79b2cc3acab27905a2271b466177d
-  locus: Printed pp. 1–185 in the local assembly.
-  remaining: Compare applicable standards across the constituent studies and distinguish the editorial order from evidence of technical dependencies.
+  map: hill-lai-2021-bcl-forum
+  witness: corpus/07 final published/Hill ar 2021 with Lai BCL intro.pdf
+  sha256: eeeab06a12e85b2ced04821965285c7e3b31d7afcb8f52b70fd32430e6739d70
+  locus: Printed pp. 55–56.
+  remaining: Read how the jointly written introduction defines the forum without collapsing contributors' positions.
 records:
+  hill-jiang-2016-nlp-issue:
+    status: substantially complete
+    reading: dossiers/hill-jiang-2016-nlp-issue-prose.md
+    sha256: 01a7c9fc0f4a19670f18e5067eea3ce1fda79b2cc3acab27905a2271b466177d
   hill-jiang-2016-nlp-introduction:
     status: substantially complete
     reading: dossiers/hill-jiang-2016-nlp-introduction-prose.md

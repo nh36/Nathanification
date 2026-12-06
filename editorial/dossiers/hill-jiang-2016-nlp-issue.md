@@ -1,6 +1,6 @@
 # Tibetan Natural Language Processing (Himalayan Linguistics 15.1)
 
-[Issue map](../maps/hill-jiang-2016-nlp-issue.yaml) · [Signed introduction](hill-jiang-2016-nlp-introduction.md) · [Precedents](../precedents.yaml)
+[Issue map](../maps/hill-jiang-2016-nlp-issue.yaml) · [Version 2 reading](hill-jiang-2016-nlp-issue-prose.md) · [Signed introduction](hill-jiang-2016-nlp-introduction.md) · [Precedents](../precedents.yaml)
 
 The local assembly contains printed pp. 1–185. It includes the introduction and eleven separately signed articles; each article wrapper identifies the issue and its page span. The missing span in the `version 4 HImLing finals` folder, 78–112, is filled by `misc/07 29932 Hildt NH.pdf`, not the unfixed `misc/29932 Hildt NH.pdf`. The assembly follows printed order regardless of additional unnumbered article wrappers and is not a publisher-supplied single PDF. To recover the witness, use `qpdf --empty --deterministic-id --pages` with the `01`–`06` files, the numbered Hildt PDF, then `08`–`12`, all pages, and check the map hash. This is an analysis of the issue's joint editorship and intellectual organization; no contributor's result constitutes independent evidence of either editor's writing practice.
 
