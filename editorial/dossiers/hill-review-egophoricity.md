@@ -1,6 +1,6 @@
 # Hill’s review of Floyd, Norcliffe and San Roque, *Egophoricity*
 
-[Argument map](../maps/hill-review-egophoricity.yaml) · [Register](../catalog/coverage.tsv) (`tcd:222790`; `soas:419780`)
+[Argument map](../maps/hill-review-egophoricity.yaml) · [Register](../catalog/coverage.tsv) (`tcd:222790`; `soas:419780`) · [Version 2 prose reading](hill-review-egophoricity-prose.md)
 
 **Citation and witness.** Nathan W. Hill. 2020. Review of Simeon Floyd, Elisabeth Norcliffe and Lila San Roque (eds.), *Egophoricity* (John Benjamins, 2018). *Linguistic Typology* 24(1): 201–208. [DOI](https://doi.org/10.1515/lingty-2020-2035). `corpus/07 final published/Hill rv 2020 Egophoricity.pdf`, SHA-256 `18968ce3a443d44897cfa0bf88833ceba298254facc088db19686caab528ce28`, is a legible publisher advance-online author copy, **not the issue-paginated witness**, beginning with an unnumbered first page followed by 2–8. The `06 work published` copy named `Hill 2020 Egophoricity.pdf` is byte-identical, not a second edition; no issue PDF was collated. The title block identifies Hill as reviewer, not as an editor of the book. All anchors use the advance pagination; pages of the edited volume are not those anchors.
 
