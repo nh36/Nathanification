@@ -1,12 +1,20 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2013-pluralis-majestatis
-  witness: corpus/07 final published/Hill ch 2013 pluralis majestatis.pdf
-  sha256: 1758e87c95c7878fb6debce84ed10c07d9200d316eb2bbea6668f3d205cfb14b
-  locus: Printed pp. 249–262, PDF leaves 20–33.
-  remaining: Read the progression from participant contrasts to relative dating; distinguish exemplar dates, editorial modernization and archetype dates.
+  map: hill-2014-tibetan-derivation
+  witness: corpus/07 final published/Hill ch 2014 Tibetan derivation.pdf
+  sha256: e90a4c61ea741045e178078248a32b792b42ad92894ad15677e5ee6262cfead8
+  locus: Signed Tibetan component, printed pp. 620–630.
+  remaining: Read the handbook exposition and its competing analyses; keep the signed part distinct from the parent chapter.
 records:
+  hill-2019-present-prefix:
+    status: substantially complete
+    reading: dossiers/hill-2019-present-prefix-prose.md
+    sha256: edfc02f11a3c6efda5766500ebf47f670bf46f74781b07b73559dfd9e7eb1a85
+  hill-2013-pluralis-majestatis:
+    status: substantially complete
+    reading: dossiers/hill-2013-pluralis-majestatis-prose.md
+    sha256: 1758e87c95c7878fb6debce84ed10c07d9200d316eb2bbea6668f3d205cfb14b
   hill-2015-inclusive-pronouns:
     status: substantially complete
     reading: dossiers/hill-2015-inclusive-pronouns-prose.md

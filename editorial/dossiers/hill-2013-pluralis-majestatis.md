@@ -1,6 +1,6 @@
 # Pluralis majestatis and the relative chronology of Old Tibetan texts
 
-[Version 1 map](../maps/hill-2013-pluralis-majestatis.yaml) · Register work `tcd:226851` (`soas:420971`)
+[Version 1 map](../maps/hill-2013-pluralis-majestatis.yaml) · [Version 2 reading](hill-2013-pluralis-majestatis-prose.md) · Register work `tcd:226851` (`soas:420971`)
 
 Nathan W. Hill, “The Emergence of the Pluralis majestatis and the Relative Chronology of Old Tibetan Texts,” in Franz-Karl Ehrhard and Petra Maurer (eds.), *Nepalica-Tibetica: Festgabe for Christoph Cüppers*, vol. 1 (Andiast: IITBS, 2013), 249–262. Witness: `corpus/07 final published/Hill ch 2013 pluralis majestatis.pdf`, SHA-256 `1758e87c95c7878fb6debce84ed10c07d9200d316eb2bbea6668f3d205cfb14b`. Printed pp. 249–262 are PDF leaves 20–33.
 
@@ -10,7 +10,7 @@ Nathan W. Hill, “The Emergence of the Pluralis majestatis and the Relative Chr
 
 **Weight the opportunities, then order the texts (257–260).** The Chronicle’s imperial self-reference matters more than the single marital address, since spouses might be peers. Rāmāyaṇa A has both plural uses for Brahmā but *khyod* in Sugrīva’s apology to Rāma; the deity proves existence, not social generality. Note 4 keeps version E out of this inference: apparent singular plurals there could reflect inconsistent copying or editing. The late Mi-la examples permit literal plural readings for household hospitality and a lama’s party; the decisive *nged* of the Dge-bshes refers to his own prostration, while another *nged* in the same speech might be authorial plural. These subordinate tests explain why Hill can close with a relative order for the Chronicle and Rāmāyaṇa A but not a date of innovation or a chronology of all the Dunhuang material. Compare the [earlier Mi-la reading](hill-2007-milarepa-pronouns.md) for referent-counting and the [orthography chapter](hill-2022-tibetan-orthography.md) for dating from a conditioned pattern rather than from an isolated spelling. The two criteria do not date or classify exactly the same textual object.
 
-**Proposed precedents (not indexed):**
+**Precedents (the opportunity test is indexed):**
 
 | ID and map anchor | Functions | Preserve |
 |---|---|---|

@@ -133,6 +133,12 @@ precedents:
     functions: [audit-evidence-provenance, qualify-at-point-of-use]
     move: Explain both how visible damage is signaled and what an unmarked reading does not guarantee.
     preserve: Keep the translated author's disclosure distinct from the translator's signed note.
+  - id: date-a-text-only-where-the-feature-had-a-chance
+    work: hill-2013-pluralis-majestatis
+    step: require-an-opportunity-for-the-feature
+    functions: [allocate-evidential-weight, relative-chronology, test-evidential-sufficiency]
+    move: Separate weak absences from positive but restricted attestations before using their distribution to order texts.
+    preserve: A chronological profile is not an exemplar date, and a passage compatible with the profile need not confirm it independently.
   - id: test-segmentation-against-word-order
     work: hahn-hill-2008-tibetan-morphology
     step: test-segmentation-against-word-order

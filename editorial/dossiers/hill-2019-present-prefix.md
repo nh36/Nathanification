@@ -1,6 +1,6 @@
 # The Derivation of the Tibetan Present Prefix g- from ḥ-
 
-[Map and edition pin](../maps/hill-2019-present-prefix.yaml) · [Register](../catalog/coverage.tsv)
+[Map and edition pin](../maps/hill-2019-present-prefix.yaml) · [Version 2 reading](hill-2019-present-prefix-prose.md) · [Register](../catalog/coverage.tsv)
 
 The pinned author copy of *Acta Orientalia Academiae Scientiarum Hungaricae* 72(3), 325–332 (2019), has the published folios; a local second copy presents the same article with distinct bytes. The title and conclusion derive *g-* from *ḥ-*. The published abstract on 325 states the direction the other way around. For the argument, follow the title, proposed changes and conclusion; retain the discrepancy rather than attributing or silently correcting it.
 
