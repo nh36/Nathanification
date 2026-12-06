@@ -1,6 +1,6 @@
 # The Contribution of Tangut to Trans-Himalayan Comparative Linguistics
 
-[Map and edition pin](../maps/hill-2015-tangut-review.yaml) · [Register](../catalog/coverage.tsv)
+[Map and edition pin](../maps/hill-2015-tangut-review.yaml) · [Version 2 prose reading](hill-2015-tangut-review-prose.md) · [Register](../catalog/coverage.tsv)
 
 Nathan W. Hill, *Archiv Orientální* 83(1), 187–200 (2015), reviewing Guillaume Jacques's 2014 *Esquisse de phonologie et de morphologie historique du tangoute*. The pin is the local paginated journal PDF (SHA-256 `97e45e31542e20f3f4704245f20e3172f25497ebdf19f9359b3e67dd0b0934c8`). The first page explicitly labels it a **review article**. Page numbers below refer to the review; its references to Jacques's pages point into the book. The PDF's prose and displays are readable, but extraction damages some Tibetan and Burmese glyphs and special characters. Do not use the text layer alone to establish a form or its spelling.
 
