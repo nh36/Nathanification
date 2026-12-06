@@ -1,4 +1,64 @@
 # A work gets a stable ID. Each institutional record is assigned once.
+soas:335538:
+  records: ['soas:335538']
+  excluded: true
+  note: The volume-level profile credits Charlotte Hemmings and Vivian Lee as editors, not Hill. Do not infer editorship from a separately authored contribution.
+soas:380573:
+  records: ['soas:380573']
+  verified: true
+  title: ACM TALLIP 20(2), Special Issue on Tibetan Natural Language Processing
+  authors: Congjun Long and Nathan W. Hill (guest editors)
+  genre: edited issue
+  published_edition: https://dl.acm.org/toc/tallip/2021/20/2
+  source_state: introduction only locally; collect issued contents and constituent PDFs
+  note: The signed introduction and institutional record agree on joint editorship. The local TALLIP2002-19_LR.pdf is a proof of the introduction, not whole-issue front matter or contents.
+soas:420618:
+  records: ['soas:420618']
+  verified: true
+  title: Journal of the International Association for Bon Research, Inaugural Issue
+  authors: Nathan W. Hill (issue editor)
+  genre: edited issue
+  published_edition: https://soas-repository.worktribe.com/OutputFile/420630
+  source_state: repository PDF indexed; direct download denied; local editorial files
+  note: The front matter identifies Hill as editor of this issue, distinct from the editorial board. Local submissions and edited files are not the final published arrangement.
+soas:420636:
+  records: ['soas:420636']
+  verified: true
+  title: Central Asiatic Journal 57(1–2), Special Tangut Edition
+  authors: Kirill J. Solonin and Nathan W. Hill (guest co-editors)
+  genre: edited issue
+  published_edition: https://www.harrassowitz-verlag.de/titel_975.ahtml
+  source_state: publisher identity verified; collate local constituent PDFs against issued contents
+  note: Harrassowitz lists the issue as 2014 and credits both co-editors. The 2015 local folder label does not establish a separate edition.
+soas:420438:
+  records: ['soas:420438']
+  verified: true
+  title: A Constraint Grammar POS-Tagger for Tibetan
+  authors: Edward Garrett and Nathan W. Hill
+  genre: conference paper
+  published_edition: https://core.ac.uk/download/42548924.pdf
+  source_state: published proceedings PDF indexed; two CORE download routes denied
+  note: Proceedings of the Workshop on Constraint Grammar at NODALIDA 2015, Vilnius, 19–22. The signed 2016 issue introduction cites it separately from the 2014 rule-based paper; do not conflate the works.
+soas:420261:
+  records: ['soas:420261']
+  verified: true
+  title: Himalayan Linguistics 15(1), Special Issue on Tibetan Natural Language Processing
+  authors: Nathan W. Hill and Di Jiang (editors)
+  genre: edited issue
+  source_state: complete assembly of published PDFs
+  map: hill-jiang-2016-nlp-issue
+  published_edition: https://escholarship.org/uc/himalayanlinguistics/15/1
+  note: Printed 1–185; separate from signed introduction. Numbered Hildt article in the local misc folder completes the final-PDF set.
+clackson-hill-working-with-dead-languages:
+  records: []
+  verified: true
+  title: Working with Dead Languages
+  authors: James Clackson and Nathan W. Hill
+  genre: chapter
+  published_edition: https://doi.org/10.1002/9781119898023.wbcdl061
+  source_state: second proof; final collation outstanding
+  map: clackson-hill-working-with-dead-languages
+  note: Crossref records April 2026 publication in The Wiley Blackwell Companion to Diachronic and Historical Linguistics, 1–15. No institutional profile match; read the complete local second proof, not the version of record.
 tcd:222767:
   records: ['tcd:222767', 'soas:419806']
   verified: true
@@ -1045,8 +1105,18 @@ tcd:267994:
 tcd:267990:
   records: ['tcd:267990', 'soas:419981']
   verified: true
+  authors: Yoshio Nishi; translated via Nathan W. Hill
   genre: translation
-  note: Same JSEALS 10(2), 1–10; SOAS credits the original author.
+  published_edition: https://soas-repository.worktribe.com/OutputFile/419989
+  source_state: published PDF indexed; direct SOAS and Hawaiʻi download routes denied
+  note: Same JSEALS 10(2), 1–10; indexed title leaf credits Nishi and names Hill in the translation credit.
+tcd:267991:
+  records: ['tcd:267991']
+  title: Proto-Lolo-Burmese and Old Burmese Sources of Written Burmese -ac
+  genre: translation
+  published_edition: https://core.ac.uk/download/pdf/156709122.pdf
+  source_state: published PDF indexed; direct CORE download denied; Hill's role unverified
+  note: Published English translation of Nishi's 1974 article, JSEALS 9, 97–129 (2016). The 2017 translation cites it as a separate work. Do not verify the profile's attribution to Hill until the translator credit is inspected.
 tsangyang-hill-fee-2013-love-songs:
   records: ['soas:421068', 'tcd:267992']
   verified: true

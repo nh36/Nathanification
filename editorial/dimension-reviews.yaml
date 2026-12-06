@@ -910,6 +910,20 @@ reviews:
       standard: 1
       sha256: 679194ad1d77d785ba1df3f887262930877c7484858f6627a6301379eb41fe0a
       judgment: Sequence continuity, translation credit, historical frame, lyric syntax and anthology apparatus assessed against the bilingual publication.
+  hill-jiang-2016-nlp-issue:
+    dimensions: *all
+    reading: dossiers/hill-jiang-2016-nlp-issue.md
+    completion:
+      standard: 1
+      sha256: 01a7c9fc0f4a19670f18e5067eea3ce1fda79b2cc3acab27905a2271b466177d
+      judgment: Issue identity and order, all constituent roles, contrasting evidence regimes and joint attribution assessed at issue scale.
+  clackson-hill-working-with-dead-languages:
+    dimensions: *all
+    reading: dossiers/clackson-hill-working-with-dead-languages.md
+    completion:
+      standard: 1
+      sha256: df3ce8f6d3f3715fcd72846a0c73d81bdcd83cedcc168fb895e40f5ce8c648c9
+      judgment: Documentation types, philology, phonological access, internal and external distribution, and digital-corpus limitations assessed on complete second proof.
   hill-2023-transcription:
     dimensions: *all
     reading: dossiers/chinese-transcription.md#2023-compatible-notation-for-middle-chinese-categories

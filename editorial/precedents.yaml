@@ -36,6 +36,24 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: distinguish-editorial-dependencies-from-shared-evaluation
+    work: hill-jiang-2016-nlp-issue
+    step: distinguish-editorial-dependencies-from-shared-evaluation
+    functions: [design-for-two-readings, limit-conclusion]
+    move: Give readers a dependency guide to heterogeneous contributions without implying that their independent evaluations measure the same result.
+    preserve: A collection supplies access to complementary methods, not evidence that the methods have been integrated or jointly tested.
+  - id: locate-the-point-where-internal-distribution-runs-out
+    work: clackson-hill-working-with-dead-languages
+    step: locate-the-point-where-internal-distribution-runs-out
+    functions: [limit-conclusion, design-evidence-display]
+    move: Present a paradigm before and after external comparison to isolate what the additional evidence lets the reader infer.
+    preserve: The foreign parallels motivate a gloss rather than independently establishing the internal paradigm.
+  - id: keep-the-corpus-stable-and-the-analysis-revisable
+    work: clackson-hill-working-with-dead-languages
+    step: keep-the-corpus-stable-and-the-analysis-revisable
+    functions: [make-paragraph-hinge, test-evidential-sufficiency]
+    move: Concede the size and apparent clarity of a distribution before testing alternative explanations in its actual contexts.
+    preserve: Contextual alternatives lower the diagnostic force of the count without altering the count itself.
   - id: distinguish-reprinting-from-reselecting
     work: tsangyang-hill-fee-2013-love-songs
     step: distinguish-reprinting-from-reselecting

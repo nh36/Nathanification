@@ -133,14 +133,23 @@ def main():
     for id, ids in grouped.items():
         override = overrides.get(id, {})
         witnesses = [rows[item] for item in ids]
-        display = next((r for r in witnesses if r["id"].startswith("soas:")), witnesses[0])
+        display = next((r for r in witnesses if r["id"].startswith("soas:")),
+                       witnesses[0] if witnesses else {
+                           "authors": override["authors"],
+                           "title": override["title"],
+                           "kind": override["genre"],
+                       })
         authors = override.get("authors", display["authors"])
+        identity = "matched leads" if len(witnesses) > 1 else "single lead"
+        if override.get("excluded"):
+            identity = "excluded"
+        elif override.get("verified"):
+            identity = "verified"
         register.append(dict(
             work_id=id, title=override.get("title", display["title"]),
             genre=override.get("genre", display["kind"]), authorship=role(authors), authors=authors,
             profile_years=" | ".join(sorted({r["year"] for r in witnesses if r["year"]})),
-            identity="verified" if override.get("verified") else (
-                "matched leads" if len(witnesses) > 1 else "single lead"),
+            identity=identity,
             records=" | ".join(ids), published_edition=override.get("published_edition", ""),
             source_state=override.get("source_state", "unassessed"),
             analysis_state="candidate map" if override.get("map") else "pending",

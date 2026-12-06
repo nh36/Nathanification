@@ -81,6 +81,8 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | Transcription and graph resources | [Elpis](adams-et-al-2021-elpis.md), [Pracalit recognition](oneill-hill-2022-pracalit.md), [Chinese–IPA glossing](li-hill-2023-chinese-ipa.md), [character formation graphs](hill-list-2019-character-formation-graphs.md) |
 | Translations and reprints | [Khrom chen](pa-tshab-hill-2007-khrom-chen.md), [Tibetan morphology](hahn-hill-2008-tibetan-morphology.md), [2008 Love Poems](tsangyang-hill-fee-2008-love-poems.md), [2013 Love Songs](tsangyang-hill-fee-2013-love-songs.md), [2018 personal pronouns](hill-gu-ru-skyabs-2018-personal-pronouns.md) |
 | Proceedings and reviews | [Lumbini black-headed chapter](hill-2013-lumbini-black-headed.md), [Tea War](hill-review-tea-war.md) |
+| Working with Dead Languages | [Internal and external distribution in the handbook chapter](clackson-hill-working-with-dead-languages.md) |
+| Tibetan NLP, 2016 edited issue | [Full issue architecture and separately signed contributions](hill-jiang-2016-nlp-issue.md) |
 | The Contribution of Tangut to Trans-Himalayan Comparative Linguistics | [Review article and comparative extension](hill-2015-tangut-review.md) |
 | Latin h- and Tibetan འ ḥ | [Reply: concession, comparison and historical inference](hill-latin-h.md) |
 | Word families, allofams, and the comparative method | [Seven diagnoses and explanatory costs](fellner-hill-2019-allofams.md) |

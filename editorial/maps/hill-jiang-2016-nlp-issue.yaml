@@ -1,0 +1,29 @@
+version: 1
+source:
+  id: hill-jiang-2016-nlp-issue
+  title: Special Issue on Tibetan Natural Language Processing
+  authors: Nathan W. Hill and Di Jiang (editors); separately signed contributions
+  genre: Edited journal issue
+  venue: Himalayan Linguistics 15(1), 2016, 1–185
+  edition: Local assembly of the twelve published contributions in printed page order; not a publisher-issued combined PDF
+  locator: pages
+  sha256: 01a7c9fc0f4a19670f18e5067eea3ce1fda79b2cc3acab27905a2271b466177d
+review: {method: Compare issue progression and evidence regimes against the signed editors' introduction and constituent discussions, reviewer: Copilot, state: candidate for author review}
+anchors:
+  frame: {pages: [1, 11], cue: basic resource kit, survey and editors' account of the contributions}
+  input: {pages: [12, 40], cue: printed OCR and recognition from handwriting trajectories}
+  categories: {pages: [41, 67], cue: verb types and competing analyses of constructions with suffixes}
+  annotation: {pages: [68, 148], cue: functional chunks, segmentation and speaker input, role labeling, names, light verb constructions}
+  application: {pages: [149, 185], cue: reorder translation output and adapt corpus tools to teaching}
+nodes:
+  collection: {kind: claim, status: argued, attribution: Editorial reading, anchors: [frame, input, categories, annotation, application], statement: A dependency-oriented introduction frames a collection of complementary interventions rather than a single reproducible pipeline.}
+  divergence: {kind: evidence, status: observed, attribution: Individual contributors, anchors: [annotation, application], statement: Contributions introduce different requirements for evidence, evaluation and users even where their tasks depend on one another.}
+steps:
+  - {id: distinguish-editorial-dependencies-from-shared-evaluation, premises: [divergence], target: collection, relation: supports, reading: reviewer_inference, anchors: [frame, annotation, application], reasoning: Compare the guide to the sequence with the evidence and intended user of each contribution instead of assuming the dependencies define a common benchmark.}
+sequence:
+  - {anchors: [frame, input], nodes: [collection], function: Introduce the area and begin with two ways of bringing written material into a processable form.}
+  - {anchors: [categories, annotation], nodes: [divergence], function: Interleave descriptive categories with tasks that turn them into computational or speaker-assisted analyses.}
+  - {anchors: [application], nodes: [divergence], function: End with translation and pedagogy, different outward uses of language resources.}
+opening: {anchors: [frame], nodes: [collection]}
+ending: {anchors: [application], nodes: [divergence]}
+opening_to_ending: The opening explains access to tools and research; the last contributions show how access can turn on sentence organization or the immediate needs of users.
