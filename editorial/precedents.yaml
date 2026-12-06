@@ -4,6 +4,8 @@ functions:
   compare-reconstructions: Compare alternative reconstructed forms or histories against the same evidence.
   relative-chronology: Establish which change presupposes another.
   distinguish-analogy: Discriminate between regular development and analogical remodeling.
+  retest-diagnostic-after-concession: Grant a disputed premise provisionally and test whether the evidence would then support the proposed inference.
+  weigh-repair-costs: Compare what competing explanations leave unresolved and whether the proposed repairs are independently motivated.
   handle-counterexample: Delimit an apparent counterexample and assess what it actually tests.
   test-evidential-sufficiency: State why an observation does not settle a stronger interpretation.
   limit-conclusion: Make the strength or domain of a conclusion explicit.
@@ -112,6 +114,12 @@ precedents:
     functions: [refute-explanation, test-evidential-sufficiency]
     move: State the direction of change predicted by the proposed coda, then compare it with the Tibetan distribution.
     preserve: Distinguish the claim about a shared source from the independent question of whether an earlier Chinese coda existed.
+  - id: grant-loan-retest-diagnostic
+    work: hill-2016-stop-coda
+    passage: loans
+    functions: [test-evidential-sufficiency, audit-evidence-provenance, retest-diagnostic-after-concession]
+    move: Test whether the forms really are loans, then grant the loan analysis conditionally and retest what their sounds would diagnose.
+    preserve: Doubt about a loan and doubt about the proposed correspondence remain independent.
   - id: predicted-repair
     work: hill-2019-ablaut
     step: test-repair
@@ -328,6 +336,12 @@ precedents:
     functions: [expose-partial-order, design-evidence-display, relative-chronology]
     move: Use the table to show where the proposed changes must be ordered and the prose to give alternatives no unique order is known to resolve.
     preserve: Common placement is not simultaneity, and an unplaced rhotic development is not a gap to fill by guesswork.
+  - id: weigh-two-analogical-debts
+    work: hill-2013-laterals
+    passage: survival
+    functions: [relative-chronology, distinguish-analogy, weigh-repair-costs]
+    move: State the form each competing order leaves unexplained, then show which repair has an independently attested model.
+    preserve: An available paradigm for analogical repair is different from evidence that the repair historically occurred.
   - id: independent-ltos
     work: hill-tibetan-as-os
     step: test-proposal-outside-motivating-forms

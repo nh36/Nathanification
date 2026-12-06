@@ -4,13 +4,17 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 
 | Reading unit | Dossier |
 |---|---|
+| The Verb ‘bri “to write” in Old Tibetan | [Reading, paradigm and late graphic differentiation](hill-2005-write.md) |
 | Tibetan vwa ‘fox’ | [Refutation and separate replacement](hill-2006-fox.md) |
 | A note on the phonetic evolution of yod-pa-red in Central Tibet | [Dates and speaker provenance](hill-2010-yod-pa-red.md) |
 | An Inventory of Tibetan Sound Laws | [Rules, laws and the residual docket](hill-2011-inventory.md) |
+| A note on the history and future of the ‘Wylie’ system | [Requirements, priority and use](hill-2012-wylie.md) |
+| Relative Ordering of Tibetan Sound Changes Affecting Laterals | [Competing orders and unequal analogical burdens](hill-2013-laterals.md) |
 | Three notes on Laufer’s law | [Four histories behind one surface correspondence](hill-2013-laufer.md) |
 | Old Chinese *sm- and the Old Tibetan Word for ‘Fire’ | [Lexical evidence and a contested graph](hill-2013-fire.md) |
 | A Note on Voicing Alternation in the Tibetan Verbal System | [Full triplets and partial paradigms](hill-2014-voicing.md) |
 | Come as lord of the black-headed | [Formula, fragment and inversion](hill-2016-black-headed.md) |
+| A refutation of Song’s explanation of the stop coda problem | [An older solution and independent grounds for refutation](hill-2016-stop-coda.md) |
 | The Derivation of the Tibetan Present Prefix g- from ḥ- | [Direction, conditioning and philological controls](hill-2019-present-prefix.md) |
 | Tibetan zero nominalization | [Two-sided syntactic diagnosis](hill-2019-zero-nominalization.md) |
 | Two notes on Proto-Ersuic | [Shared innovations and branch-specific chronology](hill-2022-ersuic.md) |

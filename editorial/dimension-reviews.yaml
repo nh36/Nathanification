@@ -21,6 +21,34 @@ reviews:
       standard: 1
       sha256: a2cf22504e55c9e00f2a1a6ac8a60ab984a8b71880052f81553b4094197e6c2e
       judgment: Rules and laws, ordered evidential dependencies, representative successive tests, apparatus and closing research docket assessed on the printed witness.
+  hill-2005-write:
+    dimensions: *all
+    reading: dossiers/hill-2005-write.md
+    completion:
+      standard: 1
+      sha256: b85b04e2cf0186632cbb985c37e7e60148e2b804c5ce7216c94ca3b97c5c7f72
+      judgment: Both inscriptional readings, manuscript controls, paradigm and proposed spelling reform assessed on the issue witness.
+  hill-2012-wylie:
+    dimensions: *all
+    reading: dossiers/hill-2012-wylie.md
+    completion:
+      standard: 1
+      sha256: 476fae59e7bbc1535b88d26ef4c6a33dd7dbb2d55365c875ea4b5208641545bb
+      judgment: Design criteria, documentary priority, modern use and bibliographic discrepancy assessed across the whole note.
+  hill-2013-laterals:
+    dimensions: *all
+    reading: dossiers/hill-2013-laterals.md
+    completion:
+      standard: 1
+      sha256: 9072248a6af2a7055df8a8c2ebe77340866954710dcf77444f7e6906bc928da5
+      judgment: Derivations, conflicting orderings, alternatives, branch tests and both tables assessed without resolving the partial order.
+  hill-2016-stop-coda:
+    dimensions: *all
+    reading: dossiers/hill-2016-stop-coda.md
+    completion:
+      standard: 1
+      sha256: 88d624fe49aba8317f006eeb45656ea708734875af83e9a54c8408ae86fb7f67
+      judgment: Prior accounts, all three comparative tests and the methodological close assessed, distinguishing independent evidential burdens.
   hill-2010-verb-stem-lexicon:
     dimensions: [edition, contribution, exposition, passages, evidence, confidence, opening_close, apparatus, paragraphs, sentences, connections]
     reading: dossiers/hill-2010-verb-stem-lexicon.md
