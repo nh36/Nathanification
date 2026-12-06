@@ -1,6 +1,6 @@
 # གནའ་བོའི་བོད་སྐད་ཀྱི་ངེས་བཟུང་གི་མིང་ལ་དཔྱད་པ། (2018 Tibetan translation)
 
-[Translation map](../maps/hill-gu-ru-skyabs-2018-personal-pronouns.yaml) · `soas:419882` · [2010 research dossier](hill-2010-personal-pronouns.md)
+[Translation map](../maps/hill-gu-ru-skyabs-2018-personal-pronouns.yaml) · [Version 2 reading](hill-gu-ru-skyabs-2018-personal-pronouns-prose.md) · `soas:419882` · [2010 research dossier](hill-2010-personal-pronouns.md)
 
 **Edition and roles.** *Mtsho sngon mi rigs slob chen rig deb* (*Journal of Qinghai Nationalities University*, Tibetan edition), 2018(4), 114–125. Pinned local final scan: `Hill ar 2018 Pronouns Tib.pdf`, SHA-256 `06264674e22ed4c0513b0f62caa5fa70c381db22a8def56cf19dd9b05a15116d`; cover and contents precede folios 114–125 on PDF leaves 3–14. Page 114 credits Hill as author and Gu ru skyabs as translator from English; the translator's biographical line and the issue contents reinforce the distinction. `tib personal pronouns in old Tibetan_20190608162656.pdf` (SHA-256 `2dc893bbf6dd60d7eec40e387547c2a38ce074716f156bd6ba211bc32fea911c`) is a second local scan of the issue pages, with additional front matter including English contents and the same credit. Staining, curvature and imperfect Tibetan OCR make the page images, not the text recognition, the witness; the second scan helps check selected cues. The English comparison uses the 2010 journal witness identified in the [research map](../maps/hill-2010-personal-pronouns.yaml).
 

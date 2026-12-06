@@ -1,6 +1,6 @@
 # Personal Pronouns in Old Tibetan
 
-[Map and edition pin](../maps/hill-2010-personal-pronouns.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2010-personal-pronouns.yaml) · [Version 2 reading](hill-2010-personal-pronouns-prose.md) · [Precedents](../precedents.yaml)
 
 Nathan W. Hill, *Journal Asiatique* 298(2) (2010), 549–571. Read `corpus/06 work published/2010 Personal pronouns/Hill 2010 personal pronouns.pdf`, SHA-256 `94edcc8d89f42c7e3cb705e3ea082bb83a9c728521b5b254edc23c6d672fac48`. The first page prints DOI `10.2143/JA.298.1.2062444` as in the map, despite the issue number 298(2); cite by the printed journal issue and pages rather than silently changing the DOI. It also prints PT 0216 for the *Envoys*, identified as PT 126 in Hill's [later edition](hill-2021-envoys.md). The rendered journal pages are legible although extraction damages special characters. The other local scan and the Tibetan translation are not the witness read here.
 

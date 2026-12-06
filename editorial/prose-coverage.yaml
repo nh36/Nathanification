@@ -1,12 +1,20 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-gu-ru-skyabs-2018-personal-pronouns
-  witness: corpus/07 final published/Hill ar 2018 Pronouns Tib.pdf
-  sha256: 06264674e22ed4c0513b0f62caa5fa70c381db22a8def56cf19dd9b05a15116d
-  locus: Tibetan journal translation, printed pp. 114–125.
-  remaining: Compare the scope and sequencing of quoted diagnostics with the 2010 English article and distinguish author, translator and journal apparatus.
+  map: hill-2007-milarepa-pronouns
+  witness: corpus/06 work published/2007 Personal Pronouns in Mila/Hill 2007 Personalpronomina.pdf
+  sha256: 5074b88fb5e2d9af07005faebfbac6993df73191a7416af007aed7120d72c5a4
+  locus: Printed pp. 277–287.
+  remaining: Read the German exposition and distinguish controlled local alternations from historical comparison; check the English working versions separately.
 records:
+  hill-gu-ru-skyabs-2018-personal-pronouns:
+    status: substantially complete
+    reading: dossiers/hill-gu-ru-skyabs-2018-personal-pronouns-prose.md
+    sha256: 06264674e22ed4c0513b0f62caa5fa70c381db22a8def56cf19dd9b05a15116d
+  hill-2010-personal-pronouns:
+    status: substantially complete
+    reading: dossiers/hill-2010-personal-pronouns-prose.md
+    sha256: 94edcc8d89f42c7e3cb705e3ea082bb83a9c728521b5b254edc23c6d672fac48
   tsangyang-hill-fee-2013-love-songs:
     status: substantially complete
     reading: dossiers/tsangyang-hill-fee-2013-love-songs-prose.md
