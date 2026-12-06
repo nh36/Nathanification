@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2017-walter-simon
-  witness: corpus/07 final published/Hill ch 2017 Simon_Walter_1893-1981.pdf
-  sha256: 4f45b42bb5552d74579141310c768ee533c9a0e9162c31078316b05b3f4b5108
-  locus: Printed pp. 100–102.
-  remaining: Read the complete biographical entry, distinguishing documented scholarly achievements, reception, and retrospective technical evaluation.
+  map: hill-2019-zero-nominalization
+  witness: corpus/07 final published/Hill ar 2019 zero nominalization.pdf
+  sha256: 262c2dc99cf20299cb2ff16ec4a348ce95c47cb4ba8d5fad7b99932827e06821
+  locus: Printed pp. 5–9.
+  remaining: Follow how a parsing intervention changes the evidential force of an apparently free-standing example.
 records:
+  hill-2017-walter-simon:
+    status: substantially complete
+    reading: dossiers/hill-2017-walter-simon-prose.md
+    sha256: 4f45b42bb5552d74579141310c768ee533c9a0e9162c31078316b05b3f4b5108
   hill-2017-bailang:
     status: substantially complete
     reading: dossiers/hill-2017-bailang-prose.md

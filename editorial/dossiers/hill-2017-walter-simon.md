@@ -1,6 +1,6 @@
 # Simon, Walter (1893–1981)
 
-[Map](../maps/hill-2017-walter-simon.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2017-walter-simon.yaml) · [Version 2 reading](hill-2017-walter-simon-prose.md) · [Precedents](../precedents.yaml)
 
 The signed Brill author's offprint is from volume 4 of the 2017 *Encyclopedia of Chinese Language and Linguistics*, pp. 100–102. Simon is the subject and Hill the author; the biography should not be counted as an article establishing a new sound law.
 
