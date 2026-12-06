@@ -1,6 +1,6 @@
 # Verba moriendi in the Old Tibetan Annals
 
-[Map](../maps/hill-2008-verba-moriendi.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2008-verba-moriendi.yaml) · [Version 2 reading](hill-2008-verba-moriendi-prose.md) · [Precedents](../precedents.yaml)
 
 The signed scan includes the 2008 ITBS title and contents leaves naming editor Christopher I. Beckwith; the chapter occupies pp. 71–86, beginning at PDF leaf 4. OCR is useful for English orientation but not a reliable witness to punctuation, diacritics or manuscript numbers.
 

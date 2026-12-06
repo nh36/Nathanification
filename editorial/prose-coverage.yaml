@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2008-verba-moriendi
-  witness: corpus/07 final published/Hill ch 2008 Verba moriendi in the Old Tibetan Annals.pdf
-  sha256: 5b0b8581bf1404cba42882bd88985768dfe8fb5a370813e4178f32d028241eec
-  locus: Printed pp. 71–86 from PDF leaf 4.
-  remaining: Read the classification by agency, narrow exceptions and comparison between Annals wording and Hill's paraphrase; verify scanned loci visually.
+  map: hill-2010-converb-las
+  witness: corpus/07 final published/Hill ar 2010 The converb -las in Old Tibetan.pdf
+  sha256: 0c1ffd39fc7e94f8e2aed991dc1dbb8e7d9a1d3acc1560682e2bdd8f7d255b73
+  locus: Printed pp. 245–260, PDF leaves 1–16.
+  remaining: Read how semantic groupings motivate the constructional analyses; compare Annals 97 with its lexical use in the earlier death-verb chapter.
 records:
+  hill-2008-verba-moriendi:
+    status: substantially complete
+    reading: dossiers/hill-2008-verba-moriendi-prose.md
+    sha256: 5b0b8581bf1404cba42882bd88985768dfe8fb5a370813e4178f32d028241eec
   hill-2005-write:
     status: substantially complete
     reading: dossiers/hill-2005-write-prose.md
