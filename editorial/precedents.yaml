@@ -34,6 +34,24 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: recover-the-transcribers-key
+    work: hill-2006-fox
+    passage: expedition
+    functions: [audit-evidence-provenance, credit-and-redirect]
+    move: Locate the source pronunciation key omitted from the translation and reinterpret the cited form before comparing independent witnesses.
+    preserve: The restored key changes the value of this attestation; it does not by itself establish the proposed conditioning.
+  - id: give-a-law-name-without-freezing-priority
+    work: hill-2011-inventory
+    passage: priority
+    functions: [credit-and-redirect]
+    move: Preserve a useful heading and record the newly discovered prior proposal in a note at the point of attribution.
+    preserve: Authorship of a proposal, robustness of the correspondence, and name used for lookup are different judgments.
+  - id: let-the-earlier-form-reverse-the-arrow
+    work: hill-2013-laufer
+    step: use-earlier-witness-to-reverse-direction
+    functions: [audit-evidence-provenance, separate-refutation-from-successor]
+    move: Put the older inscriptional spellings and the received standard in separate columns before assigning the change to a branch.
+    preserve: The reversal for medial Burmese forms does not explain the initial series.
   - id: repair-the-missing-lookup-route
     work: hill-2015-tangut-review
     passage: close

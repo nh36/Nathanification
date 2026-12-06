@@ -13,6 +13,7 @@ anchors:
   practice: {pages: [441, 441], cue: convention for names and difference between rules and laws}
   synchronic: {pages: [441, 443], cue: the status of aspiration and of gy versus g.y}
   revision: {pages: [448, 450], cue: Simon’s law and individual reconsidered comparisons}
+  priority: {pages: [450, 450], cue: Sun’s law heading and n. 12 crediting Bodman}
   mysteries: {pages: [453, 453], cue: Diachronic mysteries and collected exceptions}
 nodes:
   proposal: {kind: claim, status: argued, attribution: Hill, statement: An inventory should distinguish analyses of the Tibetan writing system from historical changes and preserve provenance for the individual proposals., anchors: [practice, synchronic]}

@@ -8,17 +8,50 @@ reviews:
       sha256: 38c9b92b62dcb255f9fdbbcc40cee6c55ffa8549ce23758ccc31c831625ce30a
       judgment: All three substantive proof pages and their notes reviewed; final production changes unknown.
   hill-2006-fox:
-    dimensions: [passages, evidence, scholarship, confidence, paragraphs, sentences, connections]
-    reading: MULTIDIMENSIONAL_READING.md#one-correction-across-three-scales
+    dimensions: *all
+    reading: dossiers/hill-2006-fox.md
+    completion:
+      standard: 1
+      sha256: 6bfbfc73d5581a58d84a8d4f863acff21c26ec38527da3105da5d319628ce154
+      judgment: Assessed both premises of the refutation, the independent candidate successor and residual comparisons, with the relevant witness apparatus.
   hill-2011-inventory:
-    dimensions: [passages, scholarship, confidence, paragraphs, sentences, connections]
-    reading: MULTIDIMENSIONAL_READING.md#what-a-survey-leaves-behind
+    dimensions: *all
+    reading: dossiers/hill-2011-inventory.md
+    completion:
+      standard: 1
+      sha256: a2cf22504e55c9e00f2a1a6ac8a60ab984a8b71880052f81553b4094197e6c2e
+      judgment: Rules and laws, ordered evidential dependencies, representative successive tests, apparatus and closing research docket assessed on the printed witness.
   hill-2010-verb-stem-lexicon:
     dimensions: [edition, contribution, exposition, passages, evidence, confidence, opening_close, apparatus, paragraphs, sentences, connections]
     reading: dossiers/hill-2010-verb-stem-lexicon.md
   hill-2013-laufer:
-    dimensions: [edition, passages, scholarship, confidence, apparatus, paragraphs, sentences, connections]
-    reading: MULTIDIMENSIONAL_READING.md#one-correction-across-three-scales
+    dimensions: *all
+    reading: dossiers/hill-2013-laufer.md
+    completion:
+      standard: 1
+      sha256: 721f78e0989fb6e81faea1780fb8a1cf877d5ea4b3ea4396a91f0ea687eb75c4
+      judgment: Three notes and differentiated conclusion assessed with inscriptional, comparative, textual and production evidence kept separate.
+  hill-2014-voicing:
+    dimensions: *all
+    reading: dossiers/hill-2014-voicing.md
+    completion:
+      standard: 1
+      sha256: 8bfd5bf3c271d43beddd2d80b88bc4eb5c175ffd6ea79be873efb469f4cc6d73
+      judgment: All substantive pages, full and partial paradigm sets and notes assessed.
+  hill-2019-present-prefix:
+    dimensions: *all
+    reading: dossiers/hill-2019-present-prefix.md
+    completion:
+      standard: 1
+      sha256: edfc02f11a3c6efda5766500ebf47f670bf46f74781b07b73559dfd9e7eb1a85
+      judgment: Abstract discrepancy, working phonetics, counts, philological controls and both unresolved environments assessed on the exact author copy.
+  hill-2019-zero-nominalization:
+    dimensions: *all
+    reading: dossiers/hill-2019-zero-nominalization.md
+    completion:
+      standard: 1
+      sha256: 262c2dc99cf20299cb2ff16ec4a348ce95c47cb4ba8d5fad7b99932827e06821
+      judgment: Both historical stages and all example groups, including the different jobs of metrical and overt controls, assessed.
   hill-2015-chinese-transcription:
     dimensions: *all
     reading: dossiers/chinese-transcription.md#2015-graphic-analysis-of-early-chinese
