@@ -1,0 +1,198 @@
+version: 1
+source:
+  id: hill-requests
+  title: Making and agreeing to requests in Old Tibetan
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Himalayan Linguistics 21(1), 29–39
+  edition: https://doi.org/10.5070/H921156970
+  locator: pages
+  sha256: 6a14736e38133002ef7a59124c010e514cd5721c22a0bd6b496fdbc0a71ef758
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  opening:
+    pages:
+    - 29
+    - 29
+    cue: Version I, manuscripts D and A
+  future:
+    pages:
+    - 30
+    - 32
+    cue: future infinitive in direct speech
+  roles:
+    pages:
+    - 31
+    - 32
+    cue: examples (6)–(8)
+  gnang:
+    pages:
+    - 33
+    - 34
+    cue: motion verb gśegs and example (13)
+  conditions:
+    pages:
+    - 34
+    - 37
+    cue: examples (14)–(22)
+  referee:
+    pages:
+    - 35
+    - 35
+    cue: n. 6 on switch reference
+  end:
+    pages:
+    - 38
+    - 38
+    cue: conclusion
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors:
+    - opening
+    statement: How do gsol and gnaṅ express requests and agreement, and what governs their parallel complements?
+  scope:
+    kind: limitation
+    status: argued
+    attribution: Hill
+    anchors:
+    - opening
+    statement: The study examines indirect infinitives and terminative verbal nouns in two witnesses of
+      one textual version.
+  future:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - future
+    - roles
+    statement: In direct speech, the future infinitive with gsol functions as a polite directive; the
+      construction does not systematically identify the person undertaking the action.
+  contrast:
+    kind: evidence
+    status: observed
+    attribution: Hill
+    anchors:
+    - gnang
+    statement: The same discourse contrast does not straightforwardly explain gnaṅ; its attested subordinate
+      infinitives happen to involve one motion verb.
+  pattern:
+    kind: claim
+    status: conditional
+    attribution: Hill
+    anchors:
+    - conditions
+    statement: For the present infinitive, the analysis requires co-reference and an intransitive subordinate
+      verb.
+  fallback:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - roles
+    - conditions
+    - end
+    statement: The terminative verbal noun is available elsewhere, including transitive cases with co-reference
+      and intransitive cases with different actors.
+  rival:
+    kind: hypothesis
+    status: unresolved
+    attribution: Referee’s suggestion as discussed by Hill
+    anchors:
+    - referee
+    statement: A stronger switch-reference account is a live alternative for part of the evidence.
+steps:
+- id: roles
+  premises:
+  - scope
+  target: future
+  relation: qualifies
+  reading: reviewer_inference
+  anchors:
+  - opening
+  - roles
+  reasoning: The generalization is based on the delimited textual sample, whose examples vary the undertaking
+    role.
+- id: contrast
+  premises:
+  - contrast
+  target: pattern
+  relation: motivates
+  reading: explicit
+  anchors:
+  - gnang
+  - conditions
+  reasoning: The different gnaṅ distribution redirects attention from discourse setting to complement
+    syntax and reference.
+- id: against-single-factor
+  premises:
+  - fallback
+  target: pattern
+  relation: supports
+  reading: explicit
+  anchors:
+  - conditions
+  reasoning: Examples varying transitivity and co-reference separately show why either factor alone would
+    be insufficient.
+- id: switch-reference
+  premises:
+  - rival
+  target: pattern
+  relation: qualifies
+  reading: explicit
+  anchors:
+  - referee
+  - conditions
+  reasoning: The text explicitly leaves a competing account open, while defending its analysis of the
+    cited examples.
+sequence:
+- anchors:
+  - opening
+  nodes:
+  - question
+  - scope
+  function: Define the terms, witnesses and forms to be compared.
+- anchors:
+  - future
+  - roles
+  nodes:
+  - future
+  - fallback
+  function: Use the requests to distinguish constructional meaning from participant roles.
+- anchors:
+  - gnang
+  - conditions
+  - referee
+  nodes:
+  - contrast
+  - pattern
+  - rival
+  - fallback
+  function: Test the parallel construction in gnaṅ and narrow the conditions with counterexamples.
+- anchors:
+  - end
+  nodes:
+  - future
+  - pattern
+  - fallback
+  function: Restate the two contexts and their fallback in a short synthesis.
+opening:
+  anchors:
+  - opening
+  nodes:
+  - question
+  - scope
+ending:
+  anchors:
+  - end
+  nodes:
+  - future
+  - pattern
+  - fallback
+opening_to_ending: The conclusion converts the opening semantic and syntactic parallel into a set of contrasting,
+  corpus-bounded complement distributions.

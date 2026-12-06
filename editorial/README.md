@@ -2,6 +2,8 @@
 
 Give every paper its own edition-bound argument map. The map records the question, evidence, claims, reasoning and order of exposition. It can be read independently of a style diagnosis and so gives the author a way to challenge either the reading of the argument or the proposed edit. Start with one consequential sequence, as in the [hay review](HAY_REVIEW.md). The [published readings](PUBLISHED_READING.md) compare how the same dimensions work across papers. The [corpus audit](AUDIT.md) identifies which aggregate observations can be reproduced.
 
+The [publication register](catalog/README.md) tracks work identity, edition and reading coverage. The [model-assisted workflow](WORKFLOW.md) uses the [function-indexed precedents](precedents.yaml) to propose and verify changes. The [decision record](feedback-template.yaml) captures responses to interpretations and proposals. The [evaluation](EVALUATION.md) records the current passage exercise and the design for independent review.
+
 ## Per-paper workflow
 
 1. **Identify the edition.** Record the author order, genre, venue and edition link. Hash the exact source. Use printed pages for publications (counting from page one when the supplied advance PDF is unnumbered) and source lines for Markdown. Use a short locating cue with each range. Record missing or damaged source components in the reading.

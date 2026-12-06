@@ -1,0 +1,16 @@
+version: 1
+decisions: []
+# Record one entry for a reading and another for a proposal.
+# - id: <stable decision identifier>
+#   target_kind: <reading or proposal>
+#   target_id: <map node, reasoning step, observation or proposal ID>
+#   source_id: <publication or manuscript ID>
+#   source_sha256: <hash of the source considered>
+#   locators: <page or line references>
+#   status: <pending, accept, modify, defer or reject>
+#   decided_by: <author or delegated reviewer>
+#   date: <ISO date of decision>
+#   reason: <author's words, authorized private reference, or null>
+#   correction: <agreed change or null>
+#   scope: <passage, manuscript, genre or explicitly declared general preference>
+#   supersedes: <earlier decision ID or null>

@@ -1,0 +1,11 @@
+work_id	edition_role	url	note
+tibetan-mongolian-ner	preprint	https://doi.org/10.33774/coe-2021-xhw9l	Initial preprint witness
+tibetan-mongolian-ner	preprint revision	https://doi.org/10.33774/coe-2021-xhw9l-v2	Second preprint witness
+transcription-elpis	version of record	https://aclanthology.org/2021.computel-1.7	Workshop proceedings
+transcription-elpis	preprint	https://doi.org/10.48550/arXiv.2101.03027	arXiv witness
+grouping-sounds	published version 1	https://doi.org/10.12688/openreseurope.16839.1	Version history to check
+hill-latin-h	advance PDF	https://doi.org/10.1075/lali.00247.hil	Exact advance witness hash and locator policy in the map
+hill-latin-h	version of record	https://doi.org/10.1075/lali.00247.hil	Language and Linguistics 26(4), 622–631
+hill-2007-aspiration	repository copy of version of record	https://eprints.soas.ac.uk/5612/1/Hill_2007_Aspirated_and_Unaspirated_Voiceless_Consonants_in_Old_Tibetan.pdf	Printed pages 471–493
+hill-2006-fox	version of record	https://sealang.net/archives/ltba/pdf/LTBA-29.2.79.pdf	Printed pages 79–94
+hill-2006-fox	local typeset witness		Alternative pagination begins at 75

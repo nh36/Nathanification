@@ -1,0 +1,203 @@
+# A work gets a stable ID. Each institutional record is assigned once.
+hill-2014-voicing:
+  records: ['tcd:222753', 'soas:420941']
+  verified: true
+  authors: Nathan W. Hill
+  title: A Note on Voicing Alternation in the Tibetan Verbal System
+  published_edition: https://doi.org/10.1111/1467-968X.12006
+  source_state: usable
+  map: hill-2014-voicing
+  note: Printed issue dated 2014, copyright 2013.
+hill-2014-dempsey:
+  records: ['tcd:222814', 'soas:420848']
+  verified: true
+  authors: Nathan W. Hill
+  published_edition: https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_29_05.pdf
+  source_state: extraction needs repair
+  map: hill-2014-dempsey
+  note: Local PDF includes issue frontmatter. Some Tibetan glyphs require page inspection.
+hill-2022-ersuic:
+  records: ['tcd:242360', 'soas:419661']
+  verified: true
+  authors: Nathan W. Hill
+  published_edition: https://doi.org/10.1163/19606028-bja10017
+  source_state: usable
+  map: hill-2022-ersuic
+  note: Check comparative forms using table layout.
+hill-requests:
+  records: ['tcd:251753', 'soas:419599']
+  verified: true
+  authors: Nathan W. Hill
+  published_edition: https://doi.org/10.5070/H921156970
+  source_state: usable
+  map: hill-requests
+  note: Issue PDF dated 2022 and institutional records dated 2023. Use volume and pages for citation.
+hill-2016-stop-coda:
+  records: ['tcd:222775', 'soas:420230']
+  verified: true
+  authors: Nathan W. Hill
+  published_edition: https://doi.org/10.1075/ijchl.3.2.04hil
+  source_state: usable
+  map: hill-2016-stop-coda
+hill-2019-ablaut:
+  records: ['tcd:222766', 'soas:419727']
+  verified: true
+  authors: Nathan W. Hill
+  published_edition: https://doi.org/10.1163/2405478X-01202001
+  source_state: usable
+  map: hill-2019-ablaut
+  note: Stable map ID preserves earlier year label. Issue dated 2020.
+hill-2023-transcription:
+  records: ['tcd:262240', 'soas:352694']
+  verified: true
+  authors: Nathan W. Hill
+  published_edition: https://doi.org/10.1163/19606028-bja10028
+  source_state: usable
+  map: hill-2023-transcription
+fellner-hill-2019-allofams:
+  records: ['tcd:222768', 'soas:419822']
+  verified: true
+  authors: Hannes A. Fellner and Nathan W. Hill
+  published_edition: https://doi.org/10.1163/19606028-04802001
+  source_state: usable
+  map: fellner-hill-2019-allofams
+hill-latin-h:
+  records: ['tcd:280568', 'soas:726437']
+  verified: true
+  authors: Nathan W. Hill
+  genre: reply
+  published_edition: https://doi.org/10.1075/lali.00247.hil
+  source_state: usable advance edition
+  map: hill-latin-h
+  note: Map anchors use the advance PDF. Repin when reread against the paginated issue.
+hill-2007-aspiration:
+  records: ['tcd:222797', 'soas:330631']
+  verified: true
+  authors: Nathan W. Hill
+  published_edition: https://soas-repository.worktribe.com/output/330631
+  source_state: usable
+  note: Baseline held-out publication for forward evaluation. Local PDF has printed pages 471–493.
+hill-review-modern-tibetan-literature:
+  records: ['tcd:222763', 'tcd:267673', 'soas:330276']
+  verified: true
+  authors: Nathan W. Hill
+  published_edition: https://doi.org/10.1353/cri.2009.0051
+  note: China Review International 16(2), 185–189, establishes one work across conflicting profile dates.
+hill-review-sommerschuh:
+  records: ['tcd:222761', 'tcd:267674', 'soas:330312']
+  verified: true
+  authors: Nathan W. Hill
+  published_edition: https://doi.org/10.1163/001972409x12645171001974
+  note: Indo-Iranian Journal 53(3), 251–264, establishes one work across conflicting profile genres.
+tibetan-mongolian-ner:
+  records: ['tcd:289214', 'tcd:289215']
+  authors: R. J. Barnett, Christian Faggionato, Marieke Meelen, Sargai Yunshaab, Tsering Samdrup, Nathan W. Hill and Hildegard Diemberger
+  title: Named Entity Recognition (NER) for Tibetan and Mongolian Newspapers
+  genre: preprint
+  source_state: publication unverified
+  note: Two OSF preprint witnesses. Keep both; no version of record established.
+transcription-elpis:
+  records: ['tcd:226846']
+  authors: Oliver Adams, Benjamin Galliot, Guillaume Wisniewski, Nicholas Lambourne, Ben Foley, Rahasya Sanders-Dwyer, Janet Wiles, Alexis Michaud, Séverine Guillaume, Laurent Besacier, Christopher Cox, Katya Aplonova, Guillaume Jacques and Nathan W. Hill
+  title: "User-Friendly Automatic Transcription of Low-Resource Languages: Plugging ESPnet into Elpis"
+  genre: conference paper
+  verified: true
+  published_edition: https://aclanthology.org/2021.computel-1.7
+  note: Workshop proceedings are the publication. The arXiv DOI identifies a separate witness.
+grouping-sounds:
+  records: ['tcd:262488', 'soas:419423']
+  authors: Johann-Mattis List, Nathan W. Hill, Frederic Blum and Cristian Juárez
+  note: Open Research Europe version 1 is identifiable; check the version history before selecting the reading witness.
+hill-2019-historical-phonology:
+  records: ['tcd:235488', 'soas:419853']
+  verified: true
+  authors: Nathan W. Hill
+  published_edition: https://doi.org/10.1017/9781316550939
+  note: Begin with a book spine and chapter maps once chapter boundaries and source files are pinned.
+medieval-tibeto-burman-iv:
+  records: ['tcd:262236', 'soas:330082']
+  verified: true
+  authors: Nathan W. Hill
+  genre: edited volume
+  published_edition: https://doi.org/10.1163/9789004233454
+  note: Sole editor. Treat authored chapters as independent works.
+trans-himalayan-linguistics:
+  records: ['tcd:222783', 'soas:421037']
+  verified: true
+  authors: Thomas Owen-Smith and Nathan W. Hill
+  genre: edited volume
+  published_edition: https://doi.org/10.1515/9783110310832
+  note: Joint editors. Treat authored chapters as independent works.
+evidential-systems:
+  records: ['tcd:267784', 'soas:343649']
+  authors: Lauren Gawne and Nathan W. Hill
+  genre: edited volume
+  note: Joint editors. Treat authored chapters as independent works.
+hill-review-tea-war:
+  records: ['tcd:257194', 'soas:419516']
+  verified: true
+  authors: Nathan W. Hill
+  published_edition: https://doi.org/10.1017/S0041977X23000435
+hill-2005-letter:
+  records: ['tcd:222793', 'soas:330557']
+  verified: true
+  authors: Nathan W. Hill
+  title: Once more on the letter འ
+  published_edition: https://soas-repository.worktribe.com/output/330557
+  source_state: extraction needs repair
+  note: Printed issue 28(2), 111–141. The profile titles use different representations of the letter.
+hill-2006-fox:
+  records: ['tcd:222794', 'soas:330613']
+  verified: true
+  authors: Nathan W. Hill
+  title: Tibetan vwa ‘fox’ and the sound change Tibeto-Burman *wa > Tibetan o
+  published_edition: https://sealang.net/archives/ltba/pdf/LTBA-29.2.79.pdf
+  source_state: usable
+  map: hill-2006-fox
+  note: Printed issue 29(2), 79–94. Argument ends on 90. The local typeset witness starts at 75 and is a separate edition.
+garrett-hill-2015-constituent-order:
+  records: ['tcd:223009', 'soas:420421']
+  verified: true
+  authors: Edward Garrett and Nathan W. Hill
+  published_edition: https://eprints.soas.ac.uk/20872/1/Hill%202015%20and%20Garrett%20NP.pdf
+  note: Both records refer to SOAS Working Papers in Linguistics 17 (2015), 35–48. The TCD year appears only in its citation.
+hill-2009-tibetan-initial:
+  records: ['soas:330443']
+  verified: true
+  authors: Nathan W. Hill
+  title: Tibetan ḥ- as a plain initial and its place in Old Tibetan phonology
+  published_edition: https://soas-repository.worktribe.com/output/330443
+  source_state: extraction needs repair
+  note: Title from the local printed witness 32(1), 115–140. The SOAS title field is empty.
+hill-tibetan-as-os:
+  records: ['tcd:235489', 'soas:420198']
+  title: Tibetan *-as > -os
+  authors: Nathan W. Hill
+  published_edition: https://hdl.handle.net/2262/102202
+  note: Institutional records agree on pages 163–173.
+hill-phags-pa:
+  records: ['tcd:222796', 'soas:330422']
+  authors: Nathan W. Hill
+  note: Institutional records agree on pages 183–205. Verify volume against the journal.
+hill-2012-las-nas-bas:
+  records: ['tcd:222716']
+  verified: true
+  authors: Nathan W. Hill
+  title: Tibetan -las, -nas and -bas
+  published_edition: https://doi.org/10.1163/1960602812X00014
+  note: Corrects punctuation in parsed profile by using title and author in the published citation.
+hill-2010-yod-pa-red:
+  records: ['tcd:222799', 'soas:330367']
+  verified: true
+  authors: Nathan W. Hill
+  source_state: usable
+  map: hill-2010-yod-pa-red
+  published_edition: https://sealang.net/archives/ltba/pdf/LTBA-33.1.93.pdf
+  note: Short research note within the journal article class. Printed issue 33(1), 93–94.
+hill-2014-tibeto-burman-dz:
+  records: ['tcd:226850', 'soas:420920']
+  verified: true
+  authors: Nathan W. Hill
+  title: Tibeto-Burman *dz- > Tibetan z- and related proposals
+  published_edition: https://soas-repository.worktribe.com/output/420920/tibeto-burman-dz-tibetan-z-and-related-proposals
+  note: Matching bibliography, editors and pages 167–178 establish one chapter despite the blank SOAS profile title.

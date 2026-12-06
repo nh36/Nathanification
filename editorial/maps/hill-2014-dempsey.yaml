@@ -1,0 +1,218 @@
+version: 1
+source:
+  id: hill-2014-dempsey
+  title: Some Tibetan verb forms that violate Dempsey’s law
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Revue d’Études Tibétaines 29, 91–101
+  edition: https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_29_05.pdf
+  locator: pages
+  sha256: fc63c46aff43207a557bf51b93bb9b2028fc354af607aa2ce50908852a06c3fd
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  merger:
+    pages:
+    - 91
+    - 92
+    cue: Chinese cognates and the merger before velars
+  chronology:
+    pages:
+    - 92
+    - 92
+    cue: field and hunt
+  exceptions:
+    pages:
+    - 92
+    - 93
+    cue: unexpected e before a velar and the seṅ paradigm
+  rams:
+    pages:
+    - 93
+    - 94
+    cue: Old Tibetan Rāmāyaṇa passage
+  gśegs:
+    pages:
+    - 94
+    - 96
+    cue: Monguor, Balti and Lhasa evidence
+  ldeg:
+    pages:
+    - 96
+    - 99
+    cue: ldeg and ldig
+  closing:
+    pages:
+    - 98
+    - 99
+    cue: summary and paradigms
+  latin:
+    pages:
+    - 91
+    - 91
+    cue: n. 2 on Latin
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors:
+    - merger
+    - exceptions
+    statement: Why do certain Tibetan verb forms retain or display e before velars if Dempsey’s law applied?
+  law:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - merger
+    statement: Chinese comparisons motivate a Tibetan shift from e to i before velars and distinguish
+      it from an original distribution of i.
+  time:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - chronology
+    statement: 'Benedict’s palatalization precedes the merger in Hill’s account: the originally i-bearing
+      field palatalized, while hunt acquired i after the palatalization.'
+  exceptions:
+    kind: evidence
+    status: observed
+    attribution: Hill
+    anchors:
+    - exceptions
+    statement: Both nominal and verbal e-before-velar forms occur; the verbal patterns admit a paradigm-internal
+      explanation.
+  seng:
+    kind: hypothesis
+    status: argued
+    attribution: Hill
+    anchors:
+    - exceptions
+    statement: A present of the purification verb has a model in the vowel alternation of other verbs,
+      alongside independently attested alternative stems.
+  rams:
+    kind: evidence
+    status: argued
+    attribution: Hill
+    anchors:
+    - rams
+    statement: The Rams passage attests sñag forms. Hill treats later sñeg as the spread and reanalysis
+      of an analogical e-present, with the original o-imperative retained.
+  gsegs:
+    kind: hypothesis
+    status: conditional
+    attribution: Hill
+    anchors:
+    - gśegs
+    statement: Comparative and dialectal evidence has different force for the vowel and the root initial;
+      the reconstructed intermediate *gśigs is unattested.
+  ldeg:
+    kind: limitation
+    status: unresolved
+    attribution: Hill
+    anchors:
+    - ldeg
+    statement: The distribution of senses and attested forms leaves an ambiguous future and a gap in the
+      imperative.
+  conclusion:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - closing
+    - exceptions
+    statement: Hill concludes that four apparent verbal exceptions are analogical present formations that
+      replaced inherited i-presents. Several earlier forms are reconstructed and the nominal exceptions
+      remain outside this explanation.
+steps:
+- id: ordered
+  premises:
+  - law
+  target: time
+  relation: supports
+  reading: explicit
+  anchors:
+  - merger
+  - chronology
+  reasoning: The two attested i vowels come from different inputs. Palatalization required i while that
+    contrast still existed, before e became i.
+- id: prediction
+  premises:
+  - law
+  target: exceptions
+  relation: predicts
+  reading: explicit
+  anchors:
+  - merger
+  - exceptions
+  reasoning: The predicted absence of inherited e before velars makes the surviving forms an explanatory
+    problem.
+- id: analogy
+  premises:
+  - seng
+  - rams
+  target: conclusion
+  relation: supports
+  reading: explicit
+  anchors:
+  - exceptions
+  - rams
+  - closing
+  reasoning: A paradigm model and textual attestation independently make analogical renewal plausible.
+- id: comparative
+  premises:
+  - gsegs
+  - ldeg
+  target: conclusion
+  relation: qualifies
+  reading: reviewer_inference
+  anchors:
+  - gśegs
+  - ldeg
+  - closing
+  reasoning: The reconstructed cases leave different residual uncertainties; the paradigm summary must
+    be read with those qualifications.
+sequence:
+- anchors:
+  - merger
+  - chronology
+  nodes:
+  - question
+  - law
+  - time
+  function: Establish the merger and its ordering consequence.
+- anchors:
+  - exceptions
+  - rams
+  nodes:
+  - exceptions
+  - seng
+  - rams
+  function: State the problem and move into lexical and textual case studies.
+- anchors:
+  - gśegs
+  - ldeg
+  - closing
+  nodes:
+  - gsegs
+  - ldeg
+  - conclusion
+  function: Compare less decisive witnesses and assemble the paradigms.
+opening:
+  anchors:
+  - merger
+  - exceptions
+  nodes:
+  - law
+  - question
+ending:
+  anchors:
+  - closing
+  nodes:
+  - conclusion
+opening_to_ending: The opening makes e before velars a consequence to explain, and the final paradigms
+  present the proposed repairs case by case.

@@ -1,0 +1,57 @@
+version: 1
+source:
+  id: hill-2006-fox
+  title: Tibetan vwa ‘fox’ and the sound change Tibeto-Burman *wa > Tibetan o
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Linguistics of the Tibeto-Burman Area 29(2), 79–94
+  edition: https://sealang.net/archives/ltba/pdf/LTBA-29.2.79.pdf
+  locator: pages
+  sha256: 6bfbfc73d5581a58d84a8d4f863acff21c26ec38527da3105da5d319628ce154
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  setup: {pages: [79, 80], cue: Laufer, Benedict and Coblin}
+  initial: {pages: [80, 83], cue: ‘gutter’, ‘clear’ and ‘fox’}
+  expedition: {pages: [81, 82], cue: Prževalskij’s pronunciation statement omitted in French}
+  medial: {pages: [83, 88], cue: Dunhuang forms and three classes of evidence}
+  dialect-test: {pages: [85, 86], cue: ‘colt’ and ‘light’ compared with ‘fox’}
+  closed: {pages: [88, 89], cue: closed spellings in -dwags and dwangs}
+  transcriptions: {pages: [88, 88], cue: Chinese and Greek candidates for the name bod}
+  compound: {pages: [89, 90], cue: Coblin’s Dunhuang vo-dom and the English analogy}
+  residual: {pages: [90, 90], cue: ‘put on clothes’, ‘span’ and ‘tooth’}
+  notes: {pages: [82, 89], cue: notes 7, 12, 15 and 18 on witness details}
+nodes:
+  question: {kind: question, status: posed, attribution: Hill, statement: "What conditioned the change from Tibeto-Burman *wa to Tibetan o?", anchors: [setup, closed]}
+  benedict: {kind: hypothesis, status: reported, attribution: Paul Benedict, statement: Initial *wa was retained while medial *wa regularly became o., anchors: [setup]}
+  initial-v: {kind: claim, status: argued, attribution: Hill, statement: Old Tibetan vwa begins with v- and the other examples do not establish initial w- for Old Tibetan., anchors: [initial]}
+  travel-account: {kind: evidence, status: observed, attribution: Hill, statement: The Russian source used by Benedict through French gives phonetic instructions for the transcription that the French translation omits., anchors: [expedition]}
+  medial-w: {kind: claim, status: argued, attribution: Hill, statement: The written medial has phonetic standing in multiple Tibetan words., anchors: [medial]}
+  dialect-warrant: {kind: warrant, status: conditional, attribution: Hill, statement: A uvular reflex could indirectly preserve a historical difference from simple v-, though the comparison with ‘light’ makes this diagnostic equivocal., anchors: [dialect-test]}
+  syllable: {kind: hypothesis, status: conditional, attribution: Hill, statement: The change may have applied only in closed syllables., anchors: [closed, compound, residual]}
+  distribution: {kind: evidence, status: observed, attribution: Hill, statement: Confirmed medial examples in the set are open syllables. The two closed spellings lack corroborating dialectal medial w and have a possible graphic function., anchors: [closed]}
+  compound-evidence: {kind: evidence, status: observed, attribution: W. South Coblin, statement: A Dunhuang witness gives vo-dom alongside independent vwa and the later transparent compound vwa-dom., anchors: [compound]}
+  opaque-compound: {kind: hypothesis, status: conditional, attribution: Hill, statement: The opaque compound predates the sound change and the transparent one was subsequently renewed., anchors: [compound]}
+  possible-witness: {kind: limitation, status: unresolved, attribution: Hill, statement: The early Chinese and Greek transcriptions potentially bear on bod but differ in their diphthong and need interpretation., anchors: [transcriptions]}
+  residue: {kind: limitation, status: unresolved, attribution: Hill, statement: Three open syllables with o and proposed *wa etyma would require revised etymologies or refinement or rejection of the closed-syllable account., anchors: [residual]}
+  refutation: {kind: claim, status: argued, attribution: Hill, statement: Benedict’s specific initial–medial conditioning fails even if the closed-syllable hypothesis fails., anchors: [closed, residual]}
+steps:
+  - {id: check-transcription, premises: [travel-account], target: initial-v, relation: supports, reading: explicit, anchors: [expedition], reasoning: Read with the original transcription key, the form supports the interpretation of a fricative and loses its value as evidence for a stop. The written initial and other dialects supply independent support.}
+  - {id: bound-dialect-test, premises: [dialect-warrant], target: medial-w, relation: qualifies, reading: reviewer_inference, anchors: [dialect-test], reasoning: The indirect uvular evidence has narrower force than the direct dialectal attestations. This limitation has local scope.}
+  - {id: reject-premises, premises: [initial-v, medial-w], target: benedict, relation: challenges, reading: explicit, anchors: [closed], reasoning: The proposed onset exception is misidentified and several forms preserve genuine medial wa.}
+  - {id: condition-by-syllable, premises: [distribution], target: syllable, relation: supports, reading: explicit, anchors: [closed], reasoning: Establish the evidential status of apparent closed examples before generalizing from the distribution.}
+  - {id: explain-doublet, premises: [compound-evidence], target: opaque-compound, relation: supports, reading: explicit, anchors: [compound], reasoning: If the forms are inherited, a single root can show different outcomes in its two uses. The English example illustrates how the transparent compound could have been renewed.}
+  - {id: use-relative-order, premises: [opaque-compound], target: syllable, relation: supports, reading: explicit, anchors: [compound], reasoning: The compound offers a case for the proposed environment if the historical derivation is accepted.}
+  - {id: retain-residue, premises: [residue], target: syllable, relation: qualifies, reading: explicit, anchors: [residual], reasoning: Further comparative work would have to test the etyma and the conditioning independently.}
+  - {id: separate-results, premises: [initial-v, medial-w], target: refutation, relation: supports, reading: explicit, anchors: [residual], reasoning: The case against the earlier account rests on its own premises, independent of the fate of the successor account.}
+sequence:
+  - {anchors: [setup], nodes: [question, benedict], function: Trace the correspondence through its literature and divide the objection into two empirical questions.}
+  - {anchors: [initial, expedition], nodes: [travel-account, initial-v], function: Remove unattested examples, reread the cited expedition source and compare spoken forms with the Old Tibetan spelling.}
+  - {anchors: [medial, dialect-test, notes], nodes: [medial-w, dialect-warrant], function: Announce three lines of evidence, work through lexical displays and put transcription checks and additional witness material in notes.}
+  - {anchors: [transcriptions, closed, compound], nodes: [possible-witness, distribution, compound-evidence, opaque-compound, syllable], function: Turn from rejecting an explanation to evaluating a new environment with separate evidence.}
+  - {anchors: [residual], nodes: [residue, refutation], function: State the strongest counterevidence to the new proposal and return to what the first two sections established.}
+opening: {anchors: [setup], nodes: [question, benedict]}
+ending: {anchors: [residual], nodes: [syllable, residue, refutation]}
+opening_to_ending: The two disputed premises structure the first half and support the definite conclusion. The closed-syllable proposal has a separate evidential basis and retains an explicit comparative test at the end.

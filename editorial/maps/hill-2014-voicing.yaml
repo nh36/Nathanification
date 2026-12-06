@@ -1,0 +1,171 @@
+version: 1
+source:
+  id: hill-2014-voicing
+  title: A Note on Voicing Alternation in the Tibetan Verbal System
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Transactions of the Philological Society 112, 1–4
+  edition: https://doi.org/10.1111/1467-968X.12006
+  locator: pages
+  sha256: 8bfd5bf3c271d43beddd2d80b88bc4eb5c175ffd6ea79be873efb469f4cc6d73
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  conrady:
+    pages:
+    - 1
+    - 1
+    cue: Conrady, LaPolla, and take/took
+  triplet:
+    pages:
+    - 1
+    - 2
+    cue: Uray and the three-way pattern
+  full:
+    pages:
+    - 2
+    - 2
+    cue: example set (1)
+  partial:
+    pages:
+    - 2
+    - 3
+    cue: example sets (2)–(4)
+  scope:
+    pages:
+    - 3
+    - 3
+    cue: no overall relationship
+  note:
+    pages:
+    - 1
+    - 1
+    cue: n. 2 on transitive and intransitive labels
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors:
+    - conrady
+    statement: Can voicing be associated generally with transitivity in the Tibetan verb?
+  association:
+    kind: hypothesis
+    status: reported
+    attribution: Conrady and LaPolla as discussed by Hill
+    anchors:
+    - conrady
+    statement: A voiced transitive stem can be grouped with a voiced intransitive in a general account.
+  category:
+    kind: warrant
+    status: argued
+    attribution: Hill
+    anchors:
+    - conrady
+    - note
+    statement: Transitivity concerns a verb and its use; a phonological property of an individual stem
+      does not determine it.
+  three:
+    kind: evidence
+    status: observed
+    attribution: Hill
+    anchors:
+    - triplet
+    - full
+    statement: Some lexical sets have a voiced intransitive, an alternating transitive, and a voiceless
+      intransitive.
+  partial:
+    kind: evidence
+    status: observed
+    attribution: Hill
+    anchors:
+    - partial
+    statement: Partial sets attest each of the three pairwise combinations.
+  present:
+    kind: hypothesis
+    status: conditional
+    attribution: Hill
+    anchors:
+    - triplet
+    - full
+    statement: Voiceless intransitives appear related to the transitive present, as suggested by ablaut
+      and shared morphology.
+  conclusion:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - scope
+    statement: An explanation based on the voicing of transitive members must account for both intransitive
+      series.
+steps:
+- id: category-test
+  premises:
+  - category
+  target: association
+  relation: challenges
+  reading: explicit
+  anchors:
+  - conrady
+  reasoning: Individual transitive stems cannot be assigned separate transitivity values on the strength
+    of voicing.
+- id: full-pattern
+  premises:
+  - three
+  - partial
+  target: conclusion
+  relation: supports
+  reading: explicit
+  anchors:
+  - full
+  - partial
+  - scope
+  reasoning: Either intransitive series is possible and both can coexist with the same alternating verb.
+- id: morphology-test
+  premises:
+  - three
+  target: present
+  relation: supports
+  reading: explicit
+  anchors:
+  - triplet
+  - full
+  reasoning: Matching vowel and dental morphology provide diagnostics beyond initial voicing.
+sequence:
+- anchors:
+  - conrady
+  - note
+  nodes:
+  - question
+  - association
+  - category
+  function: Attribute the association, then separate stem form from syntactic classification.
+- anchors:
+  - triplet
+  - full
+  nodes:
+  - three
+  - present
+  function: Recover Uray’s complete pattern and give evidence for a privileged stem relation.
+- anchors:
+  - partial
+  - scope
+  nodes:
+  - partial
+  - conclusion
+  function: Present each partial combination and generalize over the full inventory.
+opening:
+  anchors:
+  - conrady
+  nodes:
+  - question
+  - association
+ending:
+  anchors:
+  - scope
+  nodes:
+  - conclusion
+opening_to_ending: The ending replaces a binary association with the requirement to explain two intransitive
+  series; the proposed morphological derivation is a separate, more tentative claim.

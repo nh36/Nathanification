@@ -1,0 +1,106 @@
+version: 1
+source:
+  id: hill-2010-yod-pa-red
+  title: A note on the phonetic evolution of yod-pa-red in Central Tibet
+  authors: Nathan W. Hill
+  genre: Sole-authored research note
+  venue: Linguistics of the Tibeto-Burman Area 33(1), 93–94
+  edition: https://sealang.net/archives/ltba/pdf/LTBA-33.1.93.pdf
+  locator: pages
+  sha256: 6ecbdafb9c7e8b600abb92afd98fa4be2bdd7279452edb92563a92e3baf53f19
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  written: {pages: [93, 93], cue: Sedláček’s newspaper corpus}
+  reduced: {pages: [93, 93], cue: frequency and syntactic position}
+  series: {pages: [93, 93], cue: displayed series from Sandberg to Tournadre}
+  dialect: {pages: [93, 93], cue: the 1956 and 1958 descriptions}
+  isogloss: {pages: [93, 94], cue: Miller’s retroflex diagnostic and the reported consonants}
+  source-notes: {pages: [93, 93], cue: notes 1–3 on tone, manuals and glottal stop}
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors: [written, reduced]
+    statement: How did the written source of the Central Tibetan copula and auxiliary acquire its modern pronunciation?
+  etymon:
+    kind: claim
+    status: argued
+    attribution: Earlier scholarship, with independent newspaper evidence adduced by Hill
+    anchors: [written]
+    statement: Inconsistent spellings for the modern pronunciation coexist with agreement on the earlier form yod-pa-red.
+  frequency:
+    kind: hypothesis
+    status: conditional
+    attribution: Hill
+    anchors: [reduced]
+    statement: Frequency and unstressed position probably contributed to the unexpected reduction.
+  forms:
+    kind: evidence
+    status: observed
+    attribution: Hill’s transcription of six named sources
+    anchors: [series, source-notes]
+    statement: Dated descriptions attest several pronunciations. The normalized transcriptions include analytical judgments about tone and glottal stops.
+  dialect-mixture:
+    kind: hypothesis
+    status: conditional
+    attribution: Hill
+    anchors: [dialect]
+    statement: Differences between the mid-century descriptions may reflect region and access to speakers.
+  retroflex:
+    kind: evidence
+    status: observed
+    attribution: Miller’s diagnostic as tested by Hill against the descriptions
+    anchors: [isogloss]
+    statement: Jin explicitly records retroflex affricates, and de Roerich and Phuntshok probably describe affricates as well.
+  limits:
+    kind: limitation
+    status: unresolved
+    attribution: Hill
+    anchors: [isogloss]
+    statement: The expected opposition in retroflex articulation fails to distinguish the two descriptions securely.
+steps:
+  - id: establish-baseline
+    premises: [etymon]
+    target: frequency
+    relation: motivates
+    reading: explicit
+    anchors: [written, reduced]
+    reasoning: The agreed etymon makes the degree of phonetic reduction a separate problem.
+  - id: challenge-date
+    premises: [forms]
+    target: dialect-mixture
+    relation: motivates
+    reading: explicit
+    anchors: [series, dialect]
+    reasoning: Hill finds the two-year difference in publication dates an unlikely interval for the whole change and offers a source-population explanation.
+  - id: test-diagnostic
+    premises: [retroflex]
+    target: limits
+    relation: supports
+    reading: explicit
+    anchors: [isogloss]
+    reasoning: The articulation reported for the putatively more conservative variety may also be affricate, weakening this independent test of the geographic distinction.
+  - id: bound-inference
+    premises: [limits]
+    target: dialect-mixture
+    relation: qualifies
+    reading: reviewer_inference
+    anchors: [dialect, isogloss]
+    reasoning: The note ends without settling the dialect account; the result also leaves the exact dating of the reduction open.
+sequence:
+  - anchors: [written, reduced]
+    nodes: [question, etymon, frequency]
+    function: Establish agreement on etymology and use it to expose a separate problem in pronunciation.
+  - anchors: [series, source-notes]
+    nodes: [forms]
+    function: Display the chronology of sources and put transcription assumptions and search limitations in notes.
+  - anchors: [dialect, isogloss]
+    nodes: [dialect-mixture, retroflex, limits]
+    function: Consider the apparent late change and end with the mixed result of the independent geographic diagnostic.
+opening: {anchors: [written, reduced], nodes: [question, etymon, frequency]}
+ending: {anchors: [isogloss], nodes: [limits]}
+opening_to_ending: The note turns an expected phonetic chronology into a source-comparability problem; the final test leaves the allocation of the 1956 and 1958 forms open.

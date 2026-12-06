@@ -1,0 +1,211 @@
+version: 1
+source:
+  id: hill-2022-ersuic
+  title: Two notes on Proto-Ersuic
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Cahiers de Linguistique Asie Orientale 51, 105–114
+  edition: https://doi.org/10.1163/19606028-bja10017
+  locator: pages
+  sha256: 8a9a1d2f3da6913db753deea30d78a9cfdf41d2186181e0c27919c5424e97c30
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  opening:
+    pages:
+    - 105
+    - 106
+    cue: Tosu and the evidential scope
+  kin:
+    pages:
+    - 106
+    - 109
+    cue: son and daughter
+  cloud:
+    pages:
+    - 109
+    - 109
+    cue: cloud and house
+  labial:
+    pages:
+    - 110
+    - 110
+    cue: frog, thin, bee and monkey
+  rounding:
+    pages:
+    - 111
+    - 112
+    cue: Table 3 and coda-conditioned rounding
+  late:
+    pages:
+    - 111
+    - 111
+    cue: fire, this year and possible dissimilation
+  end:
+    pages:
+    - 111
+    - 111
+    cue: Conclusion
+  note:
+    pages:
+    - 107
+    - 107
+    cue: n. 5 on reconstruction notation
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors:
+    - opening
+    statement: Can a reconstruction that includes Tosu improve the relative history of Ersuic vowels?
+  scope:
+    kind: limitation
+    status: argued
+    attribution: Hill
+    anchors:
+    - opening
+    statement: The paper confines itself to evidence used by Yu plus Tosu and uses external cognates to
+      motivate continuity.
+  kin:
+    kind: evidence
+    status: argued
+    attribution: Hill
+    anchors:
+    - kin
+    statement: The kin forms and their external parallels favour lexical continuity over an account requiring
+      reversion or an otherwise unsupported lexical doublet.
+  shift:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - kin
+    - cloud
+    statement: Cloud and house support a shared development of earlier *-im to *-am.
+  labial:
+    kind: evidence
+    status: argued
+    attribution: Hill
+    anchors:
+    - labial
+    statement: Frog and thin remove a need for reversion in those items; bee and monkey constrain the
+      conditioning of changes near labials.
+  rounding:
+    kind: hypothesis
+    status: conditional
+    attribution: Hill
+    anchors:
+    - rounding
+    statement: Coda-conditioned developments motivate a proposed account of certain rounded vowels.
+  residue:
+    kind: limitation
+    status: unresolved
+    attribution: Hill
+    anchors:
+    - labial
+    - late
+    statement: The treatment leaves unresolved comparisons and the conditioning of a putative late e-to-i
+      change.
+  end:
+    kind: claim
+    status: conditional
+    attribution: Hill
+    anchors:
+    - end
+    statement: A common development precedes independent brightening in Tosu and Lizu-Ersu; other proposed
+      developments receive different levels of confidence.
+steps:
+- id: economy
+  premises:
+  - kin
+  target: shift
+  relation: motivates
+  reading: reviewer_inference
+  anchors:
+  - kin
+  - cloud
+  reasoning: The kin-word analysis makes a common-change account worth testing; cloud and house bear more
+    directly on the specific ending.
+- id: test-conditioning
+  premises:
+  - labial
+  target: end
+  relation: qualifies
+  reading: explicit
+  anchors:
+  - labial
+  - end
+  reasoning: The lexical distributions restrict the environment in which a brightening explanation is
+    needed.
+- id: order
+  premises:
+  - shift
+  - labial
+  target: end
+  relation: supports
+  reading: reviewer_inference
+  anchors:
+  - cloud
+  - labial
+  - end
+  reasoning: The shared innovation and the distinct later developments are premises of the relative historical
+    account.
+- id: open-problems
+  premises:
+  - residue
+  - rounding
+  target: end
+  relation: qualifies
+  reading: explicit
+  anchors:
+  - rounding
+  - late
+  - end
+  reasoning: Proposed coda-conditioned developments and leftover forms do not establish the conditioning
+    of the late changes.
+sequence:
+- anchors:
+  - opening
+  nodes:
+  - question
+  - scope
+  function: Situate the disagreement in the history of the available data and bound the test.
+- anchors:
+  - kin
+  - cloud
+  nodes:
+  - kin
+  - shift
+  function: Use kin terms to pose the continuity problem and other forms to test the inherited ending.
+- anchors:
+  - labial
+  - late
+  - end
+  nodes:
+  - labial
+  - residue
+  - end
+  function: Test conditioning, record residual cases and close with a graded chronology.
+- anchors:
+  - rounding
+  nodes:
+  - rounding
+  function: The third data table follows the conclusion, although its evidence belongs to the preceding
+    reasoning.
+opening:
+  anchors:
+  - opening
+  nodes:
+  - question
+  - scope
+ending:
+  anchors:
+  - end
+  nodes:
+  - end
+  - residue
+opening_to_ending: The ending answers the historical question made possible by admitting Tosu, while deferring
+  unresolved subgroup and conditioning questions.

@@ -1,0 +1,76 @@
+functions:
+  refute-explanation: Discriminate against an established account using its expected results.
+  introduce-unexpected-attestation: Present a form that changes what an explanation must account for.
+  compare-reconstructions: Compare alternative reconstructed forms or histories against the same evidence.
+  relative-chronology: Establish which change presupposes another.
+  distinguish-analogy: Discriminate between regular development and analogical remodeling.
+  handle-counterexample: Delimit an apparent counterexample and assess what it actually tests.
+  test-evidential-sufficiency: State why an observation does not settle a stronger interpretation.
+  limit-conclusion: Make the strength or domain of a conclusion explicit.
+precedents:
+  - id: incompatible-effects
+    work: hill-2016-stop-coda
+    step: voicing
+    functions: [refute-explanation, test-evidential-sufficiency]
+    move: State the direction of change predicted by the proposed coda, then compare it with the Tibetan distribution.
+    preserve: Distinguish the claim about a shared source from the independent question of whether an earlier Chinese coda existed.
+  - id: predicted-repair
+    work: hill-2019-ablaut
+    step: test-repair
+    functions: [refute-explanation, distinguish-analogy]
+    move: Give the analogical repair its own expected output before comparing that output with the attested pattern.
+    preserve: Specify the direction of analogy and keep the early attestations distinct from later paradigm evidence.
+  - id: text-and-paradigm
+    work: hill-2014-dempsey
+    step: analogy
+    functions: [introduce-unexpected-attestation, distinguish-analogy]
+    move: Name the expected regular outcome, locate the exceptional textual form, and then show the independent paradigm that could remodel the present.
+    preserve: Keep the attested form, expected form, and proposed modeled form distinct.
+  - id: ordered-environment
+    work: hill-2014-dempsey
+    step: ordered
+    functions: [relative-chronology]
+    move: Pair cognate sets whose conditioning would look identical after the merger and show which set must have escaped the earlier change.
+    preserve: Report the chronological inference at the level supported by the conditioning and etymologies.
+  - id: competing-vowels
+    work: hill-2014-dempsey
+    step: comparative
+    functions: [compare-reconstructions, test-evidential-sufficiency]
+    move: Separate dialect and comparative clues that survive under multiple explanations from evidence that actually distinguishes the alternatives.
+    preserve: Retain the unattested status of the reconstructed form and the uncertain contribution of individual sources.
+  - id: lexical-residue
+    work: hill-2022-ersuic
+    step: test-conditioning
+    functions: [handle-counterexample, limit-conclusion]
+    move: Compare original and secondary vowels before asking whether a lexical item contradicts the proposed conditioning.
+    preserve: Carry genuinely unresolved forms into the later discussion with their original qualifications.
+  - id: shared-and-later
+    work: hill-2022-ersuic
+    step: order
+    functions: [compare-reconstructions, relative-chronology, limit-conclusion]
+    move: Separate the evidence for a shared earlier shift from the clues for later developments in the daughter languages.
+    preserve: Keep the timing and conditioning of later shifts provisional at the level of each proposed change.
+  - id: third-category
+    work: hill-2014-voicing
+    step: full-pattern
+    functions: [refute-explanation, handle-counterexample, limit-conclusion]
+    move: Present the fullest paradigm before testing the partial patterns and draw the general conclusion at the same scope as the original claim.
+    preserve: Retain the individual voicing associations that survive the rejection of a general one-to-one relationship.
+  - id: overlapping-factors
+    work: hill-requests
+    step: against-single-factor
+    functions: [handle-counterexample, test-evidential-sufficiency]
+    move: Choose contrasting examples that put proposed conditioning factors in different combinations and separate the diagnostic result from residual ambiguity.
+    preserve: Keep the ambiguity of individual examples and the two-factor hypothesis at their distinct evidential levels.
+  - id: deferred-alternative
+    work: hill-requests
+    step: switch-reference
+    functions: [test-evidential-sufficiency, limit-conclusion]
+    move: Identify the wider analysis a reader might propose and state exactly which additional comparison would be needed to evaluate it.
+    preserve: Treat switch reference as a possible wider account, outside what the one-text sample establishes.
+  - id: dating-versus-provenance
+    work: hill-2010-yod-pa-red
+    step: test-diagnostic
+    functions: [handle-counterexample, test-evidential-sufficiency, limit-conclusion]
+    move: Test a source-provenance explanation with an independent linguistic distinction and report when it fails to resolve the problem.
+    preserve: Keep publication date, date of linguistic change and regional identification distinct.

@@ -23,6 +23,7 @@ dependencies = [
     # Data processing
     "pyyaml>=6.0",
     "orjson>=3.9.0",
+    "lxml>=4.9",
     
     # CLI
     "click>=8.1.0",
