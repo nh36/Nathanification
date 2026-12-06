@@ -9,6 +9,9 @@ reviews:
   hill-2013-laufer:
     dimensions: [edition, passages, scholarship, confidence, apparatus, paragraphs, sentences, connections]
     reading: MULTIDIMENSIONAL_READING.md#one-correction-across-three-scales
+  hill-2015-chinese-transcription:
+    dimensions: [edition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
+    reading: MULTIDIMENSIONAL_READING.md#what-a-parallel-display-can-test
   hill-2016-black-headed:
     dimensions: [edition, passages, apparatus, paragraphs, sentences, connections]
     reading: MULTIDIMENSIONAL_READING.md#a-formula-reversed-not-a-lexeme-repeated
@@ -24,3 +27,6 @@ reviews:
   hill-2023-causative-allomorph:
     dimensions: [edition, passages, evidence, scholarship, confidence, apparatus, paragraphs, sentences, connections]
     reading: MULTIDIMENSIONAL_READING.md#from-a-paradigm-to-independent-textual-evidence
+  hill-2023-transcription:
+    dimensions: [edition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
+    reading: MULTIDIMENSIONAL_READING.md#what-a-parallel-display-can-test

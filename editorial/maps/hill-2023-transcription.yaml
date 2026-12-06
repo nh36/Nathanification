@@ -47,7 +47,10 @@ anchors:
     pages:
     - 48
     - 49
-    cue: Baxter and Indological columns in Table 2
+    cue: Baxter and Indological columns in Tables 2 and 3
+  book-comparisons:
+    pages: [41, 41]
+    cue: many-to-one mappings and one-to-many mappings
 nodes:
   question:
     kind: question

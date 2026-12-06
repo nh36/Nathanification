@@ -31,6 +31,7 @@ functions:
   change-subject-to-change-burden: Use a shift in grammatical subject to move from reporting an earlier judgment to assessing concrete evidence.
   use-two-orders-for-two-tasks: Present how a reconstruction is reached separately from the forward sequence it predicts.
   qualify-inside-the-transition: State the limit of the mechanism while the prose carries its useful result into the next stage.
+  test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
 precedents:
   - id: incompatible-effects
     work: hill-2016-stop-coda
@@ -338,3 +339,15 @@ precedents:
     functions: [test-collateral-predictions, refute-explanation]
     move: Give an independent prediction for a form beyond the domain of a proposed analogical repair.
     preserve: Refuting the unconditioned change does not establish the new environment without the paradigm argument.
+  - id: separate-views-of-one-ode
+    work: hill-2015-chinese-transcription
+    passage: display
+    functions: [test-change-with-parallel-renderings, design-evidence-display]
+    move: Show one connected passage in separately labeled views for script, historical phonology and interpretation.
+    preserve: Complementary outputs neither imply a single correct graphic analysis nor replace the historical witness.
+  - id: keep-categories-visible-through-a-notation-change
+    work: hill-2023-transcription
+    passage: end
+    functions: [test-change-with-parallel-renderings, design-evidence-display]
+    move: Align old and new notations against the same text and translation so readers can judge the scale of the change.
+    preserve: A worked comparison demonstrates visible differences, not measured gains in usability.
