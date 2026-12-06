@@ -1,6 +1,6 @@
 # Lhasa Tibetan predicates (English translation)
 
-[Map](../maps/yukawa-hill-lhasa-predicates.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/yukawa-hill-lhasa-predicates.yaml) · [Precedents](../precedents.yaml) · [Version 2 prose reading](yukawa-hill-lhasa-predicates-prose.md)
 
 **Witness and roles.** The published chapter (2017, pp. 187–224; DOI `10.1515/9783110473742-007`) names Yasutoshi Yukawa as author and Nathan W. Hill as translator. The opening note also credits Ulatus and states that the editors incorporated selected material from the 1971 predecessor into the translation of its 1975 revision. The local scan `Yukawa 1975 Chibettogo no jutsugol.pdf` (SHA-256 `a332f6b1a25f4c91099ba4cc13a7352ea716797e9da37b9f49acc3a257d56cbe`) breaks off in the infinitival section; the 1971 scan `Yukawa 1971 Outline of Tibetan predicates.pdf` (SHA-256 `4762ee93ac0b1c2216b17f0f570bec4517c94832e0e36ecd5b2c1b183a80f078`) supplies a parallel ending. The local English `Yukawa 1975 final.pdf` is a production file, not a scan of the Japanese publication. The source comparisons here are local spot checks, not an alignment or a claim that late English passages are absent from the complete 1975 text.
 

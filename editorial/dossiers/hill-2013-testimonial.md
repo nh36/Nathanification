@@ -1,6 +1,6 @@
 # ḥdug as a testimonial marker in Classical and Old Tibetan
 
-[Map and edition pin](../maps/hill-2013-testimonial.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2013-testimonial.yaml) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2013-testimonial-prose.md)
 
 The pinned witness is the eScholarship issue PDF, with a repository cover before the printed article (*Himalayan Linguistics* 12(1), 1–16, 2013). The offprint in the published folder differs in bytes; the argument and examples are read on the pinned folios. On p. 2 both displays are captioned Table 1 although the prose calls the second Table 2. The first describes the modern copulas and the second the modern conjugation, neither the historical paradigm.
 

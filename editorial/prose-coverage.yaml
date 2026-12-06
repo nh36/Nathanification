@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2013-testimonial
-  witness: corpus/06 work published/2013 hdug in classical/hdug in classical.pdf
-  sha256: 88b4f12fc83ad54431135e79e7abe397654be1b113ba6ed74d5cf6ec3436e724
-  locus: Printed pp. 1–16 after the repository cover; not the published-folder offprint.
-  remaining: Read how speaker access, temporal depth and increasing rarity change the strength of each historical claim.
+  map: evidential-systems
+  witness: corpus/07 final published/Hill bk 2017 with Gawne Evidential systems.pdf
+  sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
+  locus: Full volume, with separate chapter-level records.
+  remaining: Read the editors’ collective framing, sequencing, cross-chapter navigation and apparatus at book scale without assigning contributors’ prose to the editors.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -110,6 +110,14 @@ records:
   hill-gawne-2017-evidentiality:
     status: substantially complete
     reading: dossiers/hill-gawne-2017-evidentiality-prose.md
+    sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
+  hill-2013-testimonial:
+    status: substantially complete
+    reading: dossiers/hill-2013-testimonial-prose.md
+    sha256: 88b4f12fc83ad54431135e79e7abe397654be1b113ba6ed74d5cf6ec3436e724
+  yukawa-hill-lhasa-predicates:
+    status: substantially complete
+    reading: dossiers/yukawa-hill-lhasa-predicates-prose.md
     sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
   hill-2014-kuki-chin:
     status: substantially complete
