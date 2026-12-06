@@ -1,6 +1,6 @@
 # Central Asiatic Journal 57(1–2): Special Tangut Edition
 
-[Map](../maps/solonin-hill-2014-tangut-issue.yaml) · [Publisher](https://www.harrassowitz-verlag.de/titel_975.ahtml) · [Published front-matter record](https://www.jstor.org/stable/10.13173/centasiaj.57.2014.fm)
+[Map](../maps/solonin-hill-2014-tangut-issue.yaml) · [Version 2 issue reading](solonin-hill-2014-tangut-issue-prose.md) · [Publisher](https://www.harrassowitz-verlag.de/titel_975.ahtml) · [Published front-matter record](https://www.jstor.org/stable/10.13173/centasiaj.57.2014.fm)
 
 The publisher identifies Solonin and Hill as co-editors and labels the issue 2014, despite the publisher PDF's 2015 copyright. Popova's biography and all fourteen subsequent thematic papers match the official contents. The pinned witness is an assembly of the publisher contents and the corresponding local production files in issued order, not the typeset journal. Printed pages below identify order, not draft pagination. The publisher front matter describes editorial groupings and the gathering at SOAS organized by Hill; this evidences editorial activity, not individual attribution of unsigned framing or another author's article. The separately listed regular book reviews and editor's note fall outside the assembled thematic section and are not treated as contributions by the guest editors.
 

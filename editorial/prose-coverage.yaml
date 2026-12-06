@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: solonin-hill-2014-tangut-issue
-  witness: outputs/reading/tangut-issue/caj57-production-assembled.pdf
-  sha256: ace9f907ed1a6a6a81dd312b5a8ce17acb8118f833ff47e3707e68aecce87030
-  locus: Publisher contents and composite production leaves, not typeset journal pagination.
-  remaining: Read cross-paper progression at issue scale; separate credited editorial acts, unsigned framing and contributor prose.
+  map: baley-hill-caldwell-2023-buddhist-transcriptions
+  witness: corpus/07 final published/Baley, Caldwell, and Hill 2023 Buddhist.pdf
+  sha256: 8e85f0287b7cfdd4a6484234e9b342b3d6a0562c9b6e460b465b774f69036a38
+  locus: Published data paper, article pp. 1–8.
+  remaining: Read how records become admissible for one inference but not another, preserving separate project and drafting credits.
 records:
+  solonin-hill-2014-tangut-issue:
+    status: substantially complete
+    reading: dossiers/solonin-hill-2014-tangut-issue-prose.md
+    sha256: ace9f907ed1a6a6a81dd312b5a8ce17acb8118f833ff47e3707e68aecce87030
   hill-2015-tangut-review:
     status: substantially complete
     reading: dossiers/hill-2015-tangut-review-prose.md
