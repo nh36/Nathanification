@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: list-et-al-2017-vowel-purity
-  witness: corpus/07 final published/List et al 2017 vowel purit.pdf
-  sha256: 4bd240c5f2320178a1d64df83a68e4b70b004125061cbb63fc33584e2884a147
-  locus: Publisher PDF, article pp. 1–17.
-  remaining: Read the uneven evidential force of network fit, direct and indirect rhyming and shuffled controls, preserving the explicit contribution statement.
+  map: hahn-hill-2008-tibetan-morphology
+  witness: corpus/07 final published/Hill tr 2009 Translation of Hahn 1973, Foundational questions of Tibetan morphology.pdf
+  sha256: 4a101710fcf7a416ff6e43132c85e296dc41ab63632cd3212b629568cbf8168f
+  locus: English journal scan, printed pp. 3–19; wrapper names the German source.
+  remaining: Read Hahn’s argumentative progression separately from English realization; locate the German original locally before identifying any translator-specific choices.
 records:
+  list-et-al-2017-vowel-purity:
+    status: substantially complete
+    reading: dossiers/list-et-al-2017-vowel-purity-prose.md
+    sha256: 4bd240c5f2320178a1d64df83a68e4b70b004125061cbb63fc33584e2884a147
   hill-list-2019-character-formation-graphs:
     status: substantially complete
     reading: dossiers/hill-list-2019-character-formation-graphs-prose.md

@@ -1,6 +1,6 @@
 # Vowel purity and rhyme evidence in Old Chinese reconstruction
 
-[Version 1 map](../maps/list-et-al-2017-vowel-purity.yaml) · Register work `tcd:222773`
+[Version 1 map](../maps/list-et-al-2017-vowel-purity.yaml) · [Version 2 prose reading](list-et-al-2017-vowel-purity-prose.md) · Register work `tcd:222773`
 
 **Edition and authorship.** Johann-Mattis List, Jananan Sylvestre Pathmanathan, Nathan W. Hill, Eric Bapteste and Philippe Lopez, *Lingua Sinica* 3 (2017), article 5, pp. 1–17, DOI `10.1186/s40655-017-0021-8`. The local publisher PDF, `corpus/07 final published/List et al 2017 vowel purit.pdf`, is pinned at `4bd240c5f2320178a1d64df83a68e4b70b004125061cbb63fc33584e2884a147`. Use article pages. Extraction misses cells and graphics; the rendered tables control. Fig. 3 is suited to pattern comparison, not individual character identification; its caption directs readers to a larger supplemental figure. The contribution statement (p. 16) credits data assembly to List and Hill, initiation and first draft to List, design of the tests to Lopez and Bapteste, implementation and execution to List and Pathmanathan, and final approval to all. Neither the method nor the closing prose is attributable to Hill individually on that evidence.
 
