@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2014-grammar-conditioned
-  witness: corpus/07 final published/Hill ar 2014 grammatically conditioned sound change.pdf
-  sha256: ad5560c71cf000da556deb3c18f27ffa702078b114755321c78f9e0742ab7dad
-  locus: Published pp. 211–229.
-  remaining: Read how the survey positions apparent exceptions, reconstructs possible analogical donors, and separates explanatory adequacy from a general rule.
+  map: hill-tibetan-as-os
+  witness: corpus/07 final published/Hill ar 2015 zos.pdf
+  sha256: 5deea5db0babca7a9e766e535eef01b3250f25c16e56c66635ce5ec55aac528b
+  locus: Issue offprint, printed pp. 165–175.
+  remaining: Read how the residue is produced by competing mechanisms and how the proposed developments are ordered under separate evidential constraints.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -127,6 +127,10 @@ records:
     status: substantially complete
     reading: dossiers/old-tibetan-inscriptions-prose.md
     sha256: 2c1cdebfea9ff13729cbe138cc3f5ae2f986d3aa0b603f2d58b9e66662cb9529
+  hill-2014-grammar-conditioned:
+    status: substantially complete
+    reading: dossiers/hill-2014-grammar-conditioned-prose.md
+    sha256: ad5560c71cf000da556deb3c18f27ffa702078b114755321c78f9e0742ab7dad
   hill-2014-kuki-chin:
     status: substantially complete
     reading: dossiers/hill-2014-kuki-chin-prose.md

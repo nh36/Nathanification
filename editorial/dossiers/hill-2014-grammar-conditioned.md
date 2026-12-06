@@ -1,6 +1,6 @@
 # Grammatically conditioned sound change
 
-[Map](../maps/hill-2014-grammar-conditioned.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2014-grammar-conditioned.yaml) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2014-grammar-conditioned-prose.md)
 
 **Witness.** Nathan W. Hill, *Language and Linguistics Compass* 8(6), 211–229 (2014), DOI `10.1111/lnc3.12073`. Local journal PDF `corpus/07 final published/Hill ar 2014 grammatically conditioned sound change.pdf`, SHA-256 `ad5560c71cf000da556deb3c18f27ffa702078b114755321c78f9e0742ab7dad`. Printed folios; argument through 225, then biography, notes and references. Font extraction is occasionally poor for phonetic and Greek notation; the diagnostic contrasts are recoverable.
 
