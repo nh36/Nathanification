@@ -1,6 +1,6 @@
 # Tibetan palatalization and the gy versus g.y distinction
 
-[Version 1 map](../maps/hill-2012-tibetan-palatalization.yaml) · Register work `tcd:222788` (`soas:330039`) · [Precedents](../precedents.yaml)
+[Version 1 map](../maps/hill-2012-tibetan-palatalization.yaml) · [Version 2 reading](hill-2012-tibetan-palatalization-prose.md) · Register work `tcd:222788` (`soas:330039`) · [Precedents](../precedents.yaml)
 
 **Edition and status.** Nathan W. Hill, “Tibetan palatalization and the gy versus g.y distinction,” in Nathan W. Hill (ed.), *Medieval Tibeto-Burman Languages IV* (Brill, 2012), 383–398, publication DOI `10.1163/9789004233454_014`. Pinned witness: `corpus/06 work published/2012 bk MTBL IV/MTBL complete text 157 full version.pdf`, SHA-256 `4c81187a8ba35f3cdd2b5aa3edecb9d13b2bd1b93f0ae264a571ead43f2c0a51`. It contains the complete signed chapter, with opening leaf unnumbered and following printed folios coinciding with PDF ordinals; pp. 396–398 contain its own references after the conclusion. This is the local assembled production witness, not a publisher PDF verified against those bytes. The same production volume supplies the [volume dossier](medieval-tibeto-burman-iv.md); a separately held contents file confirms chapter placement, not identity with the publisher text. Read letter forms, feature notation and especially subscribed Tibetan glyphs on the page: the text layer can lose the subscript or make different printed signs look identical.
 

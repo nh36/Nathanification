@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2012-tibetan-palatalization
-  witness: corpus/06 work published/2012 bk MTBL IV/MTBL complete text 157 full version.pdf
-  sha256: 4c81187a8ba35f3cdd2b5aa3edecb9d13b2bd1b93f0ae264a571ead43f2c0a51
-  locus: Numbered pp. 383–398 in the assembled production witness.
-  remaining: Compare the chapter's analysis of the graphic contrast with the sound-law inventory, and read the alternative analyses and exception handling in context.
+  map: hill-2013-bon-inaugural-issue
+  witness: outputs/reading/bon/jiabr-2013.pdf
+  sha256: 2daa2a35ea5e996405776092ebfa2a9386dda212d40a6c61fff982b27de0d02f
+  locus: Printed pp. 1–343 in the complete archived issue.
+  remaining: Analyze editorial framing and the progression among contributor sections, keeping editorial architecture and signed prose apart.
 records:
+  hill-2012-tibetan-palatalization:
+    status: substantially complete
+    reading: dossiers/hill-2012-tibetan-palatalization-prose.md
+    sha256: 4c81187a8ba35f3cdd2b5aa3edecb9d13b2bd1b93f0ae264a571ead43f2c0a51
   hill-2012-mirativity:
     status: substantially complete
     reading: dossiers/hill-2012-mirativity-prose.md
