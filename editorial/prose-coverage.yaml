@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2011-alternances
-  witness: corpus/07 final published/Hill ar 2011 Alternances entre ḥ et b en tibétain ancien et dans les langues tibétaines modernes.pdf
-  sha256: 871b8ec76ccc3357b87c5518a8f27f8c7ada9b5cb247db7074ebbe372d824494
-  locus: Printed pp. 115–122.
-  remaining: Read the progression from Old Tibetan examples to dialect controls and the limits of the proposed development; distinguish linguistic data from French exposition.
+  map: hill-2011-inventory
+  witness: corpus/07 final published/Hill ar 2011 Tibetan sound laws.pdf
+  sha256: a2cf22504e55c9e00f2a1a6ac8a60ab984a8b71880052f81553b4094197e6c2e
+  locus: Printed pp. 441–457.
+  remaining: Read the ordering of orthographic and historical sections, the evidential exceptions and the division of work between tables and prose; compare the local manuscript selectively.
 records:
+  hill-2011-alternances:
+    status: substantially complete
+    reading: dossiers/hill-2011-alternances-prose.md
+    sha256: 871b8ec76ccc3357b87c5518a8f27f8c7ada9b5cb247db7074ebbe372d824494
   hill-2010-yod-pa-red:
     status: substantially complete
     reading: dossiers/hill-2010-yod-pa-red-prose.md

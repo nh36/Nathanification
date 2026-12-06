@@ -1,6 +1,6 @@
 # Alternances entre ḥ et b en tibétain ancien et dans les langues tibétaines modernes
 
-[Map and published witness](../maps/hill-2011-alternances.yaml) · [Precedents](../precedents.yaml)
+[Map and published witness](../maps/hill-2011-alternances.yaml) · [Version 2 reading](hill-2011-alternances-prose.md) · [Precedents](../precedents.yaml)
 
 The pinned offprint is *Revue d’Etudes Tibétaines* 20, 115–122 (2011), with conclusions on 119–120. The French article combines manuscript transliteration, transcribed dialect data and translations of cited scholarship. Its spellings, phones and phonemes are not interchangeable.
 
