@@ -1,6 +1,6 @@
 # An Introduction to the text of the Newly Discovered Khrom chen Stele
 
-[Map](../maps/pa-tshab-hill-2007-khrom-chen.yaml) · `tcd:267995` / `soas:330461`
+[Map](../maps/pa-tshab-hill-2007-khrom-chen.yaml) · [Version 2 reading](pa-tshab-hill-2007-khrom-chen-prose.md) · `tcd:267995` / `soas:330461`
 
 **Edition and roles.** *The Tibet Journal* 32(3), Autumn 2007, 3–9. The first PDF leaf is the issue contents, which truncates the author's name; the article title page gives Pa tshab pa sangs dbang ’dus and separately credits Nathan Hill as translator. Witness: `Hill tr 2007 Translation of Pa tshab pa sangs dbang 'dus 1997, An introduction to the text of the newly discovered Khrom chen stele.pdf` in the local final holdings, SHA-256 `c8bc12e8090547c5524a0e06097fef9ddaffe6a39c3646fecfccf486af8274f3`. PDF leaves 2–8 correspond to 3–9. Page 3 cites the 1997 Tibetan source, *Bod ljongs zhib ’jug* 61.1, 10–18. This reading does not collate that publication, the copy, the photograph, or the stone. OCR is an aid, not evidence for individual readings.
 

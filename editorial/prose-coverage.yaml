@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: pa-tshab-hill-2007-khrom-chen
-  witness: "corpus/07 final published/Hill tr 2007 Translation of Pa tshab pa sangs dbang 'dus 1997, An introduction to the text of the newly discovered Khrom chen stele.pdf"
-  sha256: c8bc12e8090547c5524a0e06097fef9ddaffe6a39c3646fecfccf486af8274f3
-  locus: English journal scan, printed pp. 3–9.
-  remaining: Compare the find report, face transcriptions, warning about the copy, and signed translator’s note without assigning the report’s English syntax to either writer in isolation.
+  map: tsangyang-hill-fee-2008-love-poems
+  witness: corpus/07 final published/Hill tr 2008 with Fee, Translation of the Love poems of the sixth Dalai Lama.pdf
+  sha256: 9119550f3aa50b990fbb7bbd5191e3fcaba5254d160fff9abc3f77ce91d60715
+  locus: Facing-page selection, printed pp. 80–91.
+  remaining: Read the Tibetan and English spreads with attention to clause progression, shifts of voice and the limits of joint translator attribution.
 records:
+  pa-tshab-hill-2007-khrom-chen:
+    status: substantially complete
+    reading: dossiers/pa-tshab-hill-2007-khrom-chen-prose.md
+    sha256: c8bc12e8090547c5524a0e06097fef9ddaffe6a39c3646fecfccf486af8274f3
   hahn-hill-2008-tibetan-morphology:
     status: substantially complete
     reading: dossiers/hahn-hill-2008-tibetan-morphology-prose.md
