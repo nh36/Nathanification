@@ -1,6 +1,6 @@
 # The mythological incipit of the Rkong po inscription
 
-[Version 1 map](../maps/hill-2013-rkong-po-incipit.yaml) · Register work `tcd:222752` (`soas:329584`)
+[Version 1 map](../maps/hill-2013-rkong-po-incipit.yaml) · [Version 2 reading](hill-2013-rkong-po-incipit-prose.md) · Register work `tcd:222752` (`soas:329584`)
 
 Nathan W. Hill, “A new interpretation of the mythological incipit of the Rkong po inscription,” in Kurt Tropper and Cristina Scherrer-Schaub (eds.), *Tibetan Inscriptions* (Brill, 2013), 171–182. This is the interpretation chapter, not the separate article on the inscription’s orthography. The witness is `corpus/07 final published/Hill ch 2013 Rkong po incipit.pdf`, SHA-256 `de275b74d91aecb7bcf2f23dca29382eeb0ea197ec3aa42715da5fd7226626c1`. PDF leaves 4–15 correspond to printed pp. 171–182. The scan’s text layer is unreliable for Tibetan forms and some headings; the folios and diagnostic wording were checked against the printed layout at selected loci. This is a reading of the chapter, not a collation against the stone.
 

@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2013-rkong-po-incipit
-  witness: corpus/07 final published/Hill ch 2013 Rkong po incipit.pdf
-  sha256: de275b74d91aecb7bcf2f23dca29382eeb0ea197ec3aa42715da5fd7226626c1
-  locus: Printed pp. 171–182.
-  remaining: Follow how local grammatical readings license, and limit, the reconstruction of the petition's legal setting.
+  map: hill-2014-tibeto-burman-dz
+  witness: corpus/07 final published/Hill ch 2014 South FS offprint.pdf
+  sha256: 5bbbde7c1aaa688c83d4c9b22dc221765f81cf555dc5881d7cd907ac31e73821
+  locus: Printed pp. 167–178.
+  remaining: Read the chronological tests, the ordered paradigm derivation, and possible differences in the locally held corrected post-print witness.
 records:
+  hill-2013-rkong-po-incipit:
+    status: substantially complete
+    reading: dossiers/hill-2013-rkong-po-incipit-prose.md
+    sha256: de275b74d91aecb7bcf2f23dca29382eeb0ea197ec3aa42715da5fd7226626c1
   hill-2013-lumbini-black-headed:
     status: substantially complete
     reading: dossiers/hill-2013-lumbini-black-headed-prose.md
