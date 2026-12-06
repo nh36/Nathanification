@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-review-modern-tibetan-literature
-  witness: "corpus/07 final published/Hill rv 2010 Review of Hartley & Schiaffini-Vedani 2008, Modern Tibetan literature & social change.pdf"
-  sha256: c5f60862ecc2bf62ed73359302c4961f3ff7c48852211169737d142b655ed432
-  locus: Printed pp. 185–189 after the Project MUSE cover.
-  remaining: Read the scope of modern literature, the balance of linguistic and literary judgments, and the distinctions among author, editor and contributor voices.
+  map: hill-2005-write
+  witness: corpus/06 work published/2005 the verb to write/journal69.pdf
+  sha256: b85b04e2cf0186632cbb985c37e7e60148e2b804c5ce7216c94ca3b97c5c7f72
+  locus: Printed pp. 177–182, PDF leaves 4–9.
+  remaining: Read the scoped negative search, parallel root hypotheses and independent imperative diagnostic; distinguish editions quoted by Hill from his prose.
 records:
+  hill-review-modern-tibetan-literature:
+    status: substantially complete
+    reading: dossiers/hill-review-modern-tibetan-literature-prose.md
+    sha256: c5f60862ecc2bf62ed73359302c4961f3ff7c48852211169737d142b655ed432
   hill-review-himalayan-languages:
     status: substantially complete
     reading: dossiers/hill-review-himalayan-languages-prose.md

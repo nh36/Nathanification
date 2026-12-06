@@ -1,6 +1,6 @@
 # Hill’s review of Hartley and Schiaffini-Vedani, *Modern Tibetan Literature and Social Change*
 
-[Argument map](../maps/hill-review-modern-tibetan-literature.yaml) · [Register](../catalog/coverage.tsv) (`hill-review-modern-tibetan-literature`; `tcd:222763`, `tcd:267673`, `soas:330276`)
+[Argument map](../maps/hill-review-modern-tibetan-literature.yaml) · [Version 2 reading](hill-review-modern-tibetan-literature-prose.md) · [Register](../catalog/coverage.tsv) (`hill-review-modern-tibetan-literature`; `tcd:222763`, `tcd:267673`, `soas:330276`)
 
 **Citation and witness.** Nathan W. Hill. 2009 (issue date; the published copy has a 2010 copyright). Review of Lauran R. Hartley and Patricia Schiaffini-Vedani (eds.), *Modern Tibetan Literature and Social Change* (Duke University Press, 2008). *China Review International* 16(2): 185–189. [DOI](https://doi.org/10.1353/cri.2009.0051). `corpus/07 final published/Hill rv 2010 Review of Hartley & Schiaffini-Vedani 2008, Modern Tibetan literature & social change.pdf`, SHA-256 `c5f60862ecc2bf62ed73359302c4961f3ff7c48852211169737d142b655ed432`. The Project MUSE cover is followed by five printed journal pages (PDF 2–6). The review begins below the preceding review’s references on 185; Hill’s signature, biographical note, note 1 and references occupy the end of 189. The text is legible, but the extraction may render diacritics and punctuation non-diplomatically. The 2009/2010 dates identify the same publication, not two reviewed editions. Local proofs were not collated. Bare page numbers below refer to the review.
 
