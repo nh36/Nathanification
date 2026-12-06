@@ -36,6 +36,24 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: keep-a-recovered-argument-distinct-from-new-apparatus
+    work: nishi-hill-2016-written-burmese-ac
+    step: keep-a-recovered-argument-distinct-from-new-apparatus
+    functions: [audit-evidence-provenance, design-for-two-readings]
+    move: Retain earlier notes and label later additions so readers can both reconstruct the original argument and find subsequent comparisons.
+    preserve: The case for recovering the text and an editor's later work do not transfer authorship of the argument or translation.
+  - id: admit-witnesses-without-equalizing-their-evidential-burdens
+    work: hill-2013-bon-inaugural-issue
+    step: admit-witnesses-without-equalizing-their-evidential-burdens
+    functions: [design-for-two-readings, audit-evidence-provenance]
+    move: Keep institutional framing, participant testimony, historical studies and field observations distinguishable through attribution, order and genre labels.
+    preserve: The decision to present several kinds of evidence does not endorse them as equal grounds for a historical conclusion.
+  - id: preserve-the-option-to-revisit-a-pipeline-boundary
+    work: garrett-hill-2015-constraint-grammar
+    step: preserve-the-option-to-revisit-a-pipeline-boundary
+    functions: [separate-grammar-from-annotation, test-evidential-sufficiency]
+    move: Contrast a representation that commits immediately to a boundary with one that can carry lexical and category alternatives together.
+    preserve: A reason to revisit earlier decisions does not establish a measured gain in accuracy.
   - id: separate-the-source-of-an-attested-output-from-a-donor-branch
     work: hill-2026-tiger
     step: separate-the-source-of-an-attested-output-from-a-donor-branch

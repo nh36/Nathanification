@@ -87,6 +87,9 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | Central Asiatic Journal, Special Tangut Edition | [Editorial sequence and thematic production witnesses](solonin-hill-2014-tangut-issue.md) |
 | Newspaper named entity recognition | [Poster revisions, correction workflow and limits](barnett-et-al-2021-newspaper-ner.md) |
 | Words for ‘Tiger’ | [Chinese reconstruction and the provenance of a possible donor](hill-2026-tiger.md) |
+| Constraint Grammar POS-tagging | [Workshop paper, syllable representation and pipeline boundaries](garrett-hill-2015-constraint-grammar.md) |
+| Inaugural Bon Research issue | [Editorial remit, evidential regimes and field notes](hill-2013-bon-inaugural-issue.md) |
+| Nishi on Written Burmese *-ac* | [Comparative tests and Hill's separately marked editorial notes](nishi-hill-2016-written-burmese-ac.md) |
 | The Contribution of Tangut to Trans-Himalayan Comparative Linguistics | [Review article and comparative extension](hill-2015-tangut-review.md) |
 | Latin h- and Tibetan འ ḥ | [Reply: concession, comparison and historical inference](hill-latin-h.md) |
 | Word families, allofams, and the comparative method | [Seven diagnoses and explanatory costs](fellner-hill-2019-allofams.md) |

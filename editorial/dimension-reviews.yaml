@@ -910,6 +910,27 @@ reviews:
       standard: 1
       sha256: 679194ad1d77d785ba1df3f887262930877c7484858f6627a6301379eb41fe0a
       judgment: Sequence continuity, translation credit, historical frame, lyric syntax and anthology apparatus assessed against the bilingual publication.
+  nishi-hill-2016-written-burmese-ac:
+    dimensions: *all
+    reading: dossiers/nishi-hill-2016-written-burmese-ac.md
+    completion:
+      standard: 1
+      sha256: a884ec830fc56e45604a7ac85b8e36d1bbf9efad092da8d79f43765b0a1e6d23
+      judgment: Original versus edition roles, spelling and comparative tests, differentiated confidence and source-critical use of annotations assessed.
+  hill-2013-bon-inaugural-issue:
+    dimensions: *all
+    reading: dossiers/hill-2013-bon-inaugural-issue.md
+    completion:
+      standard: 1
+      sha256: 2daa2a35ea5e996405776092ebfa2a9386dda212d40a6c61fff982b27de0d02f
+      judgment: Editorial remit and attribution, contribution order, distinct witnesses, historical scales and field-note close assessed on the archived full issue.
+  garrett-hill-2015-constraint-grammar:
+    dimensions: *all
+    reading: dossiers/garrett-hill-2015-constraint-grammar.md
+    completion:
+      standard: 1
+      sha256: d1eb18e06fdd37e245a979a08b342424a29bc9e48aef41613b52ba447646771d
+      judgment: Workshop identity, mapping of rule representations, old metrics, concrete wordhood tests and future motivation assessed.
   hill-2026-tiger:
     dimensions: *all
     reading: dossiers/hill-2026-tiger.md
@@ -950,8 +971,8 @@ reviews:
     reading: dossiers/clackson-hill-working-with-dead-languages.md
     completion:
       standard: 1
-      sha256: df3ce8f6d3f3715fcd72846a0c73d81bdcd83cedcc168fb895e40f5ce8c648c9
-      judgment: Documentation types, philology, phonological access, internal and external distribution, and digital-corpus limitations assessed on complete second proof.
+      sha256: e8899afe7752a3b89299a20c3eb29a843ebf98fc292c157ef2bb20b06b74f653
+      judgment: Documentation types, philology, phonological access, internal and external distribution, and digital-corpus limitations assessed on the final chapter and collated against V2.
   hill-2023-transcription:
     dimensions: *all
     reading: dossiers/chinese-transcription.md#2023-compatible-notation-for-middle-chinese-categories
