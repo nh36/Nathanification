@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: list-forkel-hill-2022-trimmed-alignments
-  witness: outputs/reading/lchange/trimmed-alignments.pdf
-  sha256: f2516f5b964957f1e9c437ccfba42c7529f9fea83f01f63eaf6dce71850004a4
-  locus: Printed pp. 89–96.
-  remaining: Distinguish columns retained for prediction, cases not attempted, and consequences for historical reconstruction.
+  map: list-hill-foster-2019-rhyme-judgments
+  witness: corpus/07 final published/Hill ar 2019 with List and Foster OC rhyme.pdf
+  sha256: 8c7874871d08d91e619fc614760b1d4c1ec3ffbf9ab694810125fc69f80604b7
+  locus: Printed pp. 26–43.
+  remaining: Read how alternative annotations are compared without converting encoding convenience into a rhyme judgment.
 records:
+  list-forkel-hill-2022-trimmed-alignments:
+    status: substantially complete
+    reading: dossiers/list-forkel-hill-2022-trimmed-alignments-prose.md
+    sha256: f2516f5b964957f1e9c437ccfba42c7529f9fea83f01f63eaf6dce71850004a4
   list-et-al-2024-grouping-sounds:
     status: substantially complete
     reading: dossiers/list-et-al-2024-grouping-sounds-prose.md
