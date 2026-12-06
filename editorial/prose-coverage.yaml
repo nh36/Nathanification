@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: baley-hill-caldwell-2023-buddhist-transcriptions
-  witness: corpus/07 final published/Baley, Caldwell, and Hill 2023 Buddhist.pdf
-  sha256: 8e85f0287b7cfdd4a6484234e9b342b3d6a0562c9b6e460b465b774f69036a38
-  locus: Published data paper, article pp. 1–8.
-  remaining: Read how records become admissible for one inference but not another, preserving separate project and drafting credits.
+  map: barnett-et-al-2021-newspaper-ner
+  witness: outputs/reading/ner/v2.pdf
+  sha256: 6bde4adce198db6a35512b1297ab3775757577daeab77064aea13bec573daa0f
+  locus: Revision 2, one A0 poster leaf; compare revision 1 in the same directory.
+  remaining: Read panel-order logic, category disambiguation and limits of experimental evidence; align both poster revisions without individual author attribution.
 records:
+  baley-hill-caldwell-2023-buddhist-transcriptions:
+    status: substantially complete
+    reading: dossiers/baley-hill-caldwell-2023-buddhist-transcriptions-prose.md
+    sha256: 8e85f0287b7cfdd4a6484234e9b342b3d6a0562c9b6e460b465b774f69036a38
   solonin-hill-2014-tangut-issue:
     status: substantially complete
     reading: dossiers/solonin-hill-2014-tangut-issue-prose.md
