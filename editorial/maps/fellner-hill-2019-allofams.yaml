@@ -1,0 +1,156 @@
+version: 1
+source:
+  id: fellner-hill-2019-allofams
+  title: Word families, allofams, and the comparative method
+  authors: Hannes A. Fellner and Nathan W. Hill
+  genre: Coauthored comparative-method article
+  venue: Cahiers de Linguistique Asie Orientale 48, 91–124
+  edition: https://doi.org/10.1163/19606028-04802001
+  locator: pages
+  sha256: 7501ec3a5dab390aa6ae5131c888a5cdb58d2996f6da9a41a99f9fa6bf9994a4
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  opening:
+    pages:
+    - 91
+    - 97
+    cue: Introduction
+  taxonomy:
+    pages:
+    - 97
+    - 98
+    cue: Seven types of allofams
+  examples:
+    pages:
+    - 98
+    - 108
+    cue: Overlooked sound laws
+  closing:
+    pages:
+    - 108
+    - 110
+    cue: one by one
+  appendix:
+    pages:
+    - 110
+    - 118
+    cue: a précis of the comparative method
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Fellner and Hill
+    anchors:
+    - opening
+    statement: Does allofamy name a methodological innovation needed for Trans-Himalayan historical
+      comparison?
+  cover:
+    kind: hypothesis
+    status: reported
+    attribution: Matisoff as quoted by Fellner and Hill
+    anchors:
+    - taxonomy
+    statement: Allofamy groups formally and semantically similar forms, with synchronic relations that
+      can reflect disparate historical processes or accidental resemblance.
+  taxonomy:
+    kind: claim
+    status: argued
+    attribution: Fellner and Hill
+    anchors:
+    - taxonomy
+    - examples
+    statement: Matisoff's three sources and four additional sources provide seven historical or nonhistorical
+      explanations for the apparent variation.
+  cases:
+    kind: evidence
+    status: argued
+    attribution: Fellner and Hill
+    anchors:
+    - examples
+    statement: Cases from two traditions can be examined for independently recognizable mechanisms,
+      including overlooked sound changes and contamination.
+  conclusion:
+    kind: claim
+    status: argued
+    attribution: Fellner and Hill
+    anchors:
+    - closing
+    statement: Apparent allofams require a historical diagnosis case by case. The authors see no need
+      for a separate principle of allofamy.
+  reference:
+    kind: warrant
+    status: argued
+    attribution: Fellner and Hill
+    anchors:
+    - appendix
+    statement: The comparative method provides procedures against which proposed historical relationships
+      can be tested.
+steps:
+- id: springboard
+  premises:
+  - cover
+  target: taxonomy
+  relation: motivates
+  reading: explicit
+  anchors:
+  - taxonomy
+  reasoning: Matisoff himself recognizes multiple sources. The authors extend that division into a program
+    of historical diagnosis.
+- id: compare
+  premises:
+  - cases
+  target: taxonomy
+  relation: supports
+  reading: explicit
+  anchors:
+  - examples
+  reasoning: Comparison across two research traditions supplies cases for evaluating each category.
+- id: consequence
+  premises:
+  - taxonomy
+  - cases
+  target: conclusion
+  relation: supports
+  reading: explicit
+  anchors:
+  - closing
+  reasoning: If identifiable mechanisms explain the apparent variation, allofamy adds no explanatory
+    mechanism to these cases.
+sequence:
+- anchors:
+  - opening
+  nodes:
+  - question
+  function: The opening introduces a methodological choice and reviews word families in two traditions.
+- anchors:
+  - taxonomy
+  - examples
+  nodes:
+  - cover
+  - taxonomy
+  - cases
+  function: The parent section defines and motivates seven categories before giving them individual
+    subsections.
+- anchors:
+  - closing
+  - appendix
+  nodes:
+  - conclusion
+  - reference
+  function: The conclusion states the comparative consequence. The appendix provides methodological
+    background.
+opening:
+  anchors:
+  - opening
+  nodes:
+  - question
+ending:
+  anchors:
+  - closing
+  nodes:
+  - conclusion
+opening_to_ending: The conclusion answers the initial methodological choice by replacing a cover category
+  with separate explanations for cases.

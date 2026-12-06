@@ -27,6 +27,7 @@ dependencies = [
     # CLI
     "click>=8.1.0",
     "rich>=13.0.0",
+    "markdown-it-py>=2.2",
     
     # Utilities
     "chardet>=5.0.0",

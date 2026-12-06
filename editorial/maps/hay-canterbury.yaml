@@ -1,0 +1,409 @@
+version: 1
+source:
+  id: hay-canterbury
+  title: Old English ‘hay’ and the scope of paradigmatic levelling
+  authors: Manuscript authors not stated in this file
+  genre: Research article draft
+  venue: caprWIP
+  edition: https://github.com/nh36/caprWIP/blob/c0d41cdb59a0e7d2de7f53cf7871c2f00bf58288/Germanic/articles/hay/DRAFT.md
+  locator: lines
+  sha256: 6acea75f48512efc357a1d4d85e314f8867644744eed04e5d478ca8fb6df98bb
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  orders:
+    lines:
+    - 28
+    - 56
+    cue: Did West Germanic gemination precede or follow the loss of final
+  motivation:
+    lines:
+    - 59
+    - 103
+    cue: Those treatments do not discuss the ninth-century Kentish
+  input:
+    lines:
+    - 105
+    - 170
+    cue: The present comparison investigates the consonantal reconstruction
+  replacement:
+    lines:
+    - 171
+    - 194
+    cue: The replacement supplies both nucleus and consonantal palatal
+  charter:
+    lines:
+    - 199
+    - 345
+    cue: The meadow context, probable *hegforde*, and *dei* favour
+  simplex:
+    lines:
+    - 346
+    - 455
+    cue: '## 2.2 Simplex forms'
+  hiatus:
+    lines:
+    - 458
+    - 577
+    cue: '## 3.1 Development to hiatus'
+  river:
+    lines:
+    - 578
+    - 660
+    cue: The strongest objection to final gliding is the oblique of ‘river’.
+  quantity:
+    lines:
+    - 665
+    - 747
+    cue: If the acute marks quantity, the contrast mildly favours
+  levelling:
+    lines:
+    - 750
+    - 838
+    cue: '## 4.1 Competing directions of levelling'
+  paradigm:
+    lines:
+    - 839
+    - 896
+    cue: The collected 123 occurrences yield no secure genitive or
+  scope:
+    lines:
+    - 897
+    - 971
+    cue: '## 4.3 The scope of levelling and the comparison with ‘glee’'
+  assessment:
+    lines:
+    - 972
+    - 1020
+    cue: Independent short quantity would distinguish the proposed
+  chronology:
+    lines:
+    - 1021
+    - 1123
+    cue: ‘Hay’ lacks the equivalent consonant-count test
+  ending:
+    lines:
+    - 1124
+    - 1155
+    cue: Within the consonantal reconstruction, early apocope derives
+  appendix:
+    lines:
+    - 1157
+    - 1170
+    cue: The array includes dependent glosses to show how readings are distributed
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Manuscript
+    anchors:
+    - orders
+    - motivation
+    statement: Do hay forms add an independent requirement to the early-apocope chronology?
+  input:
+    kind: limitation
+    status: conditional
+    attribution: Manuscript and Fulk
+    anchors:
+    - input
+    statement: The derivation presupposes a consonantal labial. Fulk disputes the input and related
+      labial history.
+  hiatus:
+    kind: claim
+    status: conditional
+    attribution: Manuscript
+    anchors:
+    - input
+    - hiatus
+    - ending
+    statement: On the stipulated input and early ordering, the unchanged direct stem reaches hiatus
+      *he.i.
+  replacement:
+    kind: hypothesis
+    status: reported
+    attribution: Ringe and Taylor as represented in the draft
+    anchors:
+    - replacement
+    statement: Before i-umlaut the protected stem replaces the direct stem and supplies both the nucleus
+      and palatal.
+  charter:
+    kind: evidence
+    status: observed
+    attribution: Manuscript transcription and lexical assessment
+    anchors:
+    - charter
+    statement: The charter has ⟨heiƿeg⟩. The meadow context, probable hegforde and the comparison with
+      dei favour the hay-road reading. The last comparison concerns a spelling.
+  simplex:
+    kind: evidence
+    status: observed
+    attribution: Witnesses as reported in the manuscript
+    anchors:
+    - simplex
+    - motivation
+    statement: Anglian mid-vowel simplex spellings independently put the free noun into the test.
+  differentiated:
+    kind: hypothesis
+    status: conditional
+    attribution: Manuscript
+    anchors:
+    - motivation
+    - assessment
+    - ending
+    statement: A direct stem may survive in Kentish composition and in some Anglian simplex forms, with
+      protected ancestry in West Saxon.
+  gliding:
+    kind: hypothesis
+    status: conditional
+    attribution: Manuscript
+    anchors:
+    - hiatus
+    - river
+    - assessment
+    statement: Final gliding could continue the direct stem and account for a short nucleus if short
+      quantity and the required interval can be independently supported.
+  river:
+    kind: evidence
+    status: observed
+    attribution: Witnesses as reported in the manuscript
+    anchors:
+    - river
+    statement: The relevant river obliques lack a written palatal. The two words could reach comparable
+      hiatus at different times, but the necessary interval for gliding is undated.
+  quantity:
+    kind: limitation
+    status: unresolved
+    attribution: Manuscript
+    anchors:
+    - quantity
+    - assessment
+    statement: A short reflex would sharply test short gliding. Long quantity admits several histories.
+      Farman's acute favours length only if it marks quantity and the digraph is not independent support.
+  paradigm:
+    kind: evidence
+    status: observed
+    attribution: Manuscript census
+    anchors:
+    - paradigm
+    statement: The corpus includes only four assigned datives and no secure genitive or plural. The
+      reconstructed paradigm and normalized obliques do not identify a donor.
+  scope:
+    kind: limitation
+    status: argued
+    attribution: Manuscript
+    anchors:
+    - charter
+    - levelling
+    - scope
+    - assessment
+    statement: A lexicalized compound can preserve a stem after replacement in the free noun. A mixed
+      history for the free noun needs differentiated substitution or later selection.
+  consequence:
+    kind: claim
+    status: conditional
+    attribution: Manuscript
+    anchors:
+    - chronology
+    - ending
+    statement: Anglian simplex survival would weaken the objection from hay to early apocope. The continental
+      bed forms carry a separate evidential burden.
+  transmission:
+    kind: limitation
+    status: argued
+    attribution: Manuscript
+    anchors:
+    - appendix
+    statement: Parallel readings may depend on one another and writing dates need to be kept separate
+      from the age of transmitted material.
+steps:
+- id: input-to-hiatus
+  premises:
+  - input
+  target: hiatus
+  relation: requires
+  reading: explicit
+  anchors:
+  - input
+  - hiatus
+  reasoning: The early derivation to hiatus is permitted within the stipulated reconstruction.
+- id: direct-test
+  premises:
+  - hiatus
+  - simplex
+  target: gliding
+  relation: motivates
+  reading: explicit
+  anchors:
+  - motivation
+  - assessment
+  reasoning: The mid vowel in the simplex and the regular input to hiatus create a specific route to
+    test.
+- id: potential-survival
+  premises:
+  - charter
+  - simplex
+  - gliding
+  target: differentiated
+  relation: supports
+  reading: explicit
+  anchors:
+  - motivation
+  - assessment
+  reasoning: The compound and simplex provide distinct occasions to test a shared phonological history.
+    The spelling is compatible with the history and does not establish it.
+- id: river-objection
+  premises:
+  - river
+  target: gliding
+  relation: challenges
+  reading: explicit
+  anchors:
+  - river
+  reasoning: Uniform gliding would predict a palatal where the river witnesses have none. An earlier
+    interval for hay could avoid the prediction and requires independent support.
+- id: length-test
+  premises:
+  - quantity
+  target: gliding
+  relation: qualifies
+  reading: explicit
+  anchors:
+  - quantity
+  - assessment
+  reasoning: Farman limits a short outcome locally if the acute marks length. Long quantity is compatible
+    with other descendants of hiatus.
+- id: donor-gap
+  premises:
+  - paradigm
+  target: replacement
+  relation: qualifies
+  reading: explicit
+  anchors:
+  - paradigm
+  reasoning: Reconstructed oblique cells supply possible donors and the attestation census leaves their
+    actual role uncertain.
+- id: limits-of-compound
+  premises:
+  - scope
+  - replacement
+  target: differentiated
+  relation: qualifies
+  reading: explicit
+  anchors:
+  - replacement
+  - scope
+  - assessment
+  reasoning: The case for compound survival does not independently force regional differences in levelling
+    of the simplex.
+- id: effect-on-order
+  premises:
+  - differentiated
+  - scope
+  target: consequence
+  relation: supports
+  reading: explicit
+  anchors:
+  - chronology
+  - ending
+  reasoning: Removing necessary substitution in the simplex changes the comparative cost of early loss.
+    The effect remains conditional and does not establish the order.
+- id: appendix-control
+  premises:
+  - transmission
+  target: simplex
+  relation: qualifies
+  reading: reviewer_inference
+  anchors:
+  - appendix
+  - simplex
+  reasoning: Several related glosses add textual coverage without necessarily supplying independent
+    evidence for a development.
+sequence:
+- anchors:
+  - orders
+  - motivation
+  nodes:
+  - question
+  - differentiated
+  function: §1.1 introduces the chronological problem and the bed comparison, then brings in the charter
+    and the free noun.
+- anchors:
+  - input
+  - replacement
+  nodes:
+  - input
+  - hiatus
+  - replacement
+  function: §§1.2–1.3 scope the comparison, derive the two regular outcomes and specify the repair under
+    the early order.
+- anchors:
+  - charter
+  - simplex
+  nodes:
+  - charter
+  - simplex
+  - scope
+  function: §2 evaluates the lexical reading, same-hand spellings and independent Anglian simplex forms.
+- anchors:
+  - hiatus
+  - river
+  - quantity
+  nodes:
+  - hiatus
+  - gliding
+  - river
+  - quantity
+  function: §3 tests the change after hiatus against controls and evaluates the evidence for vowel quantity.
+- anchors:
+  - levelling
+  - paradigm
+  - scope
+  nodes:
+  - replacement
+  - paradigm
+  - scope
+  function: §4 examines possible donor cells and the conditions for replacement across forms.
+- anchors:
+  - assessment
+  nodes:
+  - differentiated
+  - gliding
+  - river
+  - quantity
+  - scope
+  function: §5 compares the resulting histories. It ranks the protected account as the stronger comprehensive
+    competitor.
+- anchors:
+  - chronology
+  nodes:
+  - consequence
+  function: §6 returns to chronology and states what the bed forms still have to establish independently.
+- anchors:
+  - ending
+  - appendix
+  nodes:
+  - hiatus
+  - differentiated
+  - consequence
+  - transmission
+  function: §7 separates the conditional derivation from the positive hypothesis. Appendix A documents
+    dependent readings.
+opening:
+  anchors:
+  - orders
+  - motivation
+  nodes:
+  - question
+  - differentiated
+ending:
+  anchors:
+  - ending
+  nodes:
+  - hiatus
+  - differentiated
+  - consequence
+opening_to_ending: The conclusion answers the introductory chronological question by identifying the
+  conditional result at hiatus and narrowing the outstanding historical test. Its opening paragraph
+  could supply the introductory hinge.

@@ -1,0 +1,189 @@
+version: 1
+source:
+  id: hill-latin-h
+  title: Latin h- and Tibetan འ ḥ
+  authors: Nathan W. Hill
+  genre: Journal reply
+  venue: Language and Linguistics 26(4), 622–631 (2025), mapped from advance PDF pages [1]–[9]
+  edition: https://doi.org/10.1075/lali.00247.hil
+  locator: pages
+  sha256: 32774b7b058834f7aa728881de1c7794c2db5b663baf0f49facc84482524ac1e
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  opening:
+    pages:
+    - 1
+    - 2
+    cue: Schuessler’s treatment
+  modern:
+    pages:
+    - 2
+    - 3
+    cue: Tibetan letter ད
+  history:
+    pages:
+    - 3
+    - 4
+    cue: Early varieties of the Greek alphabet
+  analysis:
+    pages:
+    - 4
+    - 5
+    cue: complementary distribution
+  recent:
+    pages:
+    - 5
+    - 7
+    cue: Joanna Bialek
+  ending:
+    pages:
+    - 7
+    - 8
+    cue: In sum
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors:
+    - opening
+    statement: What inference about early Tibetan orthography follows from the heterogeneous apparent
+      uses of ḥ?
+  diacritic:
+    kind: hypothesis
+    status: reported
+    attribution: Schuessler as quoted by Hill
+    anchors:
+    - opening
+    - modern
+    statement: The uses suggest that ḥ functions as a diacritic or placeholder.
+  shared:
+    kind: evidence
+    status: observed
+    attribution: Hill and Schuessler as represented by Hill
+    anchors:
+    - modern
+    statement: The letter has several functions, which differ by position or transcription context.
+  comparison:
+    kind: evidence
+    status: argued
+    attribution: Hill
+    anchors:
+    - modern
+    - history
+    statement: Roman letters and Tibetan d also have diverse later uses, with independently reconstructible
+      origins and histories.
+  analysis:
+    kind: hypothesis
+    status: argued
+    attribution: Hill
+    anchors:
+    - analysis
+    - recent
+    statement: Early Tibetan ḥ represents /ɣ/. Conditioned realizations and subsequent changes account
+      for the range of uses.
+  limits:
+    kind: limitation
+    status: argued
+    attribution: Hill
+    anchors:
+    - analysis
+    - recent
+    statement: The earliest preconsonantal stage relies chiefly on the phonemic analysis of the script.
+      Recent studies give additional evidence and differ as to what was available to Schuessler.
+  closing:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - ending
+    statement: Sound change and scribal practice can explain the apparent disorder in both Roman h and
+      Tibetan ḥ.
+steps:
+- id: analogy
+  premises:
+  - comparison
+  - shared
+  target: diacritic
+  relation: challenges
+  reading: explicit
+  anchors:
+  - modern
+  - history
+  reasoning: Late functional diversity is compatible with a single early phonemic function, as the comparative
+    examples demonstrate.
+- id: conditioned
+  premises:
+  - comparison
+  - shared
+  target: analysis
+  relation: supports
+  reading: explicit
+  anchors:
+  - analysis
+  reasoning: Complementary distributions make a single early phonemic analysis plausible. The analogy
+    illustrates the reasoning and the Tibetan evidence bears on the specific reconstruction.
+- id: limits
+  premises:
+  - limits
+  target: analysis
+  relation: qualifies
+  reading: explicit
+  anchors:
+  - analysis
+  - recent
+  reasoning: The phonetic history of the relevant preconsonantal stage has a more limited evidential
+    basis than the later patterns.
+- id: synthesis
+  premises:
+  - analysis
+  - comparison
+  target: closing
+  relation: supports
+  reading: explicit
+  anchors:
+  - ending
+  reasoning: Both histories resolve the interpretive problem raised by the opening comparison.
+sequence:
+- anchors:
+  - opening
+  - modern
+  nodes:
+  - question
+  - diacritic
+  - shared
+  function: The reply names its disagreement, quotes the claim and extends the comparison through a
+    series of concrete forms.
+- anchors:
+  - history
+  - analysis
+  nodes:
+  - comparison
+  - analysis
+  - limits
+  function: Historical paragraphs turn the joint observations into an analysis of successive changes.
+- anchors:
+  - recent
+  - ending
+  nodes:
+  - analysis
+  - limits
+  - closing
+  function: The last paragraphs consider independent scholarship and return to what the original orthographic
+    comparison can establish.
+opening:
+  anchors:
+  - opening
+  nodes:
+  - question
+  - diacritic
+ending:
+  anchors:
+  - ending
+  nodes:
+  - closing
+opening_to_ending: The closing returns to both alphabets and replaces the opening descriptive analogy
+  with a shared historical explanation.

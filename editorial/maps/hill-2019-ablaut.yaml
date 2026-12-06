@@ -1,0 +1,203 @@
+version: 1
+source:
+  id: hill-2019-ablaut
+  title: The prefix g- and -o- ablaut in Tibetan present verb stems
+  authors: Nathan W. Hill
+  genre: Research article testing a causal account
+  venue: Bulletin of Chinese Linguistics 12, 229–236
+  edition: https://doi.org/10.1163/2405478X-01202001
+  locator: pages
+  sha256: 9585e9b40aaf233da0396cb4e7f1eaccc53bd83ddebc124c0253c1ca052520ba
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  prior:
+    pages:
+    - 229
+    - 230
+    cue: Coblin’s law
+  analogy:
+    pages:
+    - 230
+    - 231
+    cue: X = *ḫjag
+  reply:
+    pages:
+    - 231
+    - 231
+    cue: ldon, blan, glan, lon
+  cases:
+    pages:
+    - 231
+    - 233
+    cue: ‘desire’, ‘endanger’ and ‘strike’ in §§3–5
+  end:
+    pages:
+    - 233
+    - 234
+    cue: Meillet and the two inventories in §6
+  note:
+    pages:
+    - 230
+    - 230
+    cue: Prayers for the foundation of the De ga yu tshal monastery (n. 4)
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors:
+    - prior
+    statement: Does the present-stem prefix cause the o-grade?
+  prior:
+    kind: hypothesis
+    status: reported
+    attribution: Shafer, Nishida, Coblin and Jacques, with differences
+    anchors:
+    - prior
+    statement: A prefix gives rise to the grade and a cluster rule explains some missing surface prefixes.
+  analogical_repair:
+    kind: hypothesis
+    status: reported
+    attribution: Coblin as quoted by Hill
+    anchors:
+    - analogy
+    statement: The two ḫ- exceptions could arise through analogy to other ḫ- presents.
+  wrong_form:
+    kind: evidence
+    status: observed
+    attribution: Hill
+    anchors:
+    - analogy
+    statement: The worked comparisons for ‘place’ produce *ḫjag. The sources attest ḫjog.
+  early:
+    kind: evidence
+    status: observed
+    attribution: Hill citing lexical and manuscript sources
+    anchors:
+    - note
+    statement: The ‘tie’ stem is attested in an early text. An inherited form would otherwise be unattested
+      under the proposed repair.
+  reply:
+    kind: evidence
+    status: conditional
+    attribution: Hill
+    anchors:
+    - reply
+    statement: A worked analogy can produce the alternative g-initial present glon from the paradigm,
+      making the direction of change testable.
+  cases:
+    kind: evidence
+    status: conditional
+    attribution: Hill
+    anchors:
+    - cases
+    statement: Independent lexical and syntactic cases have different degrees of security, including
+      the proposed assignment of ḫphags to phog.
+  exceptions:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - analogy
+    - reply
+    - cases
+    - end
+    statement: The correlation has exceptions in both directions. The useful counts are the displayed
+      inventories, whose second tally differs from the prose.
+  claim:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - end
+    statement: An acknowledged majority correlation is insufficient as the historical source of the
+      grade.
+steps:
+- id: test-repair
+  premises:
+  - wrong_form
+  - early
+  target: analogical_repair
+  relation: challenges
+  reading: explicit
+  anchors:
+  - analogy
+  - note
+  reasoning: The analogical examples fail at the vowel and the early record raises the cost of the repair.
+- id: other-direction
+  premises:
+  - reply
+  - cases
+  target: exceptions
+  relation: supports
+  reading: explicit
+  anchors:
+  - reply
+  - cases
+  - end
+  reasoning: Counterexamples can survive scrutiny of competing stem assignments. Preserve the conditional
+    assignment in ‘strike’.
+- id: contrast-to-origin
+  premises:
+  - exceptions
+  target: claim
+  relation: supports
+  reading: explicit
+  anchors:
+  - end
+  reasoning: Using Meillet’s principle about retention in irregular morphology, Hill gives the exceptions
+    more historical weight than the majority correlation.
+- id: causal-test
+  premises:
+  - prior
+  target: question
+  relation: motivates
+  reading: reviewer_inference
+  anchors:
+  - prior
+  - analogy
+  reasoning: The prior mechanism makes the correlation testable through its treatment of specific counterexamples.
+sequence:
+- anchors:
+  - prior
+  - analogy
+  - note
+  nodes:
+  - question
+  - prior
+  - analogical_repair
+  - wrong_form
+  - early
+  function: §1 establishes the theory and puts its proposed analogical repair under a worked test.
+- anchors:
+  - reply
+  - cases
+  nodes:
+  - reply
+  - cases
+  - exceptions
+  function: §§2–5 establish additional counterexamples through individual lexical and textual cases.
+- anchors:
+  - end
+  nodes:
+  - exceptions
+  - claim
+  function: §6 displays both inventories and states the historical consequence.
+opening:
+  anchors:
+  - prior
+  nodes:
+  - question
+  - prior
+ending:
+  anchors:
+  - end
+  nodes:
+  - exceptions
+  - claim
+opening_to_ending: The introduction opens a problem in a received explanation. The conclusion shows
+  exactly which inference from the observed association fails and acknowledges that the association
+  itself survives.

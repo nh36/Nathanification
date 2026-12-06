@@ -1,0 +1,186 @@
+version: 1
+source:
+  id: hill-2023-transcription
+  title: An Indological transcription of Middle Chinese
+  authors: Nathan W. Hill
+  genre: Research proposal for scholarly notation
+  venue: Cahiers de Linguistique Asie Orientale 52, 40–50
+  edition: https://doi.org/10.1163/19606028-bja10028
+  locator: pages
+  sha256: bc0341b99e699bfc2ad6911d359fd82818e567b41b60eec919681c22acb69420
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  open:
+    pages:
+    - 40
+    - 42
+    cue: bring Baxter’s transcription system into line with Indological principles
+  rival:
+    pages:
+    - 42
+    - 44
+    cue: Disadvantages of ipa-based transcription practices
+  parent:
+    pages:
+    - 44
+    - 44
+    cue: initials (§3.1), medials (§3.2), vowels (§3.3), codas (§3.4), and tones (§3.5)
+  medials:
+    pages:
+    - 46
+    - 47
+    cue: division-iii syllables
+  choices:
+    pages:
+    - 44
+    - 48
+    cue: §3 initials through tones
+  note:
+    pages:
+    - 48
+    - 48
+    cue: Unicode as a ‘math symbol’, n. 8
+  end:
+    pages:
+    - 48
+    - 49
+    cue: Baxter and Indological columns in Table 2
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors:
+    - open
+    statement: How can Middle Chinese be presented alongside other historical evidence in an Indological
+      idiom?
+  base:
+    kind: warrant
+    status: argued
+    attribution: Hill
+    anchors:
+    - open
+    statement: Baxter’s transcription straightforwardly encodes the distinctions of the rhyme books
+      and tables.
+  rival:
+    kind: hypothesis
+    status: reported
+    attribution: Possible objection and Jacques as discussed by Hill
+    anchors:
+    - rival
+    statement: An IPA-based notation is a plausible competing approach to shared transcription.
+  balance:
+    kind: warrant
+    status: argued
+    attribution: Hill
+    anchors:
+    - rival
+    - choices
+    - note
+    statement: Legibility and stable notation across contexts matter, including ordinary digital operation.
+  proposal:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - parent
+    - medials
+    - choices
+    statement: Adapt Baxter’s encoding through component-specific changes, including i for division
+      III where j already denotes the voiced palatal affricate.
+  samples:
+    kind: evidence
+    status: observed
+    attribution: Hill
+    anchors:
+    - end
+    statement: The parallel samples show how many forms can be read with only small differences.
+  audience:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - open
+    - end
+    statement: A small distance from Baxter is an editorial advantage for new readers and for readers
+      already using Baxter.
+steps:
+- id: preserve
+  premises:
+  - base
+  - balance
+  target: proposal
+  relation: supports
+  reading: explicit
+  anchors:
+  - open
+  - choices
+  reasoning: The choice is to preserve category distinctions while changing notation where it improves
+    use.
+- id: comparison
+  premises:
+  - rival
+  target: balance
+  relation: motivates
+  reading: explicit
+  anchors:
+  - rival
+  reasoning: Considering a plausible general-purpose alternative exposes why phonetic transparency alone
+    is insufficient.
+- id: look-at-forms
+  premises:
+  - proposal
+  - samples
+  target: audience
+  relation: supports
+  reading: explicit
+  anchors:
+  - end
+  reasoning: The conclusion argues from a displayed side-by-side trial to an advantage for two audiences.
+sequence:
+- anchors:
+  - open
+  nodes:
+  - question
+  - base
+  function: §1 identifies a cross-tradition audience problem and chooses a stable encoding as starting
+    point.
+- anchors:
+  - rival
+  nodes:
+  - rival
+  - balance
+  function: §2 takes up a plausible competing design before specifying the proposed system.
+- anchors:
+  - parent
+  - medials
+  - choices
+  - note
+  nodes:
+  - proposal
+  - balance
+  function: §3 provides prose roadmaps at both parent levels. Subsections partition components of a
+    system and document individual choices.
+- anchors:
+  - end
+  nodes:
+  - samples
+  - audience
+  function: §4 sends the reader to a parallel display and draws the audience implication from it.
+opening:
+  anchors:
+  - open
+  nodes:
+  - question
+  - base
+ending:
+  anchors:
+  - end
+  nodes:
+  - samples
+  - audience
+opening_to_ending: The conclusion tests the solution in use against the audience problem of the opening.
+  The modest scale of the visible change becomes evidence of merit.

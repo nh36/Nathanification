@@ -1,5 +1,6 @@
 """Command-line interface for the Nathanification Machine."""
 
+import json
 import sys
 from pathlib import Path
 from typing import Optional
@@ -281,6 +282,48 @@ def convert(text: Optional[str], file: Optional[str], from_scheme: str,
             console.print(f"\n[dim]Changes made: {len(result.changes)}[/dim]")
     else:
         console.print(f"[yellow]Warning:[/yellow] {language} conversion not yet implemented")
+
+
+@main.command()
+@click.argument("file", type=click.Path(exists=True, dir_okay=False, path_type=Path))
+def architecture(file: Path):
+    """Inventory sections, blocks and notes in a Pandoc Markdown manuscript."""
+    from .editorial.architecture import inventory
+
+    click.echo(json.dumps(inventory(file), indent=2, ensure_ascii=False))
+
+
+@main.command("map-check")
+@click.argument("file", type=click.Path(exists=True, dir_okay=False, path_type=Path))
+@click.option("--source", type=click.Path(exists=True, dir_okay=False, path_type=Path),
+              help="Verify edition bytes and, for Markdown, the mapped source cues.")
+def map_check(file: Path, source: Path | None):
+    """Validate an argument map and optionally verify its source edition."""
+    from .editorial.argument import validate_map
+
+    try:
+        record = validate_map(file, source)
+    except (OSError, ValueError) as exc:
+        raise click.ClickException(str(exc)) from exc
+
+    check = "record only"
+    if source is not None:
+        check = "edition SHA-256"
+        if record["source"]["locator"] == "lines":
+            check += " and line cues"
+    click.echo(f"{record['source']['id']} — {len(record['nodes'])} nodes, "
+               f"{len(record['steps'])} reasoning steps ({check})")
+
+
+@main.command("corpus-audit")
+@click.option("--root", type=click.Path(exists=True, file_okay=False, path_type=Path),
+              default=".", help="Repository or snapshot root.")
+@click.option("--replay", is_flag=True, help="Replay two curated-profile producers in memory.")
+def corpus_audit(root: Path, replay: bool):
+    """Inventory local corpus snapshots and profile files without rewriting them."""
+    from .editorial.corpus_audit import audit
+
+    click.echo(json.dumps(audit(root, replay), indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":

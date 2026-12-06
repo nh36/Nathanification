@@ -1,0 +1,192 @@
+version: 1
+source:
+  id: hill-2016-stop-coda
+  title: A refutation of Song’s (2014) explanation of the ‘stop coda problem’ in Old Chinese
+  authors: Nathan W. Hill
+  genre: Research article and refutation
+  venue: International Journal of Chinese Linguistics 3, 270–281
+  edition: https://doi.org/10.1075/ijchl.3.2.04hil
+  locator: pages
+  sha256: 88d624fe49aba8317f006eeb45656ea708734875af83e9a54c8408ae86fb7f67
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  opening:
+    pages:
+    - 270
+    - 271
+    cue: the ‘stop coda problem’
+  earlier:
+    pages:
+    - 271
+    - 273
+    cue: The open syllable hypothesis
+  tibetan:
+    pages:
+    - 273
+    - 275
+    cue: Orthographically voiced Tibetan finals
+  loans:
+    pages:
+    - 275
+    - 276
+    cue: Evidence of early Sino-Japanese
+  equations:
+    pages:
+    - 276
+    - 277
+    cue: Sino-Tibetan correspondences
+  closing:
+    pages:
+    - 277
+    - 279
+    cue: Lexical diffusion
+  note:
+    pages:
+    - 270
+    - 270
+    cue: two systems (n. 1)
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Hill
+    anchors:
+    - opening
+    statement: Does Song's reconstruction and diffusion analysis explain Old Chinese rhyme and phonetic-series
+      evidence?
+  song:
+    kind: hypothesis
+    status: reported
+    attribution: Song as represented by Hill
+    anchors:
+    - opening
+    - tibetan
+    statement: Particular Chinese and Tibetan stop finals continue distinct reconstructed series and
+      their irregular distributions reflect lexical diffusion.
+  haudricourt:
+    kind: hypothesis
+    status: argued
+    attribution: Haudricourt as defended by Hill
+    anchors:
+    - opening
+    - earlier
+    statement: Old Chinese rhyme contacts can reflect syllables with inherited final *-s under the earlier
+      proposal.
+  tibetan:
+    kind: evidence
+    status: observed
+    attribution: Hill
+    anchors:
+    - tibetan
+    statement: An onset voicing contrast and orthographic final voicing supply different evidence. The
+      account must explain the latter and the distribution of rhymes.
+  loans:
+    kind: evidence
+    status: reported
+    attribution: Hill drawing on Martin and Vovin
+    anchors:
+    - loans
+    statement: Two of the three alleged Chinese loans are reconstructible to Proto-Japanese. The provenance
+      of the forms matters before using them to reconstruct Chinese.
+  equations:
+    kind: evidence
+    status: argued
+    attribution: Hill
+    anchors:
+    - equations
+    statement: The lexical comparisons give an insufficient basis for the claimed cross-language correspondences.
+  conclusion:
+    kind: claim
+    status: argued
+    attribution: Hill
+    anchors:
+    - closing
+    statement: The historical explanation should exhaust regular change and borrowing before treating
+      apparent lexical diffusion as a distinct mechanism.
+steps:
+- id: prior-account
+  premises:
+  - haudricourt
+  target: song
+  relation: challenges
+  reading: explicit
+  anchors:
+  - opening
+  - earlier
+  reasoning: The traditional account gives a live explanation of the crucial Chinese contacts and changes
+    what the new proposal must prove.
+- id: voicing
+  premises:
+  - tibetan
+  target: song
+  relation: challenges
+  reading: explicit
+  anchors:
+  - tibetan
+  reasoning: Evidence for onset contrast cannot establish a contrast in the coda series being reconstructed.
+- id: loan-test
+  premises:
+  - loans
+  - equations
+  target: song
+  relation: challenges
+  reading: explicit
+  anchors:
+  - loans
+  - equations
+  reasoning: Loan provenance and cognate status are prerequisites for assigning the putative correspondences
+    evidential force.
+- id: methods
+  premises:
+  - haudricourt
+  - equations
+  target: conclusion
+  relation: supports
+  reading: reviewer_inference
+  anchors:
+  - earlier
+  - equations
+  - closing
+  reasoning: The individual problems illustrate the concluding methodological objection about relaxing
+    regular correspondences prematurely.
+sequence:
+- anchors:
+  - opening
+  - earlier
+  nodes:
+  - question
+  - song
+  - haudricourt
+  function: §§1–3 name the competing accounts, then assess the older proposals.
+- anchors:
+  - tibetan
+  - loans
+  - equations
+  nodes:
+  - tibetan
+  - loans
+  - equations
+  - song
+  function: §§4–6 test the evidential domains on which Song’s comparisons depend.
+- anchors:
+  - closing
+  nodes:
+  - conclusion
+  function: §7 ends with consequences for historical explanation and regularity.
+opening:
+  anchors:
+  - opening
+  nodes:
+  - question
+  - song
+  - haudricourt
+ending:
+  anchors:
+  - closing
+  nodes:
+  - conclusion
+opening_to_ending: The final methodological discussion explains why the opening dispute concerns explanatory
+  standards as well as a reconstruction.

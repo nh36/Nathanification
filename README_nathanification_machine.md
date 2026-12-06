@@ -2,6 +2,10 @@
 
 A development brief for building a prose-style analysis and revision system that helps restore and preserve Nathan Hill’s scholarly prose style in drafts that may have been partly or heavily produced with AI assistance.
 
+## Current editorial workflow
+
+The argument maps, corpus audit, and manuscript pilot are documented in the [research article editorial workflow](editorial/README.md). The development brief follows.
+
 ## 1. Purpose
 
 The aim of this project is not merely to make prose “better” in a generic sense. It is to make prose more recognizably Nathanian.

@@ -1,5 +1,7 @@
 # Nathanification Machine - Comprehensive Review Report
 
+For the December 2026 provenance check and replay results, see the [corpus, profiles and software audit](../editorial/AUDIT.md). The figures below document the March review.
+
 ## Executive Summary
 
 After thorough review and refinement, here are the key findings from the corpus analysis:

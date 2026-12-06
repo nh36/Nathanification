@@ -1,0 +1,181 @@
+version: 1
+source:
+  id: jacques-2012-tibetan
+  title: An internal reconstruction of Tibetan stem alternations
+  authors: Guillaume Jacques
+  genre: Research article proposing a reconstruction
+  venue: Transactions of the Philological Society 110, 212–224
+  edition: https://doi.org/10.1111/j.1467-968X.2012.01293.x
+  locator: pages
+  sha256: 2e1fe514dc894ca3e79733a7b06abfb0d9a047fa7c8d667b708a0671a6690c0e
+review:
+  method: LLM-assisted close reading
+  reviewer: Codex
+  state: candidate for author review
+anchors:
+  open:
+    pages:
+    - 212
+    - 213
+    cue: Li (1933) and Coblin (1976)
+  laws:
+    pages:
+    - 213
+    - 217
+    cue: four additional laws
+  paradigms:
+    pages:
+    - 217
+    - 220
+    cue: The eight basic paradigms
+  model:
+    pages:
+    - 220
+    - 222
+    cue: directional prefixes and Table 12
+  end:
+    pages:
+    - 222
+    - 222
+    cue: 5. CONCLUSION
+nodes:
+  question:
+    kind: question
+    status: posed
+    attribution: Jacques
+    anchors:
+    - open
+    statement: How can the complex stem alternations be reconstructed and the resulting pre-Tibetan
+      morphology interpreted?
+  laws:
+    kind: warrant
+    status: argued
+    attribution: Jacques building on previous work
+    anchors:
+    - laws
+    statement: Four additional changes link forms to intermediate stages. They vary in independent security.
+  paradigms:
+    kind: evidence
+    status: observed
+    attribution: Jacques using Coblin and checking lexical reports
+    anchors:
+    - paradigms
+    statement: The eight main conjugations provide a distribution of forms, with gaps and irregularities
+      that limit coverage.
+  tentative:
+    kind: limitation
+    status: unresolved
+    attribution: Jacques
+    anchors:
+    - paradigms
+    - model
+    statement: Dictionary paradigms are unreliable and phonological attrition leaves multiple possible
+      sources for the prefixes.
+  reconstruction:
+    kind: claim
+    status: argued
+    attribution: Jacques
+    anchors:
+    - paradigms
+    - model
+    - end
+    statement: The sound laws can derive complex alternations from an earlier system with concatenative
+      morphology.
+  directionals:
+    kind: hypothesis
+    status: conditional
+    attribution: Jacques
+    anchors:
+    - model
+    statement: Directional and tense functions in neighbouring systems motivate a possible pathway for
+      the reconstructed prefixes.
+  vowels:
+    kind: claim
+    status: conditional
+    attribution: Jacques
+    anchors:
+    - end
+    statement: Present a-grade may be original in a/o alternations. The replacement mechanism remains
+      uncertain.
+steps:
+- id: derive
+  premises:
+  - laws
+  - paradigms
+  target: reconstruction
+  relation: supports
+  reading: explicit
+  anchors:
+  - laws
+  - paradigms
+  - model
+  reasoning: The reconstruction applies the sound changes to the organized conjugation evidence and
+    deduces possible earlier structures.
+- id: source-scope
+  premises:
+  - tentative
+  - reconstruction
+  target: directionals
+  relation: qualifies
+  reading: explicit
+  anchors:
+  - model
+  reasoning: The reconstruction creates a place for an interpretation but convergence and attrition
+    leave multiple possible etymologies.
+- id: degree
+  premises:
+  - reconstruction
+  - tentative
+  target: vowels
+  relation: qualifies
+  reading: reviewer_inference
+  anchors:
+  - end
+  reasoning: The conclusion distinguishes results arising from the reconstruction from implications
+    whose historical mechanism remains unestablished.
+sequence:
+- anchors:
+  - open
+  nodes:
+  - question
+  function: §1 places the problem in previous scholarship and declares the order of operations.
+- anchors:
+  - laws
+  nodes:
+  - laws
+  function: §2 introduces the four additional changes in prose before treating them separately.
+- anchors:
+  - paradigms
+  nodes:
+  - paradigms
+  - reconstruction
+  - tentative
+  function: §3 starts with limitations in the record and uses tables to move from descriptive paradigms
+    to possible older forms.
+- anchors:
+  - model
+  nodes:
+  - reconstruction
+  - directionals
+  - tentative
+  function: §4 develops the typological model and explains why particular origins remain conjectural.
+- anchors:
+  - end
+  nodes:
+  - reconstruction
+  - vowels
+  function: §5 distils implications of unequal security, including a tentative generalization that returns
+    to the vowel alternations.
+opening:
+  anchors:
+  - open
+  nodes:
+  - question
+ending:
+  anchors:
+  - end
+  nodes:
+  - reconstruction
+  - vowels
+opening_to_ending: The ending reports consequences of the reconstruction proposed at the start. It keeps
+  broader implications distinct from particular uncertain origins.
