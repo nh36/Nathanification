@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-phags-pa
-  witness: corpus/07 final published/Hill ar 2009 The Ḥphags-pa letter ḥ & laryngeal phenomena in Mongolian & Chinese.pdf
-  sha256: d193c633447fe6eaac8abd2047748b950c841c9a0e356eaa5c841cc8acf7694e
-  locus: Printed pp. 183–205 after the cover and contents.
-  remaining: Check the scan and OCR, then trace changes in argumentative burden between the Tibetan, Mongolian and Chinese sections.
+  map: hill-requests
+  witness: corpus/07 final published/Hill ar 2023 gsol and gnang.pdf
+  sha256: 6a14736e38133002ef7a59124c010e514cd5721c22a0bd6b496fdbc0a71ef758
+  locus: Printed pp. 29–39.
+  remaining: Read how changing the construction and its embedded subject reshapes the analysis of request and agreement; compare the available submission witnesses selectively.
 records:
+  hill-phags-pa:
+    status: substantially complete
+    reading: dossiers/hill-phags-pa-prose.md
+    sha256: d193c633447fe6eaac8abd2047748b950c841c9a0e356eaa5c841cc8acf7694e
   hill-mongolian-indirect:
     status: substantially complete
     reading: dossiers/hill-mongolian-indirect-prose.md

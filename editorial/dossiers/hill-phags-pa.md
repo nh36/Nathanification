@@ -1,6 +1,6 @@
 # The Ḥphags-pa letter ḥ and laryngeal phenomena in Mongolian and Chinese
 
-[Map and edition pin](../maps/hill-phags-pa.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-phags-pa.yaml) · [Version 2 reading](hill-phags-pa-prose.md) · [Precedents](../precedents.yaml)
 
 Nathan W. Hill, *Central Asiatic Journal* 53(2), 183–205 (2009). The pinned published scan has a cover and contents before printed 183. Its text layer does not supply the article body. The prose was read through fresh page-by-page local OCR and checked against the rendered folios at the decisive Mongolian result and Chinese close. OCR confuses the two laryngeal graphs, their transcription letters and IPA; below, *ḥ* means the graph under investigation, not the distinct graph used for Mongolian [h]. This reading does not independently establish the values of the reported foreign transcriptions.
 
