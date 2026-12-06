@@ -1,6 +1,6 @@
 # SIGTYP 2022: predicting cognate reflexes
 
-[Version 1 map](../maps/list-et-al-2022-sigtyp.yaml) · Register work `tcd:244738` (also `soas:419614`)
+[Version 1 map](../maps/list-et-al-2022-sigtyp.yaml) · [Version 2 reading](list-et-al-2022-sigtyp-prose.md) · Register work `tcd:244738` (also `soas:419614`)
 
 **Edition and responsibility.** Johann-Mattis List, Ekaterina Vylomova, Robert Forkel, Nathan W. Hill and Ryan D. Cotterell, “The SIGTYP 2022 Shared Task on the Prediction of Cognate Reflexes,” *Proceedings of the 4th Workshop on Computational Typology and Multilingual NLP*, 52–62 (2022), DOI `10.18653/v1/2022.sigtyp-1.7`. The local proceedings PDF, `corpus/07 final published/List et al 2022 sigtyp.pdf`, is pinned at `f15840345a791ec55df9649e4374d0711e26ffa8f0ec1fc9ed88f2df3e079ec2`. Use printed pages; layout extraction can interleave columns, and the tables’ highlighting and Fig. 2 require the rendered pages. The report has no individual contribution statement. Table 1 credits Gong and Hill (2020) as source of the expert-cognate *hillburmish* surprise dataset; §2.2.2 cites the separate List, Hill and Forkel (2022b) baseline framework. Neither credit identifies Hill’s individual organizing, implementation or evaluation tasks. Entrant methods belong to the teams cited in §3, not the report’s authors by default.
 

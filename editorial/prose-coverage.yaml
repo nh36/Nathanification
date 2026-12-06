@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: list-et-al-2022-sigtyp
-  witness: corpus/07 final published/List et al 2022 sigtyp.pdf
-  sha256: f15840345a791ec55df9649e4374d0711e26ffa8f0ec1fc9ed88f2df3e079ec2
-  locus: Printed pp. 52–62.
-  remaining: Read the relationship among task design, score choice, reported generalization and organizer attribution.
+  map: list-et-al-2024-grouping-sounds
+  witness: outputs/reading/ore/grouping-sounds-v2.pdf
+  sha256: 45b1171c87719904d41b95ef80ba190a85b0281ccf19cb4a9f56ee1997eb55cd
+  locus: Version 2, main article and version notice before public review attachments.
+  remaining: Read how reversible sound grouping changes the analytical unit, and distinguish reported revisions from unresolved questions.
 records:
+  list-et-al-2022-sigtyp:
+    status: substantially complete
+    reading: dossiers/list-et-al-2022-sigtyp-prose.md
+    sha256: f15840345a791ec55df9649e4374d0711e26ffa8f0ec1fc9ed88f2df3e079ec2
   hay-canterbury:
     status: substantially complete
     reading: dossiers/hay-canterbury-prose.md
