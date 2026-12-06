@@ -1,6 +1,6 @@
 # Prediction experiment for missing words in Western Kho-Bwa language data
 
-[Map](../maps/bodt-hill-list-2018-kho-bwa.yaml) · [OSF registration](https://osf.io/evcbp/) · [Precedents](../precedents.yaml)
+[Map](../maps/bodt-hill-list-2018-kho-bwa.yaml) · [OSF registration](https://osf.io/evcbp/) · [Precedents](../precedents.yaml) · [Version 2 prose reading](bodt-hill-list-2018-kho-bwa-prose.md)
 
 The co-author-hosted October 2018 PDF names Bodt, Hill and List in that order and identifies OSF `evcbp`; the SOAS lead changes their order. The local pin is this public protocol copy, not a later results paper or a byte-verified OSF download. Where the document names Bodt as the expert revising predictions, that is evidence of task allocation, not of individual authorship of its prose.
 

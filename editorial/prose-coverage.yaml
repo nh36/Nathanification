@@ -1,12 +1,20 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2019-ablaut
-  witness: corpus/07 final published/Hill ar 2019 The prefix g- and -o- ablaut in Tibetan.pdf
-  sha256: 9585e9b40aaf233da0396cb4e7f1eaccc53bd83ddebc124c0253c1ca052520ba
-  locus: Brill offprint, printed pp. 229–236.
-  remaining: Compare the burden on an analogical repair with the burden on a counterexample, and check the final tallies against the conditional readings.
+  map: hill-review-sommerschuh
+  witness: corpus/07 final published/Hill rv 2010 Review of Sommerschuh 2008, Einführung in die tibetische Schriftsprache.pdf
+  sha256: 785b9fb85c011faaaa6ce80d441b234509af3414ff5f5625735dbf0904d0c6c5
+  locus: Journal offprint, printed pp. 251–264.
+  remaining: Read the relation between the pedagogical recommendation and the philological corrections, including the Tibetan specimen in the page image.
 records:
+  hill-2019-ablaut:
+    status: substantially complete
+    reading: dossiers/hill-2019-ablaut-prose.md
+    sha256: 9585e9b40aaf233da0396cb4e7f1eaccc53bd83ddebc124c0253c1ca052520ba
+  bodt-hill-list-2018-kho-bwa:
+    status: substantially complete
+    reading: dossiers/bodt-hill-list-2018-kho-bwa-prose.md
+    sha256: 5da008f7ab9b7cc4f32c8d086199b9524074be7672b5442207075d1ab1609436
   hill-tibetan-as-os:
     status: substantially complete
     reading: dossiers/hill-tibetan-as-os-prose.md

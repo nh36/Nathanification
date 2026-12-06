@@ -1,6 +1,6 @@
 # The prefix g- and -o- ablaut in Tibetan present verb stems
 
-[Map and published witness](../maps/hill-2019-ablaut.yaml) · [Precedents](../precedents.yaml)
+[Map and published witness](../maps/hill-2019-ablaut.yaml) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2019-ablaut-prose.md)
 
 The holdings and working copies of the Brill offprint, *Bulletin of Chinese Linguistics* 12, 229–236 (2019), match the pin. The abstract and the conclusion count three present forms with *g-* but without the ablaut, although the displayed list on 234 has four. Keep the discrepancy visible. Neither the fourth row nor the conditional status of the ‘strike’ reading should disappear when summarizing the counts.
 
