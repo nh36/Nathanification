@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: meelen-hill-2017-memory-based-tagger
-  witness: corpus/07 final published/Hill ar 2017 Meleen seg and post.pdf
-  sha256: f6309778d8a6b98471eb5cf9f4e4e268255231f83bf6b6ae41ac1596dac68141
-  locus: Published journal PDF with cover, printed pp. 64–89.
-  remaining: Trace the order of linguistic definitions, annotation constraints and held-out tests; compare the scope of the scores with the later ACTib end-to-end benchmark.
+  map: hill-list-2017-burmish-annotation
+  witness: corpus/07 final published/Hill ar 2017 and List Challenges.pdf
+  sha256: d57b28bbfe75ed31745b3c5a407cf7bd47f076882748f81862c428cd658a28be
+  locus: Published journal PDF, printed pp. 47–76.
+  remaining: Read how the collaborative paper keeps partial cognacy and historical interpretation distinct, including the color-dependent displays and cases where automation stops.
 records:
+  meelen-hill-2017-memory-based-tagger:
+    status: substantially complete
+    reading: dossiers/meelen-hill-2017-memory-based-tagger-prose.md
+    sha256: f6309778d8a6b98471eb5cf9f4e4e268255231f83bf6b6ae41ac1596dac68141
   meelen-roux-hill-2021-actib:
     status: substantially complete
     reading: dossiers/meelen-roux-hill-2021-actib-prose.md

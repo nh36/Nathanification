@@ -1,6 +1,6 @@
 # Meelen and Hill’s Classical Tibetan memory-based tagger
 
-[Version 1 map](../maps/meelen-hill-2017-memory-based-tagger.yaml) · Register work `tcd:222772` (also `soas:419963`)
+[Version 1 map](../maps/meelen-hill-2017-memory-based-tagger.yaml) · [Version 2 prose reading](meelen-hill-2017-memory-based-tagger-prose.md) · Register work `tcd:222772` (also `soas:419963`)
 
 Marieke Meelen and Nathan W. Hill, “Segmenting and POS tagging Classical Tibetan using a Memory-Based Tagger,” *Himalayan Linguistics* 16(2), 64–89 (2017), DOI `10.5070/H916234501`. Published witness: `corpus/07 final published/Hill ar 2017 Meleen seg and post.pdf`, SHA-256 `f6309778d8a6b98471eb5cf9f4e4e268255231f83bf6b6ae41ac1596dac68141`. The unnumbered cover repeats the byline and establishes the issue year; PDF leaves 2–27 are printed pp. 64–89. Some Tibetan letter stacks drop out in layout extraction; use the PDF rather than the extracted glyphs for the Tibetan forms. The design and argument are read as joint work.
 
