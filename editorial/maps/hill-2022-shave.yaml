@@ -1,0 +1,46 @@
+version: 1
+source:
+  id: hill-2022-shave
+  title: Two Notes on Tibetan √reg ‘shave’
+  authors: Nathan W. Hill
+  genre: Sole-authored research chapter
+  venue: 'Guruparamparā: Studies on Buddhism, India, Tibet, and more in honour of Professor Marek Mejor, University of Warsaw Press, 157–160 (2022)'
+  edition: Local published scan with cover and contents; https://soas-repository.worktribe.com/output/419553
+  locator: pages
+  sha256: fd380d8bda11698cd007f5adca3d2e6c6fdd55a5787645b18e61b50bb59a4163
+review: {method: OCR-assisted reading of rendered scan with direct checks of forms and stemma, reviewer: Copilot, state: candidate for author review}
+anchors:
+  competing-stems: {pages: [157, 157], cue: Dictionary selection and Jacques’s analogy with ḥdri ‘write’}
+  diagnostics: {pages: [157, 158], cue: Do agreement criterion and V-mkhan, ma, V-par bya and imperative converb}
+  parallel-passages: {pages: [158, 158], cue: Monks and nuns in the β and α displays}
+  stemma: {pages: [160, 160], cue: Stammbaum with β and Do on separate branches of α}
+  paradigm: {pages: [159, 159], cue: Opening paragraph on reg and regs and occasional past forms in -a-}
+  glosses: {pages: [159, 159], cue: Brda gsar rñiṅ equivalences and discrepant final -s in the gloss and example}
+  derge: {pages: [159, 159], cue: Unconfirmed D.6 citation and recurring dge sbyoṅ mgo reg}
+  valency: {pages: [159, 159], cue: Dpaḥ ris saṅs rgyas’s skra bregs-nas regs-pa beside mgo regs}
+  conclusion: {pages: [159, 159], cue: Conclusion contrasting ‘shaven’ and ‘shave’}
+nodes:
+  dictionaries: {kind: evidence, status: reported, attribution: Grammatical and lexicographic tradition as collated by Hill, statement: The inventories report competing stems in all four slots rather than one secure early paradigm., anchors: [competing-stems]}
+  prediction: {kind: hypothesis, status: reported, attribution: Guillaume Jacques, statement: By analogy with early ‘write’, predict ḥdreg, bregs, breg and unattested *regs on the dictionary evidence., anchors: [competing-stems]}
+  selection: {kind: warrant, status: argued, attribution: Hill, statement: Use grammatical frames to diagnose stem slots and use witness relationships rather than raw agreement counts; agreement of Do with another version supports an original reading in Hill’s stemma., anchors: [diagnostics, stemma]}
+  collated-forms: {kind: evidence, status: observed, attribution: Hill’s collation of Vinayakṣudrakavastu D.6, statement: Paired shaving narratives display ḥdreg in present contexts, bregs with ma, breg in future contexts and reg and regs with the imperative converb alongside witness variation., anchors: [parallel-passages]}
+  early-paradigm: {kind: claim, status: argued, attribution: Hill, statement: The early literary transitive paradigm is ḥdreg, bregs, breg, reg(s); the converb śig fits both imperative spellings., anchors: [paradigm]}
+  vowel-variants: {kind: hypothesis, status: conditional, attribution: Hill, statement: Occasional past -a- forms are suggestive under Dempsey’s law but on balance are likelier copying mistakes., anchors: [parallel-passages, paradigm]}
+  equivalences: {kind: evidence, status: reported, attribution: Brda gsar rñiṅ authors and editions cited by Hill, statement: Glosses equate reg-pa or regs-pa with bregs-pa, with rags-pa in one edition and disagreement over final -s between gloss, example and citation., anchors: [glosses]}
+  citation-check: {kind: evidence, status: observed, attribution: Hill, statement: In Derge the shaven-headed śrāmaṇa expression recurs with reg; the reported D.6 phrase with regs could not be confirmed, and mgo reg-pa and mgo regs-pa were not found there., anchors: [derge]}
+  contrast: {kind: evidence, status: reported, attribution: Dpaḥ ris saṅs rgyas as quoted by Hill, statement: The illustration contrasts a person shaving with the resulting shaven condition and pairs the latter with bare-footedness as a characteristic., anchors: [valency]}
+  two-verbs: {kind: claim, status: argued, attribution: Hill, statement: Intransitive reg(s) ‘shaven’ is distinct from transitive ‘shave’, even though the transitive imperative has the same form., anchors: [paradigm, conclusion]}
+steps:
+  - {id: recover-stems-by-construction-and-stemma, premises: [selection, collated-forms], target: early-paradigm, relation: supports, reading: explicit, anchors: [diagnostics, parallel-passages, paradigm, stemma], reasoning: Morphosyntactic frames and descent diagnose stem identities that a flat list of spellings cannot.}
+  - {id: turn-analogical-imperative-into-attestation, premises: [early-paradigm], target: prediction, relation: qualifies, reading: reviewer_inference, anchors: [competing-stems, parallel-passages, paradigm], reasoning: The passage supplies the previously missing imperative and establishes an additional reg reading without proving every claim of prehistory.}
+  - {id: weigh-vowel-variant-without-normalizing, premises: [vowel-variants], target: early-paradigm, relation: qualifies, reading: explicit, anchors: [parallel-passages, paradigm], reasoning: Preserve the variants in the display without promoting them to the reconstructed past or dismissing their historical interest.}
+  - {id: distinguish-citation-from-attested-reading, premises: [citation-check], target: equivalences, relation: qualifies, reading: explicit, anchors: [glosses, derge], reasoning: A lexicographer’s equivalence or reported spelling is not a token verified in the named recension.}
+  - {id: separate-action-and-result-despite-homography, premises: [early-paradigm, citation-check, contrast], target: two-verbs, relation: supports, reading: explicit, anchors: [paradigm, derge, valency, conclusion], reasoning: A securely diagnosed transitive imperative need not identify an identical-looking form used for the resulting state.}
+sequence:
+  - {anchors: [competing-stems, diagnostics], nodes: [dictionaries, prediction, selection], function: Replace an unresolved list of dictionary forms with an explicit plan for testing slots and readings.}
+  - {anchors: [parallel-passages, paradigm], nodes: [collated-forms, early-paradigm, vowel-variants], function: Display the parallel extracts before promoting a paradigm and weighing the aberrant vowel.}
+  - {anchors: [glosses, derge, valency, conclusion], nodes: [equivalences, citation-check, contrast, two-verbs], function: Check reported equivalences against textual usage and distinguish two verbs by valency.}
+  - {anchors: [stemma], nodes: [selection], function: Supply the transmission diagram invoked before the apparatus.}
+opening: {anchors: [competing-stems], nodes: [dictionaries, prediction]}
+ending: {anchors: [conclusion], nodes: [early-paradigm, two-verbs]}
+opening_to_ending: The opening problem of conflicting stems yields an early literary paradigm and a separate intransitive verb, not a complete edition or a resolution of all spelling variants.

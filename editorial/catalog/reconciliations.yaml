@@ -1,10 +1,46 @@
 # A work gets a stable ID. Each institutional record is assigned once.
+tcd:222748:
+  records: ['tcd:222748', 'soas:420138']
+  verified: true
+  authors: Nathan W. Hill
+  genre: encyclopedia entry
+  source_state: usable
+  map: hill-2017-walter-simon
+  note: Signed Brill author's offprint, Encyclopedia of Chinese Language and Linguistics 4 (2017), pp. 100–102.
+tcd:223013:
+  records: ['tcd:223013', 'soas:330061']
+  verified: true
+  title: Introduction to Medieval Tibeto-Burman Languages IV
+  authors: Nathan W. Hill
+  genre: book chapter
+  source_state: usable
+  map: hill-2012-medieval-introduction
+  note: Both records describe Brill 2012, pp. 1–4. The assembled local production text bears Hill's byline; publisher-version collation remains outstanding.
+tcd:267672:
+  records: ['tcd:267672', 'soas:329668']
+  verified: true
+  title: "Review of North East Indian Linguistics: Volume 3"
+  authors: Nathan W. Hill
+  genre: review
+  source_state: usable
+  map: hill-review-neil3
+  note: Signed published offprint, European Bulletin of Himalayan Research 40, pp. 134–138. Profile years conflict; 2011 is also the reviewed book's imprint year.
+tcd:267989:
+  records: ['tcd:267989', 'soas:420008']
+  verified: true
+  title: Lhasa Tibetan predicates (English translation)
+  authors: Yasutoshi Yukawa (author); Nathan W. Hill (translator)
+  genre: translation
+  published_edition: https://doi.org/10.1515/9783110473742-007
+  source_state: usable
+  note: The published chapter, pp. 187–224, attributes the source to Yasutoshi Yukawa and the translation to Nathan W. Hill; its note also acknowledges Ulatus.
 tcd:226853:
   records: ['tcd:226853', 'soas:421016']
   verified: true
   authors: Thomas Owen-Smith and Nathan W. Hill
   title: Introduction to Trans-Himalayan Linguistics
   source_state: usable
+  map: owen-smith-hill-2014-introduction
   note: Trans-Himalayan Linguistics, 1–10; the local De Gruyter edition and chapter byline support the 2014 print date; the Trinity profile gives 2013.
 tcd:223002:
   records: ['tcd:223002', 'soas:330500']
@@ -20,6 +56,7 @@ tcd:262234:
   authors: Nathan W. Hill and Lauren Gawne
   published_edition: https://doi.org/10.1515/9783110473742-001
   source_state: usable
+  map: hill-gawne-2017-evidentiality
   note: Evidential Systems of Tibetan Languages, chapter 1; confirmed from chapter byline and contents, not the edited-volume byline.
 tcd:222749:
   records: ['tcd:222749', 'soas:420097']
@@ -27,6 +64,7 @@ tcd:222749:
   authors: Nathan W. Hill
   published_edition: https://doi.org/10.1515/9783110473742-005
   source_state: usable
+  map: hill-2017-perfect-experiential
   note: Evidential Systems of Tibetan Languages, chapter 5, pp. 131–159; confirmed from chapter byline and contents.
 tcd:222764:
   records: ['tcd:222764', 'soas:419756']
@@ -59,6 +97,7 @@ tcd:225646:
   authors: Marieke Meelen, Élie Roux and Nathan W. Hill
   published_edition: https://doi.org/10.1145/3409488
   source_state: usable
+  map: meelen-roux-hill-2021-actib
   note: ACM citation and byline checked on the local published article.
 tcd:222770:
   records: ['tcd:222770']
@@ -80,6 +119,7 @@ tcd:226848:
   verified: true
   authors: Nathan W. Hill
   source_state: usable
+  map: hill-2015-languages-tibetan
   note: Brill’s Encyclopedia of Buddhism, 917–924 (2015); the local offprint starts on 917.
 tcd:226849:
   records: ['tcd:226849', 'soas:420489']
@@ -108,6 +148,7 @@ tcd:222772:
   authors: Marieke Meelen and Nathan W. Hill
   published_edition: https://doi.org/10.5070/H916234501
   source_state: usable
+  map: meelen-hill-2017-memory-based-tagger
   note: Himalayan Linguistics 16(2), 64–89 (2017) per the published PDF, which also corrects the reversed SOAS byline and abbreviated page span.
 soas:420023:
   records: ['soas:420023']
@@ -115,6 +156,7 @@ soas:420023:
   authors: Nathan W. Hill and Johann-Mattis List
   published_edition: https://doi.org/10.1515/yplm-2017-0003
   source_state: usable
+  map: hill-list-2017-burmish-annotation
   note: Yearbook of the Poznań Linguistic Meeting 3 (2017), 47–76; local issue header and byline.
 tcd:242398:
   records: ['tcd:242398', 'soas:419639']
@@ -127,6 +169,7 @@ tcd:223008:
   verified: true
   authors: Sonam Dugdak and Nathan W. Hill
   source_state: usable
+  map: dugdak-hill-2019-share-the-sweets
   note: Revue d’Etudes Tibétaines 52 (2019), 185–192; local citation block.
 tcd:223012:
   records: ['tcd:223012', 'soas:330191']
@@ -278,6 +321,8 @@ hill-review-sommerschuh:
   verified: true
   authors: Nathan W. Hill
   published_edition: https://doi.org/10.1163/001972409x12645171001974
+  source_state: usable
+  map: hill-review-sommerschuh
   note: Indo-Iranian Journal 53(3), 251–264, establishes one work across conflicting profile genres.
 tibetan-mongolian-ner:
   records: ['tcd:289214', 'tcd:289215']
@@ -332,11 +377,13 @@ tcd:267635:
   verified: true
   title: Two Notes on Tibetan √reg ‘shave’
   source_state: usable scan
+  map: hill-2022-shave
   note: Chapter title and Hill byline checked on the Guruparampara offprint.
 tcd:226851:
   records: ['tcd:226851', 'soas:420971']
   verified: true
   source_state: usable
+  map: hill-2013-pluralis-majestatis
   note: Chapter title and Hill byline checked in Nepalica-Tibetica, volume 1.
 tcd:233255:
   records: ['tcd:233255', 'soas:380534']
@@ -347,6 +394,7 @@ tcd:267636:
   records: ['tcd:267636', 'soas:595563']
   verified: true
   source_state: usable
+  map: hill-2022-tibetan-orthography
   note: Local filename says 2023; printed Festschrift for Dieter Schuh says 2022, chapter pp. 313–333.
 tcd:267670:
   records: ['tcd:267670', 'soas:420474']
@@ -376,6 +424,8 @@ trans-himalayan-linguistics:
   authors: Thomas Owen-Smith and Nathan W. Hill
   genre: edited volume
   published_edition: https://doi.org/10.1515/9783110310832
+  source_state: usable
+  map: trans-himalayan-linguistics
   note: Joint editors. Treat authored chapters as independent works.
 evidential-systems:
   records: ['tcd:267784', 'soas:343649']
@@ -765,6 +815,7 @@ soas:420691:
   authors: Nathan W. Hill and Abel Zadoks
   published_edition: https://doi.org/10.1017/S1356186314000455
   source_state: usable
+  map: hill-zadoks-tibetan-lan
   note: Local published offprint confirms both authors. ORCID 164190738 is the note; 164190771 is its correction.
 soas:420828:
   records: ['soas:420828']
@@ -798,6 +849,8 @@ tcd:226855:
 tcd:222754:
   records: ['tcd:222754', 'soas:329807']
   verified: true
+  source_state: usable
+  map: hill-review-turin
   note: Same BSOAS 76(1), 148–150.
 tcd:222791:
   records: ['tcd:222791', 'soas:420803']
@@ -806,7 +859,17 @@ tcd:222791:
 tcd:267669:
   records: ['tcd:267669', 'soas:420088']
   verified: true
+  source_state: usable
+  map: hill-review-baxter-sagart
   note: Same Archiv Orientální 85(1), 135–140.
+tcd:222759:
+  records: ['tcd:222759', 'soas:330295']
+  verified: true
+  authors: Nathan W. Hill
+  genre: review
+  source_state: usable
+  map: hill-review-walter
+  note: Local published review of Michael Walter's Buddhism and Empire, Journal of the Royal Asiatic Society 20(4), 559–562.
 tcd:267676:
   records: ['tcd:267676', 'soas:419994']
   verified: true

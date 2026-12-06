@@ -1,0 +1,50 @@
+version: 1
+source:
+  id: hill-review-turin
+  title: Review of Mark Turin, A Grammar of the Thangmi Language
+  authors: Nathan W. Hill
+  genre: Book review
+  venue: Bulletin of the School of Oriental and African Studies 76(1) (2013), 148–150
+  edition: Local Cambridge download with cover, paginated journal review and appended typesetting notice; https://doi.org/10.1017/S0041977X12001656
+  locator: pages
+  sha256: b392fa8c87dc3df158ee80228d6f736bd304b38d9d5383b90199623e2afc13b7
+review: {method: Full review against printed pagination with the cover and typesetting notice kept separate, reviewer: Copilot, state: candidate for author review}
+anchors:
+  inventory: {pages: [148, 148], cue: first book-length grammar and differentiation of the two dialects}
+  exclusivity: {pages: [148, 148], cue: Thangmi–Newar comparisons beginning with thief and additional languages}
+  prediction: {pages: [148, 149], cue: Benedict and Matisoff followed by the horn comparison}
+  residue: {pages: [149, 149], cue: two types of extra material followed by hearth and corpse compounds}
+  additions: {pages: [149, 149], cue: omitted comparisons followed by problematic items and the funeral word}
+  sounds: {pages: [149, 150], cue: velar medials and retained liquids followed by the dialectal glottal stop}
+  agreement: {pages: [150, 150], cue: Kiranti and Newar comparison followed by the patient and imperative markers}
+  order: {pages: [150, 150], cue: prenominal adjectives and prefixing motion compounds}
+  funeral: {pages: [150, 150], cue: three stages in Thangmi death rites compared with the Tibetan annals}
+  criticisms: {pages: [150, 150], cue: "word classes, non-preterite etymology and provenance of examples"}
+  verdict: {pages: [150, 150], cue: "coordinates, Nepali influence and the mediated acquisition of Thangmi"}
+nodes:
+  documentation: {kind: claim, status: argued, attribution: Hill assessing Turin, anchors: [inventory, verdict], statement: The grammar is an unusually comprehensive and transparent record of an endangered language.}
+  subgroup: {kind: hypothesis, status: reported, attribution: Turin as reported by Hill, anchors: [exclusivity], statement: Thangmi and Newar form a sub-branch as indicated by cognates not attested elsewhere.}
+  outside: {kind: evidence, status: argued, attribution: Hill, anchors: [exclusivity], statement: "Chinese, Tibetan or Burmese comparisons extend several sets treated as limited to the pair."}
+  prediction-test: {kind: warrant, status: argued, attribution: Hill, anchors: [prediction], statement: Attested comparators are preferable to reconstructions that do not predict attested forms.}
+  archaic: {kind: hypothesis, status: conditional, attribution: Hill entertaining an alternative, anchors: [residue], statement: The unpredictability of extra syllables could reflect archaic shapes preserved in Thangmi.}
+  segmentation: {kind: evidence, status: observed, attribution: Hill using Turin's lexicon, anchors: [residue], statement: Compounds containing the hearth and corpse stems show each can occur without some of the seemingly old material.}
+  lexical: {kind: hypothesis, status: argued, attribution: Hill, anchors: [residue, additions], statement: The extra material need not be inherited stem material in every case and the additional lexical comparisons have unequal strength.}
+  sound-history: {kind: hypothesis, status: conditional, attribution: Hill, anchors: [sounds], statement: Medial distribution and retained liquids have historical implications; if the glottal-stop distribution results from merger it matters for etymology.}
+  inheritance: {kind: claim, status: argued, attribution: Hill drawing on Jacques and Shafer, anchors: [agreement], statement: Thangmi verbal morphology offers evidence against LaPolla's blanket account of agreement as innovation.}
+  typology: {kind: evidence, status: reported, attribution: Hill using Turin, anchors: [order], statement: Thangmi has prenominal adjectives and prefixing compounds of motion.}
+  ritual: {kind: hypothesis, status: conditional, attribution: Hill using Turin and the Old Tibetan Annals, anchors: [funeral], statement: The timing of Thangmi death rites may illuminate staged Tibetan imperial interment.}
+  limits: {kind: limitation, status: argued, attribution: Hill, anchors: [criticisms], statement: "Some categories lack stated diagnostics, the non-preterite comparison needs scholarship, the Bon account needs context, and example provenance could be clearer."}
+steps:
+  - {id: test-exclusive-distribution, premises: [outside], target: subgroup, relation: qualifies, reading: explicit, anchors: [exclusivity], reasoning: Candidate cognates outside the pair weaken the claimed support without ruling out the subgroup on other evidence.}
+  - {id: test-archaism-internal-to-the-language, premises: [segmentation], target: archaic, relation: qualifies, reading: explicit, anchors: [residue], reasoning: Recurrence of the stem without the extra syllable checks the historical inference suggested by external resemblance.}
+  - {id: retain-the-unresolved-residue, premises: [segmentation, prediction-test], target: lexical, relation: supports, reading: reviewer_inference, anchors: [prediction, residue, additions], reasoning: Transparent comparisons tighten particular analyses but do not supply a history for every larger form.}
+  - {id: use-narrow-morphological-parallels, premises: [documentation], target: inheritance, relation: motivates, reading: reviewer_inference, anchors: [inventory, agreement], reasoning: The grammar provides data for comparison; the inheritance argument specifically turns on suggested cross-language parallels rather than the complexity ranking.}
+  - {id: weigh-criticism-at-the-right-scale, premises: [limits], target: documentation, relation: qualifies, reading: explicit, anchors: [criticisms, verdict], reasoning: The criticisms are retained while the concluding methodological assessment is supported by distinct documentary practices.}
+sequence:
+  - {anchors: [inventory, exclusivity, prediction], nodes: [documentation, subgroup, outside, prediction-test], function: Orient the reader to the grammar and immediately test its family-tree argument through attested forms.}
+  - {anchors: [residue, additions], nodes: [archaic, segmentation, lexical], function: "Sort lexical extra material into two shapes, test an apparent archaism and then add comparisons graded by confidence."}
+  - {anchors: [sounds, agreement, order], nodes: [sound-history, inheritance, typology], function: Move from lexical comparison to phonological and grammatical payoffs.}
+  - {anchors: [funeral, criticisms, verdict], nodes: [ritual, limits, documentation], function: "Extend the appraisal to ethnography, list bounded objections and close on explicit documentary strengths."}
+opening: {anchors: [inventory], nodes: [documentation]}
+ending: {anchors: [verdict], nodes: [documentation]}
+opening_to_ending: Initial praise for breadth becomes praise for traceable documentary practice without converting every proposed historical comparison into a result.

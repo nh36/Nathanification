@@ -1,0 +1,28 @@
+version: 1
+source:
+  id: hill-review-neil3
+  title: "Review of North East Indian Linguistics: Volume 3"
+  authors: Nathan W. Hill
+  genre: Book review
+  venue: European Bulletin of Himalayan Research 40, pp. 134–138
+  edition: Local published review offprint
+  locator: pages
+  sha256: d62ad1cf13bdbc2b84c73940cf03dbb84a0903ebc27b403c98e8cef6f0ee0169
+review: {method: Read complete review and references in signed offprint, reviewer: Copilot, state: candidate for author review}
+anchors:
+  survey: {pages: [134, 135], cue: thematic inventory, Morey's displays, Meithei conventions and dialect terminology}
+  majority: {pages: [135, 136], cue: German dative retention and inheritance versus areal syntax}
+  transfer: {pages: [136, 137], cue: Jäschke and Francke, divergent Tibetan functions and irregular morphology}
+  endorsement: {pages: [137, 138], cue: thanks to editors and independent references}
+nodes:
+  independent: {kind: claim, status: argued, attribution: Hill, anchors: [survey], statement: "A chapter can succeed in bringing several techniques together while its correspondence chart does not supply enough examples to verify its historical conclusion."}
+  failure: {kind: claim, status: argued, attribution: Hill, anchors: [majority], statement: "Attestation in a majority of descendants cannot be the condition for recovering an older form."}
+  candidate: {kind: claim, status: argued, attribution: Hill, anchors: [majority, transfer], statement: "Some Bodo-Garo forms excluded by the procedure might be archaic; the review does not reconstruct them."}
+steps:
+  - {id: disprove-majority-rule-with-a-recoverable-minority, premises: [failure], target: candidate, relation: motivates, reading: explicit, anchors: [majority], reasoning: A recoverable but sparsely surviving Germanic ending shows why a minority reflex merits testing.}
+sequence:
+  - {anchors: [survey], nodes: [independent], function: Map the volume and give discriminating criticism rather than summarize by chapter number.}
+  - {anchors: [majority, transfer, endorsement], nodes: [failure, candidate], function: Contrast historical procedures, correct a transferred analysis and distinguish chapter criticism from evaluation of the series.}
+opening: {anchors: [survey], nodes: [independent]}
+ending: {anchors: [transfer, endorsement], nodes: [candidate]}
+opening_to_ending: The review returns to an evaluation of the series after sharply discriminating among contributions.

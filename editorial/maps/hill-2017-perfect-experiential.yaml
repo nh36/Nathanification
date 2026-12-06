@@ -1,0 +1,53 @@
+version: 1
+source:
+  id: hill-2017-perfect-experiential
+  title: "Perfect experiential constructions: the inferential semantics of direct evidence"
+  authors: Nathan W. Hill
+  genre: Sole-authored research chapter
+  venue: "In Lauren Gawne and Nathan W. Hill (eds.), Evidential Systems of Tibetan Languages, 131–159 (De Gruyter Mouton, 2017)"
+  edition: "Chapter 5 in published volume PDF; https://doi.org/10.1515/9783110473742-005"
+  locator: pages
+  sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
+review: {method: Close reading of printed chapter folios in the published volume PDF with layout and rendered spot checks, reviewer: Copilot, state: candidate for author review}
+anchors:
+  boundary: {pages: [131, 133], cue: "Direct/indirect typologies, overlooked cases and the explicitly negative aim"}
+  terms: {pages: [133, 136], cue: "Comparative concepts, terminative analogy and the double-category label"}
+  mechanism: {pages: [136, 138], cue: "Wet road, Easter chocolates, Volkart and the qualification in note 7"}
+  sherpa: {pages: [139, 139], cue: "Woodbury’s nok examples, Kelly’s aspect comparison and Table 1"}
+  duna: {pages: [140, 140], cue: "Duna -rua with the -o base and the translations of (5)–(6)"}
+  oksapmin: {pages: [141, 142], cue: "Visual perfective auxiliary x- versus directly witnessed events in (9)–(10)"}
+  bogaia: {pages: [142, 142], cue: "Two readings of Bogaia visual -ki in (11)"}
+  lhasa-grid: {pages: [142, 143], cue: "‘Lhasa’ scope note and Hill’s three-row Table 2"}
+  thangka: {pages: [143, 147], cue: "DeLancey’s Thangka examples (12)–(14) and Hill’s matched tense triplets (15)–(20)"}
+  regrid: {pages: [145, 149], cue: "Tables 3–4 and question, negative and alternate ḥdug forms"}
+  kham: {pages: [149, 153], cue: "Watters’s oleo, sleeping leopard versus aftermath, and Tibetan translations"}
+  kashaya: {pages: [153, 155], cue: "Oswalt’s -qa and -bi, tracks, cooked bread and the missing imperfective test"}
+  close: {pages: [155, 156], cue: "Five core cases against the boundary; Kham defended and Kashaya provisional"}
+nodes:
+  split: {kind: hypothesis, status: reported, attribution: "Willett, Aikhenvald, DeLancey, and Hengeveld and Olbertz, with differences as noted by Hill", anchors: [boundary], statement: "Treat direct perception and inference as fundamentally separate evidential settings."}
+  composition: {kind: warrant, status: argued, attribution: Hill, anchors: [terms, mechanism], statement: "In the proposed comparison the speaker senses a result that is accessible at observation time, but reports the earlier event that the result warrants; the inferential reading need not name a distinct evidential category."}
+  attested-overlap: {kind: evidence, status: reported, attribution: "Woodbury, Kelly, Tournadre et al., San Roque, Loughnane, and San Roque and Loughnane as discussed by Hill", anchors: [sherpa, duna, oksapmin, bogaia], statement: "Sherpa, Duna, Oksapmin and Bogaia show overlap between sensory marking and inference in specified environments, without identical morphology or obligatory inference."}
+  separate-lhasa: {kind: hypothesis, status: reported, attribution: "DeLancey; Tournadre and Dorje, in distinct accounts", anchors: [thangka, regrid], statement: "DeLancey analyzes the result-based Thangka report as a distinct inferential; Tournadre and Dorje distinguish testimonial, revelatory and inferential even while distinguishing past and perfect."}
+  tense-control: {kind: evidence, status: observed, attribution: "Hill, revisiting DeLancey and comparing prior descriptions", anchors: [lhasa-grid, thangka], statement: "Parallel past and perfect triplets restore the personal and factual controls, especially perfect V-yod-pa-red; V-soṅ and V-bźag can be compared across tense within one evidential row."}
+  formal-links: {kind: evidence, status: observed, attribution: "Hill, citing descriptions of the forms and their alternants", anchors: [regrid], statement: "The three disputed labels are complementary in the displayed paradigm; bźag links two cells, and red-ḥdug, red-mi-ḥdug, V-ḥdug and V-mi-ḥdug connect those cells with experiential ḥdug."}
+  lhasa-result: {kind: claim, status: argued, attribution: Hill, anchors: [lhasa-grid, thangka, regrid], statement: "The structural and semantic tests favor V-bźag as the perfect member of the experiential series, not a dedicated inferential evidential."}
+  kham-candidate: {kind: claim, status: argued, attribution: "Hill, against Watters’s mirative analysis and the objections of DeLancey and Hengeveld and Olbertz", anchors: [kham], statement: "The published oleo cases admit a sensory analysis; continuous vs unmarked perfective and perception of absence or traces explain why the clauses can report different sorts of situations."}
+  kashaya-candidate: {kind: hypothesis, status: unresolved, attribution: "Hill, using Oswalt’s descriptions and disputing de Haan’s merger", anchors: [kashaya], statement: "Resultative translations and sensory contexts make -qa a candidate; the distribution of -qa and -bi and the use of -qa in ongoing or habitual contexts are not settled."}
+  negative-result: {kind: claim, status: argued, attribution: Hill, anchors: [boundary, sherpa, duna, oksapmin, bogaia, regrid, close], statement: "Direct and inferential readings cannot be required to be mutually exclusive in grammatical marking; this does not posit a new universal category or make every inferential experiential."}
+steps:
+  - {id: locate-direct-witness-in-result, premises: [composition, attested-overlap], target: split, relation: challenges, reading: explicit, anchors: [mechanism, sherpa, duna, oksapmin, bogaia], reasoning: "The same sensory source can license observation of the event or observation of evidence for it; grammar does not have to put these in exclusive evidential categories."}
+  - {id: compare-evidence-at-fixed-tense, premises: [tense-control], target: separate-lhasa, relation: challenges, reading: explicit, anchors: [thangka], reasoning: "The evidential difference attributed to V-soṅ versus V-bźag can instead follow from the independently motivated tense contrast; this specifically answers DeLancey’s comparison."}
+  - {id: test-split-with-alternate-forms, premises: [formal-links], target: separate-lhasa, relation: challenges, reading: explicit, anchors: [regrid], reasoning: "Complementarity permits merger and the interrogative, negative and alternate forms provide independent reasons to prefer it over Tournadre and Dorje’s split."}
+  - {id: combine-paradigm-and-interpretation, premises: [tense-control, formal-links, composition], target: lhasa-result, relation: supports, reading: explicit, anchors: [thangka, regrid], reasoning: "The same analysis accounts for structural distribution, morphological ties and inference from a sensed result."}
+  - {id: establish-overlap-without-candidates, premises: [attested-overlap, lhasa-result], target: negative-result, relation: supports, reading: explicit, anchors: [sherpa, duna, oksapmin, bogaia, regrid, close], reasoning: "The negative finding does not depend on accepting the proposed Kham or Kashaya analyses."}
+  - {id: reopen-candidates-without-settling-them, premises: [negative-result, composition], target: kham-candidate, relation: motivates, reading: explicit, anchors: [kham], reasoning: "Once the claimed incompatibility is removed, a contextual and aspectual sensory analysis becomes a live alternative."}
+  - {id: look-for-missing-ongoing-context, premises: [negative-result, composition], target: kashaya-candidate, relation: motivates, reading: explicit, anchors: [kashaya], reasoning: "Sensory contexts and resultative translations suggest a test; the absence of a displayed ongoing use is not evidence that speakers reject it."}
+sequence:
+  - {anchors: [boundary, terms, mechanism], nodes: [split, composition], function: "Limit the negative goal, explain the status of the comparative term and prepare the reader to separate witnessed effect from reported event."}
+  - {anchors: [sherpa, duna, oksapmin, bogaia], nodes: [attested-overlap], function: "Show multiple implementations, including optional inference and a contrasting nonauxiliary form."}
+  - {anchors: [lhasa-grid, thangka, regrid], nodes: [separate-lhasa, tense-control, formal-links, lhasa-result], function: "Preview the preferred grid, reconstruct both rivals on their own terms, then restore omitted controls and mark morphological links before returning to the grid."}
+  - {anchors: [kham, kashaya], nodes: [kham-candidate, kashaya-candidate], function: "Turn the rebuttal into a new analysis to test in Kham and a weaker candidate with missing diagnostics in Kashaya."}
+  - {anchors: [close], nodes: [negative-result, kham-candidate, kashaya-candidate], function: "Restate the negative result and distinguish other possible kinds of overlap and varying confidence."}
+opening: {anchors: [boundary], nodes: [split]}
+ending: {anchors: [close], nodes: [negative-result, kham-candidate, kashaya-candidate]}
+opening_to_ending: "An exceptionless attribution of separate grammar is displaced by several demonstrations of overlap and two opportunities for reanalysis, not by a universal new evidential."

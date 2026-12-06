@@ -1,0 +1,45 @@
+version: 1
+source:
+  id: meelen-hill-2017-memory-based-tagger
+  title: Segmenting and POS tagging Classical Tibetan using a Memory-Based Tagger
+  authors: Marieke Meelen and Nathan W. Hill
+  genre: Joint research article
+  venue: Himalayan Linguistics 16(2), 64–89 (2017); doi:10.5070/H916234501
+  edition: Local final published journal PDF with unnumbered cover
+  locator: pages
+  sha256: f6309778d8a6b98471eb5cf9f4e4e268255231f83bf6b6ae41ac1596dac68141
+review: {method: Close reading of the local published PDF with layout extraction, reviewer: Copilot, state: candidate for author review}
+anchors:
+  task-order: {pages: [64, 65], cue: Introduction from corpus use to missing word boundaries; Figure 1 and note 3}
+  training: {pages: [65, 67], cue: "Four unbalanced texts, two training sets, and preprocessing with shad and tsheg"}
+  position-labels: {pages: [67, 69], cue: Table 1 with ES and SS and known versus unknown feature paths}
+  rule-conversion: {pages: [70, 72], cue: Step 2 and the rules to combine or separate syllables}
+  word-labels: {pages: [72, 73], cue: POS tag-set changes from Garrett et al.; Figure 8 and ten-fold protocol}
+  syllable-results: {pages: [74, 76], cue: Tables 4–6 and note 10 on the CRF comparator}
+  cascading-errors: {pages: [76, 77], cue: Table 7 compares labels for chu bo ’od srung spun}
+  word-results: {pages: [77, 80], cue: "Tables 8–10, note 11 and noun and verb label confusions"}
+  suitability: {pages: [80, 80], cue: Conclusion and future application; three steps and minimal preparation}
+  settings: {pages: [80, 88], cue: "Appendices A and B, search over TiMBL settings and detailed POS results"}
+nodes:
+  prerequisite: {kind: question, status: posed, attribution: Meelen and Hill, statement: "How can Classical Tibetan be annotated for searchable morphosyntax when orthographic punctuation does not mark words?", anchors: [task-order]}
+  corpus: {kind: evidence, status: reported, attribution: Meelen and Hill reporting the SOAS project’s material, statement: Four available well-studied texts provide syllable and POS training data with manual correction; the selection is unbalanced and predominantly prose., anchors: [training]}
+  relabelling: {kind: claim, status: argued, attribution: Meelen and Hill adapting Zhao et al. and Huidan et al., statement: A memory-based classifier can label observable syllable positions as well as label presegmented words for POS; ES and SS mark boundaries within an orthographic syllable., anchors: [position-labels, word-labels]}
+  conversion: {kind: claim, status: argued, attribution: Meelen and Hill, statement: The intervening deterministic combination and splitting rules translate position labels into word tokens for the downstream tagger., anchors: [rule-conversion]}
+  measured-components: {kind: evidence, status: reported, attribution: Meelen and Hill, statement: Ten-fold evaluation gives 93.0 and 92.7 percent overall syllable-label scores for small and large sets and 95.0 percent POS overall with 79 tags; unknown syllables and words perform substantially worse., anchors: [word-labels, syllable-results, word-results]}
+  cascade: {kind: evidence, status: reported, attribution: Meelen and Hill, statement: An early false word ending in the personal-name example disrupts later labels and produces wrong recombinations if left uncorrected., anchors: [cascading-errors]}
+  evaluation-boundary: {kind: limitation, status: argued, attribution: Meelen and Hill, statement: "These are separate tagger results; POS has gold input and the syllable score omits recombination, preventing direct comparison with the reported CRF segmentation result.", anchors: [syllable-results, word-results]}
+  feasible-start: {kind: claim, status: argued, attribution: Meelen and Hill, statement: "The staged workflow is a fast starting point for building a large annotated corpus with little preprocessing, not a demonstration of fully corrected annotation or superiority to alternate taggers.", anchors: [task-order, cascading-errors, suitability]}
+steps:
+  - {id: reformulate-missing-boundaries, premises: [prerequisite, corpus], target: relabelling, relation: motivates, reading: explicit, anchors: [task-order, training, position-labels], reasoning: Available syllable delimiters and corrected examples permit supervision even without spaces between words.}
+  - {id: turn-positions-into-tokens, premises: [relabelling], target: conversion, relation: supports, reading: explicit, anchors: [position-labels, rule-conversion], reasoning: The tags specify when to join syllables and when to split a fused form.}
+  - {id: trace-break-through-conversion, premises: [cascade, conversion], target: evaluation-boundary, relation: supports, reading: reviewer_inference, anchors: [cascading-errors, word-results], reasoning: A false syllable boundary can change the token stream seen by POS; the separate tests cannot measure that joint failure.}
+  - {id: license-first-pass, premises: [measured-components, relabelling, conversion], target: feasible-start, relation: supports, reading: explicit, anchors: [syllable-results, word-results, suitability], reasoning: The component results and small preparation cost support a practical first pass.}
+  - {id: delimit-first-pass, premises: [evaluation-boundary, corpus], target: feasible-start, relation: qualifies, reading: reviewer_inference, anchors: [training, syllable-results, word-results, suitability], reasoning: Neither the test input nor the corpus composition warrants a deployment-wide accuracy estimate.}
+sequence:
+  - {anchors: [task-order, training], nodes: [prerequisite, corpus], function: Start with uses of annotated text and explain why word boundaries come first; describe the hand-corrected material.}
+  - {anchors: [position-labels, rule-conversion, word-labels], nodes: [relabelling, conversion], function: Follow the data from syllable positions through reconstructed tokens to detailed morphosyntactic labels.}
+  - {anchors: [syllable-results, cascading-errors, word-results], nodes: [measured-components, cascade, evaluation-boundary], function: Give aggregate and category scores; use concrete errors to show what the totals hide.}
+  - {anchors: [suitability, settings], nodes: [feasible-start], function: Make the practical case for scaling and put the settings and extended results in appendices.}
+opening: {anchors: [task-order], nodes: [prerequisite, relabelling]}
+ending: {anchors: [suitability, settings], nodes: [feasible-start, measured-components]}
+opening_to_ending: A proposal to reuse the same learning method for two labelling tasks ends with a practical staged workflow and component evidence; the larger corpus is the use case, not the evaluation population.

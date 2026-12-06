@@ -1,0 +1,49 @@
+version: 1
+source:
+  id: hill-2015-languages-tibetan
+  title: 'Languages: Tibetan'
+  authors: Nathan W. Hill
+  genre: Sole-authored encyclopedia entry
+  venue: Brill’s Encyclopedia of Buddhism, vol. 1, Literature and Languages, 917–924 (2015)
+  edition: Local published Brill offprint; https://soas-repository.worktribe.com/output/420404
+  locator: pages
+  sha256: 223f0046a8c71a8da153f2cd4c93af5a51bd190196465a5de75d8a1ba7e4f83e
+review: {method: Close reading of the two-column published offprint in reading order, reviewer: Copilot, state: candidate for author review}
+anchors:
+  genealogy: {pages: [917, 917], cue: Figure 1 and warning that geographic groups need not be genetic}
+  writing: {pages: [917, 918], cue: Script origin, Źol and the possible earlier bell, Annals and Dunhuang materials}
+  translation: {pages: [918, 918], cue: The Translation of Buddhist Texts and the opening of Standardization and Language Reform}
+  three-triples: {pages: [918, 919], cue: Three edicts, three treatises and three catalogues}
+  reform-limit: {pages: [919, 919], cue: No securely pre-783 Buddhist baseline and las tsogs pa in the Derge Kanjur}
+  vocabulary: {pages: [919, 919], cue: mdo, de bzhin gshegs pa and dgra bcom pa}
+  case: {pages: [919, 920], cue: Reading According to Context, the ten-case list and Derge examples of case alignment}
+  other-grammar: {pages: [920, 920], cue: Four stems, evidentiality, clause marking and three verbs for speaking}
+  registers: {pages: [920, 921], cue: rab tu ’byung ba, indigenous prose and compressed relational marking in verse}
+  change: {pages: [921, 921], cue: Balti bzhi, old and Lhasa cluster realizations and singular khyed}
+  resources: {pages: [921, 922], cue: Grammars and Dictionaries, including page-and-line citations and bilingual indices}
+nodes:
+  family: {kind: claim, status: reported, attribution: Hill summarizing scholarship, statement: Tibetan is Bodish within Trans-Himalayan; provincial labels for modern Tibetan varieties are not a demonstrated genealogy., anchors: [genealogy]}
+  witnesses: {kind: evidence, status: reported, attribution: Hill surveying paleographic and historical scholarship, statement: The chapter distinguishes the estimated introduction of writing from the age of surviving inscriptions and the physical Annals manuscript, and separates imperial and generally postimperial attestations., anchors: [writing]}
+  translationese: {kind: claim, status: argued, attribution: Hill, statement: Many translations reproduce features of source syntax while redeploying Tibetan vocabulary; imperial standardization revised translations and guided new work., anchors: [translation, vocabulary]}
+  reform-record: {kind: evidence, status: reported, attribution: Hill synthesizing historical accounts, statement: Colophons name new terminology and the survey distinguishes contested edict dates, two extant terminological works and catalogues with competing dates., anchors: [translation, three-triples]}
+  reform-limit: {kind: limitation, status: argued, attribution: Hill, statement: What the reforms did to daily practice is unclear; lack of securely pre-783 Buddhist texts limits the comparison and older forms also survive in later witnesses., anchors: [translation, reform-limit]}
+  calque-types: {kind: evidence, status: observed, attribution: Hill drawing on Simonsson and Verhagen, statement: mdo redeploys an inherited lexeme, de bzhin gshegs pa closely models tathāgata, and dgra bcom pa encodes an Indian interpretive etymology, not the historical origin of arhat., anchors: [vocabulary]}
+  alleged-imprecision: {kind: hypothesis, status: reported, attribution: A common judgment surveyed by Hill, statement: Sanskrit inflection makes Buddhist texts more precise than Tibetan texts in which the reader supposedly has to rely on context., anchors: [case]}
+  case-structure: {kind: evidence, status: argued, attribution: Hill’s synthesis with canonical illustrations, statement: Tibetan marks case once per noun phrase, not on each constituent, and in the illustrated ergative pattern the absolutive marks a single intransitive argument or a patient while the agentive marks an agent or instrument., anchors: [case]}
+  grammar-not-context-alone: {kind: claim, status: argued, attribution: Hill, statement: Different inflection is not inherent imprecision; evidential and clause-linking resources can make relations explicit despite no person agreement, although some stem and linker functions remain poorly understood., anchors: [case, other-grammar]}
+  genre-contrast: {kind: claim, status: argued, attribution: Hill, statement: Translated syntax and vocabulary, indigenous prose and syllabically constrained verse offer different conditions for interpreting overt and missing morphology., anchors: [registers]}
+  change-examples: {kind: evidence, status: reported, attribution: Hill summarizing dialect data and earlier studies, statement: Written clusters approximate early sound only with qualifications, and respectful singular khyed illustrates innovation rather than a constant feature of the language., anchors: [change]}
+  resource-audit: {kind: claim, status: argued, attribution: Hill, statement: Grammars, canonical indices and dictionaries serve different uses; exact textual citations and separation of dictionary reports from textual attestations make a lexicon more verifiable., anchors: [resources]}
+steps:
+  - {id: bound-translation-reform-by-witnesses, premises: [reform-limit], target: reform-record, relation: qualifies, reading: explicit, anchors: [three-triples, reform-limit], reasoning: Named reforms and proposed dates do not identify their linguistic effects without secure before-and-after evidence.}
+  - {id: distinguish-a-calque-from-an-etymology, premises: [calque-types], target: translationese, relation: supports, reading: explicit, anchors: [vocabulary], reasoning: The examples differentiate evident source models from metaphorical reuse and traditional word analysis.}
+  - {id: replace-imprecision-with-a-case-demonstration, premises: [case-structure, grammar-not-context-alone], target: alleged-imprecision, relation: challenges, reading: explicit, anchors: [case, other-grammar], reasoning: Comparison of the marking domain and the attested arguments replaces a judgment based only on familiarity with Sanskrit.}
+  - {id: control-for-register-before-using-grammar, premises: [genre-contrast], target: grammar-not-context-alone, relation: qualifies, reading: reviewer_inference, anchors: [case, registers], reasoning: A prose example proves that a distinction is available, not that translations and metrically constrained verse encode it equally overtly.}
+sequence:
+  - {anchors: [genealogy, writing], nodes: [family, witnesses], function: Place Tibetan genealogically and orient the reader in the chronology and provenance of its sources.}
+  - {anchors: [translation, three-triples, reform-limit, vocabulary], nodes: [translationese, reform-record, reform-limit, calque-types], function: Explain the scale and institutional organization of translation and illustrate several modes of vocabulary formation.}
+  - {anchors: [case, other-grammar, registers], nodes: [alleged-imprecision, case-structure, grammar-not-context-alone, genre-contrast], function: Answer a reader’s objection with a compact grammatical demonstration, then contrast a range of registers.}
+  - {anchors: [change, resources], nodes: [change-examples, resource-audit], function: Illustrate diachrony and end the exposition with a guide to verification and further reading.}
+opening: {anchors: [genealogy, writing], nodes: [family, witnesses]}
+ending: {anchors: [change, resources], nodes: [change-examples, resource-audit]}
+opening_to_ending: An encyclopedia entry moves from genealogy and witness history to practices for reading and documenting Tibetan Buddhist texts; its last section is a resource guide rather than the proof of a single research thesis.

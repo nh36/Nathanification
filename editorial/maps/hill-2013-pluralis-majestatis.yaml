@@ -1,0 +1,52 @@
+version: 1
+source:
+  id: hill-2013-pluralis-majestatis
+  title: The Emergence of the Pluralis majestatis and the Relative Chronology of Old Tibetan Texts
+  authors: Nathan W. Hill
+  genre: Sole-authored research chapter
+  venue: Nepalica-Tibetica, vol. 1, ed. Franz-Karl Ehrhard and Petra Maurer, IITBS, 249–262 (2013)
+  edition: Local published offprint with volume front matter; https://soas-repository.worktribe.com/output/420971
+  locator: pages
+  sha256: 1758e87c95c7878fb6debce84ed10c07d9200d316eb2bbea6668f3d205cfb14b
+review: {method: Close reading of the published chapter against its printed pagination, reviewer: Copilot, state: candidate for author review}
+anchors:
+  promise: {pages: [249, 249], cue: Opening promise to distinguish number and date the archetype}
+  second-person: {pages: [249, 251], cue: Conspirators and students followed by shifts of number in examples 3 and 4}
+  first-person: {pages: [251, 253], cue: Humble pronouns and the scope of nged in examples 7–13}
+  copying: {pages: [253, 254], cue: Rāmāyaṇa spellings, Table 1 on German address and the Book of Mormon}
+  translation-pair: {pages: [254, 255], cue: Stanzas 74 and 26 in the Viśeṣastava and its commentary, examples 14–15}
+  inscriptions: {pages: [256, 257], cue: Zhwa’i lha khang and Skar-chung, examples 16–19}
+  chronicle: {pages: [257, 257], cue: Imperial self-reference and the wife addressing her husband in example 20}
+  rama-a: {pages: [257, 258], cue: Brahmā and Sugrīva, examples 22–24 and the note on version E}
+  later-uses: {pages: [258, 259], cue: Hospitality and party readings versus the Dge-bshes’s act of prostration}
+  conclusion: {pages: [260, 260], cue: Chronicle on the early end and Rāmāyaṇa A somewhat later}
+nodes:
+  honor-analysis: {kind: hypothesis, status: reported, attribution: Grammars surveyed by Hill including Beyer, statement: Khyed and nged are honorific counterparts of khyod and nga, though the accounts do not agree on who is honored., anchors: [promise, first-person]}
+  second-switch: {kind: evidence, status: observed, attribution: Hill, statement: Superiors use khyed to groups of inferiors; Sītā shifts from all the monkeys to Hanumān with khyod in the same question., anchors: [second-person]}
+  first-switch: {kind: evidence, status: observed, attribution: Hill, statement: Mi-la’s joint deliberation and sole action and Pada’s reference to himself and then to both rivals pattern by number; bdag and ngan-bu provide distinct humble options., anchors: [first-person]}
+  number: {kind: claim, status: argued, attribution: Hill, statement: The pairs distinguish grammatical number; singular addressee or speaker reference by the plurals is a pragmatic use, not their lexical meaning., anchors: [promise, second-person, first-person]}
+  transmission: {kind: warrant, status: argued, attribution: Hill, statement: A copyist can modernize individual spellings more readily than a grammatical system; its configuration is therefore more informative about the archetype than the date of the physical exemplar., anchors: [copying]}
+  shifted-address: {kind: evidence, status: observed, attribution: Hill following Schneider’s edition, statement: The root translation addresses one Buddha as khyod; the later commentary usually substitutes khyed but preserves some khyod even in the same passage., anchors: [translation-pair]}
+  early-royal: {kind: evidence, status: observed, attribution: Hill using Li and Coblin, statement: The Zhwa’i lha khang emperor uses nga of himself; Skar-chung’s nged includes father and son, not one ruler., anchors: [inscriptions]}
+  alleged-lateness: {kind: hypothesis, status: reported, attribution: Walter and Beckwith as discussed by Hill, statement: Imperial nga at Zhwa’i lha khang and nged at Skar-chung count against their imperial dating., anchors: [inscriptions]}
+  chronological-bracket: {kind: claim, status: argued, attribution: Hill, statement: The imperial sample and the Viśeṣastava root translation lack this use; the early-eleventh-century Tibetan commentary gives a later benchmark for respectful singular khyed, not an exact date of innovation or a first-person calibration., anchors: [translation-pair, inscriptions, conclusion]}
+  chronicle-profile: {kind: evidence, status: observed, attribution: Hill, statement: The Chronicle’s imperial nga carries the first-person comparison; the wife’s khyod is the only relevant second-person example and its status relation is debatable., anchors: [chronicle]}
+  rama-profile: {kind: evidence, status: observed, attribution: Hill, statement: Brahmā uses royal nged and receives singular khyed in Rāmāyaṇa A, but the apologetic Sugrīva still uses khyod of Rāma., anchors: [rama-a]}
+  mature-profile: {kind: evidence, status: observed, attribution: Hill, statement: Later Mi-la usage includes routine singular khyed and clear royal nged in the Dge-bshes’s reference to his own prostration, but other apparent first-person examples can still denote groups., anchors: [later-uses]}
+  ordered-texts: {kind: claim, status: argued, attribution: Hill, statement: The pronoun diagnostic places the Chronicle on the early side of the development and Rāmāyaṇa A somewhat later., anchors: [chronicle, rama-a, conclusion]}
+  diagnostic-limit: {kind: limitation, status: conditional, attribution: Reviewer, statement: Mere absence in a sample without relevant speakers or addressees is not probative; resistance to systematic rewriting is not immunity of each individual pronoun., anchors: [copying, translation-pair, chronicle, rama-a]}
+steps:
+  - {id: follow-referent-not-rank, premises: [second-switch, first-switch], target: number, relation: supports, reading: explicit, anchors: [second-person, first-person], reasoning: Changes in the size of the participant set explain switches without assigning changing honor to the same participants.}
+  - {id: reparse-imperial-pronouns, premises: [number, early-royal], target: alleged-lateness, relation: challenges, reading: explicit, anchors: [inscriptions], reasoning: Neither neutral singular nor referential plural is an anomalous choice in an emperor’s mouth.}
+  - {id: bracket-from-dependent-translations, premises: [shifted-address, early-royal], target: chronological-bracket, relation: supports, reading: explicit, anchors: [translation-pair, inscriptions], reasoning: The two Tibetan translation stages offer a comparable addressee across time while the inscriptions supply first-person controls.}
+  - {id: order-texts-by-scoped-pronoun-use, premises: [number, transmission, chronological-bracket, chronicle-profile, rama-profile], target: ordered-texts, relation: supports, reading: explicit, anchors: [copying, chronicle, rama-a, conclusion], reasoning: Once actual singular reference is distinguished from number, the contrasting profiles identify positions relative to the innovation rather than dates of manuscript execution.}
+  - {id: require-an-opportunity-for-the-feature, premises: [diagnostic-limit], target: ordered-texts, relation: qualifies, reading: reviewer_inference, anchors: [chronicle, rama-a], reasoning: Evaluate absences only at usable sites; sparser second-person evidence in the Chronicle cannot carry the weight of the first-person evidence.}
+  - {id: check-mature-use-against-groups, premises: [mature-profile], target: number, relation: supports, reading: explicit, anchors: [later-uses], reasoning: Even with conventionalized polite usage, context distinguishes plural reference from plural form used for one person.}
+sequence:
+  - {anchors: [promise, second-person, first-person], nodes: [honor-analysis, second-switch, first-switch, number], function: Establish grammatical number before interpreting socially marked uses.}
+  - {anchors: [copying, translation-pair], nodes: [transmission, shifted-address, chronological-bracket], function: Explain why a grammatical pattern can date an archetype and show the time-separated address contrast.}
+  - {anchors: [inscriptions, chronicle, rama-a], nodes: [early-royal, alleged-lateness, chronicle-profile, rama-profile], function: Reassess the inscriptions and compare Dunhuang profiles with different kinds of opportunities for the innovation.}
+  - {anchors: [later-uses, conclusion], nodes: [mature-profile, ordered-texts], function: Show established uses without erasing ambiguous tokens, then state the relative ordering and leave further corpus study open.}
+opening: {anchors: [promise], nodes: [honor-analysis, number, ordered-texts]}
+ending: {anchors: [conclusion], nodes: [chronological-bracket, ordered-texts]}
+opening_to_ending: The number analysis makes a pragmatic innovation available as a relative dating diagnostic; the conclusion orders two textual profiles without dating their surviving copies or fixing the first use.

@@ -36,6 +36,126 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: reformulate-missing-boundaries
+    work: meelen-hill-2017-memory-based-tagger
+    step: reformulate-missing-boundaries
+    functions: [make-paragraph-hinge, design-evidence-display]
+    move: Turn a missing prerequisite for tagging into an observable boundary-label task with its own definition and checks.
+    preserve: A score for boundary labels measures one stage, not the accuracy of an entire tagging pipeline.
+  - id: make-loss-inspectable
+    work: hill-list-2017-burmish-annotation
+    step: make-loss-inspectable
+    functions: [design-evidence-display, allocate-evidential-weight]
+    move: Compare alternative encodings of the same forms so readers can see which partial relationships a whole-word encoding loses.
+    preserve: Encoding a correspondence explicitly makes it testable, not automatically correct.
+  - id: retest-after-chaining
+    work: meelen-roux-hill-2021-actib
+    step: retest-after-chaining
+    functions: [test-evidential-sufficiency, qualify-at-point-of-use]
+    move: Reconstruct the raw input and retest the linked stages after measuring the individual stages on their own inputs.
+    preserve: Upstream annotation changes what downstream component scores apply to.
+  - id: compare-before-and-after-seeing
+    work: dugdak-hill-2019-share-the-sweets
+    step: compare-before-and-after-seeing
+    functions: [compare-within-context, introduce-evidence-in-use]
+    move: Hold the narrative task constant while visual access changes, and check the expressions selected on either side of that change.
+    preserve: Contrasts elicited in a narrative do not measure distribution in all interactions.
+  - id: bracket-from-dependent-translations
+    work: hill-2013-pluralis-majestatis
+    step: bracket-from-dependent-translations
+    functions: [relative-chronology, audit-evidence-provenance]
+    move: Use what a revision preserves and what it changes to bracket the use of a particular pronominal innovation.
+    preserve: Dependence between translations is informative for relative chronology rather than additional independent consensus.
+  - id: recover-stems-by-construction-and-stemma
+    work: hill-2022-shave
+    step: recover-stems-by-construction-and-stemma
+    functions: [audit-evidence-provenance, introduce-evidence-in-use]
+    move: Establish the constructional diagnostics before a collation so the reader can distinguish competing stem assignments from textual transmission.
+    preserve: Identifying an imperative does not normalize every vowel in the witnesses.
+  - id: test-inscription-against-a-predicted-form
+    work: hill-2022-tibetan-orthography
+    step: test-inscription-against-a-predicted-form
+    functions: [relative-chronology, test-evidential-sufficiency]
+    move: State the spelling the proposed orthographic stage would predict before drawing chronological conclusions from the observed inscription.
+    preserve: A spelling can discriminate stages only where their predictions differ.
+  - id: bound-translation-reform-by-witnesses
+    work: hill-2015-languages-tibetan
+    step: bound-translation-reform-by-witnesses
+    functions: [audit-evidence-provenance, limit-conclusion]
+    move: Identify the baseline witness that would be needed before crediting a documented reform with a wider linguistic change.
+    preserve: A standard's existence does not establish that it introduced each usage associated with it.
+  - id: test-agreement-outside-defaults
+    work: hill-gawne-2017-evidentiality
+    step: test-agreement-outside-defaults
+    functions: [handle-counterexample, test-evidential-sufficiency]
+    move: Check whether an analysis that fits default pairings also predicts the choices in nondefault interactional settings.
+    preserve: Agreement-like defaults do not exhaust the distribution or settle the status of every relevant form.
+  - id: compare-evidence-at-fixed-tense
+    work: hill-2017-perfect-experiential
+    step: compare-evidence-at-fixed-tense
+    functions: [compare-within-context, qualify-at-point-of-use]
+    move: Compare the possible evidential interpretations at a fixed temporal value before attributing a reading to a separate grammatical category.
+    preserve: The test has the scope of the contrasts actually attested.
+  - id: support-divinity-independently
+    work: hill-review-walter
+    step: support-divinity-independently
+    functions: [separate-refutation-from-successor, introduce-evidence-in-use]
+    move: Test the proposed human diagnostics and then use positive textual roles to support a different reading.
+    preserve: Discrediting the first identification is not itself evidence for the second.
+  - id: retain-the-unresolved-residue
+    work: hill-review-turin
+    step: retain-the-unresolved-residue
+    functions: [test-evidential-sufficiency, limit-conclusion]
+    move: Test an analysis against the internal distribution and retain the part not explained rather than generalizing from the successful subset.
+    preserve: The limitation of a historical explanation is not a defect of the descriptive record.
+  - id: separate-contrast-from-item-prediction
+    work: hill-review-baxter-sagart
+    step: separate-contrast-from-item-prediction
+    functions: [allocate-evidential-weight, qualify-at-point-of-use]
+    move: Credit independent evidence for a series while asking separately how an individual form can be assigned to it.
+    preserve: A supported contrast does not make the provenance of every reconstruction reproducible.
+  - id: demonstrate-rather-than-impose-annotation
+    work: hill-review-sommerschuh
+    step: demonstrate-rather-than-impose-annotation
+    functions: [introduce-evidence-in-use, design-evidence-display]
+    move: Show an accountable segmentation on a bounded example before evaluating how much editorial guidance learners need.
+    preserve: A demonstration makes an analysis legible without making its conventions obligatory.
+  - id: establish-slots-before-explaining-variants
+    work: hill-zadoks-tibetan-lan
+    step: establish-slots-before-explaining-variants
+    functions: [allocate-evidential-weight, limit-conclusion]
+    move: Use separate textual diagnostics to place candidate forms in a predicted paradigm before attempting to explain variation within one slot.
+    preserve: Reuse of the same passage for two contrasting assignments does not increase the count of independent sources.
+  - id: trace-influence-without-assuming-acceptance
+    work: hill-2017-walter-simon
+    step: trace-influence-without-assuming-acceptance
+    functions: [credit-and-redirect, limit-conclusion]
+    move: Trace how particular parts of a proposal were adopted or revised, then distinguish later preference for a rival account from the historical value of the proposal.
+    preserve: The reception of one hypothesis does not stand for the evaluation of a scholar's work.
+  - id: locate-history-without-enforcing-one-classification
+    work: trans-himalayan-linguistics
+    step: locate-history-without-enforcing-one-classification
+    functions: [design-for-two-readings, limit-conclusion]
+    move: Set a geographic scope that admits historical, contact and descriptive work, then provide index routes independent of the chapter order.
+    preserve: Inclusion does not endorse a contributor's proposed affiliation.
+  - id: shift-from-classification-to-data
+    work: owen-smith-hill-2014-introduction
+    step: shift-from-classification-to-data
+    functions: [make-paragraph-hinge, allocate-evidential-weight]
+    move: Follow tests of contact and descent with descriptions supplying their future inputs, then acknowledge what fieldwork does for speakers beyond those tests.
+    preserve: Descriptive and community outcomes do not have to earn their place through historical reconstruction.
+  - id: demonstrate-method-before-asking-for-breadth
+    work: hill-2012-medieval-introduction
+    step: demonstrate-method-before-asking-for-breadth
+    functions: [introduce-evidence-in-use, qualify-at-point-of-use]
+    move: Show what comparative inquiry has already solved elsewhere before asking readers to invest time in another language or discipline.
+    preserve: A suggestive local parallel motivates inquiry rather than establishing a transmission history.
+  - id: disprove-majority-rule-with-a-recoverable-minority
+    work: hill-review-neil3
+    step: disprove-majority-rule-with-a-recoverable-minority
+    functions: [handle-counterexample, separate-refutation-from-successor]
+    move: Test a proposed reconstruction procedure against a known retention it would discard, then return to disputed forms as candidates rather than reconstructions.
+    preserve: The failure of a method does not decide which Bodo-Garo forms are inherited.
   - id: grant-analogy-test-historical-inference
     work: hill-latin-h
     passage: history

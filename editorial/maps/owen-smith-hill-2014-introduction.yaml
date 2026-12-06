@@ -1,0 +1,28 @@
+version: 1
+source:
+  id: owen-smith-hill-2014-introduction
+  title: Introduction to Trans-Himalayan Linguistics
+  authors: Thomas Owen-Smith and Nathan W. Hill
+  genre: Joint-authored book chapter
+  venue: "Trans-Himalayan Linguistics, De Gruyter (2014), pp. 1–10"
+  edition: Published volume PDF; locators use printed chapter pages
+  locator: pages
+  sha256: 3fbd942d4a927f985e27a62522391de768573265c064eddb6fd45a54a6de413a
+review: {method: Close reading of the joint introduction and its apparatus, reviewer: Copilot, state: candidate for author review}
+anchors:
+  region: {pages: [1, 3], cue: mountain access, retention, typological enclave and regional scope}
+  labels: {pages: [3, 4], cue: compare family names and what each assumes}
+  mechanisms: {pages: [4, 6], cue: agreement, contact, subgrouping and case for explicit innovations}
+  documentation: {pages: [6, 7], cue: fieldwork evidence and Tshangla orthography}
+nodes:
+  framing: {kind: claim, status: argued, attribution: Owen-Smith and Hill, anchors: [region, labels], statement: "Regional diversity invites historical and typological inquiry without equating an areal description with a family relationship."}
+  warrant: {kind: claim, status: argued, attribution: Owen-Smith and Hill, anchors: [mechanisms], statement: "Proposed subgroups need explicit shared innovations, and retained or borrowed resemblances do not establish them."}
+  next: {kind: claim, status: argued, attribution: Owen-Smith and Hill, anchors: [documentation], statement: "Fresh description and community-oriented work matter independently of the external comparative use of the data."}
+steps:
+  - {id: shift-from-classification-to-data, premises: [warrant], target: next, relation: motivates, reading: explicit, anchors: [mechanisms, documentation], reasoning: Historical comparison requires detailed description, but data gathering also serves the speakers' own needs.}
+sequence:
+  - {anchors: [region, labels], nodes: [framing], function: Frame the region and explain naming without committing the volume to one classification.}
+  - {anchors: [mechanisms, documentation], nodes: [warrant, next], function: Present live explanatory and classification problems before introducing the contributions that supply locally useful evidence.}
+opening: {anchors: [region], nodes: [framing]}
+ending: {anchors: [documentation], nodes: [next]}
+opening_to_ending: Regional diversity motivates inquiry at the start and a concrete design tradeoff at the close, rather than a single reconstruction.

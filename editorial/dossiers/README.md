@@ -56,6 +56,15 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | A Lexicon of Tibetan Verb Stems | [Reference architecture and witness policy](hill-2010-verb-stem-lexicon.md) |
 | Old Tibetan Inscriptions | [Editorial policy and unequal levels of documentation](old-tibetan-inscriptions.md) |
 | Evidential Systems of Tibetan Languages | [Joint framing and cross-chapter access](evidential-systems.md) |
+| Trans-Himalayan Linguistics | [Edited volume and joint introduction](trans-himalayan-linguistics.md) |
+| Medieval Tibeto-Burman Languages IV | [Comparative programme in the introduction](hill-2012-medieval-introduction.md) |
+| North East Indian Linguistics, Volume 3 | [Review, dissent and comparative tests](hill-review-neil3.md) |
+| Tibetan √lan ‘reply’ | [Joint paradigm reconstruction](hill-zadoks-tibetan-lan.md) |
+| Simon, Walter (1893–1981) | [Career, reception and critical biography](hill-2017-walter-simon.md) |
+| Evidential Systems of Tibetan Languages, chapters | [Joint introduction](hill-gawne-2017-evidentiality.md), [perfect experiential constructions](hill-2017-perfect-experiential.md) |
+| Reviews of Walter, Turin, Baxter–Sagart and Sommerschuh | [Comparative tests and local judgments](hill-review-walter.md), [external and internal tests](hill-review-turin.md), [reconstruction and auditability](hill-review-baxter-sagart.md), [teaching and grammatical diagnostics](hill-review-sommerschuh.md) |
+| Joint research on annotation and evidentiality | [Memory-based tagging](meelen-hill-2017-memory-based-tagger.md), [Burmish annotation](hill-list-2017-burmish-annotation.md), [ACTib](meelen-roux-hill-2021-actib.md), [Share the sweets](dugdak-hill-2019-share-the-sweets.md) |
+| Philological chapters and Tibetan reference entry | [Pluralis majestatis](hill-2013-pluralis-majestatis.md), [*reg* ‘shave’](hill-2022-shave.md), [Tibetan orthography](hill-2022-tibetan-orthography.md), [Languages: Tibetan](hill-2015-languages-tibetan.md) |
 | The Contribution of Tangut to Trans-Himalayan Comparative Linguistics | [Review article and comparative extension](hill-2015-tangut-review.md) |
 | Latin h- and Tibetan འ ḥ | [Reply: concession, comparison and historical inference](hill-latin-h.md) |
 | Word families, allofams, and the comparative method | [Seven diagnoses and explanatory costs](fellner-hill-2019-allofams.md) |

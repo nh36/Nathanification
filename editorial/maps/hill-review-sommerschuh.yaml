@@ -1,0 +1,64 @@
+version: 1
+source:
+  id: hill-review-sommerschuh
+  title: "Review of Christine Sommerschuh, Einführung in die tibetische Schriftsprache: Lehrbuch für den Unterricht und das vertiefende Selbststudium"
+  authors: Nathan W. Hill
+  genre: Book review
+  venue: Indo-Iranian Journal 53(3) (2010), 251–264
+  edition: Local paginated journal PDF; https://doi.org/10.1163/001972409X12645171001974
+  locator: pages
+  sha256: 785b9fb85c011faaaa6ce80d441b234509af3414ff5f5625735dbf0904d0c6c5
+review: {method: Full review with printed-page anchors and visual collation of the Tibetan specimen omitted by text extraction, reviewer: Copilot, state: candidate for author review}
+anchors:
+  tension: {pages: [251, 251], cue: the lack of specialist studies and the classroom versus grammatical criteria}
+  sequence-of-learning: {pages: [251, 252], cue: minimal units up followed by scattered converbs and graded readings}
+  segmentation: {pages: [252, 253], cue: lesson 18 recast in Tibetan script followed by a qualification on how to mark it}
+  resources: {pages: [253, 253], cue: dictionary tables and web resources followed by balance of practice and description}
+  grammatical-gains: {pages: [254, 254], cue: associative case and negative commands followed by appropriately cited examples}
+  bibliography: {pages: [254, 255], cue: specialized studies and Uray citation trail with nn. 5–6}
+  corpus: {pages: [255, 256], cue: Dunhuang to modern Tibetan followed by choice of Classical reading corpus}
+  paradigms: {pages: [256, 256], cue: "paired Modern Standard and Mi la ras pa pronoun tables"}
+  pronoun-passage: {pages: [256, 257], cue: translated switch from exclusive plural to singular in the biography}
+  other-period-tests: {pages: [257, 257], cue: allomorphy and reversed mjal case frame followed by auxiliary choice}
+  category-labels: {pages: [257, 259], cue: particles and hybrid case names followed by infinitive versus citation form}
+  transitivity: {pages: [259, 259], cue: Fillmore roles and paired bivalent agentive classes}
+  alphabet: {pages: [259, 260], cue: loss of regular rows at w- tested by the table without original w-}
+  stem-shape: {pages: [260, 260], cue: aspiration and ablaut treated as effects of affixes}
+  verb-meaning: {pages: [260, 261], cue: Zeisler on relative tense and Oetke on control}
+  argument-omission: {pages: [261, 261], cue: Andersen's blocking environments followed by converb research question}
+  ni: {pages: [261, 261], cue: Japanese analogy followed by the textbook's own overt case before ni}
+  conclusion: {pages: [261, 262], cue: best available textbook followed by publication quality and scope for revision}
+  references: {pages: [262, 264], cue: review bibliography and signature}
+nodes:
+  dual-purpose: {kind: claim, status: argued, attribution: Hill, anchors: [tension, resources], statement: Introductory Tibetan manuals bear more descriptive work than a first-year course needs because specialist literature is scarce.}
+  gains: {kind: evidence, status: observed, attribution: Hill assessing Sommerschuh, anchors: [sequence-of-learning, resources, grammatical-gains], statement: "Bottom-up sequencing, suitable readings, properly cited examples and guidance on reference tools improve on earlier textbooks."}
+  load: {kind: limitation, status: argued, attribution: Hill, anchors: [sequence-of-learning, resources], statement: Distribution of related constructions obscures their system and practice is still too scarce for the first-year purpose.}
+  accountable-reading: {kind: claim, status: argued, attribution: Hill, anchors: [segmentation], statement: Explicit markings can scaffold reading and disclose an editorial interpretation without abandoning Tibetan script or binding the practice to one set of signs.}
+  scholarly-credit: {kind: limitation, status: argued, attribution: Hill, anchors: [bibliography], statement: Selective citation is useful but needs to lead to the actual investigation and the book lacks a consolidated bibliography.}
+  continuity: {kind: hypothesis, status: conditional, attribution: Hill entertaining an objection, anchors: [corpus], statement: Conservative literary usage might make the long chronological span of examples harmless.}
+  bounded-grammar: {kind: claim, status: argued, attribution: Hill, anchors: [corpus, paradigms, pronoun-passage, other-period-tests], statement: A first-year course needs a clearly bounded target variety; the Modern Standard paradigm does not explain how the biography uses Classical pronouns.}
+  local-contrast: {kind: evidence, status: observed, attribution: Hill using Sommerschuh's own cited passage, anchors: [paradigms, pronoun-passage], statement: The translation changes from we to I where the biography changes from exclusive plural to singular.}
+  structural-labels: {kind: claim, status: argued, attribution: Hill, anchors: [category-labels, transitivity], statement: "Describe Tibetan structural contrasts before labelling uses, citation conventions or semantic roles as grammatical categories."}
+  rows: {kind: hypothesis, status: argued, attribution: Hill drawing on Uray and Róna-Tas, anchors: [alphabet], statement: Removing later w and recognizing the transition to rows of three shows an organizing principle through the rest of the alphabet.}
+  morphophonology: {kind: claim, status: argued, attribution: Hill drawing on Li and Coblin, anchors: [stem-shape], statement: Regular effects of affixation account for alternations treated as separate stem changes.}
+  semantics: {kind: limitation, status: argued, attribution: Hill engaging Zeisler and Oetke, anchors: [verb-meaning], statement: Aspect requires an operational account that engages relative tense and the Classical auxiliaries need to be examined against the control analysis.}
+  syntax: {kind: claim, status: argued, attribution: Hill drawing on Andersen and Sommerschuh, anchors: [argument-omission, ni], statement: "Ellipsis has demonstrable restrictions and ni does not invariably require bare nouns; additional conditions remain to be established."}
+  overall: {kind: claim, status: argued, attribution: Hill, anchors: [conclusion], statement: This is the best available textbook on a limited baseline with a practical path for further revision rather than completion of the descriptive agenda.}
+steps:
+  - {id: distinguish-criteria-before-appraisal, premises: [dual-purpose], target: load, relation: motivates, reading: explicit, anchors: [tension, sequence-of-learning, resources], reasoning: A useful grammatical survey need not be the best sequence or practice load for beginners.}
+  - {id: demonstrate-rather-than-impose-annotation, premises: [load], target: accountable-reading, relation: motivates, reading: reviewer_inference, anchors: [sequence-of-learning, segmentation], reasoning: The exercise makes the added interpretive assistance assessable without treating the specific marks as mandatory.}
+  - {id: test-a-pan-period-paradigm, premises: [local-contrast], target: continuity, relation: challenges, reading: explicit, anchors: [corpus, paradigms, pronoun-passage], reasoning: The textbook's own translation relies on a distinction hidden by its pan-period table.}
+  - {id: bound-the-teaching-generalization, premises: [local-contrast], target: bounded-grammar, relation: supports, reading: explicit, anchors: [paradigms, pronoun-passage, other-period-tests], reasoning: Align a developmentally bounded corpus with the actual distinctions learners will encounter and label material from other periods.}
+  - {id: prefer-diagnostics-over-convenient-labels, premises: [rows, morphophonology, syntax], target: structural-labels, relation: supports, reading: reviewer_inference, anchors: [category-labels, transitivity, alphabet, stem-shape, argument-omission, ni], reasoning: The proposal to begin from internal distinctions recurs in alphabetic organization and in distributions of forms.}
+  - {id: assess-against-current-alternatives, premises: [gains], target: overall, relation: supports, reading: explicit, anchors: [resources, grammatical-gains, argument-omission, ni, conclusion], reasoning: Improvements in both teaching and description support the comparison with currently available textbooks.}
+  - {id: distinguish-relative-rank-from-adequacy, premises: [load, bounded-grammar, syntax], target: overall, relation: qualifies, reading: explicit, anchors: [resources, pronoun-passage, argument-omission, ni, conclusion], reasoning: The top ranking does not remove shared shortcomings or settle the descriptive questions raised in the review.}
+sequence:
+  - {anchors: [tension, sequence-of-learning, segmentation, resources], nodes: [dual-purpose, gains, load, accountable-reading], function: Separate two standards then assess classroom sequence and practice and demonstrate one addition in use.}
+  - {anchors: [grammatical-gains, bibliography], nodes: [gains, scholarly-credit], function: Credit descriptive and citation gains before distinguishing primary from derivative scholarship.}
+  - {anchors: [corpus, paradigms, pronoun-passage, other-period-tests], nodes: [continuity, bounded-grammar, local-contrast], function: "Identify the target-variety problem, test it on a paradigm and passage, and extend the diagnosis with varied grammatical examples."}
+  - {anchors: [category-labels, transitivity, alphabet], nodes: [structural-labels, rows], function: Distinguish nomenclatural convenience from structural analysis and visualize an alternative grouping.}
+  - {anchors: [stem-shape, verb-meaning, argument-omission, ni], nodes: [morphophonology, semantics, syntax], function: "Review verbal morphology and semantic alternatives, then test claims about syntax before crediting the treatment of rection."}
+  - {anchors: [conclusion, references], nodes: [overall], function: Calibrate the relative recommendation and turn from remaining issues to how a revised teaching edition might improve.}
+opening: {anchors: [tension], nodes: [dual-purpose]}
+ending: {anchors: [conclusion, references], nodes: [overall]}
+opening_to_ending: The distinction between grammar and textbook does not collapse into a single verdict; the best available textbook still needs a clearer target variety and better balance.

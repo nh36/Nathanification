@@ -1,0 +1,27 @@
+version: 1
+source:
+  id: hill-2012-medieval-introduction
+  title: Introduction to Medieval Tibeto-Burman Languages IV
+  authors: Nathan W. Hill
+  genre: Sole-authored book introduction
+  venue: "Medieval Tibeto-Burman Languages IV, Brill (2012), pp. 1–4"
+  edition: Local assembled production PDF, MTBL complete text 157 full version; not collated to the publisher PDF
+  locator: pages
+  sha256: 4c81187a8ba35f3cdd2b5aa3edecb9d13b2bd1b93f0ae264a571ead43f2c0a51
+review: {method: Read complete introduction in assembled text, reviewer: Copilot, state: candidate for author review}
+anchors:
+  comparative: {pages: [1, 2], cue: two worked demonstrations from Indo-European}
+  impediments: {pages: [2, 3], cue: comparison of words and barriers to accessing scholarship}
+  programme: {pages: [3, 4], cue: symposium, afterlife narratives and an unexpected reader itinerary}
+nodes:
+  demonstration: {kind: evidence, status: reported, attribution: Hill reporting earlier comparative work, anchors: [comparative], statement: "Cross-language evidence can illuminate both texts and the reanalysis of morphological categories."}
+  imbalance: {kind: claim, status: argued, attribution: Hill, anchors: [impediments], statement: "Comparison confined to word lists cannot substitute for comparison informed by the textual, grammatical and scholarly traditions."}
+  invitation: {kind: claim, status: argued, attribution: Hill, anchors: [programme], statement: "The workshop and volume can increase contact between specialties; a narrative parallel suggests what this might uncover without deciding retention against borrowing."}
+steps:
+  - {id: demonstrate-method-before-asking-for-breadth, premises: [demonstration, imbalance], target: invitation, relation: motivates, reading: explicit, anchors: [comparative, programme], reasoning: Concrete historical discoveries establish a reason to consult material outside one's specialty.}
+sequence:
+  - {anchors: [comparative, impediments], nodes: [demonstration, imbalance], function: Establish what comparison can do before diagnosing obstacles in the target field.}
+  - {anchors: [programme], nodes: [invitation], function: Present the meeting and volume as a partial remedy and end with a modest criterion for success.}
+opening: {anchors: [comparative], nodes: [demonstration]}
+ending: {anchors: [programme], nodes: [invitation]}
+opening_to_ending: A disciplinary comparison becomes a particular action the reader can take.

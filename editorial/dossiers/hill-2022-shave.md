@@ -1,0 +1,21 @@
+# Two Notes on Tibetan √reg ‘shave’
+
+[Version 1 map](../maps/hill-2022-shave.yaml) · Register work `tcd:267635` (`soas:419553`)
+
+Nathan W. Hill, “Two Notes on Tibetan √reg ‘shave’,” in Katarzyna Marciniak, Stanisław Jan Kania, Małgorzata Wielińska-Soltwedel and Agata Bareja-Starzyńska (eds.), *Guruparamparā: Studies on Buddhism, India, Tibet, and more in honour of Professor Marek Mejor* (Warsaw: University of Warsaw Press, 2022), 157–160. Witness: `corpus/07 final published/HIll ch 2022 shave.pdf`, SHA-256 `fd380d8bda11698cd007f5adca3d2e6c6fdd55a5787645b18e61b50bb59a4163`. Printed pp. 157–160 are PDF leaves 3–6. The encoded text is unusable; the reading used rendered pages and OCR checked against the visible forms and diagram.
+
+**From a prediction to stem slots and witnesses (157–159).** Hill’s own dictionary compilation supplies alternatives, not a vote for the earliest form. Jacques uses the conjugation of *ḥdri* ‘write’ to predict an early paradigm, including an imperative *\*regs* unreported in the dictionaries. The move into the *Vinayakṣudrakavastu* changes the task from analogy to diagnosis: repeated stories of monks and nuns carry the stems in different frames. The paragraph before the display gives the reader the keys: *-mkhan* selects present, *ma* negates past, *-par bya* is expected to take future, and *śig* fits both imperatives *reg* and *regs*. Replacing “we expect” with “requires” in the future diagnostic would suppress the friction visible in the collation. The β and α displays report variants, not independent votes; the diagram after the conclusion shows Do apart from the β branch under α. Hill uses agreement of Do with other witnesses as an originality criterion within that analysis. The chapter prints the relevant evidence and stemma, not the edition or a full defense of the tree.
+
+The opening of p. 159 moves from confident reconstruction of the early literary transitive paradigm *ḥdreg, bregs, breg, reg(s)* to a narrower concession. The occasional past vowel *-a-* is interesting because Dempsey’s law disfavors inherited *-eg*, but Hill judges copying error likelier; neither a proof that the vowel is inherited nor a warrant to silently emend every *brags*. Compare the [verb-stem lexicon](hill-2010-verb-stem-lexicon.md) for the documentary burden of preserving what earlier sources report; the two works do not have the same evidentiary aim.
+
+**From cross-reference to valency (159–160).** The second heading returns to the same surface form with a new gloss. The ensuing paragraph walks from textual tradition to edition and from gloss to example: the authority can say *regs-pa* and still illustrate it with *mgo reg*. Hill cannot confirm the *regs* citation from D.6 in Derge but finds *mgo reg* there and in several other texts of that recension. Absence of the two *-pa* phrases there is not proof that Derge systematically edited them out; that editorial explanation is explicitly possible, not demonstrated. The last evidence paragraph uses Dpaḥ ris saṅs rgyas’s result-state contrast with *bregs*, including the analogy of a bare foot. Its change of grammatical roles is what licenses the concluding separation; identical surface forms are insufficient to merge the lexemes. The ending retains the need for more philology even as it asserts the two-verb account.
+
+**Proposed precedents (not indexed):**
+
+| ID and map anchor | Functions | Preserve |
+|---|---|---|
+| `give-stem-slot-keys-before-a-collation` · `diagnostics` and `parallel-passages` | `design-evidence-display`, `audit-evidence-provenance` | State slot diagnostics and witness dependencies before the display; related forms are not separate votes. |
+| `verify-a-gloss-in-the-cited-recension` · `derge` | `audit-evidence-provenance`, `qualify-at-point-of-use` | An unconfirmed citation is not a universal negative; do not replace it with the expected spelling. |
+| `separate-valencies-despite-a-shared-form` · `valency` | `compare-within-context`, `limit-conclusion` | The action/result contrast motivates two verbs without resolving their historical relationship or every final-*s* variant. |
+
+**Version 1 judgment:** Substantially complete for the published note. The Kanjur searches, wider collation and the stemma’s derivation are reported, not independently reproduced.

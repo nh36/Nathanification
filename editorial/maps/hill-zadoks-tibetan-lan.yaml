@@ -1,0 +1,27 @@
+version: 1
+source:
+  id: hill-zadoks-tibetan-lan
+  title: Tibetan √lan ‘reply’
+  authors: Nathan W. Hill and Abel Zadoks
+  genre: Joint research note
+  venue: Journal of the Royal Asiatic Society 25 (2015), 117–121
+  edition: Published issue offprint with Cambridge cover sheet
+  locator: pages
+  sha256: 6b072e181bd15c38b66d27b87fad0fb18be2262c6c38b7d666eddc053c82ae78
+review: {method: Read complete jointly authored note with examples and footnotes, reviewer: Copilot, state: candidate for author review}
+anchors:
+  distribution: {pages: [117, 118], cue: lexicon counts, historical opacity and worked parallels}
+  diagnostics: {pages: [118, 120], cue: ten attributed examples grouped by proposed paradigm slot}
+  residual: {pages: [120, 120], cue: closing paradigm with two presents and note 5}
+nodes:
+  hypothesis: {kind: claim, status: conditional, attribution: Hill and Zadoks, statement: Historical morphology suggests joining stems that the lexica divide., anchors: [distribution]}
+  attestations: {kind: evidence, status: observed, attribution: Hill and Zadoks, statement: Co-occurring markers and contextual contrasts provide different diagnostics for each slot., anchors: [diagnostics]}
+  scope: {kind: claim, status: argued, attribution: Hill and Zadoks, statement: "The four slots can be identified, including two attested presents, without explaining the variation between them.", anchors: [residual]}
+steps:
+  - {id: establish-slots-before-explaining-variants, premises: [hypothesis, attestations], target: scope, relation: supports, reading: explicit, anchors: [diagnostics, residual], reasoning: Use independent contextual checks for the functions predicted by the historical paradigm without requiring a history of every variant.}
+sequence:
+  - {anchors: [distribution], nodes: [hypothesis], function: Show why reported counts cannot replace a predictive morphology.}
+  - {anchors: [diagnostics, residual], nodes: [attestations, scope], function: Evaluate the individual stem assignments and close with the enlarged paradigm.}
+opening: {anchors: [distribution], nodes: [hypothesis]}
+ending: {anchors: [residual], nodes: [scope]}
+opening_to_ending: The opening predicts recoverable order in lexicographical variation; the close supplies one reconstruction but sets aside variation within a slot.

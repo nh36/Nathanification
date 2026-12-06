@@ -1,0 +1,50 @@
+version: 1
+source:
+  id: hill-review-baxter-sagart
+  title: "Old Chinese: A New Reconstruction"
+  authors: Nathan W. Hill
+  genre: Review article
+  venue: Archiv Orientální 85(1) (2017), 135–140
+  edition: Local paginated journal PDF; https://doi.org/10.47979/aror.j.85.1.135-140
+  locator: pages
+  sha256: dab33c9604528d7305727d2c183b41bba87d9c8e6b106d0b77e1944ad904a86d
+review: {method: Full review with printed-page anchors and visual check of the comparative display in prose, reviewer: Copilot, state: candidate for author review}
+anchors:
+  uptake: {pages: [135, 136], cue: Haudricourt on tones and the transmission of the six-vowel system}
+  synthesis: {pages: [136, 136], cue: three revisions since 1992 and the accompanying spreadsheet}
+  armpit: {pages: [136, 137], cue: von der Gabelentz and Sagart followed by the changed reconstruction of 胳}
+  vietic: {pages: [137, 137], cue: Thavung examples followed by two sources for Vietnamese v- and the de Rhodes check}
+  uvular-series: {pages: [137, 138], cue: Pan's original grounds followed by the 公 and 貴 series and nn. 19–20}
+  uvular-comparison: {pages: [138, 138], cue: needle and home contrasted with bitter and hill}
+  r-sources: {pages: [138, 138], cue: Starostin and three evidence types for final *-r}
+  transcription: {pages: [138, 139], cue: Kushan and Alexandria followed by Lokakṣema's transcriptions and n. 25}
+  verdict: {pages: [139, 139], cue: learning from the book and return to slow acceptance}
+  references: {pages: [139, 140], cue: references following the closing paragraph}
+nodes:
+  history: {kind: evidence, status: reported, attribution: Hill, anchors: [uptake], statement: "Acceptance of major Old Chinese innovations took time, and distinct contributions underlie the six-vowel system."}
+  changes: {kind: hypothesis, status: reported, attribution: Baxter and Sagart as summarized by Hill, anchors: [synthesis], statement: "The 2014 collaboration revises the 1992 system substantially in cluster onsets, uvulars and final *-r."}
+  auditability: {kind: claim, status: argued, attribution: Hill, anchors: [synthesis, verdict], statement: The framework is a major advance but individual forms are often not independently derivable from the evidence as presented.}
+  displaced: {kind: evidence, status: observed, attribution: Hill comparing Sagart and Baxter–Sagart, anchors: [armpit], statement: The revised armpit reconstruction no longer supplies the earlier tight-preinitial example; the change is not explained in the new account.}
+  ambiguous: {kind: limitation, status: argued, attribution: Hill drawing on Ferlus, anchors: [vietic], statement: Modern Vietnamese v- may reflect an earlier pre-syllable or inherited *w-; evidence from de Rhodes or other contextual checks is needed to decide the source.}
+  uvular-prediction: {kind: limitation, status: argued, attribution: Hill, anchors: [uvular-series], statement: Mixed phonetic-series membership does not let readers predict every reconstruction and some proposed developments need fuller rationale.}
+  correspondence: {kind: evidence, status: argued, attribution: Hill, anchors: [uvular-comparison], statement: Proposed Chinese uvulars align with Tibetan velars and Burmese zero whereas a separate set has velars in all three.}
+  uvular: {kind: claim, status: argued, attribution: Hill extending Pan and Baxter–Sagart, anchors: [uvular-series, uvular-comparison], statement: The Old Chinese uvular contrast is well supported independently of particular assignments and developments.}
+  coda: {kind: hypothesis, status: argued, attribution: Starostin and Baxter–Sagart with Hill's qualified endorsement, anchors: [r-sources, transcription], statement: A final *-r belonged to the Old Chinese syllable canon.}
+  counter-transcriptions: {kind: evidence, status: reported, attribution: Hill drawing on Coblin for Lokakṣema, anchors: [transcription], statement: Two early transcriptions with 山 fit a nasal and one later translator in one text uses series members for Indic r and for nasals.}
+  dating: {kind: limitation, status: unresolved, attribution: Hill, anchors: [transcription], statement: These items do not establish a uniform chronology or a reliable reconstruction for every member; conditioning and dialect loans are alternatives.}
+steps:
+  - {id: history-frames-reception, premises: [history], target: auditability, relation: motivates, reading: reviewer_inference, anchors: [uptake, verdict], reasoning: "The reception history frames a problem of how good innovations can be tested and taken up, not proof that these are true."}
+  - {id: distinguish-source-from-surface, premises: [displaced, ambiguous], target: auditability, relation: supports, reading: explicit, anchors: [armpit, vietic], reasoning: Track whether a canonical example survived the revision and check a loan reflex against all known sources before using it to diagnose preinitials.}
+  - {id: test-series-with-independent-comparanda, premises: [correspondence], target: uvular, relation: supports, reading: explicit, anchors: [uvular-comparison], reasoning: The predicted contrast shows up in different Burmese onset outcomes rather than merely repeating the Chinese phonetic-series observation.}
+  - {id: separate-contrast-from-item-prediction, premises: [uvular-prediction], target: uvular, relation: qualifies, reading: explicit, anchors: [uvular-series, uvular-comparison], reasoning: The shortcomings of particular assignments do not abolish the system-wide distinction.}
+  - {id: audit-one-translator-in-context, premises: [counter-transcriptions], target: dating, relation: supports, reading: explicit, anchors: [transcription], reasoning: An early nasal reading and conflicting same-text evidence make an isolated late transcription unsafe without an account of variation.}
+  - {id: split-inventory-from-reconstruction, premises: [dating], target: coda, relation: qualifies, reading: explicit, anchors: [r-sources, transcription], reasoning: Chronology and item-level confidence do not rise to the level of support for an inventory slot.}
+sequence:
+  - {anchors: [uptake, synthesis], nodes: [history, changes, auditability], function: State the history of uptake and the changes from 1992 before shifting from endorsement to independent testability.}
+  - {anchors: [armpit, vietic], nodes: [displaced, ambiguous, auditability], function: Test cluster onsets through revision history and competing sources of a loan-language outcome.}
+  - {anchors: [uvular-series, uvular-comparison], nodes: [uvular-prediction, correspondence, uvular], function: Compare what a Chinese series predicts with what external cognate sets independently support.}
+  - {anchors: [r-sources, transcription], nodes: [counter-transcriptions, dating, coda], function: Reopen the transcription sample and separate individual coda assignments from the syllable inventory.}
+  - {anchors: [verdict, references], nodes: [auditability], function: Retain the recommendation while returning to the conditions for broader uptake.}
+opening: {anchors: [uptake, synthesis], nodes: [history, changes, auditability]}
+ending: {anchors: [verdict], nodes: [auditability]}
+opening_to_ending: Historical delay becomes a prediction for the new proposals if researchers cannot readily reconstruct how the book reaches individual results.

@@ -1,0 +1,49 @@
+version: 1
+source:
+  id: hill-list-2017-burmish-annotation
+  title: "Challenges of annotation and analysis in computer-assisted language comparison: A case study on Burmish languages"
+  authors: Nathan W. Hill and Johann-Mattis List
+  genre: Joint research article
+  venue: Yearbook of the Poznań Linguistic Meeting 3, 47–76 (2017); doi:10.1515/yplm-2017-0003
+  edition: Local final published journal PDF with download watermark
+  locator: pages
+  sha256: d57b28bbfe75ed31745b3c5a407cf7bd47f076882748f81862c428cd658a28be
+review: {method: Close reading of the local published PDF with layout extraction and visual table check, reviewer: Copilot, state: candidate for author review}
+anchors:
+  division-of-labour: {pages: [47, 49], cue: Introduction contrasts efficient scaling with philological handling of sparse data}
+  exact-coding: {pages: [50, 53], cue: "Figure 1 and Strict, Loose, Exact coding of yesterday"}
+  transparent-alignments: {pages: [53, 53], cue: Central Amis simar and Thao lhimash as an auditability example}
+  complementary-evidence: {pages: [54, 56], cue: Missing lexeme reconstructions and German fünf versus French cinq}
+  data-origins: {pages: [56, 58], cue: "Materials, Figure 2 polytomies, and BED sources"}
+  corrected-preanalysis: {pages: [59, 61], cue: EDICTOR drag-and-drop and SCA alignment refined by hand}
+  network-design: {pages: [61, 64], cue: "Partial colexification, no secure reference tree, and the Atsi water example in Figure 5"}
+  stedt-agreement: {pages: [64, 65], cue: Independent judgments and B-Cubed comparison of 720 linked words}
+  man-good: {pages: [65, 67], cue: "Table 3 with man, good and who; Achang and Xiandao correspondence"}
+  wolf-contact: {pages: [67, 69], cue: Table 4 and Myitkina versus Máng City Maru thunder}
+  shoot-hunt: {pages: [69, 71], cue: Figure 6 links shooting and body-part terms via hunting}
+  close: {pages: [70, 72], cue: Conclusion distinguishes demonstrated uses from further work; supplement follows}
+nodes:
+  shared-problem: {kind: question, status: posed, attribution: Hill and List, statement: "How can comparative reasoning over sparse heterogeneous evidence become both inspectable and tractable at scale?", anchors: [division-of-labour]}
+  annotation-unit: {kind: claim, status: argued, attribution: Hill and List, statement: Morpheme-level cognacy preserves information lost by strict and loose whole-word coding; alignments expose the proposed segment correspondences rather than making cognacy self-evident., anchors: [exact-coding, transparent-alignments]}
+  division: {kind: claim, status: argued, attribution: Hill and List, statement: BED combines machine preanalysis with linguists’ correction and interpretation; a concept–form network flags recurring material without deciding borrowing or homophony., anchors: [data-origins, corrected-preanalysis, network-design]}
+  agreement: {kind: evidence, status: reported, attribution: Hill and List comparing BED with STEDT, statement: On 720 linked words independently assigned BED and STEDT analyses yield B-Cubed F-score 0.94; the comparison measures agreement on the overlap rather than truth or whole-dataset coverage., anchors: [stedt-agreement]}
+  unusual-compound: {kind: claim, status: argued, attribution: Hill and List, statement: The unusual person-plus-good structure supports shared ancestry for the compound for man without resolving the irregular Achang and Xiandao sound development., anchors: [complementary-evidence, man-good]}
+  borrowing: {kind: hypothesis, status: argued, attribution: Hill and List using Clerk and Wannemacher, statement: Other regional records and the irregular correspondence support a Lashi source for the Máng City Maru word for thunder; the compound for wolf may preserve earlier Maru material., anchors: [wolf-contact]}
+  subgrouping: {kind: limitation, status: conditional, attribution: Hill and List, statement: Shared compound motivations can suggest subgrouping only if contact and inheritance versus innovation are evaluated; no resolved Burmish phylogeny is claimed., anchors: [data-origins, wolf-contact]}
+  semantic-range: {kind: hypothesis, status: argued, attribution: Hill and List using Mann’s reconstructed forms, statement: The shoot and body-part clusters support approximate throw or shoot and body or flesh senses for two reconstructed morphemes and motivate the compound for hunt., anchors: [shoot-hunt]}
+  preliminary: {kind: limitation, status: reported, attribution: Hill and List, statement: The demonstrations are mostly case studies on one family and the combined method still requires development., anchors: [stedt-agreement, close]}
+steps:
+  - {id: make-loss-inspectable, premises: [shared-problem], target: annotation-unit, relation: motivates, reading: explicit, anchors: [division-of-labour, exact-coding, transparent-alignments], reasoning: Both incompatible word-coding extremes and opaque correspondence decisions motivate public intermediate representations.}
+  - {id: make-comparisons-correctable, premises: [annotation-unit], target: division, relation: motivates, reading: explicit, anchors: [corrected-preanalysis, network-design], reasoning: Formal encodings let software surface patterns that a linguist can check and amend.}
+  - {id: use-structure-without-regularizing, premises: [annotation-unit, division], target: unusual-compound, relation: supports, reading: explicit, anchors: [man-good], reasoning: Independent component parallels and rarity of the motivation support common origin even while the anomalous correspondences remain open.}
+  - {id: test-contact-before-tree, premises: [borrowing], target: subgrouping, relation: supports, reading: explicit, anchors: [wolf-contact], reasoning: Geographic and lexical checks show why a shared pattern cannot be counted automatically as a shared innovation.}
+  - {id: interpret-two-network-clusters, premises: [division], target: semantic-range, relation: supports, reading: explicit, anchors: [shoot-hunt], reasoning: Correspondence and the recurrence of morphemes in distinct contexts jointly constrain rough senses.}
+  - {id: separate-agreement-from-validation, premises: [agreement], target: preliminary, relation: supports, reading: reviewer_inference, anchors: [stedt-agreement, close], reasoning: Independent agreement on linked words neither adjudicates cases of disagreement nor validates the method across families.}
+sequence:
+  - {anchors: [division-of-labour, exact-coding, transparent-alignments, complementary-evidence], nodes: [shared-problem, annotation-unit], function: Separate problems of information representation from the historical analyses they should enable.}
+  - {anchors: [data-origins, corrected-preanalysis, network-design], nodes: [division], function: Bound the materials and introduce representations and correctable interfaces before using their outputs.}
+  - {anchors: [stedt-agreement, man-good, wolf-contact, shoot-hunt], nodes: [agreement, unusual-compound, borrowing, subgrouping, semantic-range], function: Move from measured overlap to cases that require different kinds of historical discrimination.}
+  - {anchors: [close], nodes: [division, preliminary], function: Generalize the division of labour without treating the cases as broad validation.}
+opening: {anchors: [division-of-labour], nodes: [shared-problem]}
+ending: {anchors: [close], nodes: [division, preliminary]}
+opening_to_ending: The proposed reconciliation becomes a database and several inspectable demonstrations, not an automated comparative method or a settled Burmish classification.

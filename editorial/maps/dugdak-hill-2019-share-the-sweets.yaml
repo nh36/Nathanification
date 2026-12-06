@@ -1,0 +1,41 @@
+version: 1
+source:
+  id: dugdak-hill-2019-share-the-sweets
+  title: "‘Share the sweets’, An introspective analysis of copulas following adjectives in Modern Standard Tibetan"
+  authors: Sonam Dugdak and Nathan W. Hill
+  genre: Joint research article
+  venue: Revue d’Etudes Tibétaines 52, 185–192 (October 2019)
+  edition: Local published journal offprint
+  locator: pages
+  sha256: e69b06d95127d7eadf8b678f28d674d4b788621079abfe69457630f97bb51f2b
+review: {method: Close reading of the local published PDF with layout extraction and visual spot-check, reviewer: Copilot, state: candidate for author review}
+anchors:
+  distribution: {pages: [185, 186], cue: Tables 1 and 2 and contrast between ordinary copula distribution and attributive use}
+  elicitation: {pages: [186, 186], cue: Lead author imagines the same adjective in his mother’s speech}
+  six-scenes: {pages: [186, 187], cue: Six imagined scenes from praise to the older son’s changed behaviour}
+  stance: {pages: [187, 189], cue: "Discussion of yod, yin, red and yod-red, including the apple and London comparisons"}
+  access: {pages: [188, 189], cue: Comparison of scenes 4 and 5 and the mother’s line of sight}
+  revision: {pages: [189, 189], cue: red-bźag and taking back the earlier doubt}
+  background: {pages: [189, 190], cue: First-person biography locates Dugdak’s family and linguistic experience}
+  full-story: {pages: [190, 192], cue: Facing Tibetan and English narrative with focal utterances highlighted in Tibetan}
+nodes:
+  opening-contrast: {kind: claim, status: argued, attribution: Dugdak and Hill drawing on earlier work, statement: The attributive frame brings essential and existential copulas into one environment while retaining the three evidential contrasts., anchors: [distribution]}
+  situated-judgments: {kind: evidence, status: reported, attribution: Dugdak’s introspective examples as presented by Dugdak and Hill, statement: "The six imagined scenes repeat the mother and the evaluative frame ṅaḥi bu yag-po while the sibling referred to, addressee, knowledge, and interactional purpose can change.", anchors: [elicitation, six-scenes, full-story]}
+  interpersonal: {kind: claim, status: argued, attribution: Dugdak and Hill discussing Dugdak’s judgments, statement: "In these examples yod encourages or conveys personal involvement, yin offers emphatic support, red can distance or invite a contrast, and yod-red can present the judgment as less personal or more general.", anchors: [stance]}
+  perception: {kind: claim, status: argued, attribution: Dugdak and Hill discussing Dugdak’s judgments, statement: With ḥdug the mother confirms the younger son’s condition on seeing him; in the imagined scene that form is inappropriate before she sees him., anchors: [access]}
+  prior-expectation: {kind: claim, status: argued, attribution: Dugdak and Hill discussing Dugdak’s judgments, statement: In scene 6 red-bźag accompanies recognition of changed behaviour and withdrawal of the earlier doubt about the older boy., anchors: [revision, full-story]}
+  scope: {kind: limitation, status: conditional, attribution: Reviewer delimiting Dugdak and Hill’s introspective design, statement: "The scenes license contextual contrasts but not a single-factor experiment, a general entailment of sarcasm or visual access across uses, or population frequencies.", anchors: [elicitation, six-scenes, stance, access, background]}
+steps:
+  - {id: open-attributive-comparison, premises: [opening-contrast], target: situated-judgments, relation: motivates, reading: explicit, anchors: [distribution, elicitation], reasoning: Using one attributive frame makes the six forms comparable where the ordinary copula distributions would keep them apart.}
+  - {id: read-interpersonal-force, premises: [situated-judgments], target: interpersonal, relation: supports, reading: explicit, anchors: [six-scenes, stance], reasoning: "Praise, defense, rebuke and the turn to the other child change what apparently similar praise does."}
+  - {id: compare-before-and-after-seeing, premises: [situated-judgments], target: perception, relation: supports, reading: explicit, anchors: [access, full-story], reasoning: Consecutive scenes separate describing the younger child from confirming his condition after visual access.}
+  - {id: restore-prior-doubt, premises: [situated-judgments, interpersonal], target: prior-expectation, relation: supports, reading: explicit, anchors: [stance, revision, full-story], reasoning: The ending recalls the earlier distancing and supplies changed conduct as the backdrop for renewed praise.}
+  - {id: delimit-reading-by-design, premises: [scope], target: interpersonal, relation: qualifies, reading: reviewer_inference, anchors: [elicitation, six-scenes, stance, background], reasoning: "Shared wording anchors the comparison, but scene and participant shifts do not independently isolate the copula’s contribution."}
+sequence:
+  - {anchors: [distribution, elicitation], nodes: [opening-contrast], function: Start with the familiar system and identify an environment that puts all six in comparison.}
+  - {anchors: [six-scenes], nodes: [situated-judgments], function: Run through the story in order before giving form-by-form interpretations.}
+  - {anchors: [stance, access, revision], nodes: [interpersonal, perception, prior-expectation], function: Revisit each form and add comparisons or situational counterfactuals.}
+  - {anchors: [background, full-story], nodes: [situated-judgments, scope, prior-expectation], function: Locate the voice furnishing the introspection and give readers the extended bilingual context.}
+opening: {anchors: [distribution, elicitation], nodes: [opening-contrast, situated-judgments]}
+ending: {anchors: [revision, background, full-story], nodes: [prior-expectation, situated-judgments, scope]}
+opening_to_ending: The system table makes six forms comparable, the discussion distinguishes their work in context, and the closing bilingual story restores that context rather than announcing an exhaustive grammar.

@@ -1,0 +1,43 @@
+version: 1
+source:
+  id: meelen-roux-hill-2021-actib
+  title: Optimisation of the Largest Annotated Tibetan Corpus Combining Rule-based, Memory-based, and Deep-learning Methods
+  authors: Marieke Meelen, Élie Roux, and Nathan Hill
+  genre: Joint research article
+  venue: ACM Transactions on Asian and Low-Resource Language Information Processing 20(1), article 7, 1–11 (March 2021); doi:10.1145/3409488
+  edition: Local final published ACM PDF; integer pages are the suffixes of article 7 page labels (first leaf is page 1)
+  locator: pages
+  sha256: edc545d9506145d72de7c783be42427b0a81c03b6c0b75fd34395b113810824e
+review: {method: Close reading of the local published PDF with layout extraction, reviewer: Copilot, state: candidate for author review}
+anchors:
+  baseline: {pages: [1, 3], cue: Abstract and Introduction contrast the SOAS gold standard with first-release ACTib}
+  stage-errors: {pages: [3, 4], cue: "Section 2 tracks XML leakage, attached markers, and homophonous labels"}
+  tagset-tradeoff: {pages: [4, 5], cue: Sections 3.1–3.2 compare UD and detailed sets and introduce Unicode versus Wylie}
+  script-effects: {pages: [5, 6], cue: Final tsheg and detached -s/-r becoming sa/ra}
+  embedding-test: {pages: [6, 6], cue: Section 3.3 and note 17; better embeddings with the same tagger hyperparameters}
+  gold-labels: {pages: [6, 7], cue: "Section 3.4 and example (1), the genitive following nang pa"}
+  local-repairs: {pages: [7, 9], cue: "Sections 4.1–4.3, impossible SS/ES labels, botok, case versus converb, and file cleanup"}
+  full-evaluation: {pages: [9, 9], cue: "Section 5.1, BDRC XML reconstruction and manual alignment of over 12k test tokens"}
+  release-and-next: {pages: [9, 10], cue: "Sections 5.2–5.3, outputs and the historical treebank prospect"}
+nodes:
+  deployment-question: {kind: question, status: posed, attribution: "Meelen, Roux, and Hill", statement: "What must change for a first-pass segmented and tagged collection to be reliable and usable at BDRC scale?", anchors: [baseline]}
+  diagnosed-failures: {kind: evidence, status: reported, attribution: "Meelen, Roux, and Hill", statement: "XML metadata and transcription faults travel downstream; boundaries, homonyms and lexical or tag-set mismatches have separate causes.", anchors: [stage-errors]}
+  two-outputs: {kind: claim, status: argued, attribution: "Meelen, Roux, and Hill building on Faggionato and Meelen", statement: "Coarser UD labels aid accuracy but suppress distinctions valued by Tibetanists, so ACTib is offered in both formats.", anchors: [tagset-tradeoff, release-and-next]}
+  representation: {kind: hypothesis, status: argued, attribution: "Meelen, Roux, and Hill interpreting Faggionato and Meelen", statement: "Token-final tsheg can create artificial unseen types in Unicode; post-segmentation Wylie can introduce homonymy with detached suffixes, so representation effects can oppose each other.", anchors: [tagset-tradeoff, script-effects]}
+  embedding-improvement: {kind: evidence, status: reported, attribution: "Meelen, Roux, and Hill", statement: "FastText embeddings from improved segmentation without badly OCRed files support a reported 97.29 percent Global Accuracy for the neural POS model on a held-out SOAS split; this is a model measure reported as F1, not an end-to-end measure.", anchors: [embedding-test]}
+  targeted-repairs: {kind: claim, status: argued, attribution: "Meelen, Roux, and Hill", statement: Predictable boundary and some label failures are suitable for rules and lookups; ambiguous contexts can instead require reconsidering the training labels and guidelines., anchors: [gold-labels, local-repairs]}
+  pipeline-test: {kind: evidence, status: reported, attribution: "Meelen, Roux, and Hill", statement: "On detokenised SOAS gold material put in BDRC XML format and manually aligned, the paper reports 99.06 percent segmentation, 92.34 percent large-set POS and 91.99 percent overall.", anchors: [full-evaluation]}
+  usable-not-representative: {kind: limitation, status: argued, attribution: "Meelen, Roux, and Hill", statement: "The pipeline and releases are useful but the scores are bounded by four Classical Tibetan texts, with errors and uncertain performance across other genres and periods; a historical treebank is future work.", anchors: [full-evaluation, release-and-next]}
+steps:
+  - {id: assign-error-to-stage, premises: [diagnosed-failures], target: targeted-repairs, relation: motivates, reading: explicit, anchors: [stage-errors, gold-labels, local-repairs], reasoning: Repair at a stage where the signal is strongest; not every downstream confusion should be fixed after tagging.}
+  - {id: distinguish-label-granularity-and-encoding, premises: [representation], target: two-outputs, relation: qualifies, reading: reviewer_inference, anchors: [tagset-tradeoff, script-effects], reasoning: Differences in label inventory and features from the script cannot be treated as one model-accuracy effect.}
+  - {id: retest-after-chaining, premises: [embedding-improvement, targeted-repairs], target: pipeline-test, relation: motivates, reading: reviewer_inference, anchors: [embedding-test, local-repairs, full-evaluation], reasoning: A better tagger and plausible local fixes do not estimate what happens when boundary and label errors interact.}
+  - {id: bound-deployment-claim, premises: [pipeline-test, two-outputs], target: usable-not-representative, relation: supports, reading: explicit, anchors: [full-evaluation, release-and-next], reasoning: The measured residual errors and audience-specific outputs matter for use; representativeness is not tested by XML formatting.}
+sequence:
+  - {anchors: [baseline, stage-errors], nodes: [deployment-question, diagnosed-failures], function: Reopen a released corpus and track what went wrong at each stage.}
+  - {anchors: [tagset-tradeoff, script-effects, embedding-test, gold-labels], nodes: [two-outputs, representation, embedding-improvement, targeted-repairs], function: "Consider label sets, encoding, learning method and training data in turn."}
+  - {anchors: [local-repairs], nodes: [targeted-repairs], function: "Describe rules, lookups and final cleanup, then return difficult confusions to earlier decisions."}
+  - {anchors: [full-evaluation, release-and-next], nodes: [pipeline-test, usable-not-representative], function: Report the linked evaluation separately from model scores and identify what can be released now.}
+opening: {anchors: [baseline], nodes: [deployment-question, pipeline-test]}
+ending: {anchors: [full-evaluation, release-and-next], nodes: [pipeline-test, two-outputs, usable-not-representative]}
+opening_to_ending: The introduction promises a repaired resource and the close supplies a bounded test and reusable outputs, not a hand-verified BDRC corpus or a completed treebank.

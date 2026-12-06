@@ -1,0 +1,53 @@
+version: 1
+source:
+  id: hill-gawne-2017-evidentiality
+  title: The contribution of Tibetan languages to the study of evidentiality
+  authors: Nathan W. Hill and Lauren Gawne
+  genre: Joint-authored introductory research chapter
+  venue: "In Lauren Gawne and Nathan W. Hill (eds.), Evidential Systems of Tibetan Languages, 1–38 (De Gruyter Mouton, 2017)"
+  edition: "Chapter 1 in published volume PDF; https://doi.org/10.1515/9783110473742-001"
+  locator: pages
+  sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
+review: {method: Close reading of printed chapter folios in the published volume PDF with layout and rendered spot checks, reviewer: Copilot, state: candidate for author review}
+anchors:
+  lacunae: {pages: [1, 2], cue: "Pāṇini, Aikhenvald and WALS, followed by two lacunae"}
+  scope: {pages: [2, 3], cue: "Lhasa as point of departure; information source versus source and access"}
+  heuristic: {pages: [3, 6], cue: "Three research phases: pedagogical agreement, binary features, and three-way analysis"}
+  yukawa: {pages: [6, 7], cue: "Yukawa on question perspective and restrictions on -pa-yin"}
+  paradigm: {pages: [7, 8], cue: "Existential and present-tense triples, with unsettled slots"}
+  transmission: {pages: [8, 8], cue: "Citation snapshot and the choice of two influential traditions"}
+  newar: {pages: [8, 11], cue: "Hale’s Newar go, hear, cut and quotation examples; Bendix and Hargreaves"}
+  transfer: {pages: [11, 14], cue: "The Tibetan parallels and Aikhenvald’s two characterizations of ḥdug"}
+  contextual: {pages: [15, 17], cue: "Examples (9)–(10), from the tasty food to the home movie, followed by Foe"}
+  relabel: {pages: [17, 19], cue: "The category personal and the suffix -ity in egophoricity"}
+  west: {pages: [20, 22], cue: "Balti observed forms, Koshal’s Ladakhi inventory and Purik jot/duk"}
+  central: {pages: [22, 25], cue: "Sherpa nok/suŋ; South Mustang, Yolmo and Bhutanese varieties"}
+  east: {pages: [26, 29], cue: "Amdo disputes over comparability, Kham gaps and Baima"}
+  history: {pages: [29, 30], cue: "Recent independent emergence claims versus yin, ḥdug and later written contrasts"}
+  conventions: {pages: [30, 32], cue: "Restraint in notation, Tibetan/Tibetic naming, abbreviation list"}
+nodes:
+  underuse: {kind: claim, status: argued, attribution: Hill and Gawne, anchors: [lacunae, scope, transmission], statement: "Tibetan varieties need both fuller documentation and better use of existing descriptions; heavy reliance on Lhasa and a small set of authors is not a representative sample."}
+  categories: {kind: evidence, status: observed, attribution: Hill and Gawne synthesizing published descriptions, anchors: [heuristic, yukawa, paradigm], statement: "The existential and present paradigms display personal, experiential and factual contrasts; placement of some other forms remains unresolved. Yukawa’s contextual descriptions anticipated later distinctions."}
+  syntax: {kind: hypothesis, status: reported, attribution: "Early grammarians and Aikhenvald; compare but do not equate Hale’s and DeLancey’s accounts", anchors: [heuristic, newar, transfer], statement: "A person-based or binary analysis draws support from statement/question alternation, volition and reported-speech patterns, but the scholars differ on whether the phenomenon is agreement or evidential."}
+  usage: {kind: evidence, status: observed, attribution: "Hill and Gawne, drawing on Hongladarom, Schwieger and Hill; Foe comparison from Rule", anchors: [contextual], statement: "Contextualized examples show personal marking with third-person subjects and nonpersonal marking with first-person subjects; contextual familiarity and firsthand perception need not track subject person."}
+  personal: {kind: claim, status: argued, attribution: Hill and Gawne, anchors: [paradigm, contextual, relabel], statement: "Treat personal as a candidate recurrent evidential value rather than a name for a whole binary system; a terminology change alone does not repair the analysis."}
+  variation: {kind: evidence, status: reported, attribution: "Hill and Gawne surveying earlier descriptions and other contributors", anchors: [west, central, east], statement: "Published descriptions differ in completeness, the categories distinguished, and how cognate forms pattern. A form or label can conceal a contrast or suggest an equivalence that needs checking."}
+  literary: {kind: evidence, status: reported, attribution: "Takeuchi, Denwood, Hill, Hoshi and Oisel as discussed by Hill and Gawne", anchors: [history], statement: "Earlier reports include a stance-related use of Old Tibetan yin, later discovery uses of ḥdug, and subsequently attested written copular contrasts."}
+  onset: {kind: limitation, status: argued, attribution: Reviewer, anchors: [history], statement: "Earlier individual uses and later contrasts weaken an undifferentiated recent-innovation account without reconstructing the full system for Old Tibetan or establishing one origin for all Tibetan varieties."}
+  comparability: {kind: claim, status: argued, attribution: Hill and Gawne, anchors: [scope, relabel, west, central, east, conventions], statement: "Use common comparative equivalents and keep contributor-specific analyses, glosses and names visible without inferring category identity."}
+steps:
+  - {id: separate-uptake-from-coverage, premises: [categories, syntax], target: underuse, relation: supports, reading: explicit, anchors: [yukawa, transmission, transfer], reasoning: "The balance of typological references does not reflect the breadth or chronology of analyses already available."}
+  - {id: test-agreement-outside-defaults, premises: [usage], target: syntax, relation: challenges, reading: explicit, anchors: [contextual], reasoning: "A contextualized form outside its predicted person distribution has more diagnostic force against categorical agreement than a tally of usual pairings."}
+  - {id: separate-value-from-system-label, premises: [categories, usage], target: personal, relation: supports, reading: explicit, anchors: [paradigm, contextual, relabel], reasoning: "The three-way structural baseline and cross-person contexts support a personal evidential value without positing that the rest of the system is its binary opposite."}
+  - {id: test-earlier-uses-without-dating-system, premises: [literary], target: onset, relation: supports, reading: reviewer_inference, anchors: [history], reasoning: "Stance, discovery and copular contrasts are supported at different chronological and grammatical levels."}
+  - {id: adjust-comparison-to-documented-contrasts, premises: [underuse, personal, variation], target: comparability, relation: supports, reading: reviewer_inference, anchors: [scope, west, central, east, conventions], reasoning: "Broad comparisons are useful only if readers can recover what categories and evidence each source actually provides."}
+sequence:
+  - {anchors: [lacunae, scope], nodes: [underuse], function: "Frame a dual documentary and typological problem; explain Lhasa’s prominence without making it representative."}
+  - {anchors: [heuristic, yukawa, paradigm], nodes: [syntax, categories], function: "Reorganize the research history around three analytical approaches and recover early counterexamples to a simple intellectual chronology."}
+  - {anchors: [transmission, newar, transfer], nodes: [underuse, syntax], function: "Explain the choice of two influential traditions, then reconstruct the plausible Newar analogy before evaluating its Tibetan uptake."}
+  - {anchors: [contextual, relabel], nodes: [usage, personal], function: "Use contextual counterexamples to separate a category from a proposed binary system and inspect the consequences of relabeling."}
+  - {anchors: [west, central, east], nodes: [variation, comparability], function: "Shift to a regional survey that exposes uneven evidence and provides routes into separate contributions."}
+  - {anchors: [history, conventions], nodes: [literary, onset, comparability], function: "Reopen the chronology and conclude by spelling out what has and has not been standardized."}
+opening: {anchors: [lacunae, scope], nodes: [underuse]}
+ending: {anchors: [history, conventions], nodes: [literary, onset, comparability]}
+opening_to_ending: "The response to documentary and typological underuse is a checked route into prior work, comparisons and open historical questions, not a uniform Tibetan evidential system or stipulated definition."

@@ -1,0 +1,50 @@
+version: 1
+source:
+  id: hill-review-walter
+  title: Review of Michael Walter, Buddhism and Empire
+  authors: Nathan W. Hill
+  genre: Book review
+  venue: Journal of the Royal Asiatic Society 20(4) (2010), 559–562
+  edition: Local paginated journal PDF; https://doi.org/10.1017/S1356186310000350
+  locator: pages
+  sha256: 3ce6750cf4633ab0a41aee2ece566d32601ffc41a9f2fc1e73306d1172f86c5d
+review: {method: Full review with printed-page anchors and visual check of the decisive sku-bla page, reviewer: Copilot, state: candidate for author review}
+anchors:
+  scope: {pages: [559, 559], cue: two theses and announcement of two terms}
+  comparanda: {pages: [559, 560], cue: allofams followed by royal deification and Dotson's funeral parallels}
+  concession: {pages: [560, 560], cue: both theses may be correct and earlier work makes a better case for continuity}
+  soul: {pages: [560, 560], cue: PT 1044 display followed by PT 1146 and IOL Tib J 734}
+  offerings: {pages: [560, 561], cue: quoted provisions argument followed by the radish objection and n. 5}
+  inscription: {pages: [561, 561], cue: Kar-po as chaplain and the construction illustrated in n. 6}
+  dispatch: {pages: [561, 561], cue: Thomas's emendation in M.I.iv.44}
+  divine: {pages: [561, 561], cue: PT 0126 parallel phrases and PT 0986 Chinese divinities}
+  references: {pages: [561, 562], cue: review references and Hill's signature before Nappi review}
+nodes:
+  macro: {kind: hypothesis, status: reported, attribution: Walter as summarized by Hill, anchors: [scope], statement: Prehistoric Indo-European influence was substantial and the Tibetan empire was Buddhist from the beginning of its recorded history.}
+  specificity: {kind: limitation, status: argued, attribution: Hill, anchors: [comparanda, concession], statement: Royal deification is not specific to the proposed comparison and the limited record of Tibeto-Burman studies does not show the approach has no potential.}
+  design: {kind: claim, status: argued, attribution: Hill, anchors: [scope, concession], statement: The monograph does not argue either thesis convincingly although both remain possible and Walter made a better case for ritual continuity elsewhere.}
+  government: {kind: hypothesis, status: reported, attribution: Walter, anchors: [soul], statement: Old Tibetan bla means government and never means soul or the like.}
+  witnesses: {kind: evidence, status: reported, attribution: "Hill drawing on Yoeli-Tlalim, Karmay and Dotson", anchors: [soul], statement: "The medical whereabouts of brla, death when bla leaves a body and funerary rla compounds provide distinct checks on the proposed sense."}
+  soul-reading: {kind: claim, status: argued, attribution: Hill, anchors: [soul], statement: Soul is the better reading in the passages examined and the Classical Tibetan and Burmese comparison is consonant with it.}
+  humans: {kind: hypothesis, status: reported, attribution: Walter following Thomas, anchors: [offerings, inscription, dispatch], statement: The sku-bla were men rather than divinities.}
+  food: {kind: limitation, status: argued, attribution: Hill, anchors: [offerings], statement: Foods can be consumed as well as offered and the proposed radish reading obscures a phonemic contrast.}
+  roles: {kind: evidence, status: argued, attribution: Hill, anchors: [inscription, dispatch], statement: Kar-po serves the god born of a union of divinities; the dispatch example depends on an editorial restoration of bla.}
+  mirror: {kind: hypothesis, status: reported, attribution: Walter drawing on Macdonald, anchors: [divine], statement: The divine figures in the Envoys text mirror a mundane society and do not settle the status of its real-world counterpart.}
+  positive: {kind: evidence, status: observed, attribution: Hill using PT 0126 and Coblin's reading of PT 0986, anchors: [divine], statement: The text does not explicitly identify the envoys or lord as divine but does parallel the sku-bla with a named god; the Shangshu paraphrase supplies divine translation equivalents.}
+  gods: {kind: claim, status: argued, attribution: Hill, anchors: [inscription, divine], statement: The sku-bla are divine rather than human in the sense at issue.}
+steps:
+  - {id: widen-cultural-comparison, premises: [specificity], target: design, relation: supports, reading: explicit, anchors: [comparanda, concession], reasoning: A parallel also found in China and Burma is not by itself diagnostic of uniquely Indo-European influence.}
+  - {id: test-gloss-across-witnesses, premises: [witnesses], target: soul-reading, relation: supports, reading: explicit, anchors: [soul], reasoning: "Test the proposed gloss against what can occupy a place in the body, what departs at death, and what takes a house or path in funeral language."}
+  - {id: disconfirm-a-universal-gloss, premises: [soul-reading], target: government, relation: challenges, reading: explicit, anchors: [soul], reasoning: A persuasive counterexample to never does not require proof that soul is the only possible gloss.}
+  - {id: audit-human-diagnostics, premises: [food, roles], target: humans, relation: challenges, reading: explicit, anchors: [offerings, inscription, dispatch], reasoning: "Test what the provisions distinguish, who is related to whom, and whether the cited designation is present independently of the editor."}
+  - {id: test-world-wide-reading-locally, premises: [positive], target: mirror, relation: challenges, reading: explicit, anchors: [divine], reasoning: The tale's asymmetry in explicit identifications leaves the everywhere-divine premise unestablished.}
+  - {id: support-divinity-independently, premises: [roles, positive], target: gods, relation: supports, reading: explicit, anchors: [inscription, divine], reasoning: Positive grammatical and cross-textual evidence matters separately from weakening the human diagnostics.}
+  - {id: keep-local-verdicts-local, premises: [soul-reading, gods], target: design, relation: qualifies, reading: reviewer_inference, anchors: [scope, concession, soul, divine], reasoning: The local tests illustrate failures of the book's philology rather than deciding the two broad histories on their own.}
+sequence:
+  - {anchors: [scope, comparanda, concession], nodes: [macro, specificity, design], function: "State the two theses, widen the comparison and distinguish criticism of the book from dismissal of the questions or scholar."}
+  - {anchors: [soul], nodes: [government, witnesses, soul-reading], function: Begin with the manuscript variants and a displayed medical context before the funerary and comparative checks.}
+  - {anchors: [offerings, inscription, dispatch], nodes: [humans, food, roles], function: "Grant that the human reading has a pedigree, then test its ritual, grammatical and editorial grounds in turn."}
+  - {anchors: [divine, references], nodes: [mirror, positive, gods], function: Move from dismantling diagnostics to a positive divine reading and leave the traceable references after the verdict.}
+opening: {anchors: [scope], nodes: [macro, design]}
+ending: {anchors: [divine, references], nodes: [gods]}
+opening_to_ending: The review opens with two large historical hypotheses but closes on the firmer local identification of one disputed referent rather than settling either hypothesis.

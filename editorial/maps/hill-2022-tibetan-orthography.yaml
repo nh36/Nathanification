@@ -1,0 +1,54 @@
+version: 1
+source:
+  id: hill-2022-tibetan-orthography
+  title: Worin besteht der Unterschied zwischen Präskription und Superskription in der tibetischen Orthographie?
+  authors: Nathan W. Hill
+  genre: Sole-authored research chapter
+  venue: 'A Life in Tibetan Studies: Festschrift for Dieter Schuh, Lumbini International Research Institute, 313–333 (2022)'
+  edition: Local published offprint with front matter and 2022 colophon; https://soas-repository.worktribe.com/output/595563
+  locator: pages
+  sha256: 670c61288d646e2ff52caf5d7337ecb05e03870190f4ceee2e0ba1430d06663b
+review: {method: Close reading of the published chapter and comparison of its evidence displays, reviewer: Copilot, state: candidate for author review}
+anchors:
+  stack: {pages: [313, 314], cue: Figure 1, b and s in the stack of bsgrubs}
+  four-morphemes: {pages: [314, 320], cue: Tables 1–5 on dpon, btsun, gzigs and blon}
+  boundaries: {pages: [319, 320], cue: Note 7 on naṅ blon and guṅ blon and the comparison with linking elements}
+  group-b: {pages: [321, 323], cue: Section 3.1 and Table 6 on initial btsan and internal brtsan}
+  doublet: {pages: [322, 322], cue: LhVt e16 and Kuryłowicz’s fourth law of analogy}
+  group-a: {pages: [322, 325], cue: Four environments in §3.2 and Table 7}
+  exceptions: {pages: [326, 328], cue: Tables 8 and 9 before and after setting aside the Genealogy, Chronicle and Prayers}
+  anchors-in-time: {pages: [326, 327], cue: Źol and the inscriptions of group B, followed by the contrast within the Prayers}
+  bell: {pages: [328, 329], cue: Figures 3–4 and the prediction of rtsan in the emperor’s name}
+  classical: {pages: [329, 331], cue: Classical bcu, proposed compound etymologies and Table 10}
+  conclusion: {pages: [330, 331], cue: Fazit states two deletion rules, chronology and proposed rationale for the graphic distinction}
+nodes:
+  graphic-question: {kind: question, status: posed, attribution: Hill, statement: 'Does the graphical difference between a consonant written to the left and one written above reflect different phonological behavior?', anchors: [stack]}
+  prescript-distribution: {kind: evidence, status: observed, attribution: Hill’s OTDO inventories, statement: The four morphemes generally retain the prescript word-initially and after vowels but drop it word-internally after consonants; there are exceptions, notably in dpon., anchors: [four-morphemes]}
+  segmentation: {kind: limitation, status: argued, attribution: Hill responding to Joanna Bialek, statement: A sequence naṅ blon chen po need not place blon immediately after a consonant within a compound; guṅ blon has only two attestations and remains awkward for the pattern., anchors: [boundaries]}
+  prescript-rule: {kind: claim, status: argued, attribution: Hill, statement: A closed preceding syllable tends to delete the next prescript within a compound., anchors: [four-morphemes, conclusion]}
+  b-profile: {kind: evidence, status: observed, attribution: Hill, statement: Group B has initial btsan and generally internal brtsan, retaining both elements internally even after a consonant; uses such as adjectival brtsan-po require separate consideration., anchors: [group-b, doublet]}
+  a-profile: {kind: evidence, status: observed, attribution: Hill, statement: Group A generally has initial btsan, internal brtsan after a vowel, rtsan after grave finals (-ṅ, -g, -b, -m) and tsan after acute finals (-r, -l, -n, -s)., anchors: [group-a]}
+  acute-cue: {kind: limitation, status: observed, attribution: Reviewer, statement: The prose at 323 and 325 assigns a retained superscript after -l but the printed Rgyal-tsan examples and Table 7 show no superscript., anchors: [group-a]}
+  superscript-rule: {kind: claim, status: argued, attribution: Hill, statement: The superscript is lost word-initially with the prescript retained, and in the early internal pattern it is lost after an acute final where the prescript is also deleted., anchors: [group-a, conclusion]}
+  mixed-texts: {kind: evidence, status: observed, attribution: Hill, statement: The Genealogy, Chronicle and Prayers contain diagnostic A forms but account for most exceptions to the A profile; Table 9 displays the remainder rather than eliminating all exceptions., anchors: [exceptions]}
+  comparator-dates: {kind: evidence, status: reported, attribution: Hill drawing on the inscription and manuscript scholarship, statement: Źol and the Annals furnish older A controls; the earliest securely dated B inscription cited is the second Ldan-ma-brag inscription of 804., anchors: [anchors-in-time]}
+  innovation: {kind: hypothesis, status: argued, attribution: Hill, statement: Internal A deletion is older and becomes obsolete around the turn of the ninth century; scattered A forms in mainly B profiles can survive as archaisms, while the initial rule persists and probably becomes lexical., anchors: [exceptions, anchors-in-time, conclusion]}
+  bell-reading: {kind: evidence, status: observed, attribution: Hill, statement: The Dpaḥ-ri bell has gtsug brtsan in the name of Khri Lde gtsug brtsan, showing full retention where group A predicts rtsan., anchors: [bell]}
+  bell-date: {kind: hypothesis, status: conditional, attribution: Hill responding to Lha mchog skyabs, statement: The spelling suggests the bell is probably not older than Źol and probably postdates the named ruler; this is no verdict on origin or authenticity., anchors: [bell]}
+  residues: {kind: evidence, status: argued, attribution: Hill, statement: bcu still patterns by environment in Classical Tibetan and proposed etymologies explain several spellings as traces of deletion, including earlier bstan-chos beside bstan-bcos., anchors: [classical]}
+  graphic-motivation: {kind: hypothesis, status: conditional, attribution: Hill, statement: Different phonotactics probably motivated the original orthographic distinction; there is no independent evidence here for the inventors’ intentions., anchors: [stack, conclusion]}
+steps:
+  - {id: establish-closed-syllable-deletion, premises: [prescript-distribution], target: prescript-rule, relation: supports, reading: explicit, anchors: [four-morphemes], reasoning: Recurrence across four morphemes licenses a restricted generalization, not a claim of exceptionless spelling.}
+  - {id: test-word-boundaries-before-counting-exceptions, premises: [segmentation], target: prescript-rule, relation: qualifies, reading: explicit, anchors: [boundaries], reasoning: A claim about internal sandhi depends on establishing that the disputed consonant sequence is within one word.}
+  - {id: distinguish-two-positions-by-crossed-retention, premises: [prescript-rule, a-profile, b-profile], target: superscript-rule, relation: supports, reading: explicit, anchors: [group-a, group-b, conclusion], reasoning: Initial btsan drops only the superscript while internal rtsan after grave finals drops only the prescript; tsan is the overlapping environment.}
+  - {id: isolate-mixed-profiles-before-dating, premises: [mixed-texts, comparator-dates, a-profile, b-profile], target: innovation, relation: supports, reading: explicit, anchors: [exceptions, anchors-in-time], reasoning: Independently dated controls and lexicalized survivals make a direction of change plausible; subtraction alone cannot establish it.}
+  - {id: test-inscription-against-a-predicted-form, premises: [a-profile, innovation, bell-reading], target: bell-date, relation: supports, reading: explicit, anchors: [bell], reasoning: The B spelling in a diagnostic environment weighs against dating the inscription by the ruler’s name alone.}
+  - {id: infer-design-rationale-from-phonotactics, premises: [prescript-rule, superscript-rule], target: graphic-motivation, relation: supports, reading: explicit, anchors: [stack, conclusion], reasoning: Different sandhi behavior gives a phonological reason for different graphic treatment without fixing phonetic realization.}
+sequence:
+  - {anchors: [stack, four-morphemes, boundaries], nodes: [graphic-question, prescript-distribution, segmentation, prescript-rule], function: Ask a graphic question and establish the simpler internal alternation across four morphemes.}
+  - {anchors: [group-b, doublet, group-a], nodes: [b-profile, a-profile, acute-cue, superscript-rule], function: Present the simpler B pattern before the crossed retentions of A and explain a lexical doublet.}
+  - {anchors: [exceptions, anchors-in-time, bell], nodes: [mixed-texts, comparator-dates, innovation, bell-reading, bell-date], function: Examine mixed witnesses and dated controls before testing the proposed chronology against the bell.}
+  - {anchors: [classical, conclusion], nodes: [residues, prescript-rule, superscript-rule, graphic-motivation], function: Trace later residues and restate the rule distinction before returning to the graphic question.}
+opening: {anchors: [stack], nodes: [graphic-question, prescript-rule, superscript-rule]}
+ending: {anchors: [conclusion], nodes: [prescript-rule, superscript-rule, innovation, graphic-motivation]}
+opening_to_ending: The graphic contrast acquires a phonotactic rationale and a diagnostic for relative dating; distinct behavior is better supported than any reconstruction of original phonetic values or design intent.
