@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: list-et-al-2024-grouping-sounds
-  witness: outputs/reading/ore/grouping-sounds-v2.pdf
-  sha256: 45b1171c87719904d41b95ef80ba190a85b0281ccf19cb4a9f56ee1997eb55cd
-  locus: Version 2, main article and version notice before public review attachments.
-  remaining: Read how reversible sound grouping changes the analytical unit, and distinguish reported revisions from unresolved questions.
+  map: list-forkel-hill-2022-trimmed-alignments
+  witness: outputs/reading/lchange/trimmed-alignments.pdf
+  sha256: f2516f5b964957f1e9c437ccfba42c7529f9fea83f01f63eaf6dce71850004a4
+  locus: Printed pp. 89–96.
+  remaining: Distinguish columns retained for prediction, cases not attempted, and consequences for historical reconstruction.
 records:
+  list-et-al-2024-grouping-sounds:
+    status: substantially complete
+    reading: dossiers/list-et-al-2024-grouping-sounds-prose.md
+    sha256: 45b1171c87719904d41b95ef80ba190a85b0281ccf19cb4a9f56ee1997eb55cd
   list-et-al-2022-sigtyp:
     status: substantially complete
     reading: dossiers/list-et-al-2022-sigtyp-prose.md

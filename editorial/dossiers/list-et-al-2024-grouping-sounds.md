@@ -1,6 +1,6 @@
 # Grouping sounds into evolving units for the purpose of historical language comparison
 
-[Map](../maps/list-et-al-2024-grouping-sounds.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/list-et-al-2024-grouping-sounds.yaml) · [Version 2 reading](list-et-al-2024-grouping-sounds-prose.md) · [Precedents](../precedents.yaml)
 
 The local 19 February 2024 PDF is version 1 (`10.12688/openreseurope.16839.1`, SHA-256 `a8f9465f5229d54e51256507ced1d36830f4f27e44501e6e4f827431002d7113`). Crossref links it to the 20 August 2024 [version 2](https://doi.org/10.12688/openreseurope.16839.2), which is the pinned witness. The publisher's review status describes that article, not independent review of this dossier. The revised PDF's author-role statement supports a collaborative attribution and does not assign individual sentences.
 
