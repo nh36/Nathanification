@@ -1,6 +1,6 @@
 # The converb -las in Old Tibetan
 
-[Map and edition pin](../maps/hill-2010-converb-las.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2010-converb-las.yaml) · [Version 2 reading](hill-2010-converb-las-prose.md) · [Precedents](../precedents.yaml)
 
 The pinned publisher PDF is *Bulletin of SOAS* 73(2), 245–260 (2010), DOI `10.1017/S0041977X10000078`. Footnote 1 defines the analytic unit by its nonfinite verbal position and its counterpart as a case marker; it also credits Dotson's unpublished translations without transferring responsibility for the readings. The source key near the end maps the running abbreviations to manuscripts and editions. Line numbers and dates in the displays make transitions inspectable in their witnesses; English conjunctions are translations of the inferred discourse relationship, not a gloss key that proves the inference.
 

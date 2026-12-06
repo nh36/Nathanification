@@ -1,12 +1,20 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2010-converb-las
-  witness: corpus/07 final published/Hill ar 2010 The converb -las in Old Tibetan.pdf
-  sha256: 0c1ffd39fc7e94f8e2aed991dc1dbb8e7d9a1d3acc1560682e2bdd8f7d255b73
-  locus: Printed pp. 245–260, PDF leaves 1–16.
-  remaining: Read how semantic groupings motivate the constructional analyses; compare Annals 97 with its lexical use in the earlier death-verb chapter.
+  map: hill-2011-alternances
+  witness: corpus/07 final published/Hill ar 2011 Alternances entre ḥ et b en tibétain ancien et dans les langues tibétaines modernes.pdf
+  sha256: 871b8ec76ccc3357b87c5518a8f27f8c7ada9b5cb247db7074ebbe372d824494
+  locus: Printed pp. 115–122.
+  remaining: Read the progression from Old Tibetan examples to dialect controls and the limits of the proposed development; distinguish linguistic data from French exposition.
 records:
+  hill-2010-yod-pa-red:
+    status: substantially complete
+    reading: dossiers/hill-2010-yod-pa-red-prose.md
+    sha256: 6ecbdafb9c7e8b600abb92afd98fa4be2bdd7279452edb92563a92e3baf53f19
+  hill-2010-converb-las:
+    status: substantially complete
+    reading: dossiers/hill-2010-converb-las-prose.md
+    sha256: 0c1ffd39fc7e94f8e2aed991dc1dbb8e7d9a1d3acc1560682e2bdd8f7d255b73
   hill-2008-verba-moriendi:
     status: substantially complete
     reading: dossiers/hill-2008-verba-moriendi-prose.md

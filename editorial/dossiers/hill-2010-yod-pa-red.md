@@ -1,6 +1,6 @@
 # A note on the phonetic evolution of yod-pa-red in Central Tibet
 
-[Map and edition pin](../maps/hill-2010-yod-pa-red.yaml) · [Register](../catalog/coverage.tsv)
+[Map and edition pin](../maps/hill-2010-yod-pa-red.yaml) · [Version 2 reading](hill-2010-yod-pa-red-prose.md) · [Register](../catalog/coverage.tsv)
 
 The two-page journal note, *Linguistics of the Tibeto-Burman Area* 33(1), 93–94 (2010), is read against the pinned PDF. The separately hashed local folder copy yields identical paginated text in extraction; neither is treated as a new authorial version. The note distinguishes a plausible trajectory of reduction from a firmly dated sequence of changes.
 
