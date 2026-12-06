@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-tibetan-as-os
-  witness: corpus/07 final published/Hill ar 2015 zos.pdf
-  sha256: 5deea5db0babca7a9e766e535eef01b3250f25c16e56c66635ce5ec55aac528b
-  locus: Issue offprint, printed pp. 165–175.
-  remaining: Read how the residue is produced by competing mechanisms and how the proposed developments are ordered under separate evidential constraints.
+  map: hill-2019-ablaut
+  witness: corpus/07 final published/Hill ar 2019 The prefix g- and -o- ablaut in Tibetan.pdf
+  sha256: 9585e9b40aaf233da0396cb4e7f1eaccc53bd83ddebc124c0253c1ca052520ba
+  locus: Brill offprint, printed pp. 229–236.
+  remaining: Compare the burden on an analogical repair with the burden on a counterexample, and check the final tallies against the conditional readings.
 records:
+  hill-tibetan-as-os:
+    status: substantially complete
+    reading: dossiers/hill-tibetan-as-os-prose.md
+    sha256: 5deea5db0babca7a9e766e535eef01b3250f25c16e56c66635ce5ec55aac528b
   hill-2005-letter:
     status: substantially complete
     reading: dossiers/hill-2005-letter-prose.md

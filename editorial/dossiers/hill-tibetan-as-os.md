@@ -1,6 +1,6 @@
 # Tibetan *-as > -os
 
-[Map](../maps/hill-tibetan-as-os.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-tibetan-as-os.yaml) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-tibetan-as-os-prose.md)
 
 **Witness.** Nathan W. Hill, *International Journal of Diachronic Linguistics and Linguistic Reconstruction* 12 (2015 [2016]), printed 165–175. Local issue offprint with frontmatter `corpus/07 final published/Hill ar 2015 zos.pdf`, SHA-256 `5deea5db0babca7a9e766e535eef01b3250f25c16e56c66635ce5ec55aac528b`. Use the folios agreed by the article and issue contents, not the repository range 163–173. The article’s argument ends at 172, with abbreviations and references thereafter. The text layer drops some Tibetan romanization glyphs; apparent lacunae in it are not unattested forms.
 

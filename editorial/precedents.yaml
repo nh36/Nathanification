@@ -1080,7 +1080,13 @@ precedents:
     step: test-proposal-outside-motivating-forms
     functions: [test-collateral-predictions, compare-reconstructions]
     move: After establishing a parallel paradigm, ask what an account predicts for an independently motivated form.
-    preserve: The independent Tibetan test and potentially supportive Kurtöp timing carry different burdens.
+    preserve: Some rival implementations can also accommodate the form (n. 2); the independent Tibetan test and potentially supportive Kurtöp timing carry different burdens.
+  - id: test-preferred-rule-against-its-survivors
+    work: hill-tibetan-as-os
+    passage: transfer
+    functions: [test-collateral-predictions, weigh-repair-costs]
+    move: Apply the same survivals objection to the preferred sound law as to its rivals, then separate classes of survivors by the mechanisms that could produce them.
+    preserve: A viable source for residue is not proof of chronology; distinguish conditional relative order from separately interpreted cognates.
   - id: request-becomes-precondition
     work: hill-2021-envoys
     step: prove-continuity-across-break
