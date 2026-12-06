@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2012-six-vowels
-  witness: corpus/07 final published/Hill ar 2012 six vowels.pdf
-  sha256: 6db6aac0b3ae520bc222792a47574197225024bc0d63233b1487791b18cad80b
-  locus: Printed pp. 1–69; scan with cover.
-  remaining: Read the architecture and major diagnostic transitions, checking the published scan against the local transcription aid where notation matters.
+  map: hill-2013-contextual-semantics
+  witness: outputs/reading/remaining/context.pdf
+  sha256: 96cd9e5ae097810168bdf60316ca9f7fcd323ce8a6fdfe17353b2ecd2975bc5a
+  locus: Printed pp. 47–54; journal PDF.
+  remaining: Analyze the role of designed contrasts, shifts from felicity to default, and the boundary of the distributional claim.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -59,6 +59,14 @@ records:
     status: substantially complete
     reading: dossiers/hill-2013-laterals-prose.md
     sha256: 9072248a6af2a7055df8a8c2ebe77340866954710dcf77444f7e6906bc928da5
+  hill-2012-six-vowels:
+    status: substantially complete
+    reading: dossiers/hill-2012-six-vowels-prose.md
+    sha256: 6db6aac0b3ae520bc222792a47574197225024bc0d63233b1487791b18cad80b
+  hill-2012-las-nas-bas:
+    status: substantially complete
+    reading: dossiers/hill-2012-las-nas-bas-prose.md
+    sha256: a551084648717af0300c036a7bda4ba0b868d78a88e89c92999968b72acde9fb
   hill-2014-kuki-chin:
     status: substantially complete
     reading: dossiers/hill-2014-kuki-chin-prose.md

@@ -1,6 +1,6 @@
 # The Six Vowel Hypothesis of Old Chinese in Comparative Context
 
-[Map](../maps/hill-2012-six-vowels.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2012-six-vowels.yaml) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2012-six-vowels-prose.md)
 
 **Witness.** Nathan W. Hill, *Bulletin of Chinese Linguistics* 6(2), 1–69 (2012), DOI `10.1163/2405478X-90000100`. Local scan of offprint `corpus/07 final published/Hill ar 2012 six vowels.pdf`, SHA-256 `6db6aac0b3ae520bc222792a47574197225024bc0d63233b1487791b18cad80b`. Printed folio 1 is scan page 3. The earlier manuscript in [Publication Readings IV](../PUBLICATION_READINGS_IV.md) is not the locator authority. OCR confuses schwa with *a* or other glyphs, misreads Tibetan romanization and can detach superscripts and rows; the printed images govern, with image checks at key points including pp. 8, 30, 44–45 and 54.
 

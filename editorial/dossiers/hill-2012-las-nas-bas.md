@@ -1,6 +1,6 @@
 # Tibetan -las, -nas and -bas
 
-[Map and published witness](../maps/hill-2012-las-nas-bas.yaml) · [Witness history](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
+[Map and published witness](../maps/hill-2012-las-nas-bas.yaml) · [Witness history](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2012-las-nas-bas-prose.md)
 
 The reading follows the journal scan, *Cahiers de Linguistique Asie Orientale* 41(1), 3–38 (2012). The manuscript and printed anchors were collated; the sea-god dialogue moved from 28 to 27 and the printed conclusion has its own section number. The scan's OCR distorts transliteration and glosses, so the printed display, not an OCR rendering of a tag, governs the reading.
 
