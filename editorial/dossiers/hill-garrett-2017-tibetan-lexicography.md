@@ -1,6 +1,6 @@
 # The lexicography of Tibetan
 
-[Version 1 map](../maps/hill-garrett-2017-tibetan-lexicography.yaml) · Register work `tcd:242398` (`soas:419639`) · [Precedents](../precedents.yaml)
+[Version 1 map](../maps/hill-garrett-2017-tibetan-lexicography.yaml) · [Version 2 reading](hill-garrett-2017-tibetan-lexicography-prose.md) · Register work `tcd:242398` (`soas:419639`) · [Precedents](../precedents.yaml)
 
 **Edition and claim.** Nathan W. Hill and Edward Garrett, “The lexicography of Tibetan,” in Patrick Hanks and Gilles-Maurice de Schryver (eds.), *International Handbook of Modern Lexis and Lexicography* (Springer, 2017), local chapter folios 1–11, [DOI](https://doi.org/10.1007/978-3-642-45369-4_109-1). Witness: `corpus/07 final published/Hill ar 2017 w Garrett LexicographyOfTibetan.pdf`, SHA-256 `29793025288e60793ff36b43bbcd0009761cc61237035bb91c298a07c3e72320`. The chapter byline, copyright and locator govern, not the filename’s `ar`; this is not the five-author 2015 lexicography article. The publisher-layout PDF has legible script and numbered graphic positions; plain extraction drops the Tibetan stack on p. 2. No different pagination or later edition is presumed equivalent. “No corpus-based dictionary yet,” collection sizes and links are publication-time observations.
 
