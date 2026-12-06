@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: medieval-tibeto-burman-iv
-  witness: corpus/06 work published/2012 bk MTBL IV/MTBL complete text 157 full version.pdf
-  sha256: 4c81187a8ba35f3cdd2b5aa3edecb9d13b2bd1b93f0ae264a571ead43f2c0a51
-  locus: Assembled volume from the introduction through the contributor chapters and apparatus.
-  remaining: Sample chapter openings, transitions and apparatus at collection scale; distinguish Hill's editorial grouping from contributors' argument and prose.
+  map: hill-2012-mirativity
+  witness: corpus/07 final published/Hill ar 2012 mirativity does not exist.pdf
+  sha256: 107b02568048cd68f484393f0161e0cc1a6266f30b454bc34f3d25618a47e809
+  locus: Printed pp. 389–433.
+  remaining: Compare language-specific challenges with the general conclusion, preserving the distinction between grammatical meaning and pragmatic inference.
 records:
+  medieval-tibeto-burman-iv:
+    status: substantially complete
+    reading: dossiers/medieval-tibeto-burman-iv-prose.md
+    sha256: 4c81187a8ba35f3cdd2b5aa3edecb9d13b2bd1b93f0ae264a571ead43f2c0a51
   hill-2012-medieval-introduction:
     status: substantially complete
     reading: dossiers/hill-2012-medieval-introduction-prose.md

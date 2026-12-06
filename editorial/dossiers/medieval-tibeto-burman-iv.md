@@ -1,6 +1,6 @@
 # Medieval Tibeto-Burman Languages IV
 
-[Volume map](../maps/medieval-tibeto-burman-iv.yaml) · [Introduction dossier](hill-2012-medieval-introduction.md) · [Precedents](../precedents.yaml)
+[Volume map](../maps/medieval-tibeto-burman-iv.yaml) · [Version 2 reading](medieval-tibeto-burman-iv-prose.md) · [Introduction dossier](hill-2012-medieval-introduction.md) · [Precedents](../precedents.yaml)
 
 **Edition and level.** Hill edited the published Brill volume in 2012 (DOI `10.1163/9789004233454`). The local assembled production text starts at printed p. 1 and extends to p. 480; the separate production file `MTBL TOC22.pdf` (SHA-256 `d6ca16ca787c155bea26c5419a7183dd98ac0260324948adc96336ce80b9c4f3`) supplies contents, lists of figures and tables. Checked chapter starts agree with its contents; the complete publisher's edition remains uncollated. The analysis concerns the volume's scope, evidence forms and reading order. Individual chapters' claims remain attributable to their signed authors.
 

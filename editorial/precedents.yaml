@@ -1237,3 +1237,9 @@ precedents:
     functions: [test-evidential-sufficiency, limit-conclusion]
     move: After showing that the stated rules do not predict individual assignments, use independent correspondence evidence to say exactly which system-level contrast remains supported.
     preserve: Evidence for the contrast does not in turn validate the unexplained assignments or all their conditioning.
+  - id: account-for-the-cases-a-reassignment-displaces
+    work: hill-2011-multiple-o
+    passage: other
+    functions: [compare-reconstructions, turn-result-into-next-question]
+    move: Open the next section with the obligation created by moving one set into a category already occupied in the older account, then test a separate prediction for the displaced set.
+    preserve: A better analysis of the first set does not settle the new assignments.
