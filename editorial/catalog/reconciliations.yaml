@@ -6,6 +6,7 @@ tcd:257193:
   genre: data paper
   published_edition: https://doi.org/10.5334/johd.110
   source_state: usable
+  note: "Journal of Open Humanities Data 9 (2023), article 10, pp. 1–8, per the publisher's citation block."
 tcd:259545:
   records: ['tcd:259545', 'soas:419449']
   verified: true
@@ -13,6 +14,7 @@ tcd:259545:
   genre: data paper
   published_edition: https://doi.org/10.5334/johd.119
   source_state: usable
+  note: "Journal of Open Humanities Data 9 (2023), article 15, pp. 1–8; the dataset is a separate cited object."
 tcd:223004:
   records: ['tcd:223004', 'soas:420651']
   verified: true
@@ -30,18 +32,19 @@ tcd:223006:
   verified: true
   authors: Edward Garrett, Nathan W. Hill, Adam Kilgarriff, Ravikiran Vadlapudi and Abel Zadoks
   source_state: usable
-  note: Five-author article; not the separate Garrett and Hill chapter on Tibetan lexicography.
+  note: "Revue d’Etudes Tibétaines 32 (2015), 51–86. Five-author article; not the separate Garrett and Hill chapter on Tibetan lexicography."
 tcd:223007:
   records: ['tcd:223007', 'soas:419865']
   verified: true
   authors: Johann-Mattis List, Nathan W. Hill and Christopher J. Foster
   source_state: usable
+  note: Printed offprint identifies Journal of Language Relationship 17(1), 26–43 (2019).
 tcd:267637:
   records: ['tcd:267637']
   verified: true
   authors: Nathan W. Hill
   source_state: usable
-  note: Hill's French review of the Hackett lexicon, not a review of Hill's own lexicon.
+  note: "Revue d’Etudes Tibétaines 6 (2004), 78–98 per profile and local offprint; Hill reviews the Hackett lexicon."
 hill-2014-voicing:
   records: ['tcd:222753', 'soas:420941']
   verified: true

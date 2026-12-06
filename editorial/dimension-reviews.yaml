@@ -21,6 +21,13 @@ reviews:
       standard: 1
       sha256: a2cf22504e55c9e00f2a1a6ac8a60ab984a8b71880052f81553b4094197e6c2e
       judgment: Rules and laws, ordered evidential dependencies, representative successive tests, apparatus and closing research docket assessed on the printed witness.
+  hill-2021-envoys:
+    dimensions: *all
+    reading: dossiers/hill-2021-envoys.md
+    completion:
+      standard: 1
+      sha256: 88d9b7d2b235717fc7c6090f40ed5724d05789ffdddbb256411004618ea2baa1
+      judgment: The interpretive essay, textual join, source/translation apparatus, representative commentary and both supplemental witnesses assessed.
   hill-2019-ablaut:
     dimensions: *all
     reading: dossiers/hill-2019-ablaut.md

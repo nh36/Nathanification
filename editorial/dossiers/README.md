@@ -21,6 +21,7 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | The Derivation of the Tibetan Present Prefix g- from ḥ- | [Direction, conditioning and philological controls](hill-2019-present-prefix.md) |
 | The prefix g- and -o- ablaut in Tibetan present verb stems | [Testing repairs and separating correlation from origin](hill-2019-ablaut.md) |
 | Tibetan zero nominalization | [Two-sided syntactic diagnosis](hill-2019-zero-nominalization.md) |
+| The Envoys of Phywa to Dmu (PT 126) | [Mythic comparison, dialogue continuity and edition design](hill-2021-envoys.md) |
 | Two notes on Proto-Ersuic | [Shared innovations and branch-specific chronology](hill-2022-ersuic.md) |
 | A Tibetan Passive Construction in the Old Tibetan Rāmāyaṇa | [Continuity through intermediate cases](hill-2023-passive.md) |
 | The e-grade in Tibetan Honorifics | [Reading from the proof](hill-2022-honorifics.md) |
