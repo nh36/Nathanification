@@ -10,7 +10,7 @@ source:
   sha256: 6bde4adce198db6a35512b1297ab3775757577daeab77064aea13bec573daa0f
 review: {method: Compare both complete poster leaves and read the panels with their diagrams and qualifications, reviewer: Copilot, state: candidate for author review}
 anchors:
-  survey: {pages: [1, 1], cue: "Top and stage 1: two challenges and unequal resources"}
+  survey: {pages: [1, 1], cue: "Top and stage 1: three challenges and unequal resources"}
   tests: {pages: [1, 1], cue: "Stage 2: Classical Tibetan segmentation errors, tagset and examples"}
   results: {pages: [1, 1], cue: "Stage 3: offline correction, results, future tasks and references"}
 nodes:

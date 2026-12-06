@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: barnett-et-al-2021-newspaper-ner
-  witness: outputs/reading/ner/v2.pdf
-  sha256: 6bde4adce198db6a35512b1297ab3775757577daeab77064aea13bec573daa0f
-  locus: Revision 2, one A0 poster leaf; compare revision 1 in the same directory.
-  remaining: Read panel-order logic, category disambiguation and limits of experimental evidence; align both poster revisions without individual author attribution.
+  map: meelen-roux-hill-2021-actib
+  witness: corpus/07 final published/Meleen et al 2021 AcTib.pdf
+  sha256: edc545d9506145d72de7c783be42427b0a81c03b6c0b75fd34395b113810824e
+  locus: Publisher PDF, article 7, pp. 1–11.
+  remaining: Read how system improvement is separated from added data, how diagnostic examples complement reported comparisons, and how the error analysis informs an alternative workflow.
 records:
+  barnett-et-al-2021-newspaper-ner:
+    status: substantially complete
+    reading: dossiers/barnett-et-al-2021-newspaper-ner-prose.md
+    sha256: 6bde4adce198db6a35512b1297ab3775757577daeab77064aea13bec573daa0f
   baley-hill-caldwell-2023-buddhist-transcriptions:
     status: substantially complete
     reading: dossiers/baley-hill-caldwell-2023-buddhist-transcriptions-prose.md
