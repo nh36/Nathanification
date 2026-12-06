@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2011-inventory
-  witness: corpus/07 final published/Hill ar 2011 Tibetan sound laws.pdf
-  sha256: a2cf22504e55c9e00f2a1a6ac8a60ab984a8b71880052f81553b4094197e6c2e
-  locus: Printed pp. 441–457.
-  remaining: Read the ordering of orthographic and historical sections, the evidential exceptions and the division of work between tables and prose; compare the local manuscript selectively.
+  map: hill-2011-la-don-annals
+  witness: "corpus/07 final published/Hill ch 2011 The allative, locative, & terminative cases (la-don) in the Old Tibetan Annals.pdf"
+  sha256: 8828e0949aca3afbef8f78640af8ce295425a6e6667a1293d0ff40258a320bb9
+  locus: Printed pp. 3–38.
+  remaining: Read the grammatical and discursive tests for case differentiation, including how the sample and displays limit the conclusions.
 records:
+  hill-2011-inventory:
+    status: substantially complete
+    reading: dossiers/hill-2011-inventory-prose.md
+    sha256: a2cf22504e55c9e00f2a1a6ac8a60ab984a8b71880052f81553b4094197e6c2e
   hill-2011-alternances:
     status: substantially complete
     reading: dossiers/hill-2011-alternances-prose.md

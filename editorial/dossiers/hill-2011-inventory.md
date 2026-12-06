@@ -1,6 +1,6 @@
 # An Inventory of Tibetan Sound Laws
 
-[Map and edition pin](../maps/hill-2011-inventory.yaml) · [Manuscript/publication collation](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2011-inventory.yaml) · [Version 2 reading](hill-2011-inventory-prose.md) · [Manuscript/publication collation](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
 
 **Witness.** Nathan W. Hill, *Journal of the Royal Asiatic Society* 21(4), 441–457 (2011). The map uses the published scan. Text extraction mangles some letter shapes; reported forms and diacritics should be verified from the rendered pages. The shift from a numbered manuscript introduction to unnumbered published front matter does not by itself identify who made an editorial choice.
 
