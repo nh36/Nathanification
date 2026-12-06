@@ -1,6 +1,6 @@
 # A Note on Voicing Alternation in the Tibetan Verbal System
 
-[Map and edition pin](../maps/hill-2014-voicing.yaml) · [Register](../catalog/coverage.tsv)
+[Map and edition pin](../maps/hill-2014-voicing.yaml) · [Version 2 reading](hill-2014-voicing-prose.md) · [Register](../catalog/coverage.tsv)
 
 The supplied PDF matches the published witness of *Transactions of the Philological Society* 112(1), 1–4. The issue is 2014 despite copyright 2013. Page 4 is bibliography, not omitted analysis. The note enlarges the pattern a theory must account for: the opposition is not generally voiced intransitive versus voice-alternating transitive. A separate affirmative proposal relates the voiceless intransitive to the transitive present; it is not needed to reject the binary scheme.
 

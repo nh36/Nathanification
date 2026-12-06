@@ -1,12 +1,20 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2014-tibetan-derivation
-  witness: corpus/07 final published/Hill ch 2014 Tibetan derivation.pdf
-  sha256: e90a4c61ea741045e178078248a32b792b42ad92894ad15677e5ee6262cfead8
-  locus: Signed Tibetan component, printed pp. 620–630.
-  remaining: Read the handbook exposition and its competing analyses; keep the signed part distinct from the parent chapter.
+  map: hill-2023-causative-allomorph
+  witness: corpus/07 final published/Hill ch 2023 r allomorph.pdf
+  sha256: 51a6c38ec7a248e3fa7fcff1f9eaf0e8fc1a44a755724d17a46e7b2405e2d3b7
+  locus: Printed pp. 109–112.
+  remaining: Read the local allomorph account alongside the earlier handbook’s unexplained r- cases; distinguish attestation, restoration and reconstructed steps.
 records:
+  hill-2014-voicing:
+    status: substantially complete
+    reading: dossiers/hill-2014-voicing-prose.md
+    sha256: 8bfd5bf3c271d43beddd2d80b88bc4eb5c175ffd6ea79be873efb469f4cc6d73
+  hill-2014-tibetan-derivation:
+    status: substantially complete
+    reading: dossiers/hill-2014-tibetan-derivation-prose.md
+    sha256: e90a4c61ea741045e178078248a32b792b42ad92894ad15677e5ee6262cfead8
   hill-2019-present-prefix:
     status: substantially complete
     reading: dossiers/hill-2019-present-prefix-prose.md

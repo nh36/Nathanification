@@ -1,6 +1,6 @@
 # Sino-Tibetan: Part 2 Tibetan
 
-[Map](../maps/hill-2014-tibetan-derivation.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2014-tibetan-derivation.yaml) · [Version 2 reading](hill-2014-tibetan-derivation-prose.md) · [Precedents](../precedents.yaml)
 
 The Oxford handbook scan prints Karen Steffen Chung, Nathan W. Hill and Jackson T.-S. Sun as authors of the whole *Sino-Tibetan* chapter (DOI `10.1093/oxfordhb/9780199641642.013.0034`). It independently signs the Tibetan part to Hill, pp. 620–630, between Chung's and Sun's sections. The available scan jumps from the start of Part 3 to the handbook references. This dossier is complete for the Tibetan component and does not imply that the whole chapter has been read.
 
