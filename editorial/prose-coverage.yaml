@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2021-trans-himalayan-scholarship
-  witness: corpus/07 final published/Hill ch 2021 Scholarship on Trans-Himalayan.pdf
-  sha256: 09afb0e91dc4127656eb69488259e9bd19fb76340d35be4d000633101bf738fc
-  locus: Printed pp. 111–138.
-  remaining: Follow changes of scale from disciplinary history to method, worked diagnostics, and research prospects.
+  map: hill-2022-accusative
+  witness: corpus/06 work published/2022 ar Tibetan subjecthood/Hill 2022 accusative.pdf
+  sha256: dae9b0db51987df0982f14be5ae7bdbc88d1f7f0ad84c7a9fecb9287d6987f8f
+  locus: Printed pp. 300–311.
+  remaining: Follow the separation of case marking and syntactic subjecthood, and test the strength and limits of the individual passage diagnostics.
 records:
+  hill-2021-trans-himalayan-scholarship:
+    status: substantially complete
+    reading: dossiers/hill-2021-trans-himalayan-scholarship-prose.md
+    sha256: 09afb0e91dc4127656eb69488259e9bd19fb76340d35be4d000633101bf738fc
   hill-2019-zero-nominalization:
     status: substantially complete
     reading: dossiers/hill-2019-zero-nominalization-prose.md

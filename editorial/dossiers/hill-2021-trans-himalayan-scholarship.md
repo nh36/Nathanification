@@ -1,6 +1,6 @@
 # Scholarship on Trans-Himalayan (Tibeto-Burman) languages of South East Asia
 
-[Version 1 map](../maps/hill-2021-trans-himalayan-scholarship.yaml) · Register work `tcd:233255` (`soas:380534`) · [Precedents](../precedents.yaml)
+[Version 1 map](../maps/hill-2021-trans-himalayan-scholarship.yaml) · [Version 2 reading](hill-2021-trans-himalayan-scholarship-prose.md) · Register work `tcd:233255` (`soas:380534`) · [Precedents](../precedents.yaml)
 
 **Edition.** Nathan W. Hill, chapter 7 in Paul Sidwell and Mathias Jenny (eds.), *The Languages and Linguistics of Mainland Southeast Asia*, *The World of Linguistics* 8 (De Gruyter Mouton, 2021), 111–138, [DOI](https://doi.org/10.1515/9783110558142-007). Witness: `corpus/07 final published/Hill ch 2021 Scholarship on Trans-Himalayan.pdf`, SHA-256 `09afb0e91dc4127656eb69488259e9bd19fb76340d35be4d000633101bf738fc`. Volume preliminaries occupy PDF leaves 1–16; leaves 17–43 are chapter pages 111–137, and leaf 44 is blank. The chapter's argument ends on 128 before its references (128–137). Read charts and some Chinese graphs on the rendered page: extraction can flatten the trees or substitute wrong characters. The survey is a dated reading of a field, not a current inventory or a collation with the separate chapter-only copy.
 
