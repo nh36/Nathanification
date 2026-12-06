@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2022-shave
-  witness: corpus/07 final published/HIll ch 2022 shave.pdf
-  sha256: fd380d8bda11698cd007f5adca3d2e6c6fdd55a5787645b18e61b50bb59a4163
-  locus: Printed pp. 157–160.
-  remaining: Check the two diagnostics and the rendered stemma; distinguish the relation between stem assignment and textual transmission.
+  map: garrett-et-al-2013-matrix-verbs
+  witness: corpus/07 final published/Hill ar 2013 Garrett et al 2013 matrix verbs.pdf
+  sha256: 7f46cbcb6f8e5caf37c37347bea9b48713c0d31d35fb44bd22f371e1f43961f5
+  locus: Printed pp. 35–44, PDF leaves 3–12.
+  remaining: Read the progression from a negative diagnostic to matrix-verb rules, and keep joint attribution and corpus overlap explicit.
 records:
+  hill-2022-shave:
+    status: substantially complete
+    reading: dossiers/hill-2022-shave-prose.md
+    sha256: fd380d8bda11698cd007f5adca3d2e6c6fdd55a5787645b18e61b50bb59a4163
   hill-2023-causative-allomorph:
     status: substantially complete
     reading: dossiers/hill-2023-causative-allomorph-prose.md

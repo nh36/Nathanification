@@ -1,6 +1,6 @@
 # Two Notes on Tibetan √reg ‘shave’
 
-[Version 1 map](../maps/hill-2022-shave.yaml) · Register work `tcd:267635` (`soas:419553`)
+[Version 1 map](../maps/hill-2022-shave.yaml) · [Version 2 reading](hill-2022-shave-prose.md) · Register work `tcd:267635` (`soas:419553`)
 
 Nathan W. Hill, “Two Notes on Tibetan √reg ‘shave’,” in Katarzyna Marciniak, Stanisław Jan Kania, Małgorzata Wielińska-Soltwedel and Agata Bareja-Starzyńska (eds.), *Guruparamparā: Studies on Buddhism, India, Tibet, and more in honour of Professor Marek Mejor* (Warsaw: University of Warsaw Press, 2022), 157–160. Witness: `corpus/07 final published/HIll ch 2022 shave.pdf`, SHA-256 `fd380d8bda11698cd007f5adca3d2e6c6fdd55a5787645b18e61b50bb59a4163`. Printed pp. 157–160 are PDF leaves 3–6. The encoded text is unusable; the reading used rendered pages and OCR checked against the visible forms and diagram.
 
