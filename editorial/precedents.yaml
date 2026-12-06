@@ -199,6 +199,12 @@ precedents:
     functions: [relative-chronology, weigh-repair-costs]
     move: Use an independent comparator to test the order of two changes that seem to undo each other.
     preserve: Apparent inelegance is not contradictory evidence where the operations have different dates.
+  - id: make-one-token-meet-two-independent-contextual-tests
+    work: hill-2019-zero-nominalization
+    step: strengthen-existence-witness
+    functions: [test-evidential-sufficiency, introduce-evidence-in-use]
+    move: After an ambiguous first example illustrates the question, show a token whose preceding and following syntactic dependencies give independent grounds for the two aspects of the proposed analysis.
+    preserve: Evidence that a construction exists does not measure its productivity or warrant explaining all instances in the same way.
   - id: grade-the-conclusions-separately-within-a-single-study
     work: hill-review-himalayan-languages
     step: grade-the-conclusions-separately-within-a-single-study

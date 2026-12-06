@@ -1,6 +1,6 @@
 # Tibetan zero nominalization
 
-[Map and edition pin](../maps/hill-2019-zero-nominalization.yaml) · [Register](../catalog/coverage.tsv)
+[Map and edition pin](../maps/hill-2019-zero-nominalization.yaml) · [Version 2 reading](hill-2019-zero-nominalization-prose.md) · [Register](../catalog/coverage.tsv)
 
 The local paginated *Revue d’Études Tibétaines* 48, 5–9 (2019), matches the published pin. The short paper asks whether morphologically finite forms appear in nominal contexts, the reverse of the better-known topic introduced through Matisoff, Coupe and DeLancey. It aims to establish existence in Classical and Old Tibetan, not frequency, productivity or one historical cause.
 

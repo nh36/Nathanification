@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2019-zero-nominalization
-  witness: corpus/07 final published/Hill ar 2019 zero nominalization.pdf
-  sha256: 262c2dc99cf20299cb2ff16ec4a348ce95c47cb4ba8d5fad7b99932827e06821
-  locus: Printed pp. 5–9.
-  remaining: Follow how a parsing intervention changes the evidential force of an apparently free-standing example.
+  map: hill-2021-trans-himalayan-scholarship
+  witness: corpus/07 final published/Hill ch 2021 Scholarship on Trans-Himalayan.pdf
+  sha256: 09afb0e91dc4127656eb69488259e9bd19fb76340d35be4d000633101bf738fc
+  locus: Printed pp. 111–138.
+  remaining: Follow changes of scale from disciplinary history to method, worked diagnostics, and research prospects.
 records:
+  hill-2019-zero-nominalization:
+    status: substantially complete
+    reading: dossiers/hill-2019-zero-nominalization-prose.md
+    sha256: 262c2dc99cf20299cb2ff16ec4a348ce95c47cb4ba8d5fad7b99932827e06821
   hill-2017-walter-simon:
     status: substantially complete
     reading: dossiers/hill-2017-walter-simon-prose.md
