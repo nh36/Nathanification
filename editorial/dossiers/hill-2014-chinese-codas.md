@@ -1,6 +1,6 @@
 # Cognates of Old Chinese *-n, *-r, and *-j in Tibetan and Burmese
 
-[Map and published witness](../maps/hill-2014-chinese-codas.yaml) · [Proof collation](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
+[Map and published witness](../maps/hill-2014-chinese-codas.yaml) · [Version 2 prose reading](hill-2014-chinese-codas-prose.md) · [Proof collation](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
 
 The reading follows the Brill offprint, *Cahiers de Linguistique Asie Orientale* 43(2), 91–109 (2014). The final comparison tables and note 12 were collated against the proof. In the opening note, `#` distinguishes Hill's Old Chinese reconstructions from those taken from Baxter and Sagart; the rendered witness is needed where extraction loses graphs.
 

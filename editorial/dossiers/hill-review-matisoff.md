@@ -1,6 +1,6 @@
 # Hill’s review of Matisoff, *Handbook of Proto-Tibeto-Burman*
 
-[Argument map](../maps/hill-review-matisoff.yaml) · [Publication register](../catalog/coverage.tsv) (`tcd:267675`; `soas:330518`)
+[Argument map](../maps/hill-review-matisoff.yaml) · [Version 2 prose reading](hill-review-matisoff-prose.md) · [Publication register](../catalog/coverage.tsv) (`tcd:267675`; `soas:330518`)
 
 **Citation:** Nathan W. Hill. 2009. “Review of *Handbook of Proto-Tibeto-Burman: System and Philosophy of Sino-Tibetan Reconstruction*. By James A. Matisoff. Berkeley: University of California Press, 2003.” *Language and Linguistics* 10(1): 173–195.
 

@@ -1177,3 +1177,15 @@ precedents:
     functions: [audit-evidence-provenance, qualify-at-point-of-use]
     move: Compare the same line in old and new witnesses, distinguishing recovered, misidentified and apparently absent candidates before counting matches.
     preserve: A blank in an intact surface differs from a blank at a break where earlier text might have been lost.
+  - id: trace-apparent-coda-to-its-source
+    work: hill-review-matisoff
+    passage: notation
+    functions: [audit-evidence-provenance, test-evidential-sufficiency]
+    move: Follow apparently divergent transcriptions back to the same source before treating one as an exceptional outcome.
+    preserve: A corrected transcription supplies no new independent witness and does not imply that every other irregular form is spurious.
+  - id: index-by-the-source-language-unit
+    work: hill-review-matisoff
+    passage: access
+    functions: [design-for-two-readings]
+    move: To a work filed by proto-form or gloss add a lookup path keyed by the daughter-language form.
+    preserve: A route back to the cited locus is not an adjudication of the cited evidence.

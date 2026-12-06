@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2014-chinese-codas
-  witness: corpus/07 final published/Hill ar 2014 OChi r n.pdf
-  sha256: d9c961a140f92383bea703bd4335d8748acefd98be93f40b2fbbc9c098509bac
-  locus: Printed pp. 91–109.
-  remaining: Read the distinct refutation and historical-comparative burdens, the table-driven progression and limits on the conclusion.
+  map: hill-2010-verb-stem-lexicon
+  witness: corpus/07 final published/Hill bk 2010 A lexicon of Tibetan verb stems as reported by the grammatical tradition.pdf
+  sha256: 85b7d4b6ca38a88f7802a7a37444b9863a1e965173d5f67509e5b3a75b8ae7cc
+  locus: Front matter, morphology introduction and sampled lexicon/index entries; map uses PDF leaves.
+  remaining: Read the volume at book level and distinguish the authored analytical frame from entry conventions and inherited reports.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -55,6 +55,14 @@ records:
     status: substantially complete
     reading: dossiers/hill-2014-kuki-chin-prose.md
     sha256: 3cd3fd681fc1d56043fda14ff63b272df5e675b69072f1ff3448f683747bfb7f
+  hill-2014-chinese-codas:
+    status: substantially complete
+    reading: dossiers/hill-2014-chinese-codas-prose.md
+    sha256: d9c961a140f92383bea703bd4335d8748acefd98be93f40b2fbbc9c098509bac
+  hill-review-matisoff:
+    status: substantially complete
+    reading: dossiers/hill-review-matisoff-prose.md
+    sha256: 2a59601df810e10a6075d97a9a0683d0e2e87c2376d2d4e10530992b5c175e32
   hill-2023-passive:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#passive-keep-the-comparison-while-changing-the-explanation
