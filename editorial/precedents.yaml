@@ -36,6 +36,150 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: screen-orthographic-solutions-by-their-collateral-predictions
+    work: hill-2012-tibetan-palatalization
+    step: test-the-fricative-outside-the-target-cluster
+    functions: [handle-counterexample, test-evidential-sufficiency]
+    move: Test a value that fits the principal cluster against its predicted behavior in other positions.
+    preserve: Modern reflexes can fit a proposal without establishing its applicability to older spellings.
+  - id: let-conflicting-diagnostics-limit-a-category
+    work: simon-hill-2015-evaluative-tibetan
+    step: distinguish-honorific-effect-from-attachment
+    functions: [qualify-at-point-of-use, limit-conclusion]
+    move: Distinguish a social or evaluative function from the structural diagnostic for the morphological class.
+    preserve: The effect may be interpretable even where affiliation to the class remains doubtful.
+  - id: show-why-search-is-not-yet-lookup
+    work: hill-garrett-2017-tibetan-lexicography
+    step: keep-correct-possibility-apart-from-unique-answer
+    functions: [introduce-evidence-in-use, test-evidential-sufficiency]
+    move: Use a concrete lookup to distinguish retrieval of a possible analysis from selecting the right analysis in context.
+    preserve: More accessible entries do not remove a disambiguation problem.
+  - id: print-the-tree-with-its-evidential-status
+    work: hill-2021-trans-himalayan-scholarship
+    step: orient-without-certifying-the-tree
+    functions: [design-evidence-display, limit-conclusion]
+    move: Offer a provisional grouping for orientation while stating what evidence would be needed to establish its branches.
+    preserve: A display that structures the survey does not certify the placement of poorly documented languages.
+  - id: credit-a-rival-rendering-without-suppressing-an-unread-word
+    work: hill-2006-chronicle-translation
+    step: credit-a-rival-rendering-without-suppressing-an-unread-word
+    functions: [credit-and-redirect, audit-evidence-provenance]
+    move: Identify the narrative or grammatical problem a predecessor correctly handles, then independently test the words or relations the rendering leaves unexplained.
+    preserve: A more accountable local rendering does not establish historicity.
+  - id: distinguish-agency-in-the-account-from-cause-in-the-event
+    work: hill-2008-verba-moriendi
+    step: distinguish-agency-in-the-account-from-cause-in-the-event
+    functions: [compare-within-context, limit-conclusion]
+    move: Use similar circumstances to distinguish how the text depicts agency from what the event might have involved.
+    preserve: The resulting discourse contrast does not certify the historical cause of each death.
+  - id: date-an-unknown-factor-by-its-required-output
+    work: hill-2026-e-grade-stems
+    step: date-an-unknown-factor-by-its-required-output
+    functions: [relative-chronology, limit-conclusion]
+    move: Use a later change's expected result to establish the order of an otherwise unexplained operation.
+    preserve: Establishing the order does not identify the trigger.
+  - id: separate-criterion-from-relative-fit
+    work: list-et-al-2017-vowel-purity
+    step: reject-relative-misfit-not-all-impurity
+    functions: [weigh-repair-costs, limit-conclusion]
+    move: Compare how different reconstructions fit the same rhyme evidence without treating ranking under one historical criterion as proof that the criterion is exceptionless.
+    preserve: Relative fit is not a demonstration of a universal restriction.
+  - id: recover-the-mark-then-test-its-function
+    work: miles-miyake-hill-2018-pyu-imaging
+    step: test-function-after-identification
+    functions: [audit-evidence-provenance, introduce-evidence-in-use]
+    move: Vary illumination to identify a mark, then test what the recovered distinction does in comparable textual positions.
+    preserve: Recovering the mark is not by itself a phonological analysis.
+  - id: mask-an-attested-reflex-not-a-lost-form
+    work: list-et-al-2022-sigtyp
+    step: substitute-checkable-mask-for-loss
+    functions: [design-evidence-display, qualify-at-point-of-use]
+    move: Make a reconstruction-like task assessable by masking known evidence with a recoverable reference answer.
+    preserve: Performance on checkable masking does not directly measure accuracy on historically unobserved forms.
+  - id: rule-out-a-source-feature-without-naming-the-source
+    work: baley-hill-caldwell-2023-buddhist-transcriptions
+    step: disfavor-direct-source-without-selecting-one
+    functions: [separate-refutation-from-successor, limit-conclusion]
+    move: Use a bounded transcription contrast to make a particular immediate source less plausible without identifying which intermediary supplied the forms.
+    preserve: A worked diagnostic illustrates what can be tested without making it a corpus-wide conclusion.
+  - id: replace-a-general-access-claim-with-a-resource-audit
+    work: hill-jiang-2016-nlp-introduction
+    step: replace-a-general-access-claim-with-a-resource-audit
+    functions: [design-evidence-display, make-paragraph-hinge]
+    move: Compare resources by what readers can do with them, separating search, acquisition, encoding and annotation.
+    preserve: A historical inventory of available tools is not a benchmark or current assessment.
+  - id: pair-an-alignment-with-its-ungrouped-control
+    work: list-et-al-2024-grouping-sounds
+    step: pair-an-alignment-with-its-ungrouped-control
+    functions: [design-evidence-display, compare-within-context]
+    move: Align the same forms with and without constituent grouping so that the change in representation is visible.
+    preserve: A cleaner display cannot independently validate the history that motivated the grouping.
+  - id: reject-case-label-without-denying-syntax
+    work: hill-review-hackett
+    step: reject-case-label-without-denying-syntax
+    functions: [separate-refutation-from-successor, limit-conclusion]
+    move: Test whether a marker meets the proposed case diagnostic without declaring it syntactically inert when the test fails.
+    preserve: The failure concerns the stated case label, not every possible grammatical analysis.
+  - id: widen-present-pairs-to-full-paradigms
+    work: hill-review-matisoff
+    step: widen-present-pairs-to-full-paradigms
+    functions: [allocate-evidential-weight, test-evidential-sufficiency]
+    move: Add the other stems before giving historical weight to a contrast alleged to characterize a verbal class.
+    preserve: A visible pair alone does not identify the function or history of an alternation.
+  - id: follow-a-citation-to-the-recording
+    work: hill-review-state-of-sino-tibetan
+    step: follow-a-citation-to-the-recording
+    functions: [audit-evidence-provenance, qualify-at-point-of-use]
+    move: Follow a reference to see whether readers can retrieve the actual record or only another description of it.
+    preserve: Citability and independent inspectability are distinct contributions.
+  - id: test-tradition-by-main-text-and-note
+    work: hill-review-van-schaik
+    step: test-tradition-by-main-text-and-note
+    functions: [audit-evidence-provenance, allocate-evidential-weight]
+    move: Check the account privileged in the narrative against the traditions and uncertainties kept in its notes.
+    preserve: Retaining a tradition is not the same decision as making it the presumptive historical sequence.
+  - id: show-what-a-missing-original-prevents
+    work: hill-review-huber
+    step: show-what-a-missing-original-prevents
+    functions: [audit-evidence-provenance, qualify-at-point-of-use]
+    move: Identify the specific comparison readers lose when an original account is not presented alongside its translation.
+    preserve: The loss does not by itself show that the translator's interpretation is wrong.
+  - id: test-a-category-with-distribution-outside-it
+    work: hill-review-egophoricity
+    step: test-a-category-with-distribution-outside-it
+    functions: [handle-counterexample, test-evidential-sufficiency]
+    move: Check that a proposed diagnostic is not also characteristic of forms outside the category it is meant to establish.
+    preserve: Nonspecificity of one diagnostic is not proof that the proposed category could not be motivated differently.
+  - id: test-what-translation-permits-the-reader-to-check
+    work: hill-review-modern-tibetan-literature
+    step: test-what-translation-permits-the-reader-to-check
+    functions: [audit-evidence-provenance, test-evidential-sufficiency]
+    move: Distinguish what a translation can demonstrate about meaning from what readers need the original to check about verse form.
+    preserve: Limits to formal verification do not negate the interpretive value of the translation.
+  - id: test-a-dual-by-constructing-the-referent-set
+    work: hill-2015-inclusive-pronouns
+    step: test-a-dual-by-constructing-the-referent-set
+    functions: [compare-within-context, handle-counterexample]
+    move: Reconstruct the group participating in the action before interpreting a pronoun whose explicit interlocutors are fewer than its referents.
+    preserve: A decisive number counterexample does not decide whether the surviving contrast is dialectal or register-based.
+  - id: reopen-ones-own-account-with-an-independent-comparandum
+    work: hill-2025-root-a
+    step: reopen-ones-own-account-with-an-independent-comparandum
+    functions: [credit-and-redirect, separate-refutation-from-successor]
+    move: Admit an independent comparison that widens the conditioning environment, then test what your earlier account can no longer predict.
+    preserve: Removing an earlier derivation does not decide between the surviving alternatives.
+  - id: preserve-multiple-source-layers-in-a-translation
+    work: yukawa-hill-lhasa-predicates
+    step: preserve-multiple-source-layers-in-a-translation
+    functions: [audit-evidence-provenance, qualify-at-point-of-use]
+    move: Announce the principal source and the incorporation of prior material, then verify selected passages against both witnesses without projecting the later surface wording back to the original.
+    preserve: A comparison of source organization cannot attribute English phrasing to a named collaborator.
+  - id: vary-the-historical-question-with-the-witness
+    work: medieval-tibeto-burman-iv
+    step: vary-the-historical-question-with-the-witness
+    functions: [design-for-two-readings, allocate-evidential-weight]
+    move: Organize independent studies around a comparative purpose while letting the evidence of each chapter dictate the question and the scale of its answer.
+    preserve: The editorial programme motivates cross-reading, not one interpretation of all the sources.
   - id: reformulate-missing-boundaries
     work: meelen-hill-2017-memory-based-tagger
     step: reformulate-missing-boundaries

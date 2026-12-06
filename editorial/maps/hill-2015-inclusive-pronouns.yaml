@@ -1,0 +1,28 @@
+version: 1
+source:
+  id: hill-2015-inclusive-pronouns
+  title: Some Tibetan first-person plural inclusive pronouns
+  authors: Nathan W. Hill
+  genre: Festschrift chapter
+  venue: "From Bhakti to Bon: Festschrift for Per Kværne, Novus (2015), pp. 241–248"
+  edition: Local published chapter scan; institutional records start at p. 242
+  locator: pages
+  sha256: 037dd0ee9e2662e2417ce3791929577e583283c5711c7239cf052d4be54f23c3
+review: {method: Read the complete scanned chapter with numbered examples and source references, reviewer: Copilot, state: candidate for author review}
+anchors:
+  inventory: {pages: [241, 242], cue: credit and revise earlier inventories; begin with explicit pairs}
+  respect: {pages: [242, 244], cue: deferential passages contrasted with the lord of Dmu addressing an inferior}
+  number: {pages: [245, 246], cue: pair readings tested against a scene with more than two hunters}
+  limits: {pages: [247, 248], cue: speaker geography, bounded distribution and further comparative reading}
+nodes:
+  early: {kind: claim, status: argued, attribution: Hill, anchors: [inventory, respect], statement: "The evidence for inclusion does not itself establish a uniform value for number or deference."}
+  falsifier: {kind: evidence, status: observed, attribution: Hill, anchors: [number], statement: "An overtly plural scene supplies an identifiable referent group larger than the pairs in preceding examples."}
+  difference: {kind: limitation, status: unresolved, attribution: Hill, anchors: [limits], statement: "The chapter revises earlier classifications but leaves the distribution of the three biographical forms open."}
+steps:
+  - {id: test-a-dual-by-constructing-the-referent-set, premises: [falsifier], target: early, relation: supports, reading: explicit, anchors: [number], reasoning: Count the participants picked out in the immediate narrative, not just the named interlocutors or the morphology of the pronoun.}
+sequence:
+  - {anchors: [inventory, respect], nodes: [early], function: Credit prior observations and distinguish inclusion from rank in the older evidence.}
+  - {anchors: [number, limits], nodes: [falsifier, difference], function: Test a number restriction and then delimit the geographical suggestion.}
+opening: {anchors: [inventory], nodes: [early]}
+ending: {anchors: [limits], nodes: [difference]}
+opening_to_ending: A proposed revision of the inventory yields sharper counterexamples without delivering a classification of all later uses.

@@ -1,10 +1,64 @@
 # A work gets a stable ID. Each institutional record is assigned once.
+tcd:222788:
+  records: ['tcd:222788', 'soas:330039']
+  verified: true
+  authors: Nathan W. Hill
+  genre: book chapter
+  published_edition: https://doi.org/10.1163/9789004233454_014
+  source_state: usable
+  map: hill-2012-tibetan-palatalization
+  note: Local assembled 2012 Brill production witness has complete chapter, pp. 383–398; publisher collation outstanding.
+tcd:223011:
+  records: ['tcd:223011', 'soas:330479']
+  verified: true
+  authors: Nathan W. Hill
+  genre: book chapter
+  source_state: usable scan
+  map: hill-2008-verba-moriendi
+  note: Signed scan includes volume title page and contents; Medieval Tibeto-Burman Languages III, ITBS (2008), pp. 71–86.
+soas:420243:
+  records: ['soas:420243']
+  verified: true
+  title: "Introduction: Tibetan natural language processing"
+  authors: Nathan W. Hill and Di Jiang
+  genre: editorial introduction
+  source_state: usable
+  map: miles-miyake-hill-2018-pyu-imaging
+  map: hill-jiang-2016-nlp-introduction
+  note: Signed journal PDF, Himalayan Linguistics 15(1), 1–11. Keep the introduction distinct from the whole issue.
+tcd:226847:
+  records: ['tcd:226847', 'soas:420384']
+  verified: true
+  title: Some Tibetan first-person plural inclusive pronouns
+  authors: Nathan W. Hill
+  genre: book chapter
+  source_state: usable scan
+  map: hill-2015-inclusive-pronouns
+  note: The two profiles identify the Novus 2015 Festschrift. Local scan has a signed opening immediately before the first numbered page 242.
+tcd:284312:
+  records: ['tcd:284312', 'soas:843760']
+  verified: true
+  title: Tibetan verbs with root -a-
+  authors: Nathan W. Hill
+  genre: book chapter
+  published_edition: https://hdl.handle.net/2262/112368
+  source_state: usable
+  map: list-et-al-2022-sigtyp
+  map: hill-2025-root-a
+  note: Signed typeset chapter matches the Academia Sinica 2025 volume and pp. 185–202.
+tcd:289218:
+  records: ['tcd:289218', 'soas:952180']
+  title: Words for ‘Tiger’ in Chinese, Tibetan and Japanese
+  authors: Nathan W. Hill
+  source_state: production files
+  note: Both profiles identify the Hazod Festschrift (SOAS gives pp. 179–183). Local folder contains manuscript and template PDF; seek a paginated published witness before edition verification.
 tcd:222748:
   records: ['tcd:222748', 'soas:420138']
   verified: true
   authors: Nathan W. Hill
   genre: encyclopedia entry
   source_state: usable
+  map: list-et-al-2017-vowel-purity
   map: hill-2017-walter-simon
   note: Signed Brill author's offprint, Encyclopedia of Chinese Language and Linguistics 4 (2017), pp. 100–102.
 tcd:223013:
@@ -14,6 +68,7 @@ tcd:223013:
   authors: Nathan W. Hill
   genre: book chapter
   source_state: usable
+  map: baley-hill-caldwell-2023-buddhist-transcriptions
   map: hill-2012-medieval-introduction
   note: Both records describe Brill 2012, pp. 1–4. The assembled local production text bears Hill's byline; publisher-version collation remains outstanding.
 tcd:267672:
@@ -33,6 +88,7 @@ tcd:267989:
   genre: translation
   published_edition: https://doi.org/10.1515/9783110473742-007
   source_state: usable
+  map: yukawa-hill-lhasa-predicates
   note: The published chapter, pp. 187–224, attributes the source to Yasutoshi Yukawa and the translation to Nathan W. Hill; its note also acknowledges Ulatus.
 tcd:226853:
   records: ['tcd:226853', 'soas:421016']
@@ -92,7 +148,7 @@ tcd:244738:
   source_state: usable
   note: SIGTYP 2022 proceedings, 52–62, confirmed by local byline and proceedings footer.
 tcd:225646:
-  records: ['tcd:225646']
+  records: ['tcd:225646', 'soas:383978']
   verified: true
   authors: Marieke Meelen, Élie Roux and Nathan W. Hill
   published_edition: https://doi.org/10.1145/3409488
@@ -100,14 +156,14 @@ tcd:225646:
   map: meelen-roux-hill-2021-actib
   note: ACM citation and byline checked on the local published article.
 tcd:222770:
-  records: ['tcd:222770']
+  records: ['tcd:222770', 'soas:419914']
   verified: true
   authors: James Miles, Marc Miyake and Nathan W. Hill
   published_edition: https://doi.org/10.1016/j.ara.2018.09.001
   source_state: usable
   note: Archaeological Research in Asia 16 (2018), 130–138; local DOI-bearing copy has an advance citation footer.
 tcd:249965:
-  records: ['tcd:249965']
+  records: ['tcd:249965', 'soas:419498']
   verified: true
   authors: Alexander James O’Neill and Nathan W. Hill
   genre: data paper
@@ -126,9 +182,10 @@ tcd:226849:
   verified: true
   authors: Camille Simon and Nathan W. Hill
   source_state: usable
+  map: simon-hill-2015-evaluative-tibetan
   note: Edinburgh Handbook of Evaluative Morphology, 381–388 (2015); joint byline on local chapter, distinct from the sole-authored encyclopedia entry.
 tcd:222773:
-  records: ['tcd:222773']
+  records: ['tcd:222773', 'soas:423732']
   verified: true
   authors: Johann-Mattis List, Jananan Sylvestre Pathmanathan, Nathan W. Hill, Eric Bapteste and Philippe Lopez
   published_edition: https://doi.org/10.1186/s40655-017-0021-8
@@ -163,6 +220,7 @@ tcd:242398:
   verified: true
   authors: Nathan W. Hill and Edward Garrett
   source_state: usable
+  map: hill-garrett-2017-tibetan-lexicography
   note: Local chapter byline; distinct from the five-author 2015 article about corpus-based Tibetan lexicography.
 tcd:223008:
   records: ['tcd:223008', 'soas:419790']
@@ -226,10 +284,11 @@ tcd:223007:
   source_state: usable
   note: Printed offprint identifies Journal of Language Relationship 17(1), 26–43 (2019).
 tcd:267637:
-  records: ['tcd:267637']
+  records: ['tcd:267637', 'soas:330538']
   verified: true
   authors: Nathan W. Hill
   source_state: usable
+  map: hill-review-hackett
   note: "Revue d’Etudes Tibétaines 6 (2004), 78–98 per profile and local offprint; Hill reviews the Hackett lexicon."
 hill-2014-voicing:
   records: ['tcd:222753', 'soas:420941']
@@ -315,6 +374,8 @@ hill-review-modern-tibetan-literature:
   verified: true
   authors: Nathan W. Hill
   published_edition: https://doi.org/10.1353/cri.2009.0051
+  source_state: usable
+  map: hill-review-modern-tibetan-literature
   note: China Review International 16(2), 185–189, establishes one work across conflicting profile dates.
 hill-review-sommerschuh:
   records: ['tcd:222761', 'tcd:267674', 'soas:330312']
@@ -332,7 +393,7 @@ tibetan-mongolian-ner:
   source_state: publication unverified
   note: Two OSF preprint witnesses. Keep both; no version of record established.
 transcription-elpis:
-  records: ['tcd:226846']
+  records: ['tcd:226846', 'soas:419675']
   authors: Oliver Adams, Benjamin Galliot, Guillaume Wisniewski, Nicholas Lambourne, Ben Foley, Rahasya Sanders-Dwyer, Janet Wiles, Alexis Michaud, Séverine Guillaume, Laurent Besacier, Christopher Cox, Katya Aplonova, Guillaume Jacques and Nathan W. Hill
   title: "User-Friendly Automatic Transcription of Low-Resource Languages: Plugging ESPnet into Elpis"
   genre: conference paper
@@ -342,7 +403,11 @@ transcription-elpis:
 grouping-sounds:
   records: ['tcd:262488', 'soas:419423']
   authors: Johann-Mattis List, Nathan W. Hill, Frederic Blum and Cristian Juárez
-  note: Open Research Europe version 1 is identifiable; check the version history before selecting the reading witness.
+  verified: true
+  published_edition: https://doi.org/10.12688/openreseurope.16839.2
+  source_state: usable
+  map: list-et-al-2024-grouping-sounds
+  note: Local first version dated 19 February 2024; Crossref and the publisher identify revised version 2, 20 August 2024, as the selected witness.
 hill-2019-historical-phonology:
   records: ['tcd:235488', 'soas:419853']
   verified: true
@@ -390,6 +455,7 @@ tcd:233255:
   verified: true
   published_edition: https://doi.org/10.1515/9783110558142-007
   source_state: usable
+  map: hill-2021-trans-himalayan-scholarship
 tcd:267636:
   records: ['tcd:267636', 'soas:595563']
   verified: true
@@ -417,7 +483,9 @@ medieval-tibeto-burman-iv:
   authors: Nathan W. Hill
   genre: edited volume
   published_edition: https://doi.org/10.1163/9789004233454
-  note: Sole editor. Treat authored chapters as independent works.
+  source_state: usable
+  map: medieval-tibeto-burman-iv
+  note: Sole editor. Scope checked against the local assembled production text and separate contents; publisher collation outstanding. Treat authored chapters as independent works.
 trans-himalayan-linguistics:
   records: ['tcd:222783', 'soas:421037']
   verified: true
@@ -642,8 +710,11 @@ hill-2021-envoys:
 hill-2026-e-grade-stems:
   records: ['tcd:289285', 'soas:953016']
   authors: Nathan W. Hill
+  verified: true
   published_edition: https://hdl.handle.net/2262/112839
-  note: Same editors, proceedings and pages 155–160. Keep distinct from the 2022 honorifics journal article.
+  source_state: usable
+  map: hill-2026-e-grade-stems
+  note: Profiles agree on proceedings and pp. 155–160; local typeset copy ends with references on p. 161 and lacks volume title page. Publisher collation outstanding. Not the 2022 honorifics article.
 hill-2010-converb-las:
   records: ['tcd:222762', 'soas:330386']
   verified: true
@@ -830,21 +901,28 @@ tcd:267996:
   authors: Anonymous; translated by Nathan W. Hill
   published_edition: https://himalaya.socanth.cam.ac.uk/collections/journals/ret/pdf/ret_10.pdf
   source_state: usable
+  map: hill-2006-chronicle-translation
   note: RET 10, 89–101. It presents itself as a preliminary annotated translation, not an independent research article.
 tcd:222790:
   records: ['tcd:222790', 'soas:419780']
   verified: true
   genre: review
   title: Review of Egophoricity
+  source_state: usable
+  map: hill-review-egophoricity
   note: Same Linguistic Typology 24(1), 201–208. ORCID 164190750 uses the reviewed book’s title.
 tcd:267675:
   records: ['tcd:267675', 'soas:330518']
   verified: true
   genre: review article
+  source_state: usable
+  map: hill-review-matisoff
   note: Same Language and Linguistics 10(1), 173–195; retain the substantial review separately from research articles.
 tcd:226855:
   records: ['tcd:226855', 'soas:330128']
   verified: true
+  source_state: usable
+  map: hill-review-van-schaik
   note: Same BSOAS 75(1), 190–192; ORCID indexes the reviewed book’s title.
 tcd:222754:
   records: ['tcd:222754', 'soas:329807']
@@ -855,6 +933,8 @@ tcd:222754:
 tcd:222791:
   records: ['tcd:222791', 'soas:420803']
   verified: true
+  source_state: usable
+  map: hill-review-huber
   note: Same JRAS 25(2), 366–368.
 tcd:267669:
   records: ['tcd:267669', 'soas:420088']
@@ -874,6 +954,8 @@ tcd:267676:
   records: ['tcd:267676', 'soas:419994']
   verified: true
   genre: review article
+  source_state: usable
+  map: hill-review-state-of-sino-tibetan
   note: Same Archiv Orientální 85(2), 305–315. ORCID 164190730 indexes the title of the reviewed collection.
 soas:380545:
   records: ['tcd:289216', 'soas:380545']

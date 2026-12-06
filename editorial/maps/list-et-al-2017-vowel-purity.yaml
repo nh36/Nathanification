@@ -1,0 +1,53 @@
+version: 1
+source:
+  id: list-et-al-2017-vowel-purity
+  title: Vowel purity and rhyme evidence in Old Chinese reconstruction
+  authors: Johann-Mattis List, Jananan Sylvestre Pathmanathan, Nathan W. Hill, Eric Bapteste, and Philippe Lopez
+  genre: Joint research squib
+  venue: "Lingua Sinica 3 (2017), article 5, 1–17; doi:10.1186/s40655-017-0021-8"
+  edition: "tcd:222773; publisher PDF, corpus/07 final published/List et al 2017 vowel purit.pdf; article pages 1–17"
+  locator: pages
+  sha256: 4bd240c5f2320178a1d64df83a68e4b70b004125061cbb63fc33584e2884a147
+review: {method: Close reading of local publisher PDF with layout text and visual checks of figures and tables, reviewer: Copilot, state: candidate for author review}
+anchors:
+  tradition: {pages: [1, 2], cue: "Introduction, link-and-bind method and Baxter and Sagart's additional *-r categories"}
+  ho: {pages: [2, 3], cue: "§2, Ho's two assumptions; folk practice, German rhyme and the heterogeneous Odes"}
+  ode-ten: {pages: [3, 4], cue: "Table 1, Ode 10 stanza 1, and the turn from testing historical practice to testing agreement"}
+  rhyme-network: {pages: [4, 5], cue: "§3.1.1, Baxter's assignments, Ode 60 and Fig. 1"}
+  readings: {pages: [5, 7], cue: "§3.1.2 and Table 3, source cross-checks, missing readings and density"}
+  mixing: {pages: [7, 10], cue: "Table 4, Fig. 2 and Table 5, fictive six-node networks and attribute mixing"}
+  shuffle-control: {pages: [10, 11], cue: "Label shuffling, equations (4)–(5), and resampling by character count"}
+  results: {pages: [11, 12], cue: "§4, Tables 6–7, the 875-node intersection and subset results"}
+  structure: {pages: [13, 14], cue: "Figs. 3–4, individual disagreements, clusters and transitions"}
+  limits: {pages: [15, 16], cue: "§5, even if ranking is refused; external and comparative checks still needed"}
+  credits: {pages: [16, 16], cue: "Endnotes, supplementary file and Authors' contributions"}
+nodes:
+  question: {kind: question, status: posed, attribution: List et al., statement: "How much do reconstructed main vowels agree with the attested rhyme links, and what would that tell us about reconstruction?", anchors: [tradition, ode-ten]}
+  strict-purity: {kind: hypothesis, status: conditional, attribution: Ho (2016) as presented by List et al., statement: "Old Chinese rhyming strongly required vowel identity while tolerating more variation in consonants, and Baxter–Sagart violates this restriction unusually often.", anchors: [ho]}
+  heterogeneity: {kind: limitation, status: argued, attribution: List et al., statement: "Other rhyme practices allow similarity without identity; the Odes span periods and likely varieties. Reconstructions themselves can depend on Odes rhymes.", anchors: [ho, ode-ten]}
+  local-contrast: {kind: evidence, status: reported, attribution: List et al. comparing traditional and modern assignments, statement: "Ode 10 stanza 1 rhymes across traditional 微/脂 and across two nuclei in Pan and Wang, but not across nuclei in Baxter–Sagart or Starostin; later stanzas give conflicts elsewhere.", anchors: [ode-ten]}
+  edge-evidence: {kind: evidence, status: reported, attribution: "Baxter's rhyme judgments digitized and networked by List; used by List et al.", statement: "Rhyme judgments, not all stanza-final candidates, link 1,845 character nodes by 5,266 links in the full graph; frequency weighting adjusts recurrence and rhyme-group size.", anchors: [rhyme-network]}
+  coverage: {kind: evidence, status: reported, attribution: List et al., statement: "Main vowel labels derive from eight separately sourced systems; only 875 characters are attested in all. Neither unverified Baxter material nor analyst-completed readings are used to fill gaps.", anchors: [readings, credits]}
+  common-test: {kind: warrant, status: argued, attribution: List et al., statement: "Compare fixed node sets because changing coverage changes the induced edge structure and density as well as the vowel sample.", anchors: [readings, results]}
+  calibrated-association: {kind: warrant, status: argued, attribution: "List et al., drawing on Newman and Lopez et al.", statement: "Compute categorical assortativity from the mixing matrix and shuffle vowel labels 1,000 times per test while preserving the tested graph and label frequencies. The tail count tests departure from shuffling; sigma standardizes the departure using the system's null spread.", anchors: [mixing, shuffle-control, results]}
+  score-result: {kind: evidence, status: reported, attribution: List et al., statement: "Table 6 reports Baxter–Sagart first (r 0.8765, sigma 79), Starostin second (0.8444, 74) on the common graph. Every observed score exceeds all shuffled scores; sigma ranks and raw r need not coincide, as Li illustrates.", anchors: [results]}
+  robustness: {kind: evidence, status: reported, attribution: List et al., statement: "Averaging ten common-node samples at each size 100 to 800 retains the top two ranks, with lower-rank shifts and size-sensitive sigma. These are subsets of complete cases, not tests of excluded readings.", anchors: [shuffle-control, results]}
+  degree-not-rule: {kind: claim, status: argued, attribution: List et al., statement: "Vowel labels align with rhyme links as a tendency; varying labels and inter-cluster links persist. The unusually-poor-fit objection to Baxter–Sagart is not supported by this test.", anchors: [structure, limits]}
+  not-phonological-verdict: {kind: limitation, status: argued, attribution: List et al., statement: "Even very non-random fit neither establishes vowel identity as a universal rule nor identifies the correct reconstruction; independent rhyme evidence, data checks and other components of finals matter.", anchors: [ode-ten, limits]}
+  credit: {kind: evidence, status: reported, attribution: Published contribution statement, statement: "Hill and List assembled data; List initiated the study and drafted it; Lopez and Bapteste designed the tests; List and Pathmanathan implemented and ran the tests; all approved.", anchors: [credits]}
+steps:
+  - {id: prise-assumptions-apart, premises: [strict-purity, heterogeneity, local-contrast], target: question, relation: motivates, reading: explicit, anchors: [ho, ode-ten], reasoning: "The local counterexample motivates testing relative fit without assuming uniform historical practice."}
+  - {id: match-coverage-before-scoring, premises: [edge-evidence, coverage], target: common-test, relation: motivates, reading: explicit, anchors: [rhyme-network, readings], reasoning: "Missing readings change which attested links enter a subgraph."}
+  - {id: separate-topology-from-labels, premises: [edge-evidence, common-test, calibrated-association], target: score-result, relation: requires, reading: explicit, anchors: [mixing, shuffle-control, results], reasoning: "A fixed graph controls the compared evidence; the null varies labels, not edges or inventory counts."}
+  - {id: compare-ranks-while-thinning, premises: [common-test, calibrated-association], target: robustness, relation: supports, reading: explicit, anchors: [readings, shuffle-control, results], reasoning: "Repeat on smaller shared graphs to assess sensitivity to sample size and choice of nodes."}
+  - {id: reject-relative-misfit-not-all-impurity, premises: [score-result, robustness, local-contrast], target: degree-not-rule, relation: supports, reading: explicit, anchors: [ode-ten, results, structure, limits], reasoning: "The criticized system leads on this criterion; its lead does not remove local counterexamples."}
+  - {id: condition-the-phonological-inference, premises: [heterogeneity, degree-not-rule], target: not-phonological-verdict, relation: supports, reading: explicit, anchors: [ode-ten, structure, limits], reasoning: "Fit to inherited rhyme evidence is not independent verification of historical vowel labels or the weight of that criterion."}
+sequence:
+  - {anchors: [tradition, ho, ode-ten], nodes: [strict-purity, heterogeneity, local-contrast, question], function: "Move from the inherited categories to a local comparison, then separate two claims that need different tests."}
+  - {anchors: [rhyme-network, readings], nodes: [edge-evidence, coverage, common-test], function: "Build rhyme links independently of the choice of node labels, then expose the overlap problem."}
+  - {anchors: [mixing, shuffle-control], nodes: [calibrated-association], function: "Make the mixing statistic inspectable on artificial graphs before calibrating it on shuffled labels."}
+  - {anchors: [results, structure], nodes: [score-result, robustness, degree-not-rule], function: "Compare ranks and sensitivities, then make the remaining disagreements and graph bridges visible."}
+  - {anchors: [limits, credits], nodes: [not-phonological-verdict, credit], function: "Restrict the historical inference, identify what the test still contributes and credit its component work."}
+opening: {anchors: [tradition, ho], nodes: [question, strict-purity]}
+ending: {anchors: [structure, limits], nodes: [degree-not-rule, not-phonological-verdict]}
+opening_to_ending: The opening proposes a quantitative fit test; the ending retains the relative result and the reusable procedure while reopening the historical validity and scope of the criterion.

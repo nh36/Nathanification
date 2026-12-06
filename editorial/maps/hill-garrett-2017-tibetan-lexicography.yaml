@@ -1,0 +1,51 @@
+version: 1
+source:
+  id: hill-garrett-2017-tibetan-lexicography
+  title: The lexicography of Tibetan
+  authors: Nathan W. Hill and Edward Garrett
+  genre: Joint handbook chapter
+  venue: "Patrick Hanks and Gilles-Maurice de Schryver (eds.), International Handbook of Modern Lexis and Lexicography, Springer (2017), local chapter folios 1–11"
+  edition: "tcd:242398; Springer chapter PDF, https://doi.org/10.1007/978-3-642-45369-4_109-1"
+  locator: pages
+  sha256: 29793025288e60793ff36b43bbcd0009761cc61237035bb91c298a07c3e72320
+review: {method: Close reading of the typeset chapter including layout and code displays, reviewer: Copilot, state: candidate for author review}
+anchors:
+  agenda: {pages: [1, 2], cue: abstract on compilation methods and Tibetan language history}
+  index: {pages: [2, 3], cue: numbered syllable slots and Unicode collation tailoring}
+  words: {pages: [3, 3], cue: phonemic word, syntactic word and page breaks}
+  method: {pages: [3, 4], cue: informal, traditional and modern methods}
+  tradition: {pages: [4, 5], cue: from translation glossaries to the Wörterbuch der tibetischen schriftsprache}
+  holdings: {pages: [5, 6], cue: BDRC, OTDO, Otani, ACIP, Derge and SOAS}
+  lookup: {pages: [7, 7], cue: gyis as agentive marker or imperative of bgyid}
+  rules: {pages: [7, 7], cue: "Constraint Grammar rules #056, #063 and #066"}
+  limits: {pages: [7, 8], cue: "greater than 99.8 percent, 1.41 tags and about one million words"}
+  lemma: {pages: [8, 8], cue: cut stem series and phulo}
+  segmentation: {pages: [8, 9], cue: SBME labeling and maximal matching}
+  generalization: {pages: [9, 9], cue: unseen texts, new genres and epochs}
+  close: {pages: [9, 9], cue: "shift to the modern method"}
+nodes:
+  question: {kind: question, status: posed, attribution: Hill and Garrett, anchors: [agenda], statement: "Why have the available Tibetan corpora not yet produced a corpus-based dictionary, and what would enable one?"}
+  collate: {kind: claim, status: argued, attribution: Hill and Garrett crediting Geyleg, Chilton and Tomlinson, anchors: [index], statement: "Traditional alphabetization compares functional graphic slots rather than surface character order; tailored Unicode collation can implement it, unlike default sorting."}
+  units: {kind: limitation, status: argued, attribution: Hill and Garrett, anchors: [words], statement: "Syllable punctuation does not delimit lexical units; possible phonemic and syntactic words differ and page-oriented encoding complicates segmentation."}
+  history: {kind: claim, status: argued, attribution: Hill and Garrett, anchors: [method, tradition], statement: "The heuristic distinguishes informal collecting, evidence organized as citations, and electronic-corpus compilation; citation methods were already in use but at publication the third type was not."}
+  corpus: {kind: evidence, status: reported, attribution: Hill and Garrett, anchors: [holdings], statement: "The surveyed collections have sharply different holdings, encoding, access, text reliability and annotation; volume is not equivalent to lexicographic usability."}
+  ambiguity: {kind: evidence, status: reported, attribution: Hill and Garrett, anchors: [lookup, rules], statement: "The gyis query conflates two functions; displayed ma and mi rules exhibit context-sensitive removal or selection rather than string matching."}
+  performance: {kind: limitation, status: reported, attribution: Hill and Garrett, anchors: [limits], statement: "Correct-tag retention, remaining ambiguity, sample breadth and transfer to comparable material are distinct measures; the tagger does not routinely deliver a uniquely determined tag for every word."}
+  lemma: {kind: claim, status: argued, attribution: Hill and Garrett, anchors: [lemma], statement: "A working entry route needs to group inflected variants and handle spelling mergers without confusing wordforms, syllables and headwords."}
+  segmentation: {kind: hypothesis, status: conditional, attribution: Hill and Garrett, anchors: [segmentation], statement: "Automatic segmentation is fallible and errors propagate into tagging; the authors propose improving the two in tandem."}
+  transfer: {kind: limitation, status: unresolved, attribution: Hill and Garrett, anchors: [generalization], statement: "Unknown vocabulary, names, genres and epochs leave generalization of existing tools to genuinely new texts unestablished."}
+  conclusion: {kind: claim, status: argued, attribution: Hill and Garrett, anchors: [close], statement: "Exploiting electronic texts for dictionary compilation is a plausible programme with identifiable prerequisites, not a completed lexicographic product."}
+steps:
+  - {id: separate-sort-order-from-word-boundaries, premises: [collate, units], target: question, relation: motivates, reading: reviewer_inference, anchors: [index, words], reasoning: Sorting known entries does not identify their occurrences or decide what the entries are.}
+  - {id: distinguish-collection-from-compilation, premises: [history, corpus], target: conclusion, relation: supports, reading: explicit, anchors: [method, tradition, holdings, close], reasoning: The chapter recognizes citation practice without inferring corpus-based compilation from the existence of machine-readable texts.}
+  - {id: put-the-tagging-claim-to-work, premises: [ambiguity], target: conclusion, relation: supports, reading: explicit, anchors: [lookup, rules, close], reasoning: Contextual differentiation has a concrete use for retrieving candidate attestations.}
+  - {id: keep-correct-possibility-apart-from-unique-answer, premises: [performance], target: conclusion, relation: qualifies, reading: explicit, anchors: [limits, close], reasoning: The reported retention rate concerns surviving correct tags; it does not measure unique decisions or rare-sense coverage.}
+  - {id: specify-treatment-before-scaling, premises: [units, lemma, segmentation, transfer], target: conclusion, relation: qualifies, reading: explicit, anchors: [words, lemma, segmentation, generalization, close], reasoning: These problems persist even after one has a large, partly disambiguated corpus.}
+sequence:
+  - {anchors: [agenda, index, words], nodes: [question, collate, units], function: Frame the project and distinguish graphical sorting from lexical analysis.}
+  - {anchors: [method, tradition, holdings], nodes: [history, corpus], function: Classify compilation methods, review achievements and enumerate candidate corpora.}
+  - {anchors: [lookup, rules, limits], nodes: [ambiguity, performance], function: Motivate, show and delimit a concrete annotation intervention.}
+  - {anchors: [lemma, segmentation, generalization, close], nodes: [lemma, segmentation, transfer, conclusion], function: Convert one partial solution into a prioritized research agenda.}
+opening: {anchors: [agenda], nodes: [question]}
+ending: {anchors: [close], nodes: [conclusion, transfer]}
+opening_to_ending: "The historical and practical overview promised in the abstract ends by making the missing corpus-to-dictionary steps explicit; the optimism is prospective, not a result of evaluation on new corpora."

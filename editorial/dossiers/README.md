@@ -57,7 +57,7 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | Old Tibetan Inscriptions | [Editorial policy and unequal levels of documentation](old-tibetan-inscriptions.md) |
 | Evidential Systems of Tibetan Languages | [Joint framing and cross-chapter access](evidential-systems.md) |
 | Trans-Himalayan Linguistics | [Edited volume and joint introduction](trans-himalayan-linguistics.md) |
-| Medieval Tibeto-Burman Languages IV | [Comparative programme in the introduction](hill-2012-medieval-introduction.md) |
+| Medieval Tibeto-Burman Languages IV | [Edited volume](medieval-tibeto-burman-iv.md), [comparative programme in the introduction](hill-2012-medieval-introduction.md) |
 | North East Indian Linguistics, Volume 3 | [Review, dissent and comparative tests](hill-review-neil3.md) |
 | Tibetan √lan ‘reply’ | [Joint paradigm reconstruction](hill-zadoks-tibetan-lan.md) |
 | Simon, Walter (1893–1981) | [Career, reception and critical biography](hill-2017-walter-simon.md) |
@@ -65,6 +65,15 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | Reviews of Walter, Turin, Baxter–Sagart and Sommerschuh | [Comparative tests and local judgments](hill-review-walter.md), [external and internal tests](hill-review-turin.md), [reconstruction and auditability](hill-review-baxter-sagart.md), [teaching and grammatical diagnostics](hill-review-sommerschuh.md) |
 | Joint research on annotation and evidentiality | [Memory-based tagging](meelen-hill-2017-memory-based-tagger.md), [Burmish annotation](hill-list-2017-burmish-annotation.md), [ACTib](meelen-roux-hill-2021-actib.md), [Share the sweets](dugdak-hill-2019-share-the-sweets.md) |
 | Philological chapters and Tibetan reference entry | [Pluralis majestatis](hill-2013-pluralis-majestatis.md), [*reg* ‘shave’](hill-2022-shave.md), [Tibetan orthography](hill-2022-tibetan-orthography.md), [Languages: Tibetan](hill-2015-languages-tibetan.md) |
+| Lhasa Tibetan Predicates | [Yukawa's published translation and its Japanese witnesses](yukawa-hill-lhasa-predicates.md) |
+| Inclusive pronouns and root *-a-* | [Number and register in narrative](hill-2015-inclusive-pronouns.md), [historical conditioning and ablaut](hill-2025-root-a.md) |
+| Tibetan NLP and grouping sounds | [Joint issue introduction](hill-jiang-2016-nlp-introduction.md), [revised joint methods report](list-et-al-2024-grouping-sounds.md) |
+| Reviews of Hackett, Matisoff and *The State of Sino-Tibetan* | [Lexicon and grammatical labels](hill-review-hackett.md), [full-paradigm tests](hill-review-matisoff.md), [witness and inheritance tests](hill-review-state-of-sino-tibetan.md) |
+| Reviews of *Tibet*, *Origins and Migrations*, *Egophoricity* and *Modern Tibetan Literature* | [Tradition and history](hill-review-van-schaik.md), [documentation and migration](hill-review-huber.md), [grammatical diagnostics](hill-review-egophoricity.md), [literary evidence](hill-review-modern-tibetan-literature.md) |
+| Death verbs and e-grade stems | [Agency in the Annals](hill-2008-verba-moriendi.md), [stem history and relative order](hill-2026-e-grade-stems.md) |
+| Old Tibetan Chronicle, Chapter I | [Translation decisions and marginal argument](hill-2006-chronicle-translation.md) |
+| Comparative and corpus studies | [Vowel purity](list-et-al-2017-vowel-purity.md), [Pyu imaging](miles-miyake-hill-2018-pyu-imaging.md), [SIGTYP](list-et-al-2022-sigtyp.md), [Buddhist transcriptions](baley-hill-caldwell-2023-buddhist-transcriptions.md) |
+| Handbook and comparative chapters | [Tibetan palatalization](hill-2012-tibetan-palatalization.md), [evaluative Tibetan](simon-hill-2015-evaluative-tibetan.md), [Tibetan lexicography](hill-garrett-2017-tibetan-lexicography.md), [regional scholarship](hill-2021-trans-himalayan-scholarship.md) |
 | The Contribution of Tangut to Trans-Himalayan Comparative Linguistics | [Review article and comparative extension](hill-2015-tangut-review.md) |
 | Latin h- and Tibetan འ ḥ | [Reply: concession, comparison and historical inference](hill-latin-h.md) |
 | Word families, allofams, and the comparative method | [Seven diagnoses and explanatory costs](fellner-hill-2019-allofams.md) |

@@ -1,0 +1,48 @@
+version: 1
+source:
+  id: baley-hill-caldwell-2023-buddhist-transcriptions
+  title: Chinese Transcription of Buddhist Terms in the Late Hàn Dynasty
+  authors: Julien Baley, Nathan Hill, and Ernest Caldwell
+  genre: Joint data paper
+  venue: "Journal of Open Humanities Data 9 (2023), article 10, 1–8; doi:10.5334/johd.110"
+  edition: "tcd:257193 (also soas:419533); local publisher article PDF, corpus/07 final published/Baley, Caldwell, and Hill 2023 Buddhist.pdf; article pages 1–8, not the separately deposited spreadsheet"
+  locator: pages
+  sha256: 8e85f0287b7cfdd4a6484234e9b342b3d6a0562c9b6e460b465b774f69036a38
+review: {method: Close reading of local publisher PDF with layout extraction and visual checks of tables and contribution statement, reviewer: Copilot, state: candidate for author review}
+anchors:
+  interval: {pages: [1, 2], cue: "Abstract and Context, the Hàn transition, three translator teams and dharma"}
+  base: {pages: [3, 3], cue: "Base Corpus, Coblin's Taishō items, notes on revisions and 般若"}
+  boundaries: {pages: [3, 4], cue: "Additions and Removals, T602, Kongō-ji KA/TG and notes 5–9"}
+  counts: {pages: [5, 5], cue: "Source Summary, Table 1 and notes 10–11"}
+  annotation: {pages: [5, 5], cue: "Indic Transcriptions and Chinese Reconstructions, notes 12–13"}
+  release: {pages: [5, 6], cue: "Dataset Description, spreadsheet, creator, licensing and link on p. 2"}
+  reuse: {pages: [6, 6], cue: "Re-use Potential, text attribution, newly excavated manuscripts and language comparisons"}
+  nasal-test: {pages: [6, 6], cue: "Dharma, *dəm-mɑ 曇摩, and Prakrit comparanda"}
+  sibilants: {pages: [6, 7], cue: "Table 2, Ān Shìgāo and the mixed Lokakṣema examples; notes 14–16"}
+  credits: {pages: [7, 7], cue: "Funding Statement and Author Contributions"}
+nodes:
+  question: {kind: question, status: posed, attribution: "Baley, Hill, and Caldwell", statement: "How can an updated collection make Buddhist transcriptions usable for study of Hàn language and translation practices without identifying the unknown source language in advance?", anchors: [interval, reuse]}
+  inherited-forms: {kind: evidence, status: reported, attribution: "Coblin, Karashima, Vetter and Hill et al. as collated by Baley, Hill, and Caldwell", statement: "Chinese transcriptions are collected for the teams of Ān Shìgāo, Lokakṣema and Kāng Mèngxiáng; the source lists have different coverage and editorial histories.", anchors: [base, boundaries, counts]}
+  delimited-corpus: {kind: claim, status: argued, attribution: "Baley, Hill, and Caldwell following Zacchetti, Harrison and Nattier in particular judgments", statement: "Remove T602, add Kongō-ji material and selected texts, retain disputed T101 in a filterable form, omit T397(13), and recognize five Lokakṣema works not yet excerpted.", anchors: [boundaries]}
+  counts-as-entries: {kind: evidence, status: reported, attribution: "Baley, Hill, and Caldwell", statement: "Table 1 compares 33/33/67 entries for Ān Shìgāo, 257/280/280 for Lokakṣema, and 54/54/54 for Kāng Mèngxiáng. Repeated locations count once per translator; these are not frequencies of occurrence or quality metrics.", anchors: [counts]}
+  separate-layers: {kind: warrant, status: argued, attribution: "Baley, Hill, and Caldwell", statement: "Separate attested Chinese graphs/locations, identifications of Indic equivalents, and reconstructed Late Hàn and Middle Chinese readings. A composed lookup such as iṃdra+data is not a direct attestational match.", anchors: [annotation]}
+  direct-sanskrit: {kind: hypothesis, status: conditional, attribution: "Alternative examined by Baley, Hill, and Caldwell", statement: "Sanskrit dharma could directly underlie the Chinese transcription unless the Chinese choice diagnoses a significantly different source sequence.", anchors: [nasal-test]}
+  geminate-reading: {kind: claim, status: argued, attribution: "Baley, Hill, and Caldwell", statement: "If the reconstructed -m of 曇 is secure, the sequence across 曇摩 points to gemination and is a poorer fit for direct Sanskrit than for a Prakrit-type form; neither Pāli nor Gandhari is uniquely selected.", anchors: [interval, nasal-test]}
+  local-preferences: {kind: evidence, status: reported, attribution: "Baley, Hill, and Caldwell", statement: "Three Ān Shìgāo sibilant examples fit Gandhari well, whereas different Lokakṣema words favor Pāli-like and Gandhari-like comparanda. These are illustrations, not a corpus-wide identification or multilingual mixture test.", anchors: [sibilants]}
+  reusable-not-decided: {kind: claim, status: argued, attribution: "Baley, Hill, and Caldwell", statement: "The release enables attribution checks, manuscript comparison, source comparison and the converse target-dialect inquiry. These uses remain available even if individual matches or provenance judgments change.", anchors: [release, reuse, nasal-test, sibilants]}
+  individual-roles: {kind: evidence, status: reported, attribution: Published dataset credit and author contributions, statement: "Baley is dataset creator, curator, analyst and original drafter; Hill is credited for conceptualization, funding acquisition, methodology, project administration, supervision and review/editing, and as co-investigator. Caldwell is PI, also credited for funding, administration, supervision and review/editing.", anchors: [release, credits]}
+steps:
+  - {id: update-vocabulary-through-text-history, premises: [inherited-forms], target: delimited-corpus, relation: motivates, reading: explicit, anchors: [base, boundaries], reasoning: "New manuscripts, new collection work and revised attributions change the units that can enter a translator-specific comparison."}
+  - {id: distinguish-growth-from-token-counts, premises: [delimited-corpus], target: counts-as-entries, relation: qualifies, reading: explicit, anchors: [boundaries, counts], reasoning: "Additions can overlap already-listed forms, a later title can contain the only apparent novelty, and a contested text can change the denominator."}
+  - {id: isolate-the-diagnostic-feature, premises: [separate-layers], target: geminate-reading, relation: supports, reading: explicit, anchors: [annotation, nasal-test], reasoning: "The conclusion turns on one Chinese final and the following onset, not on semantic equivalence of glosses."}
+  - {id: disfavor-direct-source-without-selecting-one, premises: [geminate-reading], target: direct-sanskrit, relation: challenges, reading: explicit, anchors: [nasal-test, sibilants], reasoning: "The apparent fit to gemination weighs against the Sanskrit sequence while leaving several possible Prakrit-like sources."}
+  - {id: keep-illustration-short-of-corpus-result, premises: [local-preferences], target: reusable-not-decided, relation: qualifies, reading: explicit, anchors: [reuse, sibilants], reasoning: "Different affinities warrant wider comparison rather than fixing one language per team; the converse Chinese-dialect question is still open."}
+  - {id: preserve-source-traceability-for-reuse, premises: [delimited-corpus, counts-as-entries, separate-layers], target: reusable-not-decided, relation: supports, reading: reviewer_inference, anchors: [boundaries, counts, annotation, reuse], reasoning: "Independent comparison and sensitivity tests depend on being able to reconstruct where a row or annotation came from and vary decisions without collapsing them."}
+sequence:
+  - {anchors: [interval, base], nodes: [question, inherited-forms], function: "Place transcription in the phonological gap and locate the inherited corpus."}
+  - {anchors: [boundaries, counts, annotation], nodes: [delimited-corpus, counts-as-entries, separate-layers], function: "Describe attribution decisions, their coverage effects, and the independent annotation layers."}
+  - {anchors: [release, reuse], nodes: [reusable-not-decided, individual-roles], function: "Identify the resource and articulate questions it makes investigable."}
+  - {anchors: [nasal-test, sibilants, credits], nodes: [direct-sanskrit, geminate-reading, local-preferences, reusable-not-decided, individual-roles], function: "Demonstrate local inference, reopen it at corpus scale and in the converse direction, and document roles."}
+opening: {anchors: [interval], nodes: [question, inherited-forms]}
+ending: {anchors: [release, reuse, nasal-test, sibilants], nodes: [reusable-not-decided, geminate-reading, local-preferences]}
+opening_to_ending: The promise is a reusable resource; the close illustrates how to ask discriminating questions of it, without finishing the source-language or target-dialect investigations.

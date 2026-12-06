@@ -1,0 +1,51 @@
+version: 1
+source:
+  id: hill-2012-tibetan-palatalization
+  title: Tibetan palatalization and the gy versus g.y distinction
+  authors: Nathan W. Hill
+  genre: Sole-authored research chapter
+  venue: "Nathan W. Hill (ed.), Medieval Tibeto-Burman Languages IV, Brill (2012), 383–398"
+  edition: "tcd:222788; complete chapter in local assembled production PDF MTBL complete text 157 full version, not collated to publisher version; publication DOI 10.1163/9789004233454_014"
+  locator: pages
+  sha256: 4c81187a8ba35f3cdd2b5aa3edecb9d13b2bd1b93f0ae264a571ead43f2c0a51
+review: {method: Close reading of complete production chapter with selected page images, reviewer: Copilot, state: candidate for author review}
+anchors:
+  graph: {pages: [383, 383], cue: "bsgrubs and the positions of the two letters in <gy> and <g.y>"}
+  alternatives: {pages: [383, 385], cue: five solutions, Indic letter values and assumption of graphic regularity}
+  schwa: {pages: [385, 387], cue: Benedict, Matisoff, snake and tsheg}
+  reflexes: {pages: [388, 390], cue: six lexical sets and Japhug auspicious/earth wall}
+  spirant: {pages: [390, 392], cue: Jäschke, Walleser's objection, stop reflexes and letter ḥ}
+  glottal: {pages: [392, 393], cue: Simon and Gong, foreign transcription and verbal g-}
+  feature: {pages: [393, 394], cue: rwa/rba, Walleser and Dragunov, and Miller's notation}
+  extension: {pages: [395, 395], cue: all three subscripts, Burmese ry-, and unresolved y/by alternations}
+  close: {pages: [396, 396], cue: "phonetic distinction of [gʲ] and [gj]"}
+nodes:
+  question: {kind: question, status: posed, attribution: Hill, anchors: [graph], statement: "What Old Tibetan phonetic distinction did stacked <gy> and horizontally sequenced <g.y> represent?"}
+  regularity: {kind: warrant, status: argued, attribution: Hill, anchors: [alternatives], statement: "Use normal root-position letter values and test whether a difference due to position generalizes; regularity is a research assumption open to counterevidence."}
+  screening: {kind: limitation, status: argued, attribution: Hill, anchors: [alternatives, reflexes], statement: "Diverging reflexes argue against a purely lexicalized spelling distinction; changing both sound values is possible but incurs a complexity cost."}
+  schwa: {kind: hypothesis, status: reported, attribution: Benedict and Matisoff as reported by Hill, anchors: [schwa], statement: "Unwritten schwa separates components, and in Matisoff's extension protects prescript and superscript clusters."}
+  cluster: {kind: evidence, status: argued, attribution: Hill drawing on Sprigg, Jacques and others, anchors: [schwa], statement: "Cluster reflexes, loans, syllable punctuation and voicing behavior do not favor general schwa; a nonphonemic schwa would still need positive evidence."}
+  later: {kind: evidence, status: reported, attribution: Hill compiling dialect and loan evidence, anchors: [reflexes], statement: "Modern reflexes often suggest a continuant or loss for the first element of <g.y>; the Japhug loan pair supports a contrast but not by itself the original value."}
+  fricative: {kind: hypothesis, status: reported, attribution: Jäschke as reported by Hill, anchors: [reflexes, spirant], statement: "Taking the continuant evidence as inherited gives [ɣj] versus [gj] and invites similar treatment of other prescripts."}
+  date: {kind: hypothesis, status: conditional, attribution: Hill drawing on Walleser and prior work on ḥ, anchors: [spirant], statement: "A later change of clustered [g] to [ɣ] fits compatible reflexes without identifying original <g> with an original fricative or requiring a general original prescript fricative series."}
+  stop: {kind: hypothesis, status: reported, attribution: Simon and Gong as reported by Hill, anchors: [glottal], statement: "An initial glottal stop differentiates independent y from subscribed y; Gong also uses it in internal reconstruction and comparison with Chinese."}
+  countertest: {kind: evidence, status: argued, attribution: Hill, anchors: [glottal], statement: "Old Tibetan foreign-script practice can signal the glottal onset when needed, and present-stem alternations can be analyzed without positing it in native y."}
+  structural: {kind: evidence, status: argued, attribution: Hill drawing on Uray, Walleser and Dragunov, anchors: [feature], statement: "The distinct subscripts exemplified by rwa versus rba show why a separate sign can support a separate sound analysis; Walleser's account motivates articulatory interpretation of the subscribed y."}
+  result: {kind: claim, status: argued, attribution: Hill adopting Walleser and Dragunov, anchors: [feature, close], statement: "Subscribed y indicates palatalization of the consonant, written /i̯/, and independent y indicates /y/ [j]; the contrast is [gʲ] and [gj]."}
+  reach: {kind: limitation, status: unresolved, attribution: Hill, anchors: [extension], statement: "The extension to other subscripts and comparative connections has consequences beyond the immediate test; y/by etymologies and past-stem alternations still require philological study."}
+steps:
+  - {id: test-schwa-against-punctuation-and-reflexes, premises: [cluster], target: schwa, relation: challenges, reading: explicit, anchors: [schwa], reasoning: Contiguous clusters and syllable punctuation weigh against a general vowel without excluding all possible phonetic insertion.}
+  - {id: credit-the-modern-fricative-fit, premises: [later], target: fricative, relation: supports, reading: explicit, anchors: [reflexes], reasoning: Several reflexes make a fricative reconstruction initially reasonable.}
+  - {id: test-the-fricative-outside-the-target-cluster, premises: [regularity, date], target: fricative, relation: challenges, reading: explicit, anchors: [alternatives, spirant], reasoning: The broader orthographic and comparative distribution makes a later origin of these fricatives more economical in the proposed system.}
+  - {id: test-the-glottal-stop-outside-g-y, premises: [countertest], target: stop, relation: challenges, reading: explicit, anchors: [glottal], reasoning: The proposed stop is independently signalable and not necessary to analyze attested native alternations.}
+  - {id: accept-a-contrast-without-reifying-the-transliteration, premises: [regularity, later, structural], target: result, relation: supports, reading: reviewer_inference, anchors: [alternatives, reflexes, feature], reasoning: A graphemic distinction plus a retained contrast motivates the problem, but the positive case for the feature depends on the structural analogy and Walleser's phonetic interpretation.}
+  - {id: separate-local-result-from-comparative-payoff, premises: [reach], target: result, relation: qualifies, reading: explicit, anchors: [extension, close], reasoning: The conclusion asserts the Old Tibetan distinction without solving the wider historical distribution of y.}
+sequence:
+  - {anchors: [graph, alternatives], nodes: [question, regularity, screening], function: Establish the graphic contrast, inventory five possibilities and declare the rationale for positional predictions.}
+  - {anchors: [schwa], nodes: [schwa, cluster], function: Contrast schwa hypotheses with reflexes, punctuation and voicing.}
+  - {anchors: [reflexes, spirant], nodes: [later, fricative, date], function: Let the modern reflexes motivate Jäschke's hypothesis before testing its wider distribution and dating.}
+  - {anchors: [glottal], nodes: [stop, countertest], function: Try a different value of independent y and retest Gong's examples.}
+  - {anchors: [feature, extension, close], nodes: [structural, result, reach], function: Recover Walleser's alternative within the third solution, explore its consequences and close with the local result.}
+opening: {anchors: [graph, alternatives], nodes: [question, regularity]}
+ending: {anchors: [extension, close], nodes: [result, reach]}
+opening_to_ending: "The opening presumption of a genuine distinction becomes a specific feature-versus-segment account; the ending does not require prior resolution of comparative extensions."

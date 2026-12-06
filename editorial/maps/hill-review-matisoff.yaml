@@ -1,0 +1,53 @@
+version: 1
+source:
+  id: hill-review-matisoff
+  title: "Review of Handbook of Proto-Tibeto-Burman: System and Philosophy of Sino-Tibetan Reconstruction"
+  authors: Nathan W. Hill
+  genre: Review article
+  venue: Language and Linguistics 10(1) (2009), 173–195
+  edition: Local published journal offprint in corpus/07 final published
+  locator: pages
+  sha256: 2a59601df810e10a6075d97a9a0683d0e2e87c2376d2d4e10530992b5c175e32
+review: {method: Full review with printed-page anchors and visual checks of the byline and sampled displays and index, reviewer: Copilot, state: candidate for author review}
+anchors:
+  mandate: {pages: [173, 173], cue: "Abstract and §1; syllable positions, restriction to Tibetan and transcription note"}
+  cluster: {pages: [174, 174], cue: "§2, sbrul, Balti, Japhug loan and nn. 1–3"}
+  initial-morphology: {pages: [175, 175], cue: "§3, smin and sngo adjectives, mnam/snam and Snellgrove’s counterexamples"}
+  paradigm: {pages: [175, 178], cue: "-d rationale, full stem displays, named lexicographic sources and short verdict at top of 178"}
+  etymologies: {pages: [178, 178], cue: "§4, khol-po, thor-bu, khri, na-ning and pad-ma"}
+  strata: {pages: [178, 179], cue: "§5, Jäschke’s merits, western dialects and Old Tibetan resources"}
+  prohibition: {pages: [179, 179], cue: "Beyer on future and imperative, ma and n. 6"}
+  pronouns: {pages: [179, 180], cue: "Miller’s praise, Beyer’s chart, two lamas and Mi la’s friend"}
+  notation: {pages: [180, 182], cue: "§6, final v, two versions of mje, rmaŋ and the correction list"}
+  ghost-forms: {pages: [181, 182], cue: "spre back-formation, byivu, Jäschke-only entries and khri-le-ba"}
+  verdict: {pages: [182, 182], cue: "§7, wanted language indices and the closing endorsement"}
+  access: {pages: [183, 191], cue: "Tibetan Index to Matisoff (2003); present stem and handbook page references"}
+  back-matter: {pages: [192, 195], cue: "References and Chinese summary headed 書評"}
+nodes:
+  scope: {kind: claim, status: argued, attribution: Hill, anchors: [mandate, verdict], statement: "A major source of hypotheses deserves a detailed audit of its Tibetan evidence, not a book-wide all-language verdict."}
+  schwa: {kind: hypothesis, status: reported, attribution: Matisoff, anchors: [cluster], statement: "Unstressed vowels may explain the preservation of Written Tibetan initial clusters."}
+  cluster-evidence: {kind: evidence, status: reported, attribution: Hill citing Sprigg and Jacques, anchors: [cluster], statement: "Balti variants of ‘snake’ and a Tibetan calendrical loan in Japhug can be explained with an early cluster, without an intervening vowel."}
+  initial-warrant: {kind: warrant, status: argued, attribution: Hill, anchors: [cluster, initial-morphology], statement: "A segment’s position and the meaning of a selected pair do not show morphological function; adjectives and verbs with other meanings test the proposed category."}
+  dental: {kind: hypothesis, status: reported, attribution: "Laufer, Róna-Tas, Beyer and Matisoff as discussed by Hill", anchors: [paradigm], statement: "A final -d diagnoses a transitivizing derivation, compelling if only the matching present stems are inspected."}
+  dental-limit: {kind: limitation, status: argued, attribution: Hill, anchors: [paradigm], statement: "Some purported forms are not confirmed or incorrectly matched; other differences emerge across full paradigms, including prefixes and voicing, so the role of -d is not isolated."}
+  etymology-limit: {kind: limitation, status: argued, attribution: Hill with specified alternatives from earlier work, anchors: [etymologies], statement: "Competing contact, internal derivation, segmentation and older senses alter the grounds for particular cognate assignments."}
+  dictionary-limit: {kind: limitation, status: argued, attribution: Hill, anchors: [strata, ghost-forms], statement: "Jäschke’s strong lexicography combines periods and dialects, does not use Old Tibetan, and can pass on isolated readings from unreliable sources."}
+  textbook-tests: {kind: evidence, status: argued, attribution: Hill drawing on Zeisler and contextual examples, anchors: [prohibition, pronouns], statement: "Prohibitions with ma use a present stem, and same-text khyed tokens can be plural without honorific address; the analyses need evidence beyond Beyer’s charts or labels."}
+  coda-check: {kind: evidence, status: observed, attribution: Hill comparing Beyer, Coblin and Matisoff, anchors: [notation], statement: "The alleged palatal and separately cited velar nasals in ‘horse’ reduce to one velar reading when the source chain and notation are checked."}
+  source-risk: {kind: claim, status: argued, attribution: Hill, anchors: [strata, prohibition, pronouns, notation, ghost-forms], statement: "Convenient proxies and untracked notational differences can turn a reported form into misleading comparative evidence."}
+  index-contribution: {kind: claim, status: observed, attribution: Hill, anchors: [verdict, access], statement: "The review adds a finding index from Tibetan items to handbook pages, filing verbs under the present stem."}
+steps:
+  - {id: test-cluster-hypothesis-against-reflexes, premises: [cluster-evidence], target: schwa, relation: challenges, reading: explicit, anchors: [cluster], reasoning: "Two differently transmitted lines motivate a cluster analysis; they do not directly record ancient phonetics."}
+  - {id: test-morphology-beyond-one-pair, premises: [initial-warrant], target: dental, relation: qualifies, reading: reviewer_inference, anchors: [initial-morphology, paradigm], reasoning: "The burden established with initial consonants recurs for finals: distribution beyond the selected comparison must isolate the assigned function."}
+  - {id: widen-present-pairs-to-full-paradigms, premises: [dental-limit], target: dental, relation: challenges, reading: explicit, anchors: [paradigm], reasoning: "A comparison that holds only the present constant hides other plausible markers and source gaps; a restricted or older -d would need independent evidence."}
+  - {id: trace-apparent-coda-to-its-source, premises: [coda-check], target: source-risk, relation: supports, reading: explicit, anchors: [notation], reasoning: "Before explaining two reflexes historically, check the diacritic system, its upstream form and the same author’s rendering from that source."}
+  - {id: separate-source-quality-from-source-fitness, premises: [dictionary-limit, textbook-tests], target: source-risk, relation: supports, reading: explicit, anchors: [strata, prohibition, pronouns], reasoning: "Historical reconstruction needs stratified forms and testable grammatical claims even when a general dictionary excels at its own task."}
+  - {id: limit-negative-verdict-to-audited-domain, premises: [source-risk, etymology-limit, dental-limit], target: scope, relation: qualifies, reading: reviewer_inference, anchors: [mandate, paradigm, etymologies, verdict], reasoning: "Some reconstructions require revision where Tibetan supplies a premise; the other languages and the usefulness of the handbook are separate questions."}
+sequence:
+  - {anchors: [mandate, cluster], nodes: [scope, schwa, cluster-evidence], function: "Praise the reconstruction program, delimit the domain, then distinguish spelling, sound and morphological labels."}
+  - {anchors: [initial-morphology, paradigm, etymologies], nodes: [initial-warrant, dental, dental-limit, etymology-limit], function: "Move from segment function to whole paradigms and alternative lexical histories."}
+  - {anchors: [strata, prohibition, pronouns, notation, ghost-forms], nodes: [dictionary-limit, textbook-tests, coda-check, source-risk], function: "Expose the limits of standard authorities and track individual readings through quotation and transcription."}
+  - {anchors: [verdict, access, back-matter], nodes: [scope, index-contribution], function: "Return to the book’s lasting value and provide a new means of access, then references and a Chinese summary."}
+opening: {anchors: [mandate], nodes: [scope]}
+ending: {anchors: [verdict, access, back-matter], nodes: [scope, index-contribution]}
+opening_to_ending: "A restriction to the evidence Hill can audit turns into a practical Tibetan finding aid and a qualified recommendation, not a corrected comparative reconstruction."

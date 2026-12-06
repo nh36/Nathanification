@@ -28,6 +28,174 @@ reviews:
       standard: 1
       sha256: 3fbd942d4a927f985e27a62522391de768573265c064eddb6fd45a54a6de413a
       judgment: Joint scope, comparative and descriptive chapter sequence, closing chapter and index assessed at volume level.
+  medieval-tibeto-burman-iv:
+    dimensions: *all
+    reading: dossiers/medieval-tibeto-burman-iv.md
+    completion:
+      standard: 1
+      sha256: 4c81187a8ba35f3cdd2b5aa3edecb9d13b2bd1b93f0ae264a571ead43f2c0a51
+      judgment: Editorial scope, question types, chapter sequence and evidence apparatus assessed at collection scale on the assembled witness.
+  yukawa-hill-lhasa-predicates:
+    dimensions: *all
+    reading: dossiers/yukawa-hill-lhasa-predicates.md
+    completion:
+      standard: 1
+      sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
+      judgment: Published translation, attribution, source layers, catalogue, evidence displays and closing argument assessed; Japanese comparisons selective.
+  hill-2015-inclusive-pronouns:
+    dimensions: *all
+    reading: dossiers/hill-2015-inclusive-pronouns.md
+    completion:
+      standard: 1
+      sha256: 037dd0ee9e2662e2417ce3791929577e583283c5711c7239cf052d4be54f23c3
+      judgment: Earlier inventories, rank and number tests, example sequencing, and limits of geographical inference assessed.
+  hill-2025-root-a:
+    dimensions: *all
+    reading: dossiers/hill-2025-root-a.md
+    completion:
+      standard: 1
+      sha256: 9bc8184eec520a9f9f5205527b70ebc7e5b4405f9b64e31d76299ef9383a34a0
+      judgment: Baseline, competing causation, inherited patterns, self-revision, comparative table and appendix assessed.
+  hill-jiang-2016-nlp-introduction:
+    dimensions: *all
+    reading: dossiers/hill-jiang-2016-nlp-introduction.md
+    completion:
+      standard: 1
+      sha256: b3178daac2b0c569fad37ab2870506636cdfba1b06a78d143093f52d47abddd9
+      judgment: Joint framing, dependency framework, dated resource audit, and issue survey assessed.
+  list-et-al-2024-grouping-sounds:
+    dimensions: *all
+    reading: dossiers/list-et-al-2024-grouping-sounds.md
+    completion:
+      standard: 1
+      sha256: 45b1171c87719904d41b95ef80ba190a85b0281ccf19cb4a9f56ee1997eb55cd
+      judgment: Version provenance, historical motivations, controlled alignment displays, applications and scope assessed.
+  hill-2008-verba-moriendi:
+    dimensions: *all
+    reading: dossiers/hill-2008-verba-moriendi.md
+    completion:
+      standard: 1
+      sha256: 5b0b8581bf1404cba42882bd88985768dfe8fb5a370813e4178f32d028241eec
+      judgment: Imperial hierarchy, event versus agency, rare and absent forms and source appendix assessed on printed scan.
+  hill-2006-chronicle-translation:
+    dimensions: *all
+    reading: dossiers/hill-2006-chronicle-translation.md
+    completion:
+      standard: 1
+      sha256: 5f6f1dd09674897c609821b5af96dfb850862d9ea915847be3815b7b9528bb97
+      judgment: Source basis, reading order, translation decisions, rival construals and limits assessed on published extract.
+  hill-2026-e-grade-stems:
+    dimensions: *all
+    reading: dossiers/hill-2026-e-grade-stems.md
+    completion:
+      standard: 1
+      sha256: 5ec8d095d348c79035c590a08367c9dea8bca6d1001d990d7dcfe98aa607332d
+      judgment: Inheritance, onset classes, nasal ordering and analogical spread assessed on uncollated local typeset witness.
+  list-et-al-2017-vowel-purity:
+    dimensions: *all
+    reading: dossiers/list-et-al-2017-vowel-purity.md
+    completion:
+      standard: 1
+      sha256: 4bd240c5f2320178a1d64df83a68e4b70b004125061cbb63fc33584e2884a147
+      judgment: Fit criteria, common coverage, network assumptions, displays and conditional interpretation assessed.
+  miles-miyake-hill-2018-pyu-imaging:
+    dimensions: *all
+    reading: dossiers/miles-miyake-hill-2018-pyu-imaging.md
+    completion:
+      standard: 1
+      sha256: fd40e83f1b23647552c6b417c06eda5731ce2e56a0fc35746c8dfef2974841d7
+      judgment: Joint image acquisition, identification, textual functions and overlapping surfaces assessed on advance PDF.
+  list-et-al-2022-sigtyp:
+    dimensions: *all
+    reading: dossiers/list-et-al-2022-sigtyp.md
+    completion:
+      standard: 1
+      sha256: f15840345a791ec55df9649e4374d0711e26ffa8f0ec1fc9ed88f2df3e079ec2
+      judgment: Masking task, model inputs, benchmark metrics and comparative limits assessed on proceedings PDF.
+  baley-hill-caldwell-2023-buddhist-transcriptions:
+    dimensions: *all
+    reading: dossiers/baley-hill-caldwell-2023-buddhist-transcriptions.md
+    completion:
+      standard: 1
+      sha256: 8e85f0287b7cfdd4a6484234e9b342b3d6a0562c9b6e460b465b774f69036a38
+      judgment: Joint corpus boundaries, provenance, count types and scope of worked transcription diagnostics assessed.
+  hill-2012-tibetan-palatalization:
+    dimensions: *all
+    reading: dossiers/hill-2012-tibetan-palatalization.md
+    completion:
+      standard: 1
+      sha256: 4c81187a8ba35f3cdd2b5aa3edecb9d13b2bd1b93f0ae264a571ead43f2c0a51
+      judgment: Rival phonetic explanations, diagnostics beyond the target context and chronological constraints assessed on production witness.
+  simon-hill-2015-evaluative-tibetan:
+    dimensions: *all
+    reading: dossiers/simon-hill-2015-evaluative-tibetan.md
+    completion:
+      standard: 1
+      sha256: 927af630a32f958a414e98b6c546a372e12aa54afb70646b5a159a6137c109d1
+      judgment: Evaluative meaning, attachment and competing diagnostics assessed on the signed joint handbook chapter.
+  hill-garrett-2017-tibetan-lexicography:
+    dimensions: *all
+    reading: dossiers/hill-garrett-2017-tibetan-lexicography.md
+    completion:
+      standard: 1
+      sha256: 29793025288e60793ff36b43bbcd0009761cc61237035bb91c298a07c3e72320
+      judgment: Historical compilation, sorting, annotated search and ambiguity assessed on local chapter edition.
+  hill-2021-trans-himalayan-scholarship:
+    dimensions: *all
+    reading: dossiers/hill-2021-trans-himalayan-scholarship.md
+    completion:
+      standard: 1
+      sha256: 09afb0e91dc4127656eb69488259e9bd19fb76340d35be4d000633101bf738fc
+      judgment: Survey scope, map and tree apparatus, evidence asymmetry, and limits on subgroup placement assessed.
+  hill-review-hackett:
+    dimensions: *all
+    reading: dossiers/hill-review-hackett.md
+    completion:
+      standard: 1
+      sha256: 8037aba7a85f91cca853f6884b6b3a5de2b8e78e3cf7298d36e6b43c0710ef32
+      judgment: Lexicon sampling, traceability, required arguments and limits of grammatical correction assessed.
+  hill-review-matisoff:
+    dimensions: *all
+    reading: dossiers/hill-review-matisoff.md
+    completion:
+      standard: 1
+      sha256: 2a59601df810e10a6075d97a9a0683d0e2e87c2376d2d4e10530992b5c175e32
+      judgment: Morphological and coda tests, source fitness, audit sequence and scope of the verdict assessed.
+  hill-review-state-of-sino-tibetan:
+    dimensions: *all
+    reading: dossiers/hill-review-state-of-sino-tibetan.md
+    completion:
+      standard: 1
+      sha256: af1b341402174066fff616157a250caf15d9cfea0f5d60c610ef203a8fea133d
+      judgment: Resources, collection organization, inheritance diagnostics and value of dated witnesses assessed.
+  hill-review-van-schaik:
+    dimensions: *all
+    reading: dossiers/hill-review-van-schaik.md
+    completion:
+      standard: 1
+      sha256: 251f07f66af8a1adf6a19946ca28ce973ac4839801020b65222ac3f17540ef6c
+      judgment: Audience, source traceability, rival versions and distinction between specific objections and overall assessment assessed.
+  hill-review-huber:
+    dimensions: *all
+    reading: dossiers/hill-review-huber.md
+    completion:
+      standard: 1
+      sha256: eda7e679b7c4ddd8ec4827209cb32b4f5d9a56107ae3f32ccd6e8c85a0083ed4
+      judgment: Thematic exposition, migration claims, absent originals and documentation standards assessed.
+  hill-review-egophoricity:
+    dimensions: *all
+    reading: dossiers/hill-review-egophoricity.md
+    completion:
+      standard: 1
+      sha256: 18968ce3a443d44897cfa0bf88833ceba298254facc088db19686caab528ce28
+      judgment: Category tests, grammatical controls, competing perspectives and the cost of conflation assessed on the advance witness.
+  hill-review-modern-tibetan-literature:
+    dimensions: *all
+    reading: dossiers/hill-review-modern-tibetan-literature.md
+    completion:
+      standard: 1
+      sha256: c5f60862ecc2bf62ed73359302c4961f3ff7c48852211169737d142b655ed432
+      judgment: Anthology architecture, periodization, primary-source access and tests enabled by original versus translated verse assessed.
   owen-smith-hill-2014-introduction:
     dimensions: *all
     reading: dossiers/trans-himalayan-linguistics.md#introduction

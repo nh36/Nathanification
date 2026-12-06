@@ -1,0 +1,54 @@
+version: 1
+source:
+  id: hill-review-egophoricity
+  title: Review of Simeon Floyd, Elisabeth Norcliffe and Lila San Roque (eds.), Egophoricity
+  authors: Nathan W. Hill
+  genre: Book review article
+  venue: Linguistic Typology 24(1) (2020), 201–208
+  edition: "Publisher's advance-online authenticated author copy, pp. 1–8 rather than issue folios; https://doi.org/10.1515/lingty-2020-2035"
+  locator: pages
+  sha256: 18968ce3a443d44897cfa0bf88833ceba298254facc088db19686caab528ce28
+review: {method: Full reading of advance folios and reference apparatus, reviewer: Copilot, state: candidate for author review}
+anchors:
+  coffee: {pages: [1, 1], cue: "Coffee?, Japanese well/toothache contrasts, formulaic exception n. 1"}
+  genealogy: {pages: [1, 2], cue: "Hale after Bendix, Aikhenvald on non-evidential person marking"}
+  scope-test: {pages: [2, 3], cue: "typical distribution, English hungry, Clynes, Hargreaves's -dhun and rollercoasters"}
+  answers: {pages: [3, 4], cue: "Loughnane, past-tense answer analogy, Floyd and Tibetan hunger"}
+  survey: {pages: [4, 4], cue: "15-chapter inventory and praise of fresh language-specific data"}
+  self-ascription: {pages: [4, 4], cue: "Loughnane's participatory, Wechsler, sensory predicates and This is your tea"}
+  narrowing: {pages: [4, 5], cue: "Slater on Mangghuer default morphology and Hill's suspicion about reanalysis"}
+  incompatible: {pages: [5, 5], cue: "editors on person agreement versus evidentiality and Hyslop on Tibetan copulae"}
+  specialists: {pages: [5, 6], cue: "Sherpa -nok and -suŋ, Sun's future examples and Yukawa's money scenario"}
+  conclusion: {pages: [6, 6], cue: "return to Bendix, two consequences of conflation and Hargreaves's prediction"}
+  corpus-coda: {pages: [7, 7], cue: "three opaque corpus identifiers and the Abbreviations heading"}
+  references: {pages: [7, 8], cue: "references from Aikhenvald to Yukawa"}
+nodes:
+  presumption: {kind: warrant, status: argued, attribution: Hill, anchors: [coffee, scope-test], statement: "Statements and questions default to the speaker's and addressee's spheres of knowledge respectively; that constrains interpretation without identifying any morphology."}
+  rival: {kind: hypothesis, status: reported, attribution: Hale and Aikhenvald as characterized by Hill; editors' distributional description is not identical, anchors: [genealogy, scope-test, incompatible], statement: "Hale takes Newar conjunct-disjunct as person marking; Aikhenvald expressly denies an evidential basis; the editors foreground a characteristic distribution without necessarily treating English lexical items as egophoric markers."}
+  access: {kind: claim, status: argued, attribution: Hill building on Bendix and crediting Loughnane, anchors: [genealogy, self-ascription, conclusion], statement: "Personal evidential marking concerns knowledge by conscious personal involvement; the distribution of subject persons is not its definition."}
+  distribution-without-marker: {kind: evidence, status: argued, attribution: Hill with examples and findings from the editors, Hargreaves and Wechsler, anchors: [coffee, scope-test, answers], statement: "The proposed distribution appears without personal evidential marking in English, in Newar beyond its personal suffixes, and in Tibetan hunger with sensory instead of personal marking."}
+  anticipation: {kind: hypothesis, status: reported, attribution: Hale and Wechsler as quoted by Hill, anchors: [answers], statement: "A true question anticipates the conjunct/disjunct form of the answer; the interrogative flip calls for explanation."}
+  answers-not-specific: {kind: evidence, status: argued, attribution: Hill drawing on Loughnane and Floyd, anchors: [answers], statement: "Evidential matching is not restricted to personal forms and does not invariably occur; answering the question asked is an ordinary conversational default, comparable to matching tense."}
+  volume-merit: {kind: claim, status: argued, attribution: Hill, anchors: [survey, self-ascription, narrowing, conclusion], statement: "The volume yields useful, contextualized data, a persuasive argument for participatory evidentiality, and an important proposal about morphological development without a consistent shared taxonomy."}
+  self-ascription-proposal: {kind: hypothesis, status: reported, attribution: Wechsler as reported by Hill, anchors: [self-ascription], statement: "Self-ascription subsumes both egophoric marking and Japanese experiencer predicates."}
+  translation-control: {kind: evidence, status: argued, attribution: Hill's Tibetan comparison, anchors: [answers, self-ascription], statement: "Japanese experiencer predicates would take sensory marking in Tibetan; the tea example takes the personal copula despite the addressee's being the owner, with the speaker's having made the tea supplied as context."}
+  narrowing-proposal: {kind: hypothesis, status: conditional, attribution: Slater's diachronic observation and Hill's explicitly tentative extension, anchors: [narrowing], statement: "Non-ego forms may specialize and older defaults may narrow; the conversational default might facilitate reinterpretation as personal marking."}
+  source-controls: {kind: evidence, status: argued, attribution: Hill drawing on Tournadre et al., Sun and Yukawa, and his own 2017 analysis, anchors: [incompatible, specialists], statement: "Sherpa tense conditions the distribution and interpretation of sensory forms; published Mdzo-dge future examples counter a blanket exclusion; a contextual account of discovering money explains why sensory marking is compatible with a first-person report."}
+  unbundle: {kind: claim, status: argued, attribution: Hill, anchors: [answers, conclusion], statement: "Using one term for the specific evidential category and the general conversational default distorts the first and makes the second criterion extensionally uninformative."}
+  reproducibility: {kind: limitation, status: argued, attribution: Hill, anchors: [corpus-coda], statement: "Corpus-like identifiers are not an adequate evidence trail unless conventions and routes to the underlying data are supplied."}
+steps:
+  - {id: test-a-category-with-distribution-outside-it, premises: [presumption, distribution-without-marker], target: rival, relation: challenges, reading: explicit, anchors: [coffee, scope-test, answers], reasoning: "The signature distribution is not sufficient to diagnose an evidential or an exotic person marker."}
+  - {id: test-flip-for-specificity-and-necessity, premises: [answers-not-specific, presumption], target: anticipation, relation: challenges, reading: explicit, anchors: [answers], reasoning: "Other evidentials and tense can match, and the purported rule has exceptions even in its target domain."}
+  - {id: test-shared-pragmatics-against-a-language-internal-paradigm, premises: [translation-control], target: self-ascription-proposal, relation: challenges, reading: explicit, anchors: [self-ascription], reasoning: "Translation and a contextual personal-copula countercase distinguish a shared conversational effect from the grammatical contrasts an explanation must predict."}
+  - {id: keep-grammatical-claim-separate-from-diachronic-suggestion, premises: [access, presumption], target: narrowing-proposal, relation: motivates, reading: reviewer_inference, anchors: [narrowing], reasoning: "The pragmatic distribution offers a route to semantic narrowing; current coexistence does not establish this history."}
+  - {id: check-a-category-against-specialist-controls, premises: [source-controls], target: access, relation: supports, reading: reviewer_inference, anchors: [specialists], reasoning: "Tense, contrasting forms, and knowledge access make predictions that labels based on person or discourse effects alone can obscure."}
+  - {id: state-both-costs-of-conflation, premises: [access, distribution-without-marker], target: unbundle, relation: supports, reading: explicit, anchors: [conclusion], reasoning: "One direction misdescribes a language-specific contrast; the other makes a supposed marker category applicable even where no such marking occurs."}
+sequence:
+  - {anchors: [coffee, genealogy, scope-test], nodes: [presumption, rival, access, distribution-without-marker], function: "Build the pragmatic control before giving the disciplinary genealogy and introducing the editors' criterion."}
+  - {anchors: [answers], nodes: [anticipation, answers-not-specific, unbundle], function: "Test a proposed explanatory rule and sharpen the two-category contrast."}
+  - {anchors: [survey, self-ascription, narrowing], nodes: [volume-merit, self-ascription-proposal, translation-control, narrowing-proposal], function: "Identify successes and test or delimit the comparative alternatives."}
+  - {anchors: [incompatible, specialists], nodes: [source-controls], function: "Show what is lost by reconciling contradicting accounts silently or neglecting specialist scholarship."}
+  - {anchors: [conclusion, corpus-coda, references], nodes: [access, unbundle, reproducibility], function: "Close the argument by specifying the two costs, then separately ask for transparent evidence access."}
+opening: {anchors: [coffee, genealogy], nodes: [presumption, rival, access]}
+ending: {anchors: [conclusion, corpus-coda], nodes: [unbundle, reproducibility]}
+opening_to_ending: "The opening example becomes a control against a distributional conflation; the theoretical close distinguishes the two analytical jobs and the separate coda turns to corpus auditability."

@@ -1,0 +1,29 @@
+version: 1
+source:
+  id: yukawa-hill-lhasa-predicates
+  title: Lhasa Tibetan predicates
+  authors: Yasutoshi Yukawa (author); Nathan W. Hill (translator)
+  genre: Edited scholarly translation
+  venue: "Evidential Systems of Tibetan Languages, De Gruyter Mouton (2017), pp. 187–224"
+  edition: "Published English chapter; https://doi.org/10.1515/9783110473742-007"
+  locator: pages
+  sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
+review: {method: Read English edition and selectively compare its organization and framing with scans of 1975 and 1971 Japanese witnesses, reviewer: Copilot, state: candidate for author review}
+anchors:
+  editorial: {pages: [187, 187], cue: credit line, delimitation of predicate, and note on both Japanese papers}
+  demonstration: {pages: [188, 193], cue: auxiliary table and graded changes in familiarity and perception}
+  synthesis: {pages: [222, 224], cue: objective and subjective meaning, nonparallel negatives and limits of analogy}
+nodes:
+  predicate: {kind: claim, status: argued, attribution: Yukawa, anchors: [editorial], statement: "A predicate is delimited by its independent sentence function and final position, not by including every dependent that normally occurs with it."}
+  control: {kind: evidence, status: observed, attribution: Yukawa in the English edition, anchors: [demonstration], statement: "The same possession or existence frame can be used while varying familiarity, sensory access or the question's perspective."}
+  limit: {kind: claim, status: argued, attribution: Yukawa, anchors: [synthesis], statement: "Descriptions of individual forms must test how each combines event information and perspective rather than treating grammatical oppositions as semantically symmetrical."}
+  witness: {kind: evidence, status: reported, attribution: Editors of the English edition, anchors: [editorial], statement: The published translation uses the 1975 revision and incorporates material from the 1971 paper without individually marking every inclusion.}
+steps:
+  - {id: preserve-multiple-source-layers-in-a-translation, premises: [witness], target: limit, relation: qualifies, reading: reviewer_inference, anchors: [editorial, synthesis], reasoning: Retain the argument while distinguishing the author of the argument from the editing and translation that convey it.}
+  - {id: test-before-projecting-semantic-symmetry, premises: [predicate, control], target: limit, relation: supports, reading: explicit, anchors: [demonstration, synthesis], reasoning: Interpret controlled examples before projecting semantic categories across different constructions.}
+sequence:
+  - {anchors: [editorial, demonstration], nodes: [predicate, control, witness], function: Establish structural units and then show how usage distinguishes their semantics.}
+  - {anchors: [synthesis], nodes: [limit], function: Draw out implications for the investigation of linguistic meaning and limit the use of analogy.}
+opening: {anchors: [editorial], nodes: [predicate, witness]}
+ending: {anchors: [synthesis], nodes: [limit]}
+opening_to_ending: A narrower structural unit in the opening makes possible a close with stronger attention to the distinct semantic behavior of individual forms.

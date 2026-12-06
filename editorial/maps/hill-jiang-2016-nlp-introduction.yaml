@@ -1,0 +1,28 @@
+version: 1
+source:
+  id: hill-jiang-2016-nlp-introduction
+  title: "Introduction: Tibetan natural language processing"
+  authors: Nathan W. Hill and Di Jiang
+  genre: Joint special-issue introduction
+  venue: Himalayan Linguistics 15(1) (2016), 1–11
+  edition: Local journal-layout PDF
+  locator: pages
+  sha256: b3178daac2b0c569fad37ab2870506636cdfba1b06a78d143093f52d47abddd9
+review: {method: Read signed introduction and compare division of its issue survey with the local final contribution files, reviewer: Copilot, state: candidate for author review}
+anchors:
+  origin: {pages: [1, 1], cue: project motivation and pivot from autobiography to history}
+  framework: {pages: [2, 3], cue: basic language resource kit and eight domains}
+  audits: {pages: [5, 8], cue: syllable tagging and contrast of corpus search, download and encoding}
+  contents: {pages: [8, 8], cue: issue contents from input through annotation to applications}
+nodes:
+  access: {kind: claim, status: argued, attribution: Hill and Jiang, anchors: [origin, framework], statement: "Results produced in different technical and language communities can remain inaccessible to their likely beneficiaries."}
+  audit: {kind: evidence, status: reported, attribution: Hill and Jiang, anchors: [framework, audits], statement: Resource availability depends on distinct conditions including encoding and access as well as the presence of texts or tools.}
+  contribution: {kind: claim, status: argued, attribution: Hill and Jiang, anchors: [contents], statement: "The issue brings these activities together so readers can identify reusable tools and gaps in the pipeline."}
+steps:
+  - {id: replace-a-general-access-claim-with-a-resource-audit, premises: [access, audit], target: contribution, relation: supports, reading: reviewer_inference, anchors: [origin, audits, contents], reasoning: Distinguish a resource's existence from the operations readers actually need to perform with it.}
+sequence:
+  - {anchors: [origin, framework], nodes: [access], function: Translate the collaboration history into a common framework for readers.}
+  - {anchors: [audits, contents], nodes: [audit, contribution], function: Survey capability by task and classify the contributions by use.}
+opening: {anchors: [origin], nodes: [access]}
+ending: {anchors: [contents], nodes: [contribution]}
+opening_to_ending: Observed friction between research communities motivates publication and resource access rather than one uniform model.

@@ -1,0 +1,28 @@
+version: 1
+source:
+  id: hill-2008-verba-moriendi
+  title: Verba moriendi in the Old Tibetan Annals
+  authors: Nathan W. Hill
+  genre: Sole-authored proceedings chapter
+  venue: "Medieval Tibeto-Burman Languages III, ITBS (2008), 71–86"
+  edition: Published scan with volume title page and table of contents
+  locator: pages
+  sha256: 5b0b8581bf1404cba42882bd88985768dfe8fb5a370813e4178f32d028241eec
+review: {method: Read the published scan with local OCR as an aid and verify imprint and key loci against leaves, reviewer: Copilot, state: candidate for author review}
+anchors:
+  hierarchy: {pages: [71, 73], cue: court expressions and contrast with neutral death}
+  events: {pages: [74, 77], cue: ambiguity of circumstance and grammatical portrayal of agency}
+  boundary: {pages: [77, 79], cue: restricted fifth verb and missing common form}
+  dossier: {pages: [80, 86], cue: annotated manuscript occurrences with dated citations}
+nodes:
+  project: {kind: claim, status: argued, attribution: Hill, anchors: [hierarchy, events], statement: "The Annals' choice of death expression depicts an ordering of social status and agency rather than merely classifying biological events."}
+  contrast: {kind: evidence, status: observed, attribution: Hill, anchors: [events, dossier], statement: "Military circumstances can lead readers to suspect the same physical cause in entries that choose different expressions."}
+  separate: {kind: limitation, status: conditional, attribution: Hill, anchors: [boundary], statement: "The rare special-purpose verb and absence of the commonplace written term have narrower explanations than the principal four-verb contrast."}
+steps:
+  - {id: distinguish-agency-in-the-account-from-cause-in-the-event, premises: [contrast], target: project, relation: supports, reading: explicit, anchors: [events, dossier], reasoning: In similar circumstances compare how an account distributes agency rather than assigning the expression directly from the physical cause.}
+sequence:
+  - {anchors: [hierarchy, events], nodes: [project, contrast], function: Establish usage patterns from court to enemies of the state and synthesize their relation to agency.}
+  - {anchors: [boundary, dossier], nodes: [separate], function: Delimit the rare and absent items and supply an inspectable record.}
+opening: {anchors: [hierarchy], nodes: [project]}
+ending: {anchors: [boundary, dossier], nodes: [separate]}
+opening_to_ending: The opening interpretive hierarchy yields a framework for the common choices and a dossier with which to check its boundaries.

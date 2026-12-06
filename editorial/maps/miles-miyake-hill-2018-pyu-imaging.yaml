@@ -1,0 +1,48 @@
+version: 1
+source:
+  id: miles-miyake-hill-2018-pyu-imaging
+  title: The use of Reflectance Transformation Imaging in the recording and analyses of Burmese Pyu inscriptions
+  authors: James Miles, Marc Miyake, and Nathan W. Hill
+  genre: Joint case report
+  venue: "Archaeological Research in Asia 16 (2018), 130–138; doi:10.1016/j.ara.2018.09.001"
+  edition: "tcd:222770; DOI-bearing publisher Article in Press PDF, corpus/07 final published/Miles et al 2018 Pyu.pdf; local pages 1–9, not issue pagination"
+  locator: pages
+  sha256: fd40e83f1b23647552c6b417c06eda5731ce2e56a0fc35746c8dfef2974841d7
+review: {method: Close reading of local advance publisher PDF with layout extraction and visual figure checks, reviewer: Copilot, state: candidate for author review}
+anchors:
+  projects: {pages: [1, 1], cue: "§§1–2, Blagden, inventory numbers, the two projects and 2016 fieldwork"}
+  capture: {pages: [1, 4], cue: "§3, Fig. 2 on virtual light, dome versus highlight capture, and Figs. 4–5"}
+  pillars: {pages: [4, 5], cue: "§4, PYU 7 versus PYU 8, the cage and Fig. 8's three views"}
+  marks: {pages: [5, 7], cue: "§5 and Figs. 9–14, middle-dot convention, estampages and circled PYU 8.2 strokes"}
+  coda-test: {pages: [5, 6], cue: "§5, Luce's question, Old Burmese ‘eight’ and Jingpho ‘year’"}
+  tondaw-capture: {pages: [6, 8], cue: "§6 and Figs. 15–17, curved stone and shade under the umbrella"}
+  copy-audit: {pages: [7, 8], cue: "§7 and Figs. 18–19, green/orange/red overlay, blue reading and damaged d·"}
+  reading-counts: {pages: [7, 8], cue: "§7 and Fig. 20, thirty-three finals and the two overlap counts"}
+  scope-and-credit: {pages: [7, 9], cue: "§§8–9, limits and PTM identifiers, acknowledgments and rendering glossary"}
+nodes:
+  question: {kind: question, status: posed, attribution: "Miles, Miyake, and Hill", statement: "Can interactive relighting change which apparent strokes count as evidence for Pyu transliteration?", anchors: [projects, scope-and-credit]}
+  field-roles: {kind: evidence, status: reported, attribution: "Miles, Miyake, and Hill", statement: "Miles made the image captures; Hill joined the field visit and helped shade PYU 23. Griffiths and Wheatley inventoried and transliterated with Miyake's assistance; Griffiths and Miyake converted the transliterations to XML.", anchors: [projects, tondaw-capture, scope-and-credit]}
+  relighting: {kind: warrant, status: argued, attribution: "Miles, Miyake, and Hill drawing on RTI literature", statement: "Known or sphere-calibrated light positions allow interactive comparison of surface relief; uncontrolled cast shadows, motion and curvature can compromise examination. RTI is not a metric 3D survey.", anchors: [capture, tondaw-capture, scope-and-credit]}
+  aligned-pillars: {kind: evidence, status: reported, attribution: "Miles, Miyake, and Hill", statement: "PYU 7 and 8 are close parallels with minor differences, including subscript spelling in PYU 8; the other faces are not exact translations. Restricted access to PYU 8 required sectioned capture.", anchors: [pillars]}
+  newly-visible: {kind: evidence, status: reported, attribution: "Miles, Miyake, and Hill", statement: "Two subscripts in PYU 8.2 are highlighted under diffuse gain and absent from the cited Tha Myat PYU 8 estampage; Fig. 9 illustrates placement in a different inscription, PYU 12.", anchors: [marks]}
+  old-open: {kind: hypothesis, status: rejected, attribution: "Earlier open-syllable analysis as reported by Miles, Miyake, and Hill", statement: "Pyu has no syllable-final consonants; even a visible subscript need not have coda value under this account.", anchors: [coda-test]}
+  coda-reading: {kind: claim, status: argued, attribution: "Griffiths's identification and the case report's comparative argument", statement: "If Pyu is Trans-Himalayan, cognates predict t and ṅ in the words for ‘eight’ and ‘year’; the newly read signs match. Twelve PYU 8 subscripts prompted recognition of roughly two thousand more in the corpus, as reported.", anchors: [marks, coda-test]}
+  tondaw-condition: {kind: evidence, status: reported, attribution: "Miles, Miyake, and Hill", statement: "The exposed curved PYU 23 under tree shadows needed different capture conditions and yielded useful but different-quality renders; the text's contents remain unknown.", anchors: [tondaw-capture]}
+  copied-not-carved: {kind: evidence, status: reported, attribution: "Miles, Miyake, and Hill comparing Tha Myat and Sein Win with RTI", statement: "Line 5 shows correct, shape-misidentified and apparently absent signs; one damaged d· might have been lost, unlike candidates over intact blank areas. Earlier witnesses can preserve now-lost text.", anchors: [copy-audit, reading-counts]}
+  overlaps: {kind: evidence, status: reported, attribution: "Miles, Miyake, and Hill comparing earlier readings with Griffiths et al. (2017a)", statement: "The new transliteration has 33 finals, matching 9 of 25 eye-copy and 4 of 18 Sein Win readings. These counts describe overlap between unlike witnesses, not an error rate against independently established ground truth.", anchors: [reading-counts]}
+  contribution: {kind: claim, status: argued, attribution: "Miles, Miyake, and Hill", statement: "The two cases demonstrate gains in both directions: recover readable strokes and disqualify unwarranted strokes. The images support but do not themselves supply readings, phonological values, or a full decipherment.", anchors: [marks, copy-audit, scope-and-credit]}
+steps:
+  - {id: vary-light-not-the-object, premises: [relighting, aligned-pillars], target: newly-visible, relation: supports, reading: explicit, anchors: [capture, pillars, marks], reasoning: "The sectioned captures expose detail on the very pillar represented by the older print; the other pillar supplies a spelling parallel, not a substitute image."}
+  - {id: test-function-after-identification, premises: [newly-visible], target: coda-reading, relation: supports, reading: explicit, anchors: [marks, coda-test], reasoning: "Actual strokes provide candidates; conditional comparative predictions support coda function rather than simply restating graphic placement."}
+  - {id: challenge-open-syllables, premises: [coda-reading], target: old-open, relation: challenges, reading: explicit, anchors: [coda-test], reasoning: "Matched comparative expectations make arbitrary non-coda value less plausible; the wider occurrences extend the local result."}
+  - {id: adapt-then-check-surface, premises: [relighting, tondaw-condition], target: copied-not-carved, relation: supports, reading: explicit, anchors: [tondaw-capture, copy-audit], reasoning: "A blank on surviving surface is stronger negative evidence than a blank in weathered or damaged stone."}
+  - {id: prevent-overlap-from-becoming-accuracy, premises: [copied-not-carved], target: overlaps, relation: qualifies, reading: reviewer_inference, anchors: [copy-audit, reading-counts], reasoning: "Loss and divergent witness conditions mean disagreement does not always identify the earlier reader's error."}
+  - {id: join-recovery-with-rejection, premises: [newly-visible, coda-reading, copied-not-carved, overlaps], target: contribution, relation: supports, reading: explicit, anchors: [marks, coda-test, reading-counts, scope-and-credit], reasoning: "RTI contributes when a disputed graphic decision is tied to a source and a rendering, independent of the ultimate interpretation of the whole text."}
+sequence:
+  - {anchors: [projects, capture], nodes: [question, field-roles, relighting], function: "Motivate a new witness by sparse access and explain how a repeatable light change works."}
+  - {anchors: [pillars, marks, coda-test], nodes: [aligned-pillars, newly-visible, old-open, coda-reading], function: "Introduce Kubyaukgyi and move from recording conditions to visible marks to their proposed function."}
+  - {anchors: [tondaw-capture, copy-audit, reading-counts], nodes: [tondaw-condition, copied-not-carved, overlaps], function: "Change site conditions and reverse the evidential direction, testing apparent excess as well as absence."}
+  - {anchors: [scope-and-credit], nodes: [contribution, field-roles], function: "State the demonstrated scope, distinguish a possible 3D check, and make the images traceable."}
+opening: {anchors: [projects, capture], nodes: [question, field-roles, relighting]}
+ending: {anchors: [reading-counts, scope-and-credit], nodes: [contribution, overlaps]}
+opening_to_ending: The opening frames better surface evidence as useful for a poorly documented language; the close shows recoveries and rejections, not a complete decipherment, a measured RTI accuracy or a published 3D validation.

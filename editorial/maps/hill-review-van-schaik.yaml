@@ -1,0 +1,43 @@
+version: 1
+source:
+  id: hill-review-van-schaik
+  title: "Review of Sam van Schaik, Tibet: A History"
+  authors: Nathan Hill
+  genre: Book review
+  venue: Bulletin of the School of Oriental and African Studies 75(1) (2012), 190–192
+  edition: "Local published journal excerpt; https://doi.org/10.1017/S0041977X11001108"
+  locator: pages
+  sha256: 251f07f66af8a1adf6a19946ca28ce973ac4839801020b65222ac3f17540ef6c
+review: {method: Full signed review read against printed folios, reviewer: Copilot, state: candidate for author review}
+anchors:
+  survey: {pages: [190, 191], cue: "synoptic history, survey-course scale, Pagmodru and nineteenth-century gaps"}
+  traceability: {pages: [191, 191], cue: "Turkomania, corrections to a locus classicus, uncited 783 treaty protocol"}
+  tradition: {pages: [191, 191], cue: "preface on famous events, Lhasa and Marpori, Wencheng's two marriages"}
+  mongols: {pages: [191, 191], cue: "Sakya Paṇḍita's letter, Hulegu's appanage and conversion to Islam"}
+  corrections: {pages: [191, 191], cue: "nomad origins, Tangut migration direction, Rockefeller fellows and runoff"}
+  politics: {pages: [191, 192], cue: "btsan-po, Golden Urn location, shǎoshù mínzú, Gesar and Dalai Lama identities"}
+  bibliography: {pages: [192, 192], cue: "Decleer versus Eimer, Tangut scholarship, Cuevas and Lhalungpa"}
+  verdict: {pages: [192, 192], cue: "tiny errors followed by the final verdict and Nathan Hill signature"}
+nodes:
+  success: {kind: claim, status: argued, attribution: Hill, anchors: [survey, traceability, verdict], statement: "The book succeeds as an engaging, survey-length synthesis that incorporates recent research and original findings; some gaps reflect the state of research."}
+  trail: {kind: limitation, status: argued, attribution: Hill, anchors: [traceability], statement: "Several new or intriguing observations are difficult for readers to follow up because they lack citations."}
+  legendary-policy: {kind: warrant, status: reported, attribution: van Schaik's preface as quoted by Hill, anchors: [tradition], statement: "Uncertainty about whether a famous story took place as told does not in itself warrant omitting it or relegating it to a note."}
+  wencheng-control: {kind: evidence, status: reported, attribution: Hill comparing van Schaik's account and note, anchors: [tradition], statement: "The main text features the famous marriage; the note gives Wencheng's initial marriage to the son. Elsewhere the main account rejects traditional claims about her heir and introducing Buddhism."}
+  narrative-weight: {kind: claim, status: argued, attribution: Hill, anchors: [tradition, mongols], statement: "The narrative sometimes gives an evidentially weak traditional or dramatic account too much weight, though it does not simply repeat tradition."}
+  mongol-checks: {kind: evidence, status: argued, attribution: Hill's historical counterclaims, anchors: [mongols], statement: "Neither immediate submission upon receipt of the letter nor a refused request to transfer Hulegu's appanage should be inferred; conversion to Islam belongs alongside coercion in explaining the Ilkhanate's reduced interest."}
+  factual-checks: {kind: evidence, status: argued, attribution: Hill's corrections, anchors: [corrections], statement: "Linguistic geography is not evidence for the proposed nomadic origins; Hill contests Tangut movement, corrects grant geography and recipient coverage, and distinguishes glacier melt from monsoon contributions to runoff."}
+  consequential-labels: {kind: claim, status: argued, attribution: Hill, anchors: [politics], statement: "Titles, ceremony locations, state terminology and identity labels can carry political implications; the superlative about Gesar is also inappropriate in Hill's appraisal."}
+  audit-cost: {kind: limitation, status: argued, attribution: Hill, anchors: [bibliography, verdict], statement: "The audience helps explain the mostly English bibliography but does not resolve odd source choices, unmatched citations and small editorial errors."}
+steps:
+  - {id: praise-synthesis-with-a-traceability-test, premises: [trail], target: success, relation: qualifies, reading: explicit, anchors: [survey, traceability], reasoning: "Praise for originals and synthesis survives, but missing citations reduce the reader's ability to verify particular observations."}
+  - {id: test-tradition-by-main-text-and-note, premises: [legendary-policy, wencheng-control], target: narrative-weight, relation: supports, reading: explicit, anchors: [tradition], reasoning: "The stated policy explains inclusion; comparison with the note and other main-text corrections identifies how placement weights particular versions."}
+  - {id: break-dramatic-causal-sequence, premises: [mongol-checks], target: narrative-weight, relation: supports, reading: explicit, anchors: [mongols], reasoning: "Correct chronology, test whether a triggering event occurred, and add a competing explanatory factor instead of taking the martial portrait as causal proof."}
+  - {id: keep-local-faults-separate-from-verdict, premises: [narrative-weight, factual-checks, consequential-labels, audit-cost], target: success, relation: qualifies, reading: explicit, anchors: [tradition, corrections, politics, bibliography, verdict], reasoning: "The closing verdict retains the teaching-scale achievement while allowing independent criticism of the underlying choices."}
+sequence:
+  - {anchors: [survey, traceability], nodes: [success, trail], function: "Set a genre-specific standard and move from examples of achievement to the evidence trail."}
+  - {anchors: [tradition, mongols], nodes: [legendary-policy, wencheng-control, narrative-weight, mongol-checks], function: "Separate the treatment of transmitted stories from the causal distortions of a dramatic portrait."}
+  - {anchors: [corrections, politics], nodes: [factual-checks, consequential-labels], function: "Escalate from stand-alone corrections to politically consequential representations."}
+  - {anchors: [bibliography, verdict], nodes: [audit-cost, success], function: "Audit source selection, matching references and minor errors before restoring the global endorsement."}
+opening: {anchors: [survey], nodes: [success]}
+ending: {anchors: [bibliography, verdict], nodes: [audit-cost, success]}
+opening_to_ending: "The explicit endorsement closes an appraisal of whether the book works as a synoptic history, not an argument that each narrative claim is sound."

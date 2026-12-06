@@ -1,0 +1,28 @@
+version: 1
+source:
+  id: hill-2026-e-grade-stems
+  title: Tibetan e-grade present stems
+  authors: Nathan W. Hill
+  genre: Proceedings chapter
+  venue: "Old Tibetan Studies in Honor of Tsuguhito Takeuchi and Helga Uebach (2026), local folios inferred 155–161"
+  edition: Local typeset witness without proceedings title page; separate publisher collation unavailable
+  locator: pages
+  sha256: 5ec8d095d348c79035c590a08367c9dea8bca6d1001d990d7dcfe98aa607332d
+review: {method: Read the full local typeset chapter and its folios and compare its scope with the 2025 ablaut study, reviewer: Copilot, state: candidate for author review}
+anchors:
+  traditional: {pages: [155, 156], cue: diagnosis of traditional suffix model and paradigms under different finals}
+  opacity: {pages: [156, 158], cue: consequences of Dempsey’s law and reservoirs of specialized old forms}
+  onsets: {pages: [159, 160], cue: different histories across onset classes and caution over labials}
+  return: {pages: [160, 161], cue: ranked conclusions on cause, ordering and analogical extension}
+nodes:
+  input: {kind: evidence, status: observed, attribution: Hill, anchors: [traditional, opacity], statement: "Coexisting transparent and opaque forms do not provide equivalent evidence for the older stem inventory."}
+  test: {kind: claim, status: argued, attribution: Hill, anchors: [opacity, onsets], statement: "Inherited e-grade need not coexist with the proposed reflex of d, and its onset consequences are conditioned."}
+  residue: {kind: limitation, status: unresolved, attribution: Hill, anchors: [onsets, return], statement: The cause of nasal alternation and the behavior of labials are not established by the ordering or the velar results.}
+steps:
+  - {id: date-an-unknown-factor-by-its-required-output, premises: [input, test], target: residue, relation: qualifies, reading: explicit, anchors: [opacity, return], reasoning: "Use the surviving outcome to constrain when an unexplained operation would have to occur, without naming its cause."}
+sequence:
+  - {anchors: [traditional, opacity], nodes: [input], function: Present the old account and establish which surface forms can witness inheritance.}
+  - {anchors: [onsets, return], nodes: [test, residue], function: Test distinct onset classes, then distinguish ranked findings from tentative further proposals.}
+opening: {anchors: [traditional], nodes: [input]}
+ending: {anchors: [return], nodes: [test, residue]}
+opening_to_ending: The opening question about one suffix yields several separately justified results and unresolved parts of the history.

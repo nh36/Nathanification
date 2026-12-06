@@ -1,0 +1,26 @@
+version: 1
+source:
+  id: medieval-tibeto-burman-iv
+  title: Medieval Tibeto-Burman Languages IV
+  authors: Nathan W. Hill (editor)
+  genre: Edited workshop collection
+  venue: Brill (2012)
+  edition: "Local assembled production text, MTBL complete text 157 full version; published identity https://doi.org/10.1163/9789004233454"
+  locator: pages
+  sha256: 4c81187a8ba35f3cdd2b5aa3edecb9d13b2bd1b93f0ae264a571ead43f2c0a51
+review: {method: Read the introduction and selected contribution openings and apparatus at collection scale, reviewer: Copilot, state: candidate for author review}
+anchors:
+  programme: {pages: [1, 5], cue: introduction's comparative programme and the dated Mon inscription that begins the contributions}
+  methods: {pages: [111, 172], cue: Nam decipherment and the two Pyu faces of the Myazedi inscriptions before the Tangut cluster}
+  close: {pages: [447, 480], cue: Yi textual variation and final tabulation of scribal conventions}
+nodes:
+  scope: {kind: claim, status: argued, attribution: Hill, statement: "Historical linguistics benefits from readers crossing language and disciplinary boundaries instead of limiting comparison to words or specialties.", anchors: [programme]}
+  routes: {kind: evidence, status: observed, attribution: Collection editor and contributors, statement: "The order moves through different languages, scripts and tasks without enforcing a single reconstruction.", anchors: [programme, methods, close]}
+steps:
+  - {id: vary-the-historical-question-with-the-witness, premises: [routes], target: scope, relation: supports, reading: reviewer_inference, anchors: [programme, methods, close], reasoning: Juxtapose historical, decipherment and orthographic work whose standards of evidence depend on the witnesses available to each contributor.}
+sequence:
+  - {anchors: [programme, methods], nodes: [scope, routes], function: State a common motivation and begin with different material-text cases.}
+  - {anchors: [close], nodes: [routes], function: Close through documentary comparisons rather than a single editorial verdict.}
+opening: {anchors: [programme], nodes: [scope]}
+ending: {anchors: [close], nodes: [routes]}
+opening_to_ending: An invitation to compare unfamiliar material ends with a structured means of checking a set of varied witnesses.

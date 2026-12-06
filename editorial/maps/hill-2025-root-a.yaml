@@ -1,0 +1,28 @@
+version: 1
+source:
+  id: hill-2025-root-a
+  title: Tibetan verbs with root -a-
+  authors: Nathan W. Hill
+  genre: Historical morphology chapter
+  venue: New Discoveries in Tibeto-Burman Linguistics (2025), 185–202
+  edition: Published Academia Sinica chapter PDF
+  locator: pages
+  sha256: 9bc8184eec520a9f9f5205527b70ebc7e5b4405f9b64e31d76299ef9383a34a0
+review: {method: Read the typeset chapter, four ablaut classes, derivations, closing table and appendix, reviewer: Copilot, state: candidate for author review}
+anchors:
+  setup: {pages: [185, 187], cue: synchronic orientation and problems with the inherited explanation}
+  presents: {pages: [188, 192], cue: crossed prefix and suffix predictions, leveling and specialized remnants}
+  pasts: {pages: [192, 195], cue: a-o pasts, Kurtöp, conditioned changes and competing derivations}
+  comparison: {pages: [195, 201], cue: synoptic table and comparative appendix with explicit exclusions}
+nodes:
+  present: {kind: claim, status: argued, attribution: Hill, anchors: [setup, presents], statement: "The observed prefix and suffix distributions do not identify the purported causes of the present vowel grades."}
+  self: {kind: claim, status: argued, attribution: Hill assessing his own earlier hypothesis, anchors: [pasts], statement: A derivation requiring the old pattern to be confined to the proposed environment is inadequate once older closed-syllable cases are admitted.}
+  burden: {kind: limitation, status: unresolved, attribution: Hill, anchors: [pasts, comparison], statement: "Evidence for inherited contrast does not settle the source morpheme or the derivation linking all forms."}
+steps:
+  - {id: reopen-ones-own-account-with-an-independent-comparandum, premises: [present, self], target: burden, relation: supports, reading: explicit, anchors: [pasts, comparison], reasoning: Discard the local explanation when an independent comparandum widens the set it must explain without promoting the surviving possibilities to conclusions.}
+sequence:
+  - {anchors: [setup, presents], nodes: [present], function: Compare attested grades under different affix environments after giving an invariant baseline.}
+  - {anchors: [pasts, comparison], nodes: [self, burden], function: Reopen the o-past class, test derivations and state what comparative work can retain.}
+opening: {anchors: [setup], nodes: [present]}
+ending: {anchors: [comparison], nodes: [burden]}
+opening_to_ending: Four synchronic distributions are reassessed as historical comparanda even though not all their causes can be established.

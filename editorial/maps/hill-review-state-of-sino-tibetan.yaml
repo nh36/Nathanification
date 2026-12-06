@@ -1,0 +1,50 @@
+version: 1
+source:
+  id: hill-review-state-of-sino-tibetan
+  title: The State of Sino-Tibetan
+  authors: Nathan W. Hill
+  genre: Review article
+  venue: Archiv Orientální 85(2) (2017), 305–315
+  edition: Local published journal offprint in corpus/07 final published
+  locator: pages
+  sha256: af1b341402174066fff616157a250caf15d9cfea0f5d60c610ef203a8fea133d
+review: {method: Full review with printed-page anchors and visual checks of byline, section transitions and multilingual typography, reviewer: Copilot, state: candidate for author review}
+anchors:
+  expansion: {pages: [305, 305], cue: "Second edition, new languages and n. 1 on Kham"}
+  retrieval-test: {pages: [305, 306], cue: "Hayu and Japhug success; Manange and Karbi barriers, nn. 2–3"}
+  coverage: {pages: [306, 307], cue: "Kurtöp, Sangla Kinnauri, Zaiwa and the review’s scope restriction"}
+  architecture: {pages: [307, 307], cue: "Thurgood’s agnosticism, shared innovations and Rung in the contents"}
+  sound-law: {pages: [307, 308], cue: "VanBik’s contrast and conditional Gongduk parallels, nn. 11–13"}
+  loan-control: {pages: [308, 309], cue: "Dakpa tone, Kho-Bwa ‘eight’, n. 14 and bibliography"}
+  morphology: {pages: [309, 310], cue: "LaPolla, mnam and snom, and full paradigms for ‘open’; nn. 22–27"}
+  dating-spelling: {pages: [310, 310], cue: "Źol, Mgo-log ʁɔma, dga/dgaḥ, number and n. 32"}
+  grammar-update: {pages: [310, 311], cue: "Case marking, ma, the ‘pursue’ stems, switch reference and evidentiality"}
+  textual-provenance: {pages: [311, 312], cue: "Identified Dunhuang translation, Mi la biography and Chaucer/Woolf analogy"}
+  graded-verdict: {pages: [312, 312], cue: "The two yaṅ functions, bo and the request for an example"}
+  close: {pages: [312, 312], cue: "Concluding Remarks, two kinds of supplement and n. 38"}
+  references: {pages: [312, 315], cue: References from Benedict to Zadoks}
+nodes:
+  scope: {kind: claim, status: argued, attribution: Hill, anchors: [expansion, coverage, close], statement: "The second edition tracks real advances over fourteen years, but three selected chapters receive close review rather than an audit of all 53."}
+  access: {kind: evidence, status: reported, attribution: Hill, anchors: [retrieval-test], statement: "Four chapters cite original data, and in Hill’s 2017 check two cited records could be heard; unsuccessful retrieval has different causes in the other two."}
+  category-control: {kind: limitation, status: argued, attribution: Hill, anchors: [coverage], statement: "Overlapping markers in case descriptions require distributional clarification, while declared or implied bibliographic baselines can miss existing descriptions."}
+  implicit-tree: {kind: limitation, status: argued, attribution: Hill reading Thurgood and the volume contents, anchors: [architecture], statement: "A neutral cover term or a measured discussion does not make a contents hierarchy neutral; some named groups lack explicitly adduced shared innovations."}
+  sound-correction: {kind: evidence, status: reported, attribution: Hill using VanBik and Post, anchors: [sound-law], statement: "VanBik distinguishes the reflex of *sy- from *th-; the Gongduk comparison is conditional rather than an established reconstruction."}
+  loan-rival: {kind: hypothesis, status: argued, attribution: Hill, anchors: [loan-control], statement: "Tibetan contact can reproduce subgroup-like correspondences; Kho-Bwa ‘eight’ with epenthetic -g- is compatible with a loan or a Bodish subbranch."}
+  morphology-limit: {kind: claim, status: argued, attribution: Hill drawing on Snellgrove, Jacques and his 2009 review, anchors: [morphology], statement: "Jacques supplies a sound change accounting for loss of root m- in the ‘sniff’ form, and a full opening/separating paradigm deprives present -d of its apparent diagnostic force."}
+  recoverable-controls: {kind: evidence, status: argued, attribution: Hill drawing on inscriptions, dialects, manuscripts and scholarship, anchors: [dating-spelling, grammar-update, textual-provenance], statement: "Different evidence tests the attestation date, letter functions, number, prohibitions and verb stems; recovered citations reveal that ostensibly comparable classroom examples are chronologically distant."}
+  graded-judgment: {kind: claim, status: argued, attribution: Hill, anchors: [graded-verdict, close], statement: "The ni/yaṅ discussion is valuable with a caveat, bo remains undocumented in the chapter, and the collection merits use alongside broader and more specialized resources."}
+steps:
+  - {id: follow-a-citation-to-the-recording, premises: [access], target: scope, relation: qualifies, reading: explicit, anchors: [retrieval-test, coverage], reasoning: "Separate citation, archive discoverability and successful playback before counting auditable data; a failed attempt is not proof that a recording does not exist."}
+  - {id: audit-organization-against-declared-agnosticism, premises: [implicit-tree], target: scope, relation: qualifies, reading: explicit, anchors: [architecture], reasoning: "Compare the author’s statement of uncertainty to the classification implied by the edited volume, not merely to another proposition in the chapter."}
+  - {id: require-an-innovation-that-discriminates-contact, premises: [loan-rival, sound-correction], target: implicit-tree, relation: supports, reading: reviewer_inference, anchors: [architecture, sound-law, loan-control], reasoning: "Even a correct correspondence is not proof of common descent when borrowed forms carry the same diagnostic outcome."}
+  - {id: make-the-alternative-explain-the-paradigm, premises: [morphology-limit], target: scope, relation: qualifies, reading: explicit, anchors: [morphology], reasoning: "Closer Tibetan philology changes the strength of the evidence adduced for family-level morphosyntax, not the status of every proposed morpheme."}
+  - {id: restore-source-and-date-before-pooling, premises: [recoverable-controls], target: graded-judgment, relation: supports, reading: reviewer_inference, anchors: [dating-spelling, grammar-update, textual-provenance, graded-verdict], reasoning: "Identifiable examples permit checks before a broad grammatical generalization; praise of a local analysis does not supply the missing independent example for bo."}
+sequence:
+  - {anchors: [expansion, retrieval-test, coverage], nodes: [scope, access, category-control], function: "Compare editions, try recordings instead of counting links alone, note coverage limits, then delimit three chapters."}
+  - {anchors: [architecture, sound-law, loan-control], nodes: [implicit-tree, sound-correction, loan-rival], function: "Test Thurgood’s organizational commitments, correspondence reports and evidence for subgrouping."}
+  - {anchors: [morphology], nodes: [morphology-limit], function: "Leave repeated subgrouping aside and test two concrete morphological reconstructions in LaPolla."}
+  - {anchors: [dating-spelling, grammar-update, textual-provenance, graded-verdict], nodes: [recoverable-controls, graded-judgment], function: "Check DeLancey’s examples and sources, then distinguish local insight from a novel unsupplied claim."}
+  - {anchors: [close, references], nodes: [graded-judgment, scope], function: "Recommend and supplement the expanded volume; references preserve the routes to the detailed checks."}
+opening: {anchors: [expansion, retrieval-test], nodes: [scope, access]}
+ending: {anchors: [graded-verdict, close, references], nodes: [graded-judgment, scope]}
+opening_to_ending: "Expansion and partial progress in traceability lead to a qualified recommendation with complementary resources, not to a definitive family tree or an exhaustive chapter survey."

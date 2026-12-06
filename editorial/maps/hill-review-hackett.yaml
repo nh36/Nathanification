@@ -1,0 +1,55 @@
+version: 1
+source:
+  id: hill-review-hackett
+  title: "Compte rendu de Paul G. Hackett, A Tibetan Verb Lexicon"
+  authors: Nathan W. Hill
+  genre: Review article
+  venue: Revue d’Etudes Tibétaines 6 (2004), 78–98
+  edition: Local published journal offprint in corpus/07 final published
+  locator: pages
+  sha256: 8037aba7a85f91cca853f6884b6b3a5de2b8e78e3cf7298d36e6b43c0710ef32
+review: {method: Full review with printed-page anchors and visual checks of the byline and sampled figures, reviewer: Copilot, state: candidate for author review}
+anchors:
+  mandate: {pages: [78, 79], cue: Translation automatique, Hegel, imperatives and Wilson}
+  labels: {pages: [79, 80], cue: Wilson’s and Hackett’s opposed declarations; Giraudeau and Class V}
+  tradition: {pages: [81, 82], cue: "Sanskrit first case, Inaba, Sum rtags and tha dad pa"}
+  case-count: {pages: [82, 84], cue: "la don, Tournadre and DeLancey, Mongolian comitative and Figure 1"}
+  axes: {pages: [84, 86], cue: "Participles, undefined transitivity and the shaded cell in Figure 2"}
+  lemma-audit: {pages: [86, 87], cue: Li’s preface, missing class for ’byang and transition to Figure 3}
+  reclassification: {pages: [87, 89], cue: Figures 3–4 and the three case patterns concealed in Class IV}
+  frame-test: {pages: [89, 90], cue: "Dying in hospital, the implied complement of dga’, and ’bul"}
+  provisional: {pages: [90, 91], cue: Tournadre’s strength and limits in Figure 5 and synthesis in Figure 6}
+  entry-tests: {pages: [91, 92], cue: "Conservatism, ’bab recoding, zhon and historical forms for klog and klub"}
+  ni-distribution: {pages: [92, 94], cue: "Nine cases before ni; lopsided evidence and P1287 verse"}
+  ni-variation: {pages: [94, 94], cue: "Mi la and two recensions of U rgyan pa"}
+  verdict: {pages: [94, 94], cue: Hackett on the first edition and Hill on a second}
+  apparatus: {pages: [94, 98], cue: Hoshi addendum and bibliography}
+nodes:
+  scope: {kind: question, status: argued, attribution: Hill, anchors: [mandate], statement: "What does the lexicon establish about Tibetan grammar, apart from its value for computational theory?"}
+  sample: {kind: limitation, status: argued, attribution: Hill, anchors: [mandate, entry-tests], statement: "A primarily translated Buddhist corpus is legitimate but poorly placed to settle general syntax or demonstrate imperatives; a conservative written tradition has changed."}
+  imported: {kind: hypothesis, status: reported, attribution: Hackett and Wilson as presented by Hill, anchors: [labels, tradition, case-count], statement: "An eight-case framework adapted from Tibetan grammatical tradition supplies the categories for verb frames."}
+  labels-not-analysis: {kind: warrant, status: argued, attribution: Hill drawing on Giraudeau and Verhagen, anchors: [labels, tradition], statement: "Sanskrit first case may supply an analogy through the passive, but English ‘nominative’ does not imply it; claims about the origin of the terminology also require textual proof."}
+  nine: {kind: claim, status: argued, attribution: Hill synthesizing DeLancey and Tournadre, anchors: [case-count], statement: "Distinguish form and distribution from semantic functions; count zero absolutive and associative -dang alongside separate -la, -na, terminative, -las and -nas, genitive and agentive."}
+  two-axes: {kind: claim, status: argued, attribution: Hill drawing on Tournadre, anchors: [axes], statement: "Do not use English-translated transitivity as a universal: the four combinations of valency and volition occur, and a putative voice opposition would require independent evidence."}
+  useful: {kind: claim, status: argued, attribution: Hill, anchors: [lemma-audit, provisional, verdict], statement: "The broad attempt to assign syntactic classes and to give real examples is reusable, if the frames can be recoded and checked."}
+  provenance: {kind: limitation, status: argued, attribution: Hill, anchors: [lemma-audit, entry-tests], statement: "No page or line accompanies the stock citations, stem authorities are not assigned item by item, Li excerpts Zhang, and historical variants and dedicated studies are missed."}
+  class-four: {kind: evidence, status: argued, attribution: Hill reading Wilson and Hackett, anchors: [reclassification], statement: "Class IV lumps separative, instrumental and associative frames, yet two semantically opposed subtypes share the associative frame."}
+  valency: {kind: evidence, status: argued, attribution: Hill, anchors: [frame-test], statement: "A free locative does not supply a missing actant for ‘die’; the ‘offer’ citation shows an allative recipient and no overt ergative, although the lemma is classified as ergative-absolutive."}
+  synthesis: {kind: hypothesis, status: argued, attribution: Hill, anchors: [provisional, entry-tests], statement: "A provisional lexicon can mark case patterns, valency and eventually volition, with obliques and source cases still underspecified and motion not settled."}
+  ni-evidence: {kind: evidence, status: reported, attribution: Hill using inscriptions, the Old Tibetan Chronicle and later hagiographies, anchors: [ni-distribution, ni-variation], statement: "ni co-occurs with all nine listed cases across these sources; in later witnesses the expected agent marker is sometimes absent and one passage varies by recension."}
+  ni-limit: {kind: claim, status: argued, attribution: Hill, anchors: [ni-variation], statement: "ni does not mark absolutive; these cases do not establish that it is syntactically inert or determine its full distribution."}
+steps:
+  - {id: sample-before-generalization, premises: [sample], target: scope, relation: qualifies, reading: explicit, anchors: [mandate], reasoning: "Domain selection and text type constrain claims about the language, without invalidating all syntax from translations."}
+  - {id: grant-source-analogy-without-importing-label, premises: [labels-not-analysis], target: imported, relation: qualifies, reading: explicit, anchors: [labels, tradition], reasoning: "An informative historical analogy does not make the target-language categories identical or fix modern terminology."}
+  - {id: rebuild-classes-from-distribution, premises: [nine, two-axes, class-four, valency], target: synthesis, relation: supports, reading: explicit, anchors: [case-count, axes, reclassification, frame-test, provisional], reasoning: "First replace the case diagnostics, then contrast valency and case patterns and preserve volition as an independent question."}
+  - {id: trace-entry-before-counting-confirmations, premises: [provenance], target: useful, relation: qualifies, reading: explicit, anchors: [lemma-audit, entry-tests], reasoning: "Examples and lexical codes support reuse, but appearance in two dependent books is not two attestations or a named source for a stem."}
+  - {id: reject-case-label-without-denying-syntax, premises: [ni-evidence], target: ni-limit, relation: supports, reading: explicit, anchors: [ni-distribution, ni-variation], reasoning: "Non-absolutive company rules out the exclusive marker assignment, while variable agent marking leaves an open syntactic question."}
+sequence:
+  - {anchors: [mandate, labels, tradition], nodes: [scope, sample, imported, labels-not-analysis], function: "Limit the review to grammatical contribution, then distinguish inherited analysis from its modern labels and origin story."}
+  - {anchors: [case-count, axes], nodes: [nine, two-axes], function: "Replace the case inventory and cross actancy with volition before trying to classify the lemmas."}
+  - {anchors: [lemma-audit, reclassification, frame-test, provisional], nodes: [useful, provenance, class-four, valency, synthesis], function: "Audit exemplification, regroup the available labels, and expose the two-slot defect before offering a provisional scheme."}
+  - {anchors: [entry-tests, ni-distribution, ni-variation], nodes: [sample, provenance, synthesis, ni-evidence, ni-limit], function: "Test the preface, codes and entries, ending the audit with a distributional demonstration and a qualification."}
+  - {anchors: [verdict, apparatus], nodes: [useful], function: "Return to the first-edition promise; add a later reference and bibliography rather than present a completed lexicon."}
+opening: {anchors: [mandate], nodes: [scope, sample]}
+ending: {anchors: [ni-variation, verdict, apparatus], nodes: [ni-limit, useful]}
+opening_to_ending: "The grammar-first restriction becomes a concrete proposal for a revisable lexical entry and frame inventory, while the ni audit exemplifies what the replacement still must investigate."

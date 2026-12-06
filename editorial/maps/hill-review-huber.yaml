@@ -1,0 +1,47 @@
+version: 1
+source:
+  id: hill-review-huber
+  title: Review of Toni Huber and Stuart Blackburn (eds.), Origins and Migrations in the Extended Eastern Himalayas
+  authors: Nathan W. Hill
+  genre: Book review
+  venue: Journal of the Royal Asiatic Society 25(2) (2015), 366–368
+  edition: "Local published Cambridge copy with cover (online 4 June 2014); https://doi.org/10.1017/S1356186314000261"
+  locator: pages
+  sha256: eda7e679b7c4ddd8ec4827209cb32b4f5d9a56107ae3f32ccd6e8c85a0083ed4
+review: {method: Full signed review and notes read against printed folios, reviewer: Copilot, state: candidate for author review}
+anchors:
+  benchmark: {pages: [366, 366], cue: "Indo-European serpent killing, great fame and original-language literature"}
+  ethnos: {pages: [366, 366], cue: "Burling on asking where peoples came from and Chit Hlaing on Red Karen identity"}
+  childs: {pages: [367, 367], cue: "Sama village, suggested yogin networks and the Mi la ras pa caution in note 2"}
+  huber: {pages: [367, 367], cue: "Subansiri catchment, seven causes, distances, records and interviews"}
+  texts: {pages: [367, 367], cue: "oral-literature survey and missing full originals; note 3 grants separate collections"}
+  suns: {pages: [367, 368], cue: "shooting the extra sun; Watkins' metric, grammatical and ritual comparison"}
+  post: {pages: [368, 368], cue: "van Driem contrast, unsupported proto-Tani and lingua franca, Milang/Tani lexical comparisons"}
+  charge: {pages: [368, 368], cue: "Wörter und Sachen, spheres, division of labour and warning at signature"}
+nodes:
+  standard: {kind: warrant, status: argued, attribution: Hill invoking Watkins, anchors: [benchmark, suns, charge], statement: "Comparison grounded in original traditional literature can recover relations a plot summary cannot, as Indo-European philology illustrates."}
+  no-back-projection: {kind: claim, status: argued, attribution: Burling and Chit Hlaing as credited by Hill, anchors: [ethnos], statement: "Present-day ethnonyms and group identities cannot simply be projected back; researchers can transmit their own origin assumptions to informants and identities can arise in traceable historical circumstances."}
+  shared-program: {kind: question, status: observed, attribution: Hill identifying the purpose shared by Childs and Huber, anchors: [childs, huber], statement: "What shows a migration to be a many-cause process rather than a one-off move of an entire people?"}
+  conjecture: {kind: hypothesis, status: reported, attribution: Childs as reported by Hill, anchors: [childs], statement: "Yogins' networks could transmit news of opportunities and promote migration to Sama."}
+  plausible-not-attested: {kind: limitation, status: argued, attribution: Hill, anchors: [childs], statement: "No named case ties a yogin's communication to a specific move; a later fictional courier episode attests plausibility to an audience, not a historical migration or an early attestation of Nubri."}
+  bounded-events: {kind: evidence, status: reported, attribution: Huber's case study as described and endorsed by Hill, anchors: [huber], statement: "From 1906 onward the Subansiri cases connect multiple causes to documented small, short-distance moves using written records and interviews; not all causes have the same historical depth."}
+  original-text-gap: {kind: limitation, status: argued, attribution: Hill, anchors: [texts, suns], statement: "Even detailed oral-literature chapters do not supply complete original texts enabling follow-up comparison; separate publications exist for some traditions."}
+  comparative-design: {kind: hypothesis, status: conditional, attribution: Hill, anchors: [suns], statement: "Nyishi and other versions of shooting the sun offer a comparative programme; only the full original texts would allow a test analogous to Watkins' metrical, grammatical and contextual one."}
+  substrate: {kind: hypothesis, status: reported, attribution: Post as reported by Hill, anchors: [post], statement: "Contact and substrate influence help account for the Tani/Milang data, including forms described as lacking cognates elsewhere."}
+  outside-forms: {kind: evidence, status: argued, attribution: Hill's proposed comparanda and correspondence arguments, anchors: [post], statement: "Additional possible cognates weaken the isolation diagnostic; Hill adduces recurring initial and final variation to argue for comparing the field forms while leaving the source of final variation unanswered."}
+  shared-responsibility: {kind: claim, status: argued, attribution: Hill against Post's proposed disciplinary boundary, anchors: [benchmark, texts, charge], statement: "Descriptive linguists should contribute to recording and analyzing traditional literature so that future comparison remains possible."}
+steps:
+  - {id: separate-present-identity-from-origin, premises: [no-back-projection], target: shared-program, relation: qualifies, reading: reviewer_inference, anchors: [ethnos, childs, huber], reasoning: "A modern group label is not itself evidence that the same unit migrated in the past."}
+  - {id: distinguish-network-plausibility-from-specific-migration, premises: [plausible-not-attested], target: conjecture, relation: qualifies, reading: explicit, anchors: [childs], reasoning: "The fictional courier can support historical plausibility without demonstrating a specific causal chain."}
+  - {id: compare-methods-under-shared-program, premises: [plausible-not-attested, bounded-events], target: shared-program, relation: supports, reading: explicit, anchors: [childs, huber], reasoning: "The matched goal makes the contrast between putative and documented processes legible."}
+  - {id: show-what-a-missing-original-prevents, premises: [standard, original-text-gap], target: comparative-design, relation: qualifies, reading: explicit, anchors: [texts, suns], reasoning: "An analogy to demonstrated comparisons specifies the missing tests without claiming the analogous result."}
+  - {id: test-lexical-isolation-with-comparanda, premises: [outside-forms], target: substrate, relation: challenges, reading: explicit, anchors: [post], reasoning: "Potential cognates reduce the force of lexical isolation; they do not exclude contact independently."}
+  - {id: return-comparative-ambition-to-documentation, premises: [standard, original-text-gap, comparative-design], target: shared-responsibility, relation: supports, reading: explicit, anchors: [benchmark, suns, charge], reasoning: "The precondition for the opening benchmark is the work that the closing disciplinary proposal would leave to others."}
+sequence:
+  - {anchors: [benchmark, ethnos], nodes: [standard, no-back-projection], function: "Set a comparative benchmark and show how the book avoids reifying peoples and origin stories."}
+  - {anchors: [childs, huber], nodes: [shared-program, conjecture, plausible-not-attested, bounded-events], function: "Control for the contributors' shared aim to distinguish evidenced from speculative process."}
+  - {anchors: [texts, suns], nodes: [original-text-gap, comparative-design], function: "Specify the payoff foreclosed by missing original texts."}
+  - {anchors: [post, charge], nodes: [substrate, outside-forms, shared-responsibility], function: "Move from comparative claims and methodological tensions to the division of documentary labour."}
+opening: {anchors: [benchmark, ethnos], nodes: [standard, no-back-projection]}
+ending: {anchors: [post, charge], nodes: [outside-forms, shared-responsibility]}
+opening_to_ending: "The opening contrast models what documentary philology can yield; the ending turns its prerequisites into a disciplinary responsibility, not a prehistory of the region."

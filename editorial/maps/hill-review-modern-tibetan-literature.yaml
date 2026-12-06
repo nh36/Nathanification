@@ -1,0 +1,46 @@
+version: 1
+source:
+  id: hill-review-modern-tibetan-literature
+  title: Review of Lauran R. Hartley and Patricia Schiaffini-Vedani (eds.), Modern Tibetan Literature and Social Change
+  authors: Nathan W. Hill
+  genre: Book review
+  venue: China Review International 16(2) (2009 issue date), 185–189
+  edition: "Local Project MUSE published copy, 2010 copyright and download; https://doi.org/10.1353/cri.2009.0051"
+  locator: pages
+  sha256: c5f60862ecc2bf62ed73359302c4961f3ff7c48852211169737d142b655ed432
+review: {method: Full review read against printed folios, including note and references, reviewer: Copilot, state: candidate for author review}
+anchors:
+  appraisal: {pages: [185, 185], cue: "Venturino precedent, two parts, misplaced overview, four translated contributions"}
+  disagreement: {pages: [185, 186], cue: "overviews versus single works, then Shakya and Lin on Don grub rgyal"}
+  categories: {pages: [186, 186], cue: "Shakya and Maconi on Sbrang char; Xizang wenxue versus Zangzu wenxue"}
+  tradition: {pages: [186, 187], cue: "Indic kāvya, Hartley's metaphor of doubt, missing Sanskrit term and diacritics"}
+  originals: {pages: [187, 187], cue: "French-literature analogy, Maconi's meter and Hartley's nor ’dzin"}
+  transcription: {pages: [187, 187], cue: "Germano system, Lhasa e/ä and the use of the acute accent"}
+  lookup: {pages: [187, 188], cue: "three appendices, conversion from Germano to Wylie, missing names and entries"}
+  future: {pages: [188, 188], cue: "local Tibetan criticism and omission of Bhutan, Ladakh, Baltistan, Sikkim and Nepal"}
+  neighbors: {pages: [188, 189], cue: "editors' two fronts, shared PRC nationality policy and post-Soviet comparators"}
+  note: {pages: [189, 189], cue: "note 1 on Khri Srong brtsan's title and the references"}
+nodes:
+  intervention: {kind: claim, status: argued, attribution: Hill evaluating the volume, anchors: [appraisal, disagreement, future], statement: "Not the first study, the anthology is nonetheless field-legitimizing: it makes writers, material, and competing readings available to a wider scholarly audience."}
+  interpretive-pair: {kind: evidence, status: reported, attribution: Tsering Shakya and Nancy Lin as compared by Hill, anchors: [disagreement], statement: "On two works by Don grub rgyal, Shakya sees rejection of tradition while Lin sees revitalization."}
+  boundary-question: {kind: question, status: argued, attribution: Hill extending the contributors' questions, anchors: [categories, future], statement: "What distinguishes Tibetan literature by ethnicity, language, region or institutional classification, and what do the chosen definitions exclude?"}
+  journal-practice: {kind: evidence, status: reported, attribution: Shakya and Maconi as reported by Hill, anchors: [categories], statement: "Shakya describes Sbrang char as accepting only originally Tibetan work, whereas Maconi reports Chinese translations with attribution and source details suppressed; regional and ethnic categories also differ."}
+  traditional-grounding: {kind: limitation, status: argued, attribution: Hill assessing the volume's claims and Hartley's apparatus, anchors: [tradition], statement: "Claims of kāvya influence require examples or comparison; Hartley's identification of a figure is valuable but without a cited Kāvyadarśa edition or Sanskrit equivalent is harder to verify."}
+  formal-tests: {kind: evidence, status: argued, attribution: Hill assessing Maconi and Hartley, anchors: [originals], statement: "Maconi supplies a transliterated original but would need a metric analysis to establish the meter; Hartley's translation does not itself preserve the kenning she identifies."}
+  lookup-test: {kind: evidence, status: argued, attribution: Hill checking the anthology's apparatus, anchors: [lookup], statement: "Readers must convert names from Germano to Wylie before consulting the bibliography; missing glossary and bibliography entries can stop the lookup, and even contributors report unavailable works."}
+  recoverability: {kind: claim, status: argued, attribution: Hill, anchors: [originals, transcription, lookup], statement: "Translations broaden access but rarely give readers the evidence for formal analysis; audience-adapted transcription and multi-stage lookup also impede recovery of primary sources."}
+  future-program: {kind: claim, status: argued, attribution: Hill, anchors: [future, neighbors], statement: "Build on the pioneering collection by studying identifiable Tibetan criticism, covering neglected regions, and comparing literature across shared or comparable political conditions, not only inherited binaries."}
+steps:
+  - {id: make-anthology-heterogeneity-do-interpretive-work, premises: [interpretive-pair], target: intervention, relation: supports, reading: explicit, anchors: [appraisal, disagreement], reasoning: "A shared pair of texts makes divergent readings visible; the interpretive gain is compatible with a weak division into two sections."}
+  - {id: distinguish-publishing-practice-from-definition, premises: [journal-practice], target: boundary-question, relation: motivates, reading: explicit, anchors: [categories], reasoning: "The journal reports complicate identification of the category with language of composition; the reciprocal Chinese/Tibetan boundary questions remain open."}
+  - {id: test-what-translation-permits-the-reader-to-check, premises: [traditional-grounding, formal-tests], target: recoverability, relation: supports, reading: explicit, anchors: [tradition, originals], reasoning: "Separate thematic reading from checks on figure, wording and meter; an original enables testing but does not supply the needed analysis."}
+  - {id: walk-the-reader-through-primary-source-recovery, premises: [lookup-test], target: recoverability, relation: supports, reading: explicit, anchors: [lookup], reasoning: "Following the available lookup route exposes breaks that an inventory of apparatus would miss; chapter-level references and a holdings guide address different obstacles."}
+  - {id: change-comparators-without-rejecting-the-enterprise, premises: [boundary-question], target: future-program, relation: supports, reading: explicit, anchors: [future, neighbors], reasoning: "The inclusiveness and contextualization aims can be furthered by neglected regions and by comparisons that hold some sociopolitical conditions in common."}
+sequence:
+  - {anchors: [appraisal, disagreement], nodes: [intervention, interpretive-pair], function: "Set the field-making verdict, then distinguish weak organization from the intellectual yield of juxtaposition."}
+  - {anchors: [categories], nodes: [boundary-question, journal-practice], function: "Use the Chinese-language cases to examine the boundaries applied by two chapters and multiple institutions."}
+  - {anchors: [tradition, originals, transcription, lookup], nodes: [traditional-grounding, formal-tests, lookup-test, recoverability], function: "Work from scholarly control to formal evidence and then to the practical recovery of texts."}
+  - {anchors: [future, neighbors, note], nodes: [intervention, future-program], function: "Reaffirm the achievement and turn limits of reception, geography and framing into testable directions."}
+opening: {anchors: [appraisal], nodes: [intervention]}
+ending: {anchors: [future, neighbors], nodes: [intervention, future-program]}
+opening_to_ending: "The promise of legitimizing a field is sustained, but the closing programme shows what a broader, better documented field would have to add."

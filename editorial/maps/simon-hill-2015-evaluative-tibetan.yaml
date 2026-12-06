@@ -1,0 +1,50 @@
+version: 1
+source:
+  id: simon-hill-2015-evaluative-tibetan
+  title: Tibetan
+  authors: Camille Simon and Nathan W. Hill
+  genre: Joint handbook chapter
+  venue: "Nicola Grandi and Lívia Körtvélyessy (eds.), Edinburgh Handbook of Evaluative Morphology, Edinburgh University Press (2015), 381–388"
+  edition: "tcd:226849; local scan of the printed chapter 16.6 and selected handbook reference pages; chapter opening counted as 381"
+  locator: pages
+  sha256: 927af630a32f958a414e98b6c546a372e12aa54afb70646b5a159a6137c109d1
+review: {method: Close reading of the scan using extracted text and page images, reviewer: Copilot, state: candidate for author review}
+anchors:
+  scope: {pages: [381, 381], cue: Lhasa Tibetan and evaluation by the speaker}
+  rule: {pages: [388, 388], cue: "note 2: at least two criteria"}
+  bu: {pages: [381, 382], cue: water pot and bullet}
+  tsam: {pages: [382, 382], cue: "examples (1)–(4): a bit, about ten, a look, just eaten"}
+  bdra: {pages: [382, 383], cue: "examples (5)–(6): kind of poor and kind of party"}
+  dim: {pages: [383, 383], cue: "examples (7)–(8): not very clear and half-listened"}
+  suffix: {pages: [384, 384], cue: "examples (9)–(11): too many cars, problematic, heavy"}
+  simple: {pages: [384, 385], cue: "§3.2 and examples (12)–(16): very slowly, two of them, interrogatives"}
+  complex: {pages: [385, 387], cue: "examples (17)–(20): as possible, rkyan, and excess without care"}
+  noun: {pages: [387, 387], cue: "honorific compounds: stove, clock, soap"}
+  verb: {pages: [387, 388], cue: "examples (21)–(22): honorific counterparts and separately toned gnaṅ"}
+  close: {pages: [388, 388], cue: "§5: diminutive, intensive and honorific"}
+nodes:
+  question: {kind: question, status: posed, attribution: Simon and Hill, anchors: [scope], statement: "What morphosyntactic resources express evaluative meanings in Lhasa Tibetan?"}
+  boundary: {kind: warrant, status: argued, attribution: Simon and Hill, anchors: [rule], statement: "Admission is conditioned by at least two of five diagnostics spanning phonological unity, compositionality, syntax, unexpected sound shape and independent usability."}
+  lexical: {kind: evidence, status: reported, attribution: Simon and Hill drawing on Uray, anchors: [bu], statement: "Old child-based formations show lexical semantic specialization and formal alternations; bullet provides a lower bound for past productivity, not a test of current productivity."}
+  scale: {kind: evidence, status: reported, attribution: Simon and Hill, anchors: [tsam], statement: "The attenuating suffix -tsam yields weaker adjective readings, approximation with numerals, a verbal derivative requiring a light verb, and in a distinct construction recent aspect."}
+  scopecontrast: {kind: claim, status: argued, attribution: Simon and Hill using Hoshi et al. examples, anchors: [bdra], statement: "Productive kind-of expressions have different attachment: an NP enclitic versus a genitive-linked noun construction patterned like a postposition."}
+  inventory: {kind: claim, status: argued, attribution: Simon and Hill, anchors: [dim, simple, complex], statement: "Reduplication is mainly intensive, not intrinsically so: a connective and negated repeated adjective or verb attenuate; other repeating structures range across degree, aspect, enumeration and pejorative excess."}
+  suffixes: {kind: claim, status: argued, attribution: Simon and Hill, anchors: [suffix], statement: "Productive -drag(s) can expand predicative syntax, while partly lexicalized tsha.po looks like a free adjective phonologically and like derivation syntactically and semantically."}
+  nominal: {kind: claim, status: argued, attribution: Simon and Hill drawing on DeLancey, anchors: [noun], statement: "An honorific categorizer can be added or replace a compound's first member; the loan soap dates operation of that pattern but does not establish its productivity now."}
+  verbal: {kind: claim, status: argued, attribution: Simon and Hill, anchors: [verb], statement: "Productive honorific replacement in predicate–light-verb combinations is distinct from appending separately toned gnaṅ when an honorific counterpart is unavailable."}
+  conclusion: {kind: claim, status: argued, attribution: Simon and Hill, anchors: [close], statement: "Three meanings cross-cut formal operations. Some formations also alter the distribution of their inputs, especially with verb stems."}
+steps:
+  - {id: delimit-inventory-with-converging-diagnostics, premises: [boundary], target: question, relation: qualifies, reading: explicit, anchors: [scope, rule], reasoning: The note restricts the morphological survey without treating one test as necessary.}
+  - {id: separate-attested-attachment-from-degree, premises: [scale, scopecontrast], target: conclusion, relation: supports, reading: reviewer_inference, anchors: [tsam, bdra, close], reasoning: Similar attenuating readings do not select the same syntactic host or output.}
+  - {id: separate-pattern-from-present-productivity, premises: [lexical], target: conclusion, relation: qualifies, reading: explicit, anchors: [bu, close], reasoning: A recognizable evaluative formation can outlive the mechanism that produced it.}
+  - {id: test-evaluation-against-construction, premises: [inventory, suffixes], target: conclusion, relation: supports, reading: explicit, anchors: [dim, suffix, simple, complex, close], reasoning: Contrasting examples separate default meaning from exceptional repetitions and from altered syntactic distributions.}
+  - {id: distinguish-honorific-effect-from-attachment, premises: [nominal, verbal], target: conclusion, relation: qualifies, reading: reviewer_inference, anchors: [noun, verb, close], reasoning: The summary groups mechanisms by effect; it does not cancel the local rejection of suffix status for gnaṅ.}
+sequence:
+  - {anchors: [scope], nodes: [question], function: Narrow language history and family context to evaluation in Lhasa.}
+  - {anchors: [bu, tsam, bdra, dim], nodes: [lexical, scale, scopecontrast, inventory], function: Move from fossilized diminutives to category-sensitive, productive and reduplicative constructions.}
+  - {anchors: [suffix, simple, complex], nodes: [suffixes, inventory], function: Set productivity and category effects beside the dominant intensive and related uses of repetition.}
+  - {anchors: [noun, verb], nodes: [nominal, verbal], function: Separate nominal categorization, verbal replacement and serialization.}
+  - {anchors: [close, rule], nodes: [conclusion, boundary], function: Cross-classify the examples, then supply source and diagnostic notes.}
+opening: {anchors: [scope], nodes: [question]}
+ending: {anchors: [close, rule], nodes: [conclusion, boundary]}
+opening_to_ending: "The three-way semantic programme becomes a qualified cross-classification; its closing emphasis on syntactic effects is more specific than the opening inventory."

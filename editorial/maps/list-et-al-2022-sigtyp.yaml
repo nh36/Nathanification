@@ -1,0 +1,49 @@
+version: 1
+source:
+  id: list-et-al-2022-sigtyp
+  title: The SIGTYP 2022 Shared Task on the Prediction of Cognate Reflexes
+  authors: Johann-Mattis List, Ekaterina Vylomova, Robert Forkel, Nathan W. Hill, and Ryan D. Cotterell
+  genre: Joint proceedings paper
+  venue: "Proceedings of the 4th Workshop on Computational Typology and Multilingual NLP (SIGTYP 2022), 52–62; doi:10.18653/v1/2022.sigtyp-1.7"
+  edition: "tcd:244738 (also soas:419614); local ACL proceedings PDF, corpus/07 final published/List et al 2022 sigtyp.pdf; printed pages 52–62"
+  locator: pages
+  sha256: f15840345a791ec55df9649e4374d0711e26ffa8f0ec1fc9ed88f2df3e079ec2
+review: {method: Close reading of local proceedings PDF with layout extraction and visual checks of figure and tables, reviewer: Copilot, state: candidate for author review}
+anchors:
+  task: {pages: [52, 53], cue: "§1.1 and Table 2, BELLY, English bouk and an artificially deleted answer"}
+  obstacles: {pages: [53, 54], cue: "§§1.2–1.3, previous work, tand/tooth and sparse overlapping reflexes"}
+  data: {pages: [53, 54], cue: "Table 1 and §2.1, Lexibank, starred inferred cognates and treatment of singletons"}
+  withholding: {pages: [54, 55], cue: "§2.1, five test fractions and each test cognate set yielding n masked cases"}
+  metrics: {pages: [55, 55], cue: "§2.2.1, alignment-normalized distance, abbc versus 1223, and BLEU"}
+  baselines: {pages: [55, 56], cue: "§2.2.2 and Fig. 1, cenāre/cenar, CorPaR/SVM and four stages"}
+  entrants: {pages: [56, 57], cue: "§3, Julia, Neighbor Transformer, image inpainting, Leipzig and ExtAlign-RF"}
+  scores: {pages: [57, 59], cue: "Table 3 and Fig. 2, I1 and the metric-specific Julia result"}
+  ranks: {pages: [58, 58], cue: "Table 4, exclusions and equally weighted average ranks"}
+  implications: {pages: [58, 59], cue: "§5, Grimm/Rask and reuse; acknowledgements and Supplementary Material"}
+nodes:
+  question: {kind: question, status: posed, attribution: SIGTYP paper coauthors, statement: "How well can systems predict a missing phonetic reflex given other members of its cognate set?", anchors: [task]}
+  unattested: {kind: limitation, status: argued, attribution: SIGTYP paper coauthors, statement: "Genuinely lost forms cannot be directly scored; supervised ancestral reconstruction is a special target, not what the generic test establishes.", anchors: [task]}
+  conditional-mapping: {kind: warrant, status: argued, attribution: SIGTYP paper coauthors drawing on historical linguistics, statement: "The Dutch n with no English counterpart illustrates the need for conditioning context; missing and irregular reflexes limit the available evidence.", anchors: [obstacles, implications]}
+  components: {kind: evidence, status: reported, attribution: SIGTYP paper coauthors, statement: "The 10 training and 10 surprise datasets have standardized lexical representations. Expert cognate sets and explicitly marked automated partial-cognate groupings are distinct inputs; singleton sets are excluded.", anchors: [data]}
+  evaluation-design: {kind: warrant, status: argued, attribution: SIGTYP paper coauthors, statement: "Across 10–50% test partitions, mask one member at a time in each test cognate set and compare each prediction with the withheld attested reference.", anchors: [task, withholding]}
+  score-meaning: {kind: warrant, status: argued, attribution: SIGTYP paper coauthors drawing on Levenshtein, List, Amigó et al. and Papineni et al., statement: "ED and its alignment-length-normalized variant measure surface costs; B-Cubed measures agreement of segment patterns even under consistent relabeling; adjusted BLEU adds an overlap view.", anchors: [metrics]}
+  baseline-control: {kind: evidence, status: reported, attribution: "SIGTYP paper coauthors, adapting List, Hill and Forkel (2022b)", statement: "Shared align/trim/enrich/classify pipeline supplies CorPaR and SVM baselines; trimming merges all-witness gap columns and is specific to training.", anchors: [baselines]}
+  compared-systems: {kind: evidence, status: reported, attribution: "Jäger; Kirov, Sproat and Gutkin; Celano; Tresoldi, reported by the SIGTYP coauthors", statement: "Entrants use distinct packages of decisions: Bayesian phylogeny, augmented neighbor models, unaugmented convolutional inpainting, pairwise Transformer predictions, and alignment with random forest.", anchors: [entrants]}
+  i1-result: {kind: evidence, status: reported, attribution: SIGTYP paper coauthors, statement: "I1 leads in all reported score-by-fraction cells except the 50% B-Cubed cell, where Julia scores 0.6193 versus I1's 0.6050; I1 remains better at that fraction on ED, NED and BLEU.", anchors: [scores]}
+  aggregate: {kind: evidence, status: reported, attribution: SIGTYP paper coauthors, statement: "I1 ranks first overall (1.1 ± 0.3). Rank averaging gives NED, B-Cubed and BLEU equal weight across five fractions, excludes redundant ED, and leaves out the 10%-only N2.", anchors: [ranks]}
+  scoped-utility: {kind: claim, status: argued, attribution: SIGTYP paper coauthors, statement: "Benchmark results support practical computer assistance with human correction; they do not establish a generally best architecture, recovery of unattested forms, or independent replicability of all entrants.", anchors: [scores, ranks, implications, entrants]}
+  credit: {kind: limitation, status: observed, attribution: Reviewer reading of the byline, Table 1, citations and acknowledgements, statement: "Hill is a report coauthor, coauthor of a benchmark data source with Gong, and coauthor of a cited baseline-framework paper. The report does not allocate individual organizer work or assign entrants' models to Hill.", anchors: [task, data, baselines, entrants, implications]}
+steps:
+  - {id: substitute-checkable-mask-for-loss, premises: [unattested, components], target: evaluation-design, relation: motivates, reading: explicit, anchors: [task, data, withholding], reasoning: "Deletion substitutes a known reference for genuinely missing evidence but preserves dependence on available cognates."}
+  - {id: put-conditioning-into-baseline, premises: [conditional-mapping], target: baseline-control, relation: motivates, reading: reviewer_inference, anchors: [obstacles, baselines], reasoning: "Alignment enrichment gives the baseline access to phonetic environments that pairwise segment lookup misses."}
+  - {id: score-package-not-component, premises: [evaluation-design, score-meaning, baseline-control, compared-systems], target: i1-result, relation: supports, reading: reviewer_inference, anchors: [withholding, metrics, entrants, scores], reasoning: "A shared benchmark adjudicates complete systems; the submission differences are not a factorial ablation."}
+  - {id: average-only-comparable-ranks, premises: [i1-result, score-meaning], target: aggregate, relation: supports, reading: explicit, anchors: [scores, ranks], reasoning: "Equal weighting is a scoring choice, and not every score or variant qualifies for the aggregate."}
+  - {id: preserve-one-dissenting-metric, premises: [score-meaning, i1-result, aggregate, unattested], target: scoped-utility, relation: supports, reading: explicit, anchors: [metrics, scores, ranks, implications], reasoning: "Useful predictions and an overall winner coexist with systematicity wins for a different method and retained uncertainty about real missing forms."}
+sequence:
+  - {anchors: [task, obstacles], nodes: [question, unattested, conditional-mapping], function: "Use a concrete historical vacancy to pose prediction and then explain why the scored substitute is necessary."}
+  - {anchors: [data, withholding, metrics], nodes: [components, evaluation-design, score-meaning], function: "Define data provenance, hidden targets and distinct criteria before comparing systems."}
+  - {anchors: [baselines, entrants], nodes: [baseline-control, compared-systems], function: "Describe reference workflows and attribute entrants' decisions to their developers."}
+  - {anchors: [scores, ranks, implications], nodes: [i1-result, aggregate, scoped-utility, credit], function: "Show split-level results and metric reversals before aggregating and proposing uses."}
+opening: {anchors: [task, obstacles], nodes: [question, unattested]}
+ending: {anchors: [scores, ranks, implications], nodes: [i1-result, aggregate, scoped-utility]}
+opening_to_ending: The abstract's broad winner survives aggregation; the scored results qualify that lead with one explicit metric-by-split exception, and the discussion describes practical prospects rather than a field validation.

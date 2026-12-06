@@ -1,0 +1,27 @@
+version: 1
+source:
+  id: hill-2006-chronicle-translation
+  title: "The Old Tibetan Chronicle: Chapter I"
+  authors: Anonymous (source); Nathan W. Hill (translator)
+  genre: Annotated scholarly translation
+  venue: Revue d’Etudes Tibétaines 10 (2006), 89–101
+  edition: Local published journal extract
+  locator: pages
+  sha256: 5f6f1dd09674897c609821b5af96dfb850862d9ea915847be3815b7b9528bb97
+review: {method: Read the published translation and check paragraph and annotation loci, reviewer: Copilot, state: candidate for author review}
+anchors:
+  mandate: {pages: [89, 90], cue: preliminary status, base text, transliteration and repeated dialogue}
+  adjudicate: {pages: [93, 97], cue: alternatives with particular lexical and grammatical advantages and omissions}
+  close: {pages: [98, 101], cue: final song and references without a synthetic historical conclusion}
+nodes:
+  witness: {kind: claim, status: conditional, attribution: Hill, anchors: [mandate], statement: "The translation offers a publicly interpretable provisional reading against an identified base text rather than a history of the narrated events."}
+  compare: {kind: evidence, status: observed, attribution: Hill, anchors: [adjudicate], statement: "Rival translations can preserve a local opposition or narrative sense while failing to account for an individual expression."}
+  limit: {kind: limitation, status: unresolved, attribution: Hill, anchors: [adjudicate, close], statement: "A readable English text does not settle all its alternatives; unusual forms and disputed interpretations remain in the notes."}
+steps:
+  - {id: credit-a-rival-rendering-without-suppressing-an-unread-word, premises: [witness, compare], target: limit, relation: supports, reading: reviewer_inference, anchors: [adjudicate], reasoning: Credit a translation for the evidence it handles but ask independently which words or contrasts each rendering leaves out.}
+sequence:
+  - {anchors: [mandate], nodes: [witness], function: Declare scope and conventions then follow the source text in manuscript line order.}
+  - {anchors: [adjudicate, close], nodes: [compare, limit], function: Keep competing interpretations adjacent to English choices and close with the inherited narrative and references.}
+opening: {anchors: [mandate], nodes: [witness]}
+ending: {anchors: [close], nodes: [limit]}
+opening_to_ending: The preamble's invitation to revisit difficult readings is met by a continuous rendering layered with checkable uncertainty rather than a definitive historical account.

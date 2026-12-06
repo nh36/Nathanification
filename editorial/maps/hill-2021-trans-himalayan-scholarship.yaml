@@ -1,0 +1,64 @@
+version: 1
+source:
+  id: hill-2021-trans-himalayan-scholarship
+  title: Scholarship on Trans-Himalayan (Tibeto-Burman) languages of South East Asia
+  authors: Nathan W. Hill
+  genre: Sole-authored handbook chapter
+  venue: "Paul Sidwell and Mathias Jenny (eds.), The Languages and Linguistics of Mainland Southeast Asia, De Gruyter Mouton (2021), 111–138"
+  edition: "tcd:233255; local publisher-layout offprint with volume preliminaries; chapter 111–137 plus blank terminal page; https://doi.org/10.1515/9783110558142-007"
+  locator: pages
+  sha256: 09afb0e91dc4127656eb69488259e9bd19fb76340d35be4d000633101bf738fc
+review: {method: Close reading of chapter and selected rendered apparatus, reviewer: Copilot, state: candidate for author review}
+anchors:
+  scope: {pages: [111, 111], cue: Myanmar and Thailand and the inclusion of some China-only subbranches}
+  profile: {pages: [111, 112], cue: Meillet, Rgyalrongic and the south-east typological gradient}
+  records: {pages: [112, 113], cue: Bailang delegation, Huáyí yìyǔ, colonial work, surveys and community texts}
+  test: {pages: [113, 113], cue: Nishida, tonal splits, and Arakanese r-}
+  morphology: {pages: [113, 114], cue: Japhug fall and bring down, LaPolla and DeLancey}
+  syntax: {pages: [114, 115], cue: Kuki-Chin verb stems, clause chaining and Tibetan switch reference}
+  technology: {pages: [115, 115], cue: automatic transcription, NLP and cognate detection}
+  tree: {pages: [115, 116], cue: subgroup caveat, figure 1 and Tangut comparisons}
+  naic: {pages: [116, 118], cue: Naic and Ersuic trees, preliminary reconstructions, new Tosu materials}
+  qiangic: {pages: [118, 119], cue: Qiangic sources, Tangut and Rgyalrongic figure 4}
+  burmish: {pages: [119, 121], cue: six/frighten, chicken/mouse, Hpun, Myazedi and reconstruction limitations}
+  loloish: {pages: [121, 122], cue: figure 6, Yi and Bradley's reconstruction}
+  chin: {pages: [123, 125], cue: Peterson's classification, northern rimes and southern onsets, figure 7}
+  karen: {pages: [124, 125], cue: omitted tree, Pa-o and Haudricourt's successive reconstructions}
+  sal: {pages: [125, 126], cue: shared sun and Jingpho-Luish}
+  nungish: {pages: [126, 126], cue: Trung deposit and no Proto-Nungish reconstruction}
+  mruic: {pages: [126, 127], cue: Mru finals and numerals three to nine}
+  fragments: {pages: [127, 128], cue: Bailang heaven, Tibetan tiger, Pyu inscriptions}
+  close: {pages: [128, 128], cue: Bailang and Pyu pronouns versus Olekha and Puxi Qiang}
+nodes:
+  question: {kind: question, status: posed, attribution: Hill, anchors: [scope], statement: "What has the scholarship established or made possible for regional Trans-Himalayan branches under a geographic selection rule?"}
+  history: {kind: hypothesis, status: conditional, attribution: Hill responding to Meillet and LaPolla, anchors: [profile], statement: "Comparative work is possible despite typological convergence; Hill favors ancestral complexity and repeated loss, and offers a broad homeland and relative dispersal reading, not a precise migration itinerary."}
+  archive: {kind: evidence, status: reported, attribution: Hill, anchors: [records], statement: "Diplomacy, colonial and missionary work, state surveys, academic documentation and community texts produced materially different records and gaps."}
+  diagnostics: {kind: warrant, status: argued, attribution: Hill with examples from multiple researchers, anchors: [test], statement: "Test a group-defining innovation by environment, distribution and relative chronology; some misleading similarities have wider areal coverage or arose separately."}
+  inflection: {kind: claim, status: argued, attribution: Hill reporting Jacques, LaPolla and DeLancey, anchors: [morphology], statement: "Jacques redirects a familiar causative comparison to anticausative evidence; agreement gain versus loss is a distinct live dispute best advanced with subbranch work."}
+  prospects: {kind: limitation, status: argued, attribution: Hill, anchors: [syntax, technology], statement: "Few connected texts and uncertain comparative-syntax methodology restrict inference; possible Kuki-Chin and clause-chaining inquiries and computational assistance are prospects, not completed results."}
+  itinerary: {kind: warrant, status: argued, attribution: Hill, anchors: [tree], statement: "The genealogical survey uses trees to organize access though strong shared-innovation justifications are scarce; trees do not constitute proof of the affiliations they depict."}
+  qiang: {kind: evidence, status: reported, attribution: Hill reporting Jacques, Gong, Sims, Yu, Lai and others, anchors: [tree, naic, qiangic], statement: "Burmo-Qiangic brings proposed grouping features together with uneven documentation; Tangut offers productive testing, while Naish and Ersuic results remain preliminary or data-limited."}
+  burmish: {kind: claim, status: argued, attribution: Hill revising his own Maruic assessment, anchors: [burmish], statement: "The Burmic merger and chicken/mouse contrasts give more specific classification evidence than shared retention; the broader reconstruction still needs better historical and full-word input."}
+  loloish: {kind: limitation, status: argued, attribution: Hill reporting Bradley and Gerner among others, anchors: [loloish], statement: "State nationality, language classification, scope of documentation and the predictive quality of reconstructions do not coincide."}
+  chin: {kind: evidence, status: reported, attribution: Hill reporting Peterson and others, anchors: [chin], statement: "The northern versus southern evidence is asymmetric; a northern sound change may reflect diffusion, and predominantly northern data bias existing reconstructions."}
+  karen: {kind: evidence, status: reported, attribution: Hill reporting Haudricourt, Manson, Kato and others, anchors: [karen], statement: "Karen shows how new varieties and tonal correspondences improve reconstruction; no current tree is offered in advance of Solnit's work."}
+  gaps: {kind: evidence, status: reported, attribution: Hill including proposals of his own for Mru, anchors: [sal, nungish, mruic], statement: "Closer Luish documentation helps situate Jingpho; Nungish lacks a reconstruction; specific tests of Mru finals and numerals do not yet deliver a branch-wide history."}
+  loloish_bailang: {kind: hypothesis, status: reported, attribution: Coblin and Beckwith as reported by Hill, anchors: [fragments], statement: "Bailang can be assigned specifically to Loloish."}
+  lexical_test: {kind: evidence, status: argued, attribution: Hill, anchors: [fragments], statement: "Bailang etyma establish wider family comparisons more securely than branch placement; even the candidate Burmo-Qiangic heaven has comparanda outside that group."}
+  pronouns: {kind: evidence, status: reported, attribution: Hill comparing Van Bik's Kuki-Chin discussion, anchors: [close], statement: "The Bailang and Pyu first-person forms invite comparison with Kuki-Chin, but first persons of comparable shape occur also in Olekha and Puxi Qiang."}
+  fragments: {kind: claim, status: argued, attribution: Hill responding to Coblin, Beckwith and Van Bik, anchors: [fragments, close], statement: "Bailang and Pyu invite historical comparison but neither common family etyma nor the shared-looking pronoun uniquely places them within a subgroup."}
+steps:
+  - {id: do-not-subgroup-on-a-shared-outcome, premises: [diagnostics, inflection], target: history, relation: qualifies, reading: reviewer_inference, anchors: [profile, test, morphology], reasoning: Regional similarities and derivational patterns require historically differentiated tests before they can bear on common inheritance.}
+  - {id: diagnose-availability-before-synthesizing, premises: [archive], target: prospects, relation: motivates, reading: explicit, anchors: [records, syntax, technology], reasoning: Different incentives for producing resources leave different gaps; continuous texts matter for syntactic comparison.}
+  - {id: orient-without-certifying-the-tree, premises: [diagnostics, qiang, burmish, loloish, chin, karen, gaps], target: itinerary, relation: qualifies, reading: reviewer_inference, anchors: [test, tree, burmish, loloish, chin, karen, nungish], reasoning: Branch tours exhibit why a survey's hierarchy cannot be read as giving evidentially equivalent links.}
+  - {id: test-extant-fragment-vocabulary-against-wider-family, premises: [lexical_test], target: loloish_bailang, relation: challenges, reading: explicit, anchors: [fragments], reasoning: Shared inheritances and nonexclusive matches do not identify a specific node; the challenge is to evidential sufficiency rather than possibility.}
+  - {id: require-a-diagnostic-not-only-a-cognate, premises: [diagnostics, lexical_test, pronouns], target: fragments, relation: supports, reading: reviewer_inference, anchors: [test, fragments, close], reasoning: The same demand for discrimination applies when wide distribution weakens a lexical candidate and when fragmentary evidence excludes exhaustive testing.}
+sequence:
+  - {anchors: [scope, profile], nodes: [question, history], function: Select the regional sample, then place the typological gradient in historical perspective.}
+  - {anchors: [records, test, morphology, syntax, technology], nodes: [archive, diagnostics, inflection, prospects], function: Explain evidence availability, test recurrent methodological pitfalls and identify avenues for progress.}
+  - {anchors: [tree, naic, qiangic, burmish, loloish], nodes: [itinerary, qiang, burmish, loloish], function: Offer a qualified tree-based itinerary and demonstrate differing research states within Burmo-Qiangic.}
+  - {anchors: [chin, karen, sal, nungish, mruic], nodes: [chin, karen, gaps], function: Survey other branches and identify usable resources and missing discriminators.}
+  - {anchors: [fragments, close], nodes: [loloish_bailang, lexical_test, pronouns, fragments], function: Return to historical written remains and close by testing, rather than endorsing, a shared pronoun comparison.}
+opening: {anchors: [scope, profile], nodes: [question, history]}
+ending: {anchors: [fragments, close], nodes: [pronouns, fragments]}
+opening_to_ending: "The geographic and historical orientation delivers a route through scholarship, not a final tree or a migration reconstruction; the last counterexamples make the distinction operational."
