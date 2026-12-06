@@ -1,6 +1,6 @@
 # Latin h- and Tibetan འ ḥ
 
-[Map and edition pin](../maps/hill-latin-h.yaml) · [Register](../catalog/coverage.tsv)
+[Map and edition pin](../maps/hill-latin-h.yaml) · [Version 2 reading](hill-latin-h-prose.md) · [Register](../catalog/coverage.tsv)
 
 Nathan W. Hill, *Language and Linguistics* 26(4), 622–631 (2025), [DOI](https://doi.org/10.1075/lali.00247.hil). This is the separately mapped **journal reply**, not Hill's [2016 refutation of Song](hill-2016-stop-coda.md). The advance PDF itself is headed “reply”; the reading uses its [1]–[9] folios, not the separately held issue PDF. The SHA-256 is `32774b7b058834f7aa728881de1c7794c2db5b663baf0f49facc84482524ac1e`. The text is legible; consult the page rather than the flattened text layer for stacked graphemes and the hooked form. No page concordance or revision claim is made.
 

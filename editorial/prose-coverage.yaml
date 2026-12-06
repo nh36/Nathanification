@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-latin-h
-  witness: corpus/06 work published/2025 Latin h/Latin h/lali.00247.hil.pdf
-  sha256: 32774b7b058834f7aa728881de1c7794c2db5b663baf0f49facc84482524ac1e
-  locus: Advance-layout folios [1]–[9], not the issue pagination.
-  remaining: Trace what the reply grants in the Latin analogy, what evidence changes for Tibetan, and how the choice of register affects the critique.
+  map: hill-mongolian-indirect
+  witness: corpus/07 final published/Hill ar 2013 Mong indirect.pdf
+  sha256: f2b4be5723cadc3bd525ca02fdcf3873c8ffe79b9645fcfab30b76ca92137785
+  locus: Printed pp. 11–18, excluding the JSTOR cover.
+  remaining: Read the diagnostic ordering, example-to-classification transitions, and limits on typological comparison.
 records:
+  hill-latin-h:
+    status: substantially complete
+    reading: dossiers/hill-latin-h-prose.md
+    sha256: 32774b7b058834f7aa728881de1c7794c2db5b663baf0f49facc84482524ac1e
   hill-lai-2021-bcl-forum:
     status: substantially complete
     reading: dossiers/hill-lai-2021-bcl-forum-prose.md
