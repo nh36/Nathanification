@@ -1,6 +1,6 @@
 # Introduction to Medieval Tibeto-Burman Languages IV
 
-[Map](../maps/hill-2012-medieval-introduction.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2012-medieval-introduction.yaml) · [Version 2 reading](hill-2012-medieval-introduction-prose.md) · [Precedents](../precedents.yaml)
 
 Hill is the sole signed author on p. 1 of the assembled local production text and the volume editor in the 2012 Brill record. The TCD and SOAS records identify the same pp. 1–4 chapter. The exact assembled witness lacks publisher front matter; do not infer that the complete text or pagination beyond this chapter is identical to the published book.
 

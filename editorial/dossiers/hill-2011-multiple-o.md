@@ -1,6 +1,6 @@
 # Multiple Origins of Tibetan o
 
-[Map and edition pin](../maps/hill-2011-multiple-o.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2011-multiple-o.yaml) · [Version 2 reading](hill-2011-multiple-o-prose.md) · [Precedents](../precedents.yaml)
 
 The edition is the pinned journal PDF of *Language and Linguistics* 12(3), 707–721 (2011). The published-folder scan is a second witness, not the hash used here. The comparison uses a then-current Baxter–Sagart reconstruction; n. 4 identifies the reporting and notation choices. A Chinese entry records the character, Middle Chinese reading, proposed Old Chinese reconstruction and reference number. Those fields make changes to the reconstructed column auditable rather than treating it as another transcription.
 
