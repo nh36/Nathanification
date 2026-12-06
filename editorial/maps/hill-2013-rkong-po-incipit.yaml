@@ -1,0 +1,45 @@
+version: 1
+source:
+  id: hill-2013-rkong-po-incipit
+  title: A new interpretation of the mythological incipit of the Rkong po inscription
+  authors: Nathan W. Hill
+  genre: Sole-authored research chapter
+  venue: Tibetan Inscriptions, ed. Kurt Tropper and Cristina Scherrer-Schaub, Brill, 171–182 (2013)
+  edition: Local scan of published chapter with volume front matter; DOI 10.1163/9789004252417_006
+  locator: pages
+  sha256: de275b74d91aecb7bcf2f23dca29382eeb0ea197ec3aa42715da5fd7226626c1
+review: {method: Reading of the printed scan with local extraction and visual spot-checks, reviewer: Copilot, state: candidate for author review}
+anchors:
+  petition: {pages: [171, 172], cue: Opening inscription lines and the request prompted by revenue officers}
+  rival-translations: {pages: [173, 176], cue: The translations of the disputed passage and the alternatives for the descent}
+  three-topics: {pages: [176, 177], cue: Three topic phrases and the descent formula repeated from the dynastic prologue}
+  tax-relief: {pages: [177, 177], cue: Rhetorical function of the prologue to the request for tax relief}
+  chronicle: {pages: [177, 178], cue: PT 1287 line 51 and the reversal of the brothers' seniority}
+  rection: {pages: [178, 179], cue: PT 1286 and PT 1068 alongside the Annals construction with an implicit male participant}
+  parse: {pages: [179, 179], cue: Kar po as agent of bgyid and the consequence of taking sku bla de mo as one phrase}
+  ritual-role: {pages: [179, 180], cue: Karmay's ritual parallel followed by the Lahul and Ladakh comparisons}
+  recapitulation: {pages: [180, 181], cue: Three philological conclusions and the host's risk in serving the brothers' sku bla}
+nodes:
+  identity: {kind: hypothesis, status: reported, attribution: Earlier interpreters as surveyed by Hill, statement: Most earlier interpreters identify Kar po as Nya khyi; their translations and explanations of his descent are not uniform., anchors: [rival-translations]}
+  form: {kind: evidence, status: observed, attribution: Hill, statement: Sha khyi and Nya khyi are distinguished in the damaged passage and Kar po has a further topic phrase and a descent description echoing the opening., anchors: [petition, three-topics]}
+  three-figures: {kind: claim, status: argued, attribution: Hill, statement: The Kar po is a third figure and has his own heavenly descent within the inscription's narrative., anchors: [three-topics, recapitulation]}
+  rival-witness: {kind: evidence, status: observed, attribution: Hill's comparison with PT 1287, statement: The Chronicle explicitly equates Nya khyi with Kar po but reverses the brothers' seniority relative to the inscription., anchors: [chronicle]}
+  rhetoric: {kind: claim, status: argued, attribution: Hill, statement: An independently legitimate host who helps the brothers and accepts their dynasty as overlord makes ancestral aid and loyalty meaningful grounds for relief., anchors: [petition, tax-relief]}
+  constructions: {kind: evidence, status: observed, attribution: Hill, statement: The lexical comparisons attest several arrangements of the participants of bshos but not directly the male absolutive and female associative rection required by Uebach's reading., anchors: [rection]}
+  two-referents: {kind: claim, status: argued, attribution: Hill building on Uebach, statement: Read bgyid as a verb and construe sku bla and De mo as separate noun phrases; the proposed bshos rection is plausible but not directly confirmed., anchors: [rection, parse]}
+  office-parallels: {kind: evidence, status: reported, attribution: Karmay and the ethnographic accounts discussed by Hill, statement: The ritual text distinguishes the god from its owner; the Lahul and Ladakh comparisons document a human office connected to the cult of a deity., anchors: [ritual-role]}
+  ritual-owner: {kind: claim, status: argued, attribution: Hill drawing on Karmay and ethnographic descriptions, statement: Kar po acts as lord of the god; reading bdag as the lord in the risk clause changes the emphasis rather than who risks his life., anchors: [ritual-role, recapitulation]}
+steps:
+  - {id: distinguish-topics-and-descents, premises: [form], target: three-figures, relation: supports, reading: explicit, anchors: [three-topics], reasoning: The several topic phrases and nearby divine-descent formula favor a new actor over geographical or metaphorical interpretations designed to retain the identification.}
+  - {id: compare-witness-without-harmonizing, premises: [rival-witness], target: identity, relation: qualifies, reading: explicit, anchors: [chronicle], reasoning: The Chronicle explains the attraction of the identification but its reversal of seniority shows it cannot dictate the inscription's reading.}
+  - {id: recover-point-of-petition, premises: [three-figures], target: rhetoric, relation: supports, reading: explicit, anchors: [tax-relief], reasoning: Distinguishing the host from his guests explains what the narrative contributes to the petition beyond dynastic family loyalty.}
+  - {id: prefer-without-direct-attestation, premises: [constructions], target: two-referents, relation: supports, reading: explicit, anchors: [rection, parse], reasoning: Related rections make the missing construction inferable; the single-phrase account still owes a coherent assignment of the participants of bshos.}
+  - {id: separate-host-from-ritual-parse, premises: [three-figures], target: two-referents, relation: motivates, reading: explicit, anchors: [rection], reasoning: The revised cast reopens the clause without itself establishing the rection or separating the divine referents.}
+  - {id: identify-the-ritual-office, premises: [office-parallels], target: ritual-owner, relation: supports, reading: explicit, anchors: [ritual-role], reasoning: Comparable uses of lha bdag motivate the office reading without demonstrating historical continuity of the practices.}
+sequence:
+  - {anchors: [petition, rival-translations], nodes: [identity, form], function: Present the whole petition and an interpreted translation before narrowing to competing renderings of the incipit.}
+  - {anchors: [three-topics, tax-relief, chronicle], nodes: [three-figures, rhetoric, rival-witness], function: Argue for three figures from the local wording and petition, then test the superficially adverse Chronicle parallel.}
+  - {anchors: [rection, parse, ritual-role, recapitulation], nodes: [constructions, two-referents, office-parallels, ritual-owner], function: Reassign the grammatical participants, identify the ritual office and retell the story with the reassigned roles.}
+opening: {anchors: [petition], nodes: [identity, form]}
+ending: {anchors: [recapitulation], nodes: [three-figures, two-referents, ritual-owner]}
+opening_to_ending: The revised cast and ritual roles explain the petition's incipit without establishing the myth as political history or making the exact bshos rection directly attested.

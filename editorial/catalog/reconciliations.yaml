@@ -1,4 +1,33 @@
 # A work gets a stable ID. Each institutional record is assigned once.
+tcd:226853:
+  records: ['tcd:226853', 'soas:421016']
+  verified: true
+  authors: Thomas Owen-Smith and Nathan W. Hill
+  title: Introduction to Trans-Himalayan Linguistics
+  source_state: usable
+  note: Trans-Himalayan Linguistics, 1–10; the local De Gruyter edition and chapter byline support the 2014 print date; the Trinity profile gives 2013.
+tcd:223002:
+  records: ['tcd:223002', 'soas:330500']
+  verified: true
+  authors: Kazushi Iwao, Nathan W. Hill and Tsuguhito Takeuchi
+  genre: critical edition
+  source_state: usable
+  map: old-tibetan-inscriptions
+  note: Old Tibetan Documents Online Monograph Series II, ILCAA (Tokyo, 2009). Title page identifies the editors and separately credits collaborators Izumi Hoshi and Yoshiro Imaeda. The local edition has a placeholder ISBN.
+tcd:262234:
+  records: ['tcd:262234', 'soas:420114']
+  verified: true
+  authors: Nathan W. Hill and Lauren Gawne
+  published_edition: https://doi.org/10.1515/9783110473742-001
+  source_state: usable
+  note: Evidential Systems of Tibetan Languages, chapter 1; confirmed from chapter byline and contents, not the edited-volume byline.
+tcd:222749:
+  records: ['tcd:222749', 'soas:420097']
+  verified: true
+  authors: Nathan W. Hill
+  published_edition: https://doi.org/10.1515/9783110473742-005
+  source_state: usable
+  note: Evidential Systems of Tibetan Languages, chapter 5, pp. 131–159; confirmed from chapter byline and contents.
 tcd:222764:
   records: ['tcd:222764', 'soas:419756']
   verified: true
@@ -71,6 +100,7 @@ tcd:226852:
   authors: Charles Manson and Nathan W. Hill
   genre: chapter
   source_state: usable scan
+  map: manson-hill-2014-gter-ma-negatives
   note: Begins on p. 83 in Epigraphic Evidence in the Pre-modern Buddhist World, ed. Kurt Tropper (Vienna, 2014); checked on the local volume title, contents and chapter byline.
 tcd:222772:
   records: ['tcd:222772', 'soas:419963']
@@ -103,12 +133,14 @@ tcd:223012:
   verified: true
   authors: Nathan W. Hill
   source_state: usable scan
+  map: hill-2011-la-don-annals
   note: Chapter beginning on p. 3 in New Studies of the Old Tibetan Documents (2011); local volume title and contents.
 tcd:222752:
   records: ['tcd:222752', 'soas:329584']
   verified: true
   authors: Nathan W. Hill
   source_state: usable scan
+  map: hill-2013-rkong-po-incipit
   note: Chapter in Tibetan Inscriptions (2013); distinct from the sole-authored journal article on the orthography of the same inscription.
 tcd:257193:
   records: ['tcd:257193', 'soas:419533']
@@ -347,9 +379,13 @@ trans-himalayan-linguistics:
   note: Joint editors. Treat authored chapters as independent works.
 evidential-systems:
   records: ['tcd:267784', 'soas:343649']
+  verified: true
   authors: Lauren Gawne and Nathan W. Hill
   genre: edited volume
-  note: Joint editors. Treat authored chapters as independent works.
+  published_edition: https://doi.org/10.1515/9783110473742
+  source_state: usable
+  map: evidential-systems
+  note: De Gruyter (2017), Trends in Linguistics Studies and Monographs 302. Joint editors; authored chapters are independent works.
 hill-review-tea-war:
   records: ['tcd:257194', 'soas:419516']
   verified: true

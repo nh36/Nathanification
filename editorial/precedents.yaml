@@ -36,6 +36,66 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: grant-analogy-test-historical-inference
+    work: hill-latin-h
+    passage: history
+    functions: [retest-diagnostic-after-concession, limit-conclusion]
+    move: Grant the modern descriptive analogy and test whether its history actually favors the proposed historical inference.
+    preserve: The analogy diminishes an argument for exclusivity; stronger local evidence still has to support the reconstruction.
+  - id: diagnose-before-promoting-the-set
+    work: fellner-hill-2019-allofams
+    passage: examples
+    functions: [compare-reconstructions, allocate-evidential-weight]
+    move: Diagnose the stage and mechanism giving rise to a residue rather than give the residue a label that counts as its explanation.
+    preserve: Some sets remain unexplained, and the failure of one diagnosis need not make the remainder inherited.
+  - id: show-the-translation-cost-of-collapsing-cases
+    work: hill-2011-la-don-annals
+    passage: stay-or-go
+    functions: [test-evidential-sufficiency, limit-conclusion]
+    move: Hold the verb constant and show what changes in the interpretation when its complement changes case.
+    preserve: The pair tests the cost of ignoring the distinction, not a universal rule or a controlled minimal pair.
+  - id: test-mythic-reading-in-petition
+    work: hill-2013-rkong-po-incipit
+    passage: tax-relief
+    functions: [compare-within-context, test-evidential-sufficiency]
+    move: Ask what the competing readings of an embedded myth would contribute to the administrative petition containing it.
+    preserve: Rhetorical legitimation is evidence for the reading's function, not for the political facts as narrated.
+  - id: separate-a-supplied-word-from-a-stone-reading
+    work: manson-hill-2014-gter-ma-negatives
+    passage: treaty-lacunae
+    functions: [audit-evidence-provenance, test-evidential-sufficiency]
+    move: Compare a plausible manuscript supplement with parallel phraseology without coding it as a reading witnessed on the stone.
+    preserve: Usefulness to an edition and authority as an independent witness do not coincide.
+  - id: mark-the-boundary-by-the-diagnostic
+    work: hill-2019-historical-phonology-chinese
+    passage: boundary
+    functions: [audit-evidence-provenance, limit-conclusion]
+    move: Place a reconstruction result on the comparative side of the boundary if outside evidence is what makes its diagnostic choice possible.
+    preserve: The evidential boundary is not by itself a date for the change.
+  - id: split-docket-from-benchmark
+    work: hill-2019-historical-phonology-trans-himalayan
+    passage: close
+    functions: [make-paragraph-hinge, test-evidential-sufficiency]
+    move: Finish the inventory of open problems, then compare explicit derivations for one item to show what a proposed unification would still need to explain.
+    preserve: Branch histories can improve without converging on a single reconstructed form.
+  - id: align-terms-without-enforcing-analysis
+    work: evidential-systems
+    passage: conventions
+    functions: [design-for-two-readings, qualify-at-point-of-use]
+    move: Supply consistent comparative equivalents in the framing chapter while retaining contribution-specific terminology and alternate routes through the index.
+    preserve: A navigational equivalence does not establish an identical grammatical category.
+  - id: record-the-object-without-certifying-the-reading
+    work: old-tibetan-inscriptions
+    passage: minor
+    functions: [audit-evidence-provenance, design-evidence-display, limit-conclusion]
+    move: Keep location, date, condition, images and references usable when the editor cannot supply a checked transcription.
+    preserve: A parallel claimed by an earlier source is not an independently verified reading of an illegible image.
+  - id: retain-inferred-source-status
+    work: hill-2010-verb-stem-lexicon
+    passage: coding
+    functions: [audit-evidence-provenance, design-evidence-display]
+    move: Give implied reports and downgraded variants distinct notation, and state the source convention that warrants each inference.
+    preserve: An editor's reading of a dictionary convention is not the same kind of evidence as an explicitly listed stem.
   - id: exclude-a-combination-without-choosing-a-reading
     work: hill-requests
     passage: final-case

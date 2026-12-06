@@ -12,6 +12,7 @@ review: {method: Read the editorial preface and morphology frame, then sample en
 anchors:
   preface: {pages: [7, 10], cue: Preface and sources reporting any particular piece of information}
   source-silence: {pages: [9, 9], cue: some sources give da drag while others never report it}
+  coding: {pages: [8, 8], cue: brackets for implied information and parentheses for variants}
   morphology: {pages: [11, 17], cue: Brief overview of Tibetan Verb Morphology}
   entries: {pages: [31, 32], cue: printed pp. 1–2 and the present-stem organization}
   index: {pages: [341, 341], cue: first index page, printed p. 311}

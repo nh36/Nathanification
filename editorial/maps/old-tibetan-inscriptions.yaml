@@ -1,0 +1,30 @@
+version: 1
+source:
+  id: old-tibetan-inscriptions
+  title: Old Tibetan Inscriptions
+  authors: Kazushi Iwao, Nathan W. Hill and Tsuguhito Takeuchi (editors)
+  genre: Collaborative critical edition
+  venue: Old Tibetan Documents Online Monograph Series II, ILCAA, Tokyo (2009)
+  edition: Local Tokyo edition; locators are PDF leaves including the front matter
+  locator: pages
+  sha256: 2c1cdebfea9ff13729cbe138cc3f5ae2f986d3aa0b603f2d58b9e66662cb9529
+review: {method: Read preface and conventions; sample plates, major texts and minor records, reviewer: Copilot, state: candidate for author review}
+anchors:
+  preface: {pages: [5, 9], cue: history of publication, new images, scope and signed preface}
+  transcription: {pages: [17, 19], cue: retain historic spelling but reunite split syllables; distinguish uncertain reading from supplement}
+  major: {pages: [68, 72], cue: documentation of the Treaty pillar and full text}
+  minor: {pages: [122, 122], cue: Gtam snyan and Dulan; separate location, date, condition, images and references}
+  closing: {pages: [136, 136], cue: the last objects, one in a private collection}
+nodes:
+  problem: {kind: question, status: posed, attribution: Iwao and Hill, statement: "How can inscriptions be made usable when texts and images recur in editions with unevenly documented sources?", anchors: [preface]}
+  coverage: {kind: limitation, status: reported, attribution: Iwao and Hill, statement: "The edition gives full transliterations for a selected corpus and records other inscriptions at an explicitly different evidence level.", anchors: [preface, major, minor]}
+  policy: {kind: claim, status: argued, attribution: OTDO editors, statement: "Retain diagnostic historical spelling while declaring interventions that make the result readable and preserving kinds of uncertainty.", anchors: [transcription]}
+  records: {kind: evidence, status: observed, attribution: OTDO editors, statement: "Numbered entries set object and source information apart from the text; the final entries include tentative readings and limited images.", anchors: [major, minor, closing]}
+steps:
+  - {id: preserve-different-editorial-status, premises: [problem, policy, records], target: coverage, relation: supports, reading: reviewer_inference, anchors: [preface, transcription, major, minor], reasoning: The ability to list an object is a different threshold from the ability to publish a checked text, and the apparatus keeps those outcomes legible.}
+sequence:
+  - {anchors: [preface, transcription], nodes: [problem, coverage, policy], function: Introduce the continuing record and specify what the print representation preserves or normalizes.}
+  - {anchors: [major, minor, closing], nodes: [records, coverage], function: Supply full texts and then a separately labeled catalogue of other objects.}
+opening: {anchors: [preface], nodes: [problem, coverage]}
+ending: {anchors: [closing], nodes: [records]}
+opening_to_ending: The declared limits of documentation remain visible in the most modest entries rather than disappearing into a finished corpus.

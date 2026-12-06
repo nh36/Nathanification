@@ -54,7 +54,14 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 | The 2015 and 2023 Chinese transcription articles | [Two separately assessed proposals](chinese-transcription.md) |
 | The Historical Phonology of Tibetan, Burmese, and Chinese | [Book architecture and chapter readings](hill-2019-historical-phonology.md) |
 | A Lexicon of Tibetan Verb Stems | [Reference architecture and witness policy](hill-2010-verb-stem-lexicon.md) |
+| Old Tibetan Inscriptions | [Editorial policy and unequal levels of documentation](old-tibetan-inscriptions.md) |
+| Evidential Systems of Tibetan Languages | [Joint framing and cross-chapter access](evidential-systems.md) |
 | The Contribution of Tangut to Trans-Himalayan Comparative Linguistics | [Review article and comparative extension](hill-2015-tangut-review.md) |
+| Latin h- and Tibetan འ ḥ | [Reply: concession, comparison and historical inference](hill-latin-h.md) |
+| Word families, allofams, and the comparative method | [Seven diagnoses and explanatory costs](fellner-hill-2019-allofams.md) |
+| The allative, locative and terminative in the Old Tibetan Annals | [Formal contrasts, overlaps and translation](hill-2011-la-don-annals.md) |
+| The mythological incipit of the Rkong po inscription | [Prologue, petition and comparative philology](hill-2013-rkong-po-incipit.md) |
+| A Gter ma of Negatives | [Recovery, witness status and editorial apparatus](manson-hill-2014-gter-ma-negatives.md) |
 
 The map remains the machine-readable authority for inference, exposition and anchors. A dossier adds source-critical and prose judgments and points to the indexed passages; it need not transcribe the map. Use the [comparative readings](../MULTIDIMENSIONAL_READING.md) for questions across works and the [common standard](../ANALYTICAL_STANDARD.md) for the meaning of each coverage stage.
 

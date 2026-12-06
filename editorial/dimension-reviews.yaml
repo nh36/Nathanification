@@ -7,6 +7,20 @@ reviews:
       standard: 1
       sha256: 5074b88fb5e2d9af07005faebfbac6993df73191a7416af007aed7120d72c5a4
       judgment: Controlled switches, number and respect, resegmentation, apparatus and chapter scope assessed in the printed scan.
+  old-tibetan-inscriptions:
+    dimensions: *all
+    reading: dossiers/old-tibetan-inscriptions.md
+    completion:
+      standard: 1
+      sha256: 2c1cdebfea9ff13729cbe138cc3f5ae2f986d3aa0b603f2d58b9e66662cb9529
+      judgment: Editorial history, scope, notation and apparatus, major and minor entry functions and collaborative attribution assessed.
+  evidential-systems:
+    dimensions: *all
+    reading: dossiers/evidential-systems.md
+    completion:
+      standard: 1
+      sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
+      judgment: Joint editorial framing, chapter groups, exposition versus retrieval order, conventions and index assessed at volume level.
   hill-2010-personal-pronouns:
     dimensions: *all
     reading: dossiers/hill-2010-personal-pronouns.md
@@ -260,8 +274,12 @@ reviews:
       sha256: 88d624fe49aba8317f006eeb45656ea708734875af83e9a54c8408ae86fb7f67
       judgment: Prior accounts, all three comparative tests and the methodological close assessed, distinguishing independent evidential burdens.
   hill-2010-verb-stem-lexicon:
-    dimensions: [edition, contribution, exposition, passages, evidence, confidence, opening_close, apparatus, paragraphs, sentences, connections]
+    dimensions: *all
     reading: dossiers/hill-2010-verb-stem-lexicon.md
+    completion:
+      standard: 1
+      sha256: 85b7d4b6ca38a88f7802a7a37444b9863a1e965173d5f67509e5b3a75b8ae7cc
+      judgment: Editorial preface, source selection and coding, morphology frame, exclusions, sampled entry apparatus and alternate index route assessed as a reference work.
   hill-2013-laufer:
     dimensions: *all
     reading: dossiers/hill-2013-laufer.md
@@ -319,8 +337,47 @@ reviews:
       sha256: d597d22bf910a70bef3a0e1bb7e746af84b5a01b05f963289add2087dce75a23
       judgment: Opening critique, teaching sequence, disputed applications, connected display and appendix assessed.
   hill-2015-tangut-review:
-    dimensions: [contribution, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
+    dimensions: *all
     reading: dossiers/hill-2015-tangut-review.md
+    completion:
+      standard: 1
+      sha256: 97e45e31542e20f3f4704245f20e3172f25497ebdf19f9359b3e67dd0b0934c8
+      judgment: Monograph assessment, comparative tests, typological turn and independent apparatus repairs assessed.
+  hill-latin-h:
+    dimensions: *all
+    reading: dossiers/hill-latin-h.md
+    completion:
+      standard: 1
+      sha256: 32774b7b058834f7aa728881de1c7794c2db5b663baf0f49facc84482524ac1e
+      judgment: Descriptive and historical comparisons, rival interpretation and chronological limits assessed on the advance issue witness.
+  fellner-hill-2019-allofams:
+    dimensions: *all
+    reading: dossiers/fellner-hill-2019-allofams.md
+    completion:
+      standard: 1
+      sha256: 7501ec3a5dab390aa6ae5131c888a5cdb58d2996f6da9a41a99f9fa6bf9994a4
+      judgment: Historical taxonomy, seven diagnoses, strongest competing rationale and appendix assessed without individual author attribution.
+  hill-2011-la-don-annals:
+    dimensions: *all
+    reading: dossiers/hill-2011-la-don-annals.md
+    completion:
+      standard: 1
+      sha256: 8828e0949aca3afbef8f78640af8ce295425a6e6667a1293d0ff40258a320bb9
+      judgment: Case distinctions, corpus limits, inventories, overlap and the final translation diagnostic assessed.
+  hill-2013-rkong-po-incipit:
+    dimensions: *all
+    reading: dossiers/hill-2013-rkong-po-incipit.md
+    completion:
+      standard: 1
+      sha256: de275b74d91aecb7bcf2f23dca29382eeb0ea197ec3aa42715da5fd7226626c1
+      judgment: Rival prologue readings, administrative function, chronicle comparison, rection and ritual roles assessed.
+  manson-hill-2014-gter-ma-negatives:
+    dimensions: *all
+    reading: dossiers/manson-hill-2014-gter-ma-negatives.md
+    completion:
+      standard: 1
+      sha256: d7a44a268c29afed76db22d720a8830c72548182b9360c60b137ec5a81c096fe
+      judgment: Recovery, witness reconstruction, limits on dating and supplementation, and the keyed edition assessed at joint-work level.
   hill-2016-black-headed:
     dimensions: *all
     reading: dossiers/hill-2016-black-headed.md
@@ -329,8 +386,12 @@ reviews:
       sha256: a2872bb9033c99d4ce86ab98223d04a2086fb318c08a865cc5b762bda44eca53
       judgment: Opening anomaly, role comparisons, fragmentary uses, inversion and lexical ending assessed on the printed witness.
   hill-2019-historical-phonology:
-    dimensions: [contribution, exposition, opening_close, apparatus, connections]
+    dimensions: *all
     reading: dossiers/hill-2019-historical-phonology.md
+    completion:
+      standard: 1
+      sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+      judgment: Comparative dependencies, reader-specific exposition, chapter results, closing derivations, appendix and index assessed at book level.
   hill-2019-historical-phonology-tibetan:
     dimensions: *all
     reading: dossiers/hill-2019-historical-phonology.md#tibetan-two-horizons-and-two-kinds-of-limit
@@ -346,11 +407,19 @@ reviews:
       sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
       judgment: Attested and reconstructed inputs, external tonal diagnostics, both reconstructive horizons, sequence conditions, cross-branch coda tests and exception docket assessed.
   hill-2019-historical-phonology-chinese:
-    dimensions: [inference, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
-    reading: dossiers/hill-2019-historical-phonology.md#chinese-turn-a-reference-system-into-a-readers-workflow
+    dimensions: *all
+    reading: dossiers/hill-2019-historical-phonology-chinese.md
+    completion:
+      standard: 1
+      sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+      judgment: Documentation, local reconstruction domains, workflow, method boundary, unresolved sets and appendix links assessed.
   hill-2019-historical-phonology-trans-himalayan:
-    dimensions: [inference, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
-    reading: dossiers/hill-2019-historical-phonology.md#trans-himalayan-not-all-incompleteness-is-the-same
+    dimensions: *all
+    reading: dossiers/hill-2019-historical-phonology-trans-himalayan.md
+    completion:
+      standard: 1
+      sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+      judgment: Inventory constraints, competing histories, missing diagnostics, residual sets and the eight benchmark assessed.
   hill-2023-passive:
     dimensions: *all
     reading: dossiers/hill-2023-passive.md

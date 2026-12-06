@@ -8,8 +8,12 @@ The work is a staged comparison, not three parallel descriptive grammars followe
 |---|---|
 | [Tibetan](../maps/hill-2019-historical-phonology-tibetan.yaml), pp. 3–45 | [Two reconstructive horizons and their limits](#tibetan-two-horizons-and-two-kinds-of-limit). |
 | [Burmese](../maps/hill-2019-historical-phonology-burmese.yaml), pp. 46–83 | Separate inscription, dictionary spelling and sister languages, then replay the changes at two historical horizons. |
-| [Chinese](../maps/hill-2019-historical-phonology-chinese.yaml), pp. 84–210 | Introduce sources, build a reconstruction system, teach its operational use, and apply an explicit boundary before deeper comparison. |
-| [Trans-Himalayan](../maps/hill-2019-historical-phonology-trans-himalayan.yaml), pp. 211–258 | Inherit the limits of the branch analyses; distinguish recoverable sets, missing diagnostics and irregular outcomes. |
+| [Chinese](../maps/hill-2019-historical-phonology-chinese.yaml), pp. 84–210 | [Source constraints, reconstruction and workshop](hill-2019-historical-phonology-chinese.md). |
+| [Trans-Himalayan](../maps/hill-2019-historical-phonology-trans-himalayan.yaml), pp. 211–258 | [Recoverable sets, missing diagnostics and irregular outcomes](hill-2019-historical-phonology-trans-himalayan.md). |
+
+The published Cambridge witness (2019, DOI `10.1017/9781316550939`) is used throughout; printed page 1 is PDF leaf 15. In the opening, the hero is a deliberately misleading model for a reconstruction: the attested outcome, not the starting form, is fixed. The next sentence makes the contrast between fixed outcome and revisable unity explicit before the first-person verbs tell readers why the exposition runs in both directions. A forward-only narrative would read smoothly but leave the initial forms unexplained. The following paragraph limits the alternative to beginning inductively: Gong's sets provide a historically situated starting inventory, not proof of their own validity, and a fresh concordance of all earlier scholarship is expressly outside scope.
+
+The sections and numbered reprises supply locally checkable handoffs rather than perfectly symmetrical chapters. The Chinese chapter's greater size is tied to sources and the needs of non-Sinologists, not to the relative importance of the branches. Conversely, the shorter comparative chapter spends its space meeting inherited limits rather than repeating each branch account. At 257–258, the exposition changes scale from the categorized residuals to one numeral; using that one item in the opening would have illustrated a problem before the reader could distinguish a derivation from a cross-branch identification. The appendix then permits longer evidence checks without interrupting this close. Compare the [Kuki-Chin survey](hill-2014-kuki-chin.md), where inventory, naming and subgrouping are also separate tasks but no forward reprise is needed, and retrieve `work-back-and-verify-forward` via the book's `direction` anchor and the indexed precedents for its chapters.
 
 ## Tibetan: two horizons and two kinds of limit
 
@@ -53,4 +57,4 @@ The correspondence lists in §§247–256 scale up the shorter exhibits in the T
 
 Retrieve `move-the-evidence-not-the-burden`. Compare [the introductory correspondence tables and branch-rule appendix in Multiple Origins of Tibetan o](hill-2011-multiple-o.md): a detachable comparison list is not the same device as a detachable summary of what rules are proposed.
 
-The Tibetan and Burmese chapters have version 1 completion judgments. Section-level scrutiny of the Chinese and comparative chapters remains open; the book as a whole is not certified substantially complete.
+The book-level and all four chapter-level readings have version 1 completion judgments. These concern argument and exposition, not independent verification of every historical derivation, etymology or source reading.
