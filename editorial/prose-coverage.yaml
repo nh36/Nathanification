@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: evidential-systems
-  witness: corpus/07 final published/Hill bk 2017 with Gawne Evidential systems.pdf
-  sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
-  locus: Full volume, with separate chapter-level records.
-  remaining: Read the editors’ collective framing, sequencing, cross-chapter navigation and apparatus at book scale without assigning contributors’ prose to the editors.
+  map: old-tibetan-inscriptions
+  witness: corpus/07 final published/Hill bk 2009 with Iwao, Old Tibetan Inscriptions.pdf
+  sha256: 2c1cdebfea9ff13729cbe138cc3f5ae2f986d3aa0b603f2d58b9e66662cb9529
+  locus: Tokyo OTDO edition; PDF leaves, including preface and plates.
+  remaining: Analyze the joint preface and edition-scale architecture, following representative apparatus, plates and text records without attributing them all to Hill.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -118,6 +118,10 @@ records:
   yukawa-hill-lhasa-predicates:
     status: substantially complete
     reading: dossiers/yukawa-hill-lhasa-predicates-prose.md
+    sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
+  evidential-systems:
+    status: substantially complete
+    reading: dossiers/evidential-systems-prose.md
     sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
   hill-2014-kuki-chin:
     status: substantially complete

@@ -1,6 +1,6 @@
 # Evidential Systems of Tibetan Languages
 
-[Volume map and edition pin](../maps/evidential-systems.yaml) · [Precedents](../precedents.yaml)
+[Volume map and edition pin](../maps/evidential-systems.yaml) · [Precedents](../precedents.yaml) · [Version 2 volume reading](evidential-systems-prose.md)
 
 The published De Gruyter PDF (2017, series 302) names Lauren Gawne and Nathan W. Hill as editors. Chapter 1 reverses the byline order; chapter 5 is solely by Hill. The other contributors' conclusions or prose are not attributed to the editors. At volume scale, the contribution is to make a dispersed set of descriptions and research traditions comparable without asserting a uniform Tibetan evidential system. The distinct analytical unit here is the edited volume, not an aggregate judgment on every contributor's chapter.
 
