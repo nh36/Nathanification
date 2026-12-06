@@ -1,6 +1,6 @@
 # Constituent order in the Tibetan noun phrase
 
-[Version 1 map](../maps/garrett-hill-2015-constituent-order.yaml) · Register work `garrett-hill-2015-constituent-order` (`tcd:223009`; `soas:420421`)
+[Version 1 map](../maps/garrett-hill-2015-constituent-order.yaml) · [Version 2 reading](garrett-hill-2015-constituent-order-prose.md) · Register work `garrett-hill-2015-constituent-order` (`tcd:223009`; `soas:420421`)
 
 **Edition and scope.** Edward Garrett and Nathan W. Hill, *SOAS Working Papers in Linguistics* 17 (2015), 35–48. Local witness `corpus/07 final published/Hill ar 2015 and Garrett NP.pdf`, SHA-256 `aab7641f3b91d8c2ddf768af6750c2acce26b89470de4ebe70c826bbb58cdd73`. PDF leaf 1 is folio 35 and the final leaf is folio 48. The published pages and tables are legible; the interface image on p. 38 is not recoverable from plain extraction. It shows 100 shingles, whereas the analysis specifies 500; use the image as an interface illustration, not as the exact run settings. This joint work reports a bounded search and schematic generalizations, not a parser, an exhaustive NP inventory or evidence of any one coauthor’s prose choices.
 

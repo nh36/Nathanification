@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: garrett-hill-2015-constituent-order
-  witness: corpus/07 final published/Hill ar 2015 and Garrett NP.pdf
-  sha256: aab7641f3b91d8c2ddf768af6750c2acce26b89470de4ebe70c826bbb58cdd73
-  locus: Printed pp. 35–48.
-  remaining: Distinguish search output, validated structures and consequences for word-order generalizations.
+  map: garrett-hill-2015-constraint-grammar
+  witness: outputs/reading/constraint-grammar/003.pdf
+  sha256: d1eb18e06fdd37e245a979a08b342424a29bc9e48aef41613b52ba447646771d
+  locus: Printed pp. 19–22.
+  remaining: Read how the workshop paper connects uncertain tagging choices, rule examples and the scope of its performance claim.
 records:
+  garrett-hill-2015-constituent-order:
+    status: substantially complete
+    reading: dossiers/garrett-hill-2015-constituent-order-prose.md
+    sha256: aab7641f3b91d8c2ddf768af6750c2acce26b89470de4ebe70c826bbb58cdd73
   fellner-hill-2019-differing-status:
     status: substantially complete
     reading: dossiers/fellner-hill-2019-differing-status-prose.md
