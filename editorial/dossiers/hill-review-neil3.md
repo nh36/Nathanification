@@ -1,6 +1,6 @@
 # Review of North East Indian Linguistics, Volume 3
 
-[Map](../maps/hill-review-neil3.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-review-neil3.yaml) · [Version 2 reading](hill-review-neil3-prose.md) · [Precedents](../precedents.yaml)
 
 The signed published offprint identifies *European Bulletin of Himalayan Research* 40, pp. 134–138. The reviewed book is dated 2011; institutional profiles differ on the review year, so the issue and pagination identify the witness without treating the book year as dispositive.
 

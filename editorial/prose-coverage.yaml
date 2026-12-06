@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-review-neil3
-  witness: corpus/06 work published/2012 rv NEIL3 review/Hill_NEIL3Review_EBHR_40_13.pdf
-  sha256: d62ad1cf13bdbc2b84c73940cf03dbb84a0903ebc27b403c98e8cef6f0ee0169
-  locus: Printed pp. 134–138.
-  remaining: Read the changes in standard between volume appraisal, individual chapter critique, and comparative claims.
+  map: hill-zadoks-tibetan-lan
+  witness: corpus/07 final published/Hill ar 2014 and Zadoks Tibetan lan.pdf
+  sha256: 6b072e181bd15c38b66d27b87fad0fb18be2262c6c38b7d666eddc053c82ae78
+  locus: Printed pp. 117–121 after the Cambridge cover sheet.
+  remaining: Trace the joint note’s reconstruction from lexical sense, argument roles and cited examples.
 records:
+  hill-review-neil3:
+    status: substantially complete
+    reading: dossiers/hill-review-neil3-prose.md
+    sha256: d62ad1cf13bdbc2b84c73940cf03dbb84a0903ebc27b403c98e8cef6f0ee0169
   hill-requests:
     status: substantially complete
     reading: dossiers/hill-requests-prose.md
