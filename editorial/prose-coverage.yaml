@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2015-pos-conundrums
-  witness: corpus/07 final published/Hill ar 2015 mang and yun ring.pdf
-  sha256: d5f42f6169af6769d67c7ea730fb1f678d1408672e70a03f09946af3f9f977c5
-  locus: Printed pp. 65–72.
-  remaining: Analyze how unexpected distributions force separate historical and synchronic decisions in the two case studies.
+  map: hill-2017-bailang
+  witness: corpus/07 final published/Hill ar 2017 Bailang.pdf
+  sha256: 31fc0c591b38654a85e9006529b7a9523e7edbd94aa6baa82a1d0a13a96a0211
+  locus: Printed pp. 386–429.
+  remaining: Trace the distinction between an improved comparison, a reading of the transcription, and a classification of the song language.
 records:
+  hill-2015-pos-conundrums:
+    status: substantially complete
+    reading: dossiers/hill-2015-pos-conundrums-prose.md
+    sha256: d5f42f6169af6769d67c7ea730fb1f678d1408672e70a03f09946af3f9f977c5
   hill-2015-languages-tibetan:
     status: substantially complete
     reading: dossiers/hill-2015-languages-tibetan-prose.md

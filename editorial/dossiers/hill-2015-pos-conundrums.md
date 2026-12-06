@@ -1,6 +1,6 @@
 # Tibetan Part-of-speech Conundrums: maṅ and yun riṅ
 
-[Map and edition pin](../maps/hill-2015-pos-conundrums.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2015-pos-conundrums.yaml) · [Version 2 reading](hill-2015-pos-conundrums-prose.md) · [Precedents](../precedents.yaml)
 
 The witness is the local printed scan with issue contents, *Rocznik Orientalistyczny* 68(2), 65–72 (2015). Printed examples and locators take precedence over damaged extraction. The working distinction introduced on 65 is between a competent reader, who can proceed without settling word boundaries, and an annotator, who cannot. The closing footnote answers the annotator's problem without retracting the main text's finding of grammatical ambiguity.
 
