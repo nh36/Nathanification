@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: oneill-hill-2022-pracalit
-  witness: corpus/07 final published/O'Neill and Hill 2022 pracalit.pdf
-  sha256: 9822c5cff89520aa721860c960880e742659a6a6bcceb7886615537c58582207
-  locus: Printed pp. 1–6.
-  remaining: Distinguish training validation, page transfer, and scholarly reuse in the joint data paper.
+  map: owen-smith-hill-2014-introduction
+  witness: corpus/07 final published/Hill bk 2014 Transhimalayan.pdf
+  sha256: 3fbd942d4a927f985e27a62522391de768573265c064eddb6fd45a54a6de413a
+  locus: Printed pp. 1–10 (PDF leaves 9–18).
+  remaining: Read the signed introduction before independently analysing the arrangement and apparatus of the whole volume.
 records:
+  oneill-hill-2022-pracalit:
+    status: substantially complete
+    reading: dossiers/oneill-hill-2022-pracalit-prose.md
+    sha256: 9822c5cff89520aa721860c960880e742659a6a6bcceb7886615537c58582207
   manson-hill-2014-gter-ma-negatives:
     status: substantially complete
     reading: dossiers/manson-hill-2014-gter-ma-negatives-prose.md

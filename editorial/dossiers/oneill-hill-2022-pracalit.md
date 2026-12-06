@@ -1,6 +1,6 @@
 # Recognizing Nepalese manuscripts in Pracalit script
 
-[Version 1 map](../maps/oneill-hill-2022-pracalit.yaml) · Register work `tcd:249965` (also `soas:419498`)
+[Version 1 map](../maps/oneill-hill-2022-pracalit.yaml) · [Version 2 reading](oneill-hill-2022-pracalit-prose.md) · Register work `tcd:249965` (also `soas:419498`)
 
 **Edition and responsibility.** Alexander James O’Neill and Nathan Hill, “Text Recognition for Nepalese Manuscripts in Pracalit Script,” *Journal of Open Humanities Data* 8 (2022), article 26, 1–6, [DOI `10.5334/johd.90`](https://doi.org/10.5334/johd.90). The local `corpus/07 final published/O'Neill and Hill 2022 pracalit.pdf` is byte-identical to the journal’s linked PDF (the URL uses a `submission/proof` directory, but the published article citation is on p. 1). SHA-256 `9822c5cff89520aa721860c960880e742659a6a6bcceb7886615537c58582207`. Printed pagination and prose are legible; Figs. 1–3 require rendered pages and do not replace original folios. O’Neill is dataset creator and original drafter; Hill is credited with conceptualization, funding, methodology, administration, supervision and review/editing, not validation. Otter supplied transcriptions, two cited as unpublished; their readings cannot be independently checked from this article. The [Zenodo dataset](https://doi.org/10.5281/zenodo.6967421) is distinct from the PDF.
 
