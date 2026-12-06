@@ -1,6 +1,6 @@
 # Songs of the Bailang: A New Transcription with Etymological Commentary
 
-[Map and edition pin](../maps/hill-2017-bailang.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2017-bailang.yaml) · [Version 2 reading](hill-2017-bailang-prose.md) · [Precedents](../precedents.yaml)
 
 Nathan W. Hill, *Bulletin de l’École française d’Extrême-Orient* 103, 386–429 (2017). This reading follows the pinned Persée offprint after its cover, not the earlier typeset proof beginning at 345. Printed folios are used throughout. Layout extraction is helpful for prose and coordinates but loses some non-Latin glyphs, particularly in Burmese; the comparison here is not a fresh edition of the songs or a check of every proposed cognate against its cited source.
 
