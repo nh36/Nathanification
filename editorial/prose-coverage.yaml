@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2014-tibeto-burman-dz
-  witness: corpus/07 final published/Hill ch 2014 South FS offprint.pdf
-  sha256: 5bbbde7c1aaa688c83d4c9b22dc221765f81cf555dc5881d7cd907ac31e73821
-  locus: Printed pp. 167–178.
-  remaining: Read the chronological tests, the ordered paradigm derivation, and possible differences in the locally held corrected post-print witness.
+  map: hill-2015-hare
+  witness: outputs/reading/campaign3/hare.pdf
+  sha256: 89733f3a240bff662379c708096582de8611373ffd07741dbfc8031a39bcf6da
+  locus: Printed pp. 24–31.
+  remaining: Compare the reopened Hare analysis with the 2012 typological article, including which parts of the evidential account are retained.
 records:
+  hill-2014-tibeto-burman-dz:
+    status: substantially complete
+    reading: dossiers/hill-2014-tibeto-burman-dz-prose.md
+    sha256: 5bbbde7c1aaa688c83d4c9b22dc221765f81cf555dc5881d7cd907ac31e73821
   hill-2013-rkong-po-incipit:
     status: substantially complete
     reading: dossiers/hill-2013-rkong-po-incipit-prose.md

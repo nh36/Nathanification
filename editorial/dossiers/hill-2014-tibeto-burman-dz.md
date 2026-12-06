@@ -1,6 +1,6 @@
 # Tibeto-Burman *dz-* > Tibetan *z-* and related proposals
 
-[Map](../maps/hill-2014-tibeto-burman-dz.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2014-tibeto-burman-dz.yaml) · [Version 2 reading](hill-2014-tibeto-burman-dz-prose.md) · [Precedents](../precedents.yaml)
 
 The signed Academia Sinica offprint identifies *Studies in Chinese and Sino-Tibetan Linguistics* (2014), pp. 167–178. This is a chapter, not a duplicate of the distinct articles that test other Tibetan sound laws.
 
@@ -9,3 +9,5 @@ The signed Academia Sinica offprint identifies *Studies in Chinese and Sino-Tibe
 **Decisive passage (172–174).** The chronology section sets out both available strategies before announcing which external comparison favors one. Its two consecutive paragraphs begin with the Kurtöp correspondences and then use a contrastive hinge to introduce the forms in which Kurtöp instead preserves a lateral. Holding the comparison language constant makes the different dating leverage visible. The explanations are not judged by whether a change would seem to undo another when written in isolation. A chronological result with this local effect can be preferable to an unattested condition blocking the first change. The list format lets the reader inspect what conditions the proposed comparisons before the paradigm display renders the proposed order as successive outputs. Credits for particular laws and questions of naming are parallel to the evidence, not substitutes for it.
 
 **Close.** The close lets inventories become the subjects of the argument, distinguishing an older affricate system, an intervening fricative system, and the nearly complementary distribution in the earliest Tibetan records. The paradigm and the conclusions apply to separable sound changes and retain the relative, not absolute, chronological scope. The article can therefore close the question of how the apparent opposition arose while leaving additional sources of *z-* to future tests. Retrieve `retain-an-apparent-reversal-when-independent-evidence-orders-it`. Compare [the palatalization chapter](hill-2012-tibetan-palatalization.md) and [the earlier Tibetan studies in the monograph](hill-2019-historical-phonology.md) for the continuing difference between a historical diagnosis and a transcription.
+
+**Chronological correction.** The sequence in the main text and conclusion places Benedict before Conrady. Note 10 (173) explicitly gives Hill's in-press reconsideration: Schiefner, Conrady, Benedict, with the present of ‘milk’ explained analogically. The disagreement does not invalidate the relative order of Schiefner and Conrady, but the main text cannot be cited as the chapter’s unqualified final position on all three.
