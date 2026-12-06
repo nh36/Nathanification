@@ -1,0 +1,39 @@
+version: 1
+source:
+  id: hill-gu-ru-skyabs-2018-personal-pronouns
+  title: གནའ་བོའི་བོད་སྐད་ཀྱི་ངེས་བཟུང་གི་མིང་ལ་དཔྱད་པ།
+  authors: Nathan W. Hill (author); Gu ru skyabs (translator from English)
+  genre: Tibetan translation of a research article
+  venue: Journal of Qinghai Nationalities University (Tibetan edition), 2018(4), pp. 114–125
+  edition: "Published Tibetan journal scan; https://soas-repository.worktribe.com/output/419882; translation of tcd:222800"
+  locator: pages
+  sha256: 06264674e22ed4c0513b0f62caa5fa70c381db22a8def56cf19dd9b05a15116d
+review: {method: Compare selected discourse and apparatus anchors in the printed Tibetan translation with the pinned English article; use the alternate local scan to clarify legibility, reviewer: Copilot, state: candidate for author review}
+anchors:
+  credit: {pages: [114, 114], cue: source author, Gu ru skyabs as translator from English, Tibetan abstract and keywords}
+  genre: {pages: [114, 115], cue: modern and Mi la descriptions followed by dialogue sources and PT 1071}
+  quotation: {pages: [116, 116], cue: OTC lines 21–26, the omen and the first-person authorial judgment about quoted speech}
+  shiji: {pages: [117, 118], cue: kho bo and Takeuchi 1985, with Chinese characters in the parallel passage}
+  switch: {pages: [119, 119], cue: the Dmu ruler's plural and the envoys' incorporation; ’o-skol}
+  oath: {pages: [120, 122], cue: rare address first, then the emperor’s address to Dbyi-tshab and his kinsmen, Beyer and de Jong examples}
+  law: {pages: [122, 123], cue: PT 1071, people named in legal provisions, then the reflexive section}
+  close: {pages: [124, 125], cue: synthesis and Mi la comparison followed by references rather than English and French abstracts}
+nodes:
+  roles: {kind: evidence, status: observed, attribution: Tibetan journal byline, anchors: [credit], statement: The byline assigns composition to Hill and translation from English to Gu ru skyabs; the opening first person belongs to the translated authorial voice.}
+  framing: {kind: evidence, status: observed, attribution: Published Tibetan edition, anchors: [credit, genre, close], statement: Publication framing includes an opening Tibetan abstract, keywords and translator identification, followed by a two-column study with Tibetan section labels, examples and final references.}
+  alignment: {kind: evidence, status: observed, attribution: Reviewer comparing the two editions, anchors: [genre, quotation, shiji, switch, oath, law, close], statement: The order and diagnostic uses of the sampled passages follow the 2010 article through the final Mi la comparison.}
+  embedded-sources: {kind: evidence, status: observed, attribution: Published Tibetan edition, anchors: [quotation, shiji, oath, law], statement: Embedded Old Tibetan passages are printed in Tibetan script within Tibetan expository prose; manuscript or line locators and a Chinese source quotation help differentiate evidence from its interpretation.}
+  quotation-limit: {kind: limitation, status: unresolved, attribution: Hill in Gu ru skyabs's translation, anchors: [quotation], statement: First-person evidence identifies a quoted voice but still does not fix the quotation boundaries.}
+  identity: {kind: claim, status: argued, attribution: Reviewer, anchors: [credit, shiji, oath, law, close], statement: The translated edition is a separate publication event for the same research argument, not another independent finding or attestation.}
+  scope: {kind: limitation, status: unresolved, attribution: Reviewer, anchors: [credit, close], statement: Anchor alignment does not establish word-for-word fidelity, all note correspondences, manuscript readings, or who wrote the journal abstract.}
+steps:
+  - {id: establish-translation-by-credit-and-ordered-tests, premises: [roles, alignment], target: identity, relation: supports, reading: reviewer_inference, anchors: [credit, quotation, shiji, oath, law, close], reasoning: Explicit attribution and the recurrence of distinctive examples in the same diagnostic order support translation rather than a second investigation.}
+  - {id: distinguish-journal-framing-from-a-new-argument, premises: [framing, scope], target: identity, relation: qualifies, reading: reviewer_inference, anchors: [credit, genre, close], reasoning: New framing supports Tibetan-journal access without implying new evidence or proving fidelity at every point.}
+  - {id: keep-quotation-diagnostics-visible-in-translation, premises: [embedded-sources], target: quotation-limit, relation: supports, reading: explicit, anchors: [quotation], reasoning: The discussion distinguishes the manuscript's evidence for speech from the proposed beginning; visible quotation punctuation in the translated publication cannot resolve that question.}
+sequence:
+  - {anchors: [credit, genre], nodes: [roles, framing, alignment], function: Identify the translation, summarize in Tibetan and motivate the source sample.}
+  - {anchors: [quotation, shiji, switch, oath], nodes: [embedded-sources, alignment, quotation-limit], function: Preserve a succession of source comparisons and participant contrasts across sections on first and second person.}
+  - {anchors: [law, close], nodes: [embedded-sources, alignment, identity, scope], function: Shift to law and reflexives before reproducing the bounded historical comparison and ending with references.}
+opening: {anchors: [credit, genre], nodes: [roles, framing]}
+ending: {anchors: [close], nodes: [alignment, identity, scope]}
+opening_to_ending: The Tibetan opening reframes access to Hill's sample and question; the ending preserves the comparison's limits without appending a second study or repeating the English and French back-matter abstracts.

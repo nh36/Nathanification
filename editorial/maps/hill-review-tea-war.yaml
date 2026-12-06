@@ -1,0 +1,26 @@
+version: 1
+source:
+  id: hill-review-tea-war
+  title: Review of Andrew B. Liu, Tea War
+  authors: Nathan W. Hill
+  genre: Book review
+  venue: Bulletin of the School of Oriental and African Studies (2023)
+  edition: "Advance online pp. 1–2; https://doi.org/10.1017/S0041977X23000435"
+  locator: pages
+  sha256: 2141d815f9835d00a76b911341724f7ebedf07be5965642cbe048ea8211c2f73
+review: {method: Read complete signed review and distinguish reviewer's framework from reviewed claims, reviewer: Copilot, state: candidate for author review}
+anchors:
+  report: {pages: [1, 1], cue: two directions of influence and two theses}
+  contrast: {pages: [1, 2], cue: world-system participation, local labor and technological innovation}
+  verdict: {pages: [2, 2], cue: theoretical reservation and historical significance of incense timing}
+nodes:
+  history: {kind: evidence, status: reported, attribution: Liu as reported by Hill, anchors: [report], statement: Changes in tea production and labor regimes support distinct historical and theoretical claims.}
+  evaluate: {kind: claim, status: argued, attribution: Hill, anchors: [contrast, verdict], statement: Strong economic history is compatible with a narrower theoretical conclusion than the book advocates.}
+steps:
+  - {id: recast-theoretical-scope-without-losing-the-case, premises: [history], target: evaluate, relation: supports, reading: explicit, anchors: [contrast, verdict], reasoning: Explain what a different framework can retain and discriminate rather than making its plausibility a verdict on the case evidence.}
+sequence:
+  - {anchors: [report], nodes: [history], function: Outline the reversal in practice and separate the two theoretical interventions.}
+  - {anchors: [contrast, verdict], nodes: [evaluate], function: Test the extensions using a framework and return to a specific historical contribution.}
+opening: {anchors: [report], nodes: [history]}
+ending: {anchors: [verdict], nodes: [evaluate]}
+opening_to_ending: A comparative narrative becomes grounds for a more precise theory-level evaluation without diminishing a concrete documentary gain.

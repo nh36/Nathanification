@@ -147,6 +147,125 @@ reviews:
       standard: 1
       sha256: 09afb0e91dc4127656eb69488259e9bd19fb76340d35be4d000633101bf738fc
       judgment: Survey scope, map and tree apparatus, evidence asymmetry, and limits on subgroup placement assessed.
+  fellner-hill-2019-differing-status:
+    dimensions: *all
+    reading: dossiers/fellner-hill-2019-differing-status.md
+    completion:
+      standard: 1
+      sha256: ca908e40f3989e9de1f57f67da8bde5c7d90f16d978fe17cea3de97ab9cb943d
+      judgment: Joint methodological response, ordered change, analogy and treatment of commentators assessed.
+  hill-2014-tibetan-derivation:
+    dimensions: *all
+    reading: dossiers/hill-2014-tibetan-derivation.md
+    completion:
+      standard: 1
+      sha256: e90a4c61ea741045e178078248a32b792b42ad92894ad15677e5ee6262cfead8
+      judgment: Complete signed Tibetan section only; period, productivity and language-internal affix tests assessed.
+  hill-2014-tibeto-burman-dz:
+    dimensions: *all
+    reading: dossiers/hill-2014-tibeto-burman-dz.md
+    completion:
+      standard: 1
+      sha256: 5bbbde7c1aaa688c83d4c9b22dc221765f81cf555dc5881d7cd907ac31e73821
+      judgment: Correspondence diagnosis, sources of fricatives and ordered repairs assessed.
+  hill-review-himalayan-languages:
+    dimensions: *all
+    reading: dossiers/hill-review-himalayan-languages.md
+    completion:
+      standard: 1
+      sha256: 180a9c0091cc8a4c779d8bf0efff841b6c05f0fbdf83e27b084c173c011220cc
+      judgment: Review sequencing, differentiated conclusions, condition on field evidence and final assessment examined.
+  list-forkel-hill-2022-trimmed-alignments:
+    dimensions: *all
+    reading: dossiers/list-forkel-hill-2022-trimmed-alignments.md
+    completion:
+      standard: 1
+      sha256: f2516f5b964957f1e9c437ccfba42c7529f9fea83f01f63eaf6dce71850004a4
+      judgment: Joint workflow, missing columns, heterogeneous metrics and scoped generalization assessed.
+  garrett-et-al-2013-matrix-verbs:
+    dimensions: *all
+    reading: dossiers/garrett-et-al-2013-matrix-verbs.md
+    completion:
+      standard: 1
+      sha256: 7f46cbcb6f8e5caf37c37347bea9b48713c0d31d35fb44bd22f371e1f43961f5
+      judgment: Query framing, stem ambiguity, apparent counterexamples and strength of negative findings assessed.
+  garrett-et-al-2014-rule-based-tagger:
+    dimensions: *all
+    reading: dossiers/garrett-et-al-2014-rule-based-tagger.md
+    completion:
+      standard: 1
+      sha256: e6859b0870cf42a5ba38a9272e718eb604e4d2521840a0c90a75776db026cd58
+      judgment: Tags, rule ordering, viable analyses and comparison of domains assessed.
+  garrett-hill-2015-constituent-order:
+    dimensions: *all
+    reading: dossiers/garrett-hill-2015-constituent-order.md
+    completion:
+      standard: 1
+      sha256: aab7641f3b91d8c2ddf768af6750c2acce26b89470de4ebe70c826bbb58cdd73
+      judgment: Ordering tests, distribution, alternative functional distinctions and bounded negatives assessed.
+  garrett-et-al-2015-corpus-lexicography:
+    dimensions: *all
+    reading: dossiers/garrett-et-al-2015-corpus-lexicography.md
+    completion:
+      standard: 1
+      sha256: c4e080c2357b691168f3d69a3f0813109c52f0757af42e44daad83653ff5a0f5
+      judgment: Lexicographical proposal, examples, annotation and scope of component evaluation assessed.
+  list-hill-foster-2019-rhyme-judgments:
+    dimensions: *all
+    reading: dossiers/list-hill-foster-2019-rhyme-judgments.md
+    completion:
+      standard: 1
+      sha256: 8c7874871d08d91e619fc614760b1d4c1ec3ffbf9ab694810125fc69f80604b7
+      judgment: Annotation alternatives, stanza, agreement measures and reconstruction fit assessed.
+  wu-et-al-2020-calc-state-of-the-art:
+    dimensions: *all
+    reading: dossiers/wu-et-al-2020-calc-state-of-the-art.md
+    completion:
+      standard: 1
+      sha256: 54c16f666bd15ab91ddbb8e7eb8b6b825e078d3e75ff602ccad571aa8ea566a8
+      judgment: Workflow, expert intervention, family case and boundaries of methodological demonstration assessed.
+  long-hill-2021-tibetan-nlp:
+    dimensions: *all
+    reading: dossiers/long-hill-2021-tibetan-nlp.md
+    completion:
+      standard: 1
+      sha256: b19ece1a51a1fcb949c05435fa114681ced0a761dc41b9a32a1273de3f655c1e
+      judgment: Survey framing, benchmark conditions, contrast across applications and closing prospects assessed.
+  hill-lai-2021-bcl-forum:
+    dimensions: *all
+    reading: dossiers/hill-lai-2021-bcl-forum.md
+    completion:
+      standard: 1
+      sha256: eeeab06a12e85b2ced04821965285c7e3b31d7afcb8f52b70fd32430e6739d70
+      judgment: Editorial selection, shared notation and boundaries of representation assessed.
+  adams-et-al-2021-elpis:
+    dimensions: *all
+    reading: dossiers/adams-et-al-2021-elpis.md
+    completion:
+      standard: 1
+      sha256: b72890b97d44723aedfdf06bede05fc32e4f838e4ef6a45aee0ce7fa83990dda
+      judgment: Interface and backend distinction, reported evaluation and limits of portability assessed.
+  oneill-hill-2022-pracalit:
+    dimensions: *all
+    reading: dossiers/oneill-hill-2022-pracalit.md
+    completion:
+      standard: 1
+      sha256: 9822c5cff89520aa721860c960880e742659a6a6bcceb7886615537c58582207
+      judgment: Paired witness data, validation design and scope of hand transfer assessed.
+  li-hill-2023-chinese-ipa:
+    dimensions: *all
+    reading: dossiers/li-hill-2023-chinese-ipa.md
+    completion:
+      standard: 1
+      sha256: 82bcb6d39e720e393a313da7a3bca66f9edf59ac84609c030ec37e6ea84b056b
+      judgment: Reading-order specification, transfer, correction cost and error denominators assessed.
+  hill-list-2019-character-formation-graphs:
+    dimensions: *all
+    reading: dossiers/hill-list-2019-character-formation-graphs.md
+    completion:
+      standard: 1
+      sha256: 8da533eb0f59d01bac74591bb6449045881318302390f7d8c1fe0a9d4b46dab9
+      judgment: Graph construction, corpus eligibility, diagnostic failure and limits on interpretation assessed.
   hill-review-hackett:
     dimensions: *all
     reading: dossiers/hill-review-hackett.md
@@ -742,6 +861,55 @@ reviews:
       standard: 1
       sha256: 51a6c38ec7a248e3fa7fcff1f9eaf0e8fc1a44a755724d17a46e7b2405e2d3b7
       judgment: Paradigms, independent textual tests, conclusion and notes assessed on the supplied typeset witness.
+  pa-tshab-hill-2007-khrom-chen:
+    dimensions: *all
+    reading: dossiers/pa-tshab-hill-2007-khrom-chen.md
+    completion:
+      standard: 1
+      sha256: c8bc12e8090547c5524a0e06097fef9ddaffe6a39c3646fecfccf486af8274f3
+      judgment: Physical loss, uncertainty marking and the division between the translated report and signed note assessed.
+  hahn-hill-2008-tibetan-morphology:
+    dimensions: *all
+    reading: dossiers/hahn-hill-2008-tibetan-morphology.md
+    completion:
+      standard: 1
+      sha256: 4a101710fcf7a416ff6e43132c85e296dc41ab63632cd3212b629568cbf8168f
+      judgment: Sequential grammatical diagnostics and the status of the translated exposition assessed.
+  tsangyang-hill-fee-2008-love-poems:
+    dimensions: *all
+    reading: dossiers/tsangyang-hill-fee-2008-love-poems.md
+    completion:
+      standard: 1
+      sha256: 9119550f3aa50b990fbb7bbd5191e3fcaba5254d160fff9abc3f77ce91d60715
+      judgment: Numbered sequence, image and voice, late biography and joint translation assessed.
+  hill-gu-ru-skyabs-2018-personal-pronouns:
+    dimensions: *all
+    reading: dossiers/hill-gu-ru-skyabs-2018-personal-pronouns.md
+    completion:
+      standard: 1
+      sha256: 06264674e22ed4c0513b0f62caa5fa70c381db22a8def56cf19dd9b05a15116d
+      judgment: Translation credit, diagnostic continuity and changed journal framing assessed against the earlier study.
+  hill-review-tea-war:
+    dimensions: *all
+    reading: dossiers/hill-review-tea-war.md
+    completion:
+      standard: 1
+      sha256: 2141d815f9835d00a76b911341724f7ebedf07be5965642cbe048ea8211c2f73
+      judgment: Distinct theses, alternative theoretical uses of case evidence, concessions and closing change of scale assessed.
+  hill-2013-lumbini-black-headed:
+    dimensions: *all
+    reading: dossiers/hill-2013-lumbini-black-headed.md
+    completion:
+      standard: 1
+      sha256: a32e0d1a2a75be2e309ce167cbe6a7a47e496f4c5a24fae9d1bbb8de60c56006
+      judgment: Proceedings framing, situated role diagnostics, semantic inversion and limits of the cross-cultural analogy assessed.
+  tsangyang-hill-fee-2013-love-songs:
+    dimensions: *all
+    reading: dossiers/tsangyang-hill-fee-2013-love-songs.md
+    completion:
+      standard: 1
+      sha256: 679194ad1d77d785ba1df3f887262930877c7484858f6627a6301379eb41fe0a
+      judgment: Sequence continuity, translation credit, historical frame, lyric syntax and anthology apparatus assessed against the bilingual publication.
   hill-2023-transcription:
     dimensions: *all
     reading: dossiers/chinese-transcription.md#2023-compatible-notation-for-middle-chinese-categories

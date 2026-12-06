@@ -1,0 +1,27 @@
+version: 1
+source:
+  id: hill-2013-lumbini-black-headed
+  title: Come as lord of the black-headed
+  authors: Nathan W. Hill
+  genre: Conference proceedings chapter
+  venue: "Tibet after Empire, Lumbini International Research Institute (2013), 169–179"
+  edition: Local printed proceedings extract including contents and editors' introduction
+  locator: pages
+  sha256: a32e0d1a2a75be2e309ce167cbe6a7a47e496f4c5a24fae9d1bbb8de60c56006
+review: {method: Read proceedings chapter and editors' framing against the later study's dossier, reviewer: Copilot, state: candidate for author review}
+anchors:
+  opening: {pages: [169, 171], cue: formula in origin narratives and relevant lexical relations}
+  trials: {pages: [171, 177], cue: permission to rule, practical benefit, and exceptional opponents or ministers}
+  inverse: {pages: [178, 179], cue: apocalyptic reversal and tentative lexical definition}
+nodes:
+  distinction: {kind: claim, status: argued, attribution: Hill, anchors: [opening, trials], statement: The designation depends on the situated relationship between subordinate people and rulers rather than being an interchangeable word for persons.}
+  reversal: {kind: evidence, status: observed, attribution: Hill, anchors: [trials, inverse], statement: Language in a depiction of the disordered age reverses the relationship established by the other passages.}
+  lexical: {kind: claim, status: conditional, attribution: Hill, anchors: [inverse], statement: A dictionary could formulate a qualified lexical definition supported by the recurring contrast.}
+steps:
+  - {id: use-a-disordered-world-to-test-the-normal-role, premises: [distinction, reversal], target: lexical, relation: supports, reading: explicit, anchors: [trials, inverse], reasoning: Use a context that intentionally reverses the expectations to determine what the normal relation entails.}
+sequence:
+  - {anchors: [opening, trials], nodes: [distinction], function: Read the formula repeatedly before distinguishing ordinary and exceptional situations.}
+  - {anchors: [inverse], nodes: [reversal, lexical], function: Test through reversal and close with a candidate lexical formulation.}
+opening: {anchors: [opening], nodes: [distinction]}
+ending: {anchors: [inverse], nodes: [lexical]}
+opening_to_ending: The formula in origin accounts supplies the test for a lexical distinction whose counterimage occurs at the close.

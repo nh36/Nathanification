@@ -1,0 +1,35 @@
+version: 1
+source:
+  id: tsangyang-hill-fee-2008-love-poems
+  title: Love Poems of the Sixth Dalai Lama
+  authors: Tsangyang Gyatso (credited poet); Nathan Hill with Toby Fee (English co-translation, printed credit order)
+  genre: Facing-page selection of Tibetan lyric in English translation
+  venue: The Harvard Advocate, Translation Issue, Winter 2008, pp. 80–91
+  edition: "Published bilingual issue scan; tcd:267994 / https://soas-repository.worktribe.com/output/330592"
+  locator: pages
+  sha256: 9119550f3aa50b990fbb7bbd5191e3fcaba5254d160fff9abc3f77ce91d60715
+review: {method: Read all six facing-page spreads and check the issue cover, contents and printed number sequence locally, reviewer: Copilot, state: candidate for author review}
+anchors:
+  credit: {pages: [80, 81], cue: Tsangyang Gyatso and Translated by Nathan Hill with Toby Fee}
+  images: {pages: [80, 83], cue: poems 1 and 2 with moon and ageing; 4 and 25 with turquoise and the trapped bee}
+  contrasts: {pages: [84, 87], cue: poems 34 and 36 on hoped-for youth and the lover's flight; 43 and 49 on constancy}
+  speech: {pages: [88, 89], cue: poems 50 and 52 addressing a parrot and a dog}
+  close: {pages: [90, 91], cue: poems 57 and 65 with a white crane bound for Li-Thang and a sweet apple despite a demon}
+  paratext: {pages: [90, 91], cue: separately ruled Translator’s Note ending with competing accounts of the Dalai Lama's fate}
+nodes:
+  role: {kind: evidence, status: observed, attribution: Published issue, anchors: [credit], statement: The poet is credited separately from Hill and Fee; each English poem faces a numbered Tibetan text.}
+  selection: {kind: evidence, status: observed, attribution: Published issue, anchors: [images, contrasts, speech, close], statement: "The printed selection contains twelve numbered poems: 1, 2, 4, 25, 34, 36, 43, 49, 50, 52, 57 and 65."}
+  privacy: {kind: claim, status: argued, attribution: Reviewer, anchors: [speech], statement: Adjacent poems stage secrecy through different demands on animal addressees, one against repeating an utterance and the other against reporting movement.}
+  recurrence: {kind: claim, status: conditional, attribution: Reviewer, anchors: [images, contrasts, speech, close], statement: Images and acts of address recur without requiring a continuous, autobiographical speaker or a chronological plot.}
+  biography: {kind: evidence, status: reported, attribution: Unsigned Translator’s Note, anchors: [paratext], statement: The historical note frames the credited poet and distinguishes an official death en route from suspicion and a survival account it calls apocryphal.}
+  limit: {kind: limitation, status: unresolved, attribution: Reviewer, anchors: [credit, paratext], statement: The selection and note do not identify a base Tibetan edition, decide historical authorship independently, or assign specific English choices or the unsigned note to one translator.}
+steps:
+  - {id: compare-address-without-merging-speakers, premises: [privacy], target: recurrence, relation: supports, reading: reviewer_inference, anchors: [speech, close], reasoning: Similar apostrophes do different work when a speaker wants silence from one animal and help travelling from another.}
+  - {id: keep-lyric-and-biographical-authority-separate, premises: [biography, limit], target: recurrence, relation: qualifies, reading: reviewer_inference, anchors: [credit, close, paratext], reasoning: The note permits biographical resonance but cannot identify the first-person speaker or resolve the provenance of the verses.}
+sequence:
+  - {anchors: [credit, images], nodes: [role, selection], function: Credit the poet and translators and start with short facing-page lyric comparisons.}
+  - {anchors: [contrasts, speech], nodes: [selection, privacy, recurrence], function: Juxtapose contrasting kinds of fidelity and uncertainty before a pair of demands for silence.}
+  - {anchors: [close, paratext], nodes: [selection, recurrence, biography, limit], function: Change the use of animal address and close with separate retrospective biography.}
+opening: {anchors: [credit, images], nodes: [role, selection]}
+ending: {anchors: [close, paratext], nodes: [selection, biography, limit]}
+opening_to_ending: The opening offers a numbered bilingual selection rather than a thesis; the last spread completes it and adds historical context beneath, without turning the lyric sequence into a life narrative.

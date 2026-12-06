@@ -1,0 +1,45 @@
+version: 1
+source:
+  id: wu-et-al-2020-calc-state-of-the-art
+  title: "Computer-Assisted Language Comparison: State of the Art"
+  authors: Mei-Shin Wu, Nathanael E. Schweikhard, Timotheus A. Bodt, Nathan W. Hill and Johann-Mattis List
+  genre: Joint methods article
+  venue: "Journal of Open Humanities Data 6 (2020), article 2, pp. 1–14; doi:10.5334/johd.12"
+  edition: "tcd:222764; local publisher PDF, corpus/07 final published/Wu 2020 CALC state of the art.pdf"
+  locator: pages
+  sha256: 54c16f666bd15ab91ddbb8e7eb8b6b825e078d3e75ff602ccad571aa8ea566a8
+review: {method: "Standard 1 close reading of publisher PDF with visual checks of apparatus; no code or data replay", reviewer: Copilot, state: candidate for author review}
+anchors:
+  assisted: {pages: [1, 2], cue: "translation analogy and Figure 1; manually corrected output can feed the next stage"}
+  sample: {pages: [2, 3], cue: "Chén to SEALANG to CLICS; 502 concepts and 15 varieties"}
+  normalize: {pages: [3, 5], cue: "Table 2, VALUE and TOKENS; CLDF, Glottolog, Concepticon and CLTS"}
+  partial: {pages: [5, 6], cue: "Figure 4 compares COGID and COGIDS on sun; Figure 5 aligns the shared morpheme"}
+  templates: {pages: [6, 7], cue: "Figure 6 aligns to a syllable template and drops all-gap columns"}
+  cross-semantic: {pages: [7, 8], cue: "Tables 3–4 and Figure 7; son and daughter with COGIDs 1, 2 and 9"}
+  correspondences: {pages: [8, 10], cue: "Ratliff's Table 5, Table 6 counts versus prose and blue initials in Table 7"}
+  evaluation: {pages: [10, 11], cue: "Current performance; missing matched manual data, component tests and phylogeny"}
+  outlook: {pages: [11, 11], cue: "Possible improvements, General challenges, Outlook and notes 5, 7–11"}
+  audit: {pages: [11, 14], cue: "Supplementary information, archive versions, Author Contributions and How to cite"}
+nodes:
+  problem: {kind: question, status: posed, attribution: Wu and colleagues jointly, anchors: [assisted], statement: "How can comparison scale without giving up expert judgment and the ability to check the data behind inferred correspondences?"}
+  staging: {kind: claim, status: argued, attribution: Wu and colleagues jointly, anchors: [assisted, sample], statement: "Five stages turn raw records into inspectable sound correspondence patterns, allowing expert inspection and correction at each handoff; the Chén subset is chosen for illustration and inspection."}
+  representation: {kind: warrant, status: conditional, attribution: Wu and colleagues jointly, anchors: [normalize], statement: "Retain original values and explicitly encode normalized forms and token choices, rather than treating digitized spellings as already comparable sound sequences."}
+  chunks: {kind: evidence, status: observed, attribution: Wu and colleagues jointly, anchors: [partial, templates], statement: "Coding morphemes exposes the shared sun element hidden by distinct whole-word sets. A syllable template can align these elements where expert structural coding is adequate."}
+  strict: {kind: warrant, status: conditional, attribution: Wu and colleagues jointly, anchors: [cross-semantic], statement: "A greedy cross-meaning merge requires positive evidence from an identical shared form in at least one variety and no conflicting forms in the overlap. It detects strict matches, not all semantic histories."}
+  inspectable: {kind: evidence, status: reported, attribution: Wu and colleagues jointly, anchors: [correspondences, outlook], statement: "Compatible alignment columns give inspectable pattern assignments; two sets from Ratliff's example are recovered, while the other two are absent from the sample. One pattern need not equal one reconstructed sound."}
+  evaluation-limit: {kind: limitation, status: conditional, attribution: Wu and colleagues jointly, anchors: [evaluation], statement: "Earlier component checks, the illustrated match and an expected tree are useful checks, not a matched gold-standard test of the complete workflow; the new cross-semantic step lacks substantial evaluation."}
+  unresolved-counts: {kind: limitation, status: unresolved, attribution: Reviewer observation of the printed report, anchors: [correspondences], statement: "The prose reports 1392 patterns and 234 singletons; Table 6 instead lists 653 regular patterns and 228 singletons. The article does not reconcile these figures on that page."}
+  result: {kind: claim, status: argued, attribution: Wu and colleagues jointly, anchors: [outlook, audit], statement: "Successive annotation can produce useful and auditable results even in an automatic demonstration; reconstruction of proto-forms and conditioning contexts is not delivered by the five steps."}
+steps:
+  - {id: make-expert-review-a-handoff, premises: [problem], target: staging, relation: motivates, reading: explicit, anchors: [assisted], reasoning: "Complement expert flexibility with machine consistency and allow correction before dependence accumulates downstream."}
+  - {id: align-the-shared-part-without-deleting-the-word, premises: [representation, chunks], target: strict, relation: supports, reading: explicit, anchors: [normalize, partial, templates, cross-semantic], reasoning: "Layered token and morpheme annotation produces alignments comparable across glosses without discarding the whole forms."}
+  - {id: require-a-witness-for-cross-slot-merging, premises: [strict], target: inspectable, relation: supports, reading: reviewer_inference, anchors: [cross-semantic, correspondences], reasoning: "Keep candidate grouping and subsequent correspondence clustering separate; both depend on upstream choices, and the merge is intentionally conservative."}
+  - {id: recover-a-pattern-without-declaring-a-benchmark, premises: [inspectable, evaluation-limit, unresolved-counts], target: result, relation: qualifies, reading: reviewer_inference, anchors: [correspondences, evaluation, outlook], reasoning: "Local recovery and conditional checks show tractability; they cannot supply an end-to-end accuracy estimate or resolve conflicting counts."}
+sequence:
+  - {anchors: [assisted, sample], nodes: [problem, staging], function: Contrast automation and manual limits, then lay out the workflow and sample.}
+  - {anchors: [normalize, partial, templates], nodes: [representation, chunks], function: Follow transformations of original records through explicit token and morpheme alignment.}
+  - {anchors: [cross-semantic, correspondences], nodes: [strict, inspectable, unresolved-counts], function: Merge selected sets across slots and inspect patterns against a classical comparison.}
+  - {anchors: [evaluation, outlook, audit], nodes: [evaluation-limit, result], function: Separate partial validation from unresolved reconstruction tasks and locate the reproduction materials.}
+opening: {anchors: [assisted], nodes: [problem, staging]}
+ending: {anchors: [outlook, audit], nodes: [evaluation-limit, result]}
+opening_to_ending: The demonstration reaches inspectable correspondences and partial checks as promised, not replacement of experts, fully evaluated automation or reconstruction of a protolanguage.

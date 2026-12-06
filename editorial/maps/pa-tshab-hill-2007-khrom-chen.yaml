@@ -1,0 +1,37 @@
+version: 1
+source:
+  id: pa-tshab-hill-2007-khrom-chen
+  title: An Introduction to the text of the Newly Discovered Khrom chen Stele
+  authors: Pa tshab pa sangs dbang ’dus (author); Nathan Hill (translator)
+  genre: English scholarly translation of an epigraphic report
+  venue: The Tibet Journal 32(3), Autumn 2007, pp. 3–9
+  edition: "Published English issue extract scan; tcd:267995 / https://soas-repository.worktribe.com/output/330461"
+  locator: pages
+  sha256: c8bc12e8090547c5524a0e06097fef9ddaffe6a39c3646fecfccf486af8274f3
+review: {method: Read the scan and locally extracted OCR against the published layout and distinguish the author's transmission report from translator intervention, reviewer: Copilot, state: candidate for author review}
+anchors:
+  credit: {pages: [3, 3], cue: Tibetan source citation and Translated by Nathan Hill}
+  remit: {pages: [3, 4], cue: earlier inscription publications and the Khrom chen findspot}
+  material: {pages: [4, 4], cue: three pieces moved to Nor bu gling ka and four face line counts}
+  text: {pages: [4, 7], cue: four separately headed face transcriptions and fissure notices}
+  transmission: {pages: [7, 7], cue: colleagues’ copy compared with photograph; unmarked syllables may be wrong}
+  glosses: {pages: [7, 9], cue: numbered annotations; sku yon and the two entries for gdugs}
+  note: {pages: [9, 9], cue: note 1 signed NH on the probable Ldan ma brag reference}
+nodes:
+  scope: {kind: question, status: posed, attribution: Pa tshab pa sangs dbang ’dus, anchors: [remit], statement: "What can an initial publication and explanation make available from this damaged imperial-period inscription?"}
+  find: {kind: evidence, status: reported, attribution: Pa tshab pa sangs dbang ’dus, anchors: [remit, material], statement: The stele was discovered in three pieces in 1990, taken to Nor bu gling ka for conservation, and carries writing on four faces. Nearby tombs and the inferred temple are not equivalent physical witnesses.}
+  transcription: {kind: evidence, status: reported, attribution: Pa tshab pa sangs dbang ’dus, anchors: [material, text, transmission], statement: The transcription follows the four physical faces and uses a copy supplied by Nor bu gling ka colleagues, compared with a photograph.}
+  uncertainty: {kind: limitation, status: reported, attribution: Pa tshab pa sangs dbang ’dus, anchors: [text, transmission], statement: The dots flag difficult or effaced characters; their absence does not guarantee a correct transcription.}
+  reading: {kind: claim, status: conditional, attribution: Pa tshab pa sangs dbang ’dus, anchors: [text, glosses], statement: The legible text supports provisional lexical and ritual interpretation; some identifications are stronger than others and the same spelling can require different contextual glosses.}
+  intervention: {kind: evidence, status: observed, attribution: Nathan Hill, anchors: [credit, note], statement: The signed translator note offers a likely bibliographic identification differing in date and venue from the translated main text.}
+steps:
+  - {id: locate-loss-on-the-object, premises: [find], target: transcription, relation: motivates, reading: explicit, anchors: [material, text], reasoning: Face divisions and line counts make the transcription traceable to a damaged surface rather than to a continuous normalized text.}
+  - {id: distinguish-gap-from-assurance, premises: [uncertainty], target: transcription, relation: qualifies, reading: explicit, anchors: [text, transmission], reasoning: Explicit holes are only a subset of the places where the witness may be faulty.}
+  - {id: gloss-locally-with-a-damaged-witness, premises: [transcription, uncertainty], target: reading, relation: supports, reading: explicit, anchors: [transmission, glosses], reasoning: A selective annotated reading can be useful even though the recovered text does not support a seamless translation or a definitive historical account.}
+sequence:
+  - {anchors: [credit, remit, material], nodes: [scope, find], function: Name the source and translator; move from previous discoveries to one site's damaged inscription.}
+  - {anchors: [text, transmission], nodes: [transcription, uncertainty], function: Display each face before explaining how readings and gaps were obtained.}
+  - {anchors: [glosses, note], nodes: [reading, intervention], function: Close with lexical and ritual annotations, then separately identify a likely reference in the translator's note.}
+opening: {anchors: [credit, remit], nodes: [scope]}
+ending: {anchors: [glosses, note], nodes: [reading, intervention]}
+opening_to_ending: A promised first account delivers a bounded transcription and glosses, not a definitive reconstruction; the final apparatus distinguishes a translator's bibliographic judgment from the author's account.

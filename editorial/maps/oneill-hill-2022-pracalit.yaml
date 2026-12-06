@@ -1,0 +1,38 @@
+version: 1
+source:
+  id: oneill-hill-2022-pracalit
+  title: Text Recognition for Nepalese Manuscripts in Pracalit Script
+  authors: Alexander James O’Neill and Nathan Hill
+  genre: Joint data paper
+  venue: "Journal of Open Humanities Data 8 (2022), article 26, pp. 1–6; doi:10.5334/johd.90"
+  edition: "tcd:249965 (also soas:419498); local corpus/07 final published/O'Neill and Hill 2022 pracalit.pdf, byte-identical to publisher-linked PDF 90-1-1564-1-10-20221130.pdf; printed pp. 1–6"
+  locator: pages
+  sha256: 9822c5cff89520aa721860c960880e742659a6a6bcceb7886615537c58582207
+review: {method: Close reading of local article PDF with layout extraction and rendered figure checks, reviewer: Copilot, state: candidate for author review}
+anchors:
+  context: {pages: [1, 2], cue: "Abstract and §1, multilingual manuscript tradition, Pracalit, printed Devanagari precedent and cited 10% CER heuristic"}
+  witnesses: {pages: [2, 3], cue: "§2, diplomatic image/text alignment, de-correction and four named manuscripts"}
+  script-and-engine: {pages: [3, 3], cue: "§2, HTR+ difficulty with word division, PyLaia, and Figure 1 Hitopadeśa in Unicode Pracalit"}
+  page-validation: {pages: [3, 3], cue: "§2 and Figure 2, 441/242 pages, 250 epochs, train 2.6% vs validation 0.1%"}
+  variation: {pages: [3, 4], cue: "Quality Control and Figure 3, cruder Vetālapañcaviṃśati, ten to thirty pages for new hands"}
+  reuse: {pages: [4, 4], cue: "§§3–4, CC BY 4.0 PNG/XML objects, HTR-United, FID4SA and philological searches"}
+  credit: {pages: [5, 6], cue: "Felix Otter, contribution statement, references to two unpublished transcriptions and Zenodo object"}
+nodes:
+  need: {kind: question, status: posed, attribution: O’Neill and Hill, statement: "Can recognition ease the transcription bottleneck for pre-print Sanskrit and Newar manuscripts in Pracalit?", anchors: [context]}
+  image-text-pairs: {kind: warrant, status: argued, attribution: O’Neill and Hill, statement: "Original or adapted transcriptions are paired with images of four distinct manuscripts; an edition can seed ground truth only after adaptation to the witness, rather than supplying diplomatic text as-is.", anchors: [witnesses]}
+  proper-script: {kind: claim, status: reported, attribution: O’Neill and Hill, statement: "The output uses Unicode Pracalit; PyLaia was preferred after HTR+ appeared to struggle with continuous writing, but no matched numerical engine comparison is given.", anchors: [script-and-engine]}
+  evidence: {kind: evidence, status: reported, attribution: O’Neill and Hill, statement: "With 441 training pages, 242 nontraining validation pages and 250 epochs, CER is 2.6% in training and 0.1% in validation; authors suggest validation may contain fewer complex shapes. Other pages are mentioned without scores or a documented hand-level split.", anchors: [page-validation]}
+  reuse-limits: {kind: limitation, status: argued, attribution: O’Neill and Hill, statement: "Similar hands are the supported domain; ornate and rough hands, damage, spacing, punctuation and illustrations complicate transfer. Ten to thirty newly transcribed pages is reported as adaptation guidance, not a universal guarantee.", anchors: [page-validation, variation]}
+  release: {kind: claim, status: argued, attribution: O’Neill and Hill, statement: "Release of paired PNG/XML ground truth permits new work beyond sharing a model inside Transkribus; corrected machine output and new transcriptions can support iteration, not eliminate philological checking.", anchors: [variation, reuse]}
+  roles: {kind: evidence, status: reported, attribution: Dataset description and author contributions, statement: "O’Neill is named dataset creator and author of the Hitopadeśa transcription; Otter supplied transcriptions; Hill is credited with conceptualization, funding, methodology, administration, supervision and review/editing, not data curation or validation.", anchors: [witnesses, reuse, credit]}
+steps:
+  - {id: turn-editions-into-witness-bound-pairs, premises: [need], target: image-text-pairs, relation: motivates, reading: explicit, anchors: [context, witnesses], reasoning: "De-correction trades some new typing for alignment and fidelity work; the target remains the manuscript rather than the edited text."}
+  - {id: do-not-confuse-page-holdout-with-hand-transfer, premises: [image-text-pairs, evidence], target: reuse-limits, relation: supports, reading: reviewer_inference, anchors: [witnesses, page-validation, variation], reasoning: "Separately held pages need not represent separately held hands, and the article gives only a qualitative account of other tested pages."}
+  - {id: release-the-pairs-as-well-as-the-method, premises: [image-text-pairs, proper-script, reuse-limits], target: release, relation: motivates, reading: explicit, anchors: [script-and-engine, variation, reuse], reasoning: "Portable ground truth makes refinements to new hands possible across tools."}
+sequence:
+  - {anchors: [context, witnesses], nodes: [need, image-text-pairs], function: "Explain the scholarly bottleneck and make manuscript/transcription provenance auditable."}
+  - {anchors: [script-and-engine, page-validation, variation], nodes: [proper-script, evidence, reuse-limits], function: "Show compatible output and then bound the striking validation score with manuscript variation."}
+  - {anchors: [reuse, credit], nodes: [release, roles], function: "Separate sharing reusable ground truth from a promise of general manuscript recognition."}
+opening: {anchors: [context], nodes: [need]}
+ending: {anchors: [variation, reuse], nodes: [reuse-limits, release]}
+opening_to_ending: A recognition-model announcement ends with portable ground truth and conditional assistance for corpus building rather than automatic edition production.

@@ -1,0 +1,40 @@
+version: 1
+source:
+  id: adams-et-al-2021-elpis
+  title: "User-Friendly Automatic Transcription of Low-Resource Languages: Plugging ESPnet into Elpis"
+  authors: Oliver Adams, Benjamin Galliot, Guillaume Wisniewski, Nicholas Lambourne, Ben Foley, Rahasya Sanders-Dwyer, Janet Wiles, Alexis Michaud, Séverine Guillaume, Laurent Besacier, Christopher Cox, Katya Aplonova, Guillaume Jacques, and Nathan Hill
+  genre: Joint proceedings paper
+  venue: "Proceedings of ComputEL-4, vol. 1, pp. 51–62 (2021); ACL Anthology 2021.computel-1.7"
+  edition: "transcription-elpis; ACL proceedings PDF https://aclanthology.org/2021.computel-1.7.pdf; printed pp. 51–62, not the arXiv preprint"
+  locator: pages
+  sha256: b72890b97d44723aedfdf06bede05fc32e4f838e4ef6a45aee0ce7fa83990dda
+review: {method: Close reading of proceedings PDF with layout extraction and rendered display checks, reviewer: Copilot, state: candidate for author review}
+anchors:
+  access-gap: {pages: [51, 52], cue: "Abstract and §1, command-line barrier, Elpis and existing Kaldi backend"}
+  related-tools: {pages: [52, 52], cue: "§2, Persephone(-ELAN), Allosaurus and the Elpis workflow"}
+  default-recipe: {pages: [52, 54], cue: "§§3–3.1, recipe configurability, Kaldi data format, CER rather than PER, hybrid CTC-attention"}
+  backend-choice: {pages: [53, 54], cue: "Fig. 1 and §3.2, backend selector, progress logs and CUDA-supported Docker image"}
+  scores: {pages: [53, 54], cue: "§3.1 caveat on different preprocessing and metrics; Table 1, single-speaker Na, Chatino and Japhug"}
+  japhug: {pages: [54, 55], cue: "§4, Pangloss sentence-aligned narratives, trainer subsets and Figs. 2–3"}
+  adoption: {pages: [55, 56], cue: "§5, LaTeX analogy, specialist help and maintaining stable interfaces"}
+  prospects: {pages: [56, 58], cue: "§6, recipe and prototype interface, transfer, hosting and recording privacy"}
+  delivery: {pages: [58, 59], cue: "§7 and acknowledgments, integrated frontend, Dockerfile, recipe and preliminary results"}
+nodes:
+  problem: {kind: question, status: posed, attribution: Adams et al., statement: "How can language workers benefit from current end-to-end recognition without specialist command-line operation?", anchors: [access-gap, related-tools]}
+  integration: {kind: claim, status: reported, attribution: Adams et al., statement: "Elpis adds an ESPnet option alongside Kaldi, with a configurable recipe and compatible data format; frontend logs supply process feedback and CUDA-enabled packaging permits GPU use where available.", anchors: [default-recipe, backend-choice]}
+  comparability: {kind: limitation, status: argued, attribution: Adams et al., statement: "Current CER retains nonphonemic symbols and avoids language-dependent post-processing. Different preprocessing, training sets, and metrics make the cited Persephone scores unsuitable for a head-to-head comparison.", anchors: [default-recipe, scores]}
+  evaluations: {kind: evidence, status: reported, attribution: Adams et al., statement: "Single-speaker ESPnet recipe results are 14.5% and 4.7% CER on distinct Na datasets, 23.5% on Chatino and 12.8% on Japhug. Table 1 contains neither a Kaldi arm nor usability or GPU timing outcomes.", anchors: [scores]}
+  data-conditions: {kind: limitation, status: argued, attribution: Adams et al., statement: "Clean near-single-speaker Pangloss narratives favor acoustic training from scratch; the nested subsets and fixed 20 epochs show improvement through 170 minutes without establishing an extended-data plateau or broader generalization.", anchors: [japhug]}
+  adoption-scope: {kind: limitation, status: argued, attribution: Adams et al., statement: "Progress feedback and backend flexibility ease access in principle; specialist support, interface testing, hardware and data-sharing arrangements matter separately from CER.", anchors: [backend-choice, adoption, prospects]}
+  bounded-delivery: {kind: claim, status: argued, attribution: Adams et al., statement: "The prototype integration and preliminary feasibility results stand apart from proposed recipe refinement, transfer learning and hosting, and from a separate detailed report on user design.", anchors: [prospects, delivery]}
+steps:
+  - {id: add-backend-without-replacing-interface, premises: [problem], target: integration, relation: motivates, reading: explicit, anchors: [access-gap, default-recipe, backend-choice], reasoning: "Recipe flexibility and shared formatting permit an option without displacing the existing user workflow."}
+  - {id: read-scores-within-recipe, premises: [comparability, data-conditions], target: evaluations, relation: qualifies, reading: explicit, anchors: [scores, japhug], reasoning: "Rows describe complete recipe runs in particular data conditions, not independent effects of the interface, CUDA, modeling components or substitution for Kaldi."}
+  - {id: separate-feasibility-from-adoption, premises: [integration, evaluations, adoption-scope], target: bounded-delivery, relation: supports, reading: reviewer_inference, anchors: [backend-choice, adoption, prospects, delivery], reasoning: "An accessible entry point and promising recipe scores warrant continuation without establishing observed savings for language workers."}
+sequence:
+  - {anchors: [access-gap, related-tools], nodes: [problem], function: "Make the usability problem visible before selecting a technical route."}
+  - {anchors: [default-recipe, backend-choice, scores, japhug], nodes: [integration, comparability, evaluations, data-conditions], function: "Describe the added option, bound old comparisons, and extend the recipe to a new language."}
+  - {anchors: [adoption, prospects, delivery], nodes: [adoption-scope, bounded-delivery], function: "Address adoption objections before narrowing the delivery to integration and preliminary runs."}
+opening: {anchors: [access-gap], nodes: [problem, integration]}
+ending: {anchors: [prospects, delivery], nodes: [bounded-delivery]}
+opening_to_ending: The accessibility promise motivates integration; the conclusion reports integration, packaging and preliminary recipe results, not a comparative usability finding or a completed deployment.

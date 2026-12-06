@@ -1,0 +1,45 @@
+version: 1
+source:
+  id: list-hill-foster-2019-rhyme-judgments
+  title: Towards a standardized annotation of rhyme judgments in Chinese historical phonology (and beyond)
+  authors: Johann-Mattis List, Nathan W. Hill and Christopher J. Foster
+  genre: Joint methods article
+  venue: Journal of Language Relationship 17(1) (2019), 26–43
+  edition: "tcd:223007; local paginated journal offprint, corpus/07 final published/Hill ar 2019 with List and Foster OC rhyme.pdf"
+  locator: pages
+  sha256: 8c7874871d08d91e619fc614760b1d4c1ec3ffbf9ab694810125fc69f80604b7
+review: {method: "Standard 1 close reading of offprint with visual table checks; no replay of supplemental data", reviewer: Copilot, state: candidate for author review}
+anchors:
+  promise: {pages: [26, 26], cue: outline of a common framework beginning with Chinese rhyme analysis}
+  historical-stakes: {pages: [27, 27], cue: "Shěn Zhòng and Chén Dì; rhyme words versus phonetic information from writing"}
+  ode-109-contrast: {pages: [27, 29], cue: "Starostin's zhī group, Wáng Lì's inline excerpt and Baxter's Table 1"}
+  desiderata: {pages: [29, 30], cue: "simplicity, exhaustiveness, flexibility; independent of CLDF"}
+  derive-views: {pages: [31, 34], cue: "LINE_IN_SOURCE and RHYMEIDS; Tables 2–4, Figure 1 and inline Example 1"}
+  comparative-stress: {pages: [34, 37], cue: "Leto; German, English, Mandarin and Spanish displays, Tables 5–9"}
+  transmitted-maxims: {pages: [37, 37], cue: "Weingarten's Shuoyuan maxims, Table 10"}
+  manuscript-stress: {pages: [37, 39], cue: "first Table 11 (p. 38), shared LO and separate SOURCE; practice writing and bronze mirror"}
+  purity: {pages: [39, 40], cue: "vowel-purity hypothesis and dependence on Baxter's 1992 judgments"}
+  agreement: {pages: [40, 41], cue: "B-Cubed and second Table 11 (p. 40), Ode 71.1"}
+  outlook: {pages: [41, 41], cue: "Summary and Outlook; Source Code and Data"}
+nodes:
+  problem: {kind: question, status: posed, attribution: "List, Hill and Foster jointly", anchors: [promise, historical-stakes], statement: "How can scholars share rhyme judgments that constrain Old Chinese reconstruction and can also be checked and compared across analyses and traditions?"}
+  tradeoff: {kind: evidence, status: observed, attribution: "List, Hill and Foster's reading of Starostin, Wáng Lì and Baxter", anchors: [ode-109-contrast], statement: "Wáng locates tokens in context; Baxter gives multiple layers of reading information but no explicit token index; even a formally organized list like Starostin's requires considerable work to recover contextual positions."}
+  proposal: {kind: claim, status: argued, attribution: "List, Hill and Foster jointly", anchors: [desiderata, derive-views], statement: "A lightweight input route plus an extensible table can preserve source lines, identify rhyming tokens and keep grouped membership separate from phonetic alignment. PoePy derives inspection views; the format is a proposal, not an adopted CLDF specification."}
+  intention: {kind: limitation, status: conditional, attribution: "List, Hill and Foster jointly", anchors: [comparative-stress], statement: Alignment can expose phonetic mismatch; recurrent pattern may motivate an intended-rhyme judgment without deciding intention or community-wide acceptability.}
+  witnesses: {kind: evidence, status: reported, attribution: "List, Hill and Foster jointly", anchors: [transmitted-maxims, manuscript-stress], statement: "Separate source-labeled rows can make potential manuscript variants at the same line position inspectable; matching line numbers do not establish textual identity or remove the need to assess damage, novice hands or reuse."}
+  prior: {kind: warrant, status: conditional, attribution: "Ho's criterion; List et al. (2017) test as reassessed by List, Hill and Foster", anchors: [purity], statement: "Relative conformity to vowel purity depends on the historical hypothesis and on rhyme annotations, previously taken from one six-vowel reconstruction advocate; fit does not prove or disprove a system."}
+  comparison: {kind: evidence, status: reported, attribution: "List, Hill and Foster jointly", anchors: [agreement], statement: "The print reports 175 differing stanzas among 1070 shared (with a conflicting stated percentage) and 97% B-Cubed similarity; these measure different things. In Ode 71.1 both give one shared set and Baxter adds a second; his reconstruction values are absent from this digitization."}
+  contribution: {kind: claim, status: argued, attribution: "List, Hill and Foster jointly", anchors: [outlook], statement: A common representation and tools enable audit and comparison of judgments; a larger collaborative database and further testing are still needed.}
+steps:
+  - {id: show-two-losses-on-the-same-stanza, premises: [tradeoff], target: proposal, relation: motivates, reading: explicit, anchors: [ode-109-contrast, derive-views], reasoning: "Hold Ode 109.2 constant to show why both a source-token locator and independently extensible reading fields matter."}
+  - {id: annotate-the-rhyme-without-deciding-intention, premises: [intention, witnesses], target: contribution, relation: qualifies, reading: reviewer_inference, anchors: [comparative-stress, manuscript-stress, outlook], reasoning: "A reusable judgment needs to retain rival groupings and source qualifications rather than silently settle why a sound or variant occurs."}
+  - {id: separate-annotator-agreement-from-reconstruction-fit, premises: [prior, proposal], target: comparison, relation: motivates, reading: explicit, anchors: [purity, agreement], reasoning: "Adding Wáng supplies a comparison of judgments themselves; B-Cubed adds degree of difference to an any-difference count, not a rerun of the earlier reconstruction ranking."}
+  - {id: localize-a-partition-disagreement, premises: [comparison], target: contribution, relation: supports, reading: explicit, anchors: [agreement, outlook], reasoning: "The Ode 71 panels locate an additional rhyme pair without mistaking agreement on the original set for identity of the whole analysis."}
+sequence:
+  - {anchors: [promise, historical-stakes, ode-109-contrast], nodes: [problem, tradeoff], function: Explain what historical comparison needs from judgments and what existing presentations preserve.}
+  - {anchors: [desiderata, derive-views], nodes: [proposal], function: Specify the data layers and show what the same stanza looks like at input and inspection.}
+  - {anchors: [comparative-stress, transmitted-maxims, manuscript-stress], nodes: [intention, witnesses], function: Stress-test the annotation through weaker phonetic matches and contested textual provenance.}
+  - {anchors: [purity, agreement, outlook], nodes: [prior, comparison, contribution], function: Reopen a prior test's input and show what comparing judgments makes possible.}
+opening: {anchors: [promise], nodes: [problem]}
+ending: {anchors: [agreement, outlook], nodes: [comparison, contribution]}
+opening_to_ending: A proposal for transparent comparison yields a format, conversion tools and a worked comparison, not an automatic rhyme detector or a decision about the Old Chinese vowel system.

@@ -1,0 +1,28 @@
+version: 1
+source:
+  id: fellner-hill-2019-differing-status
+  title: The differing status of reconstruction in Trans-Himalayan and Indo-European
+  authors: Hannes A. Fellner and Nathan W. Hill
+  genre: Joint research reply
+  venue: Cahiers de Linguistique Asie Orientale 48(2) (2019), 159–172
+  edition: "Published issue PDF; https://doi.org/10.1163/19606028-04802006"
+  locator: pages
+  sha256: ca908e40f3989e9de1f57f67da8bde5c7d90f16d978fe17cea3de97ab9cb943d
+review: {method: Read the final reply and compare its inferential structure with the companion dossier, reviewer: Copilot, state: candidate for author review}
+anchors:
+  frame: {pages: [159, 161], cue: textbook formalism contrasted with sequence of changes}
+  numerals: {pages: [161, 165], cue: distinct correspondences in father and five and the alternative Trans-Himalayan analysis}
+  alternations: {pages: [165, 170], cue: responses grouped by mechanisms and morphological contexts}
+  conclusion: {pages: [171, 172], cue: return to the dispute through wording borrowed from a respondent}
+nodes:
+  difference: {kind: claim, status: argued, attribution: Fellner and Hill, anchors: [frame, numerals], statement: A reconstruction can index correspondences without furnishing an ordered history of attested outcomes.}
+  conditions: {kind: evidence, status: observed, attribution: Fellner and Hill, anchors: [numerals, alternations], statement: "Several seemingly irregular alternations have morphological or chronological conditioning; others do not yet have an account."}
+  reply: {kind: claim, status: argued, attribution: Fellner and Hill, anchors: [alternations, conclusion], statement: "Declaring forms to be variants does not discharge the burden of separating inherited conditioning, analogy and still unexplained relationships."}
+steps:
+  - {id: distinguish-a-reconstruction-index-from-a-sequence-of-changes, premises: [difference, conditions], target: reply, relation: supports, reading: explicit, anchors: [numerals, alternations], reasoning: Test whether one can derive the observations in each branch before treating the reconstructed symbol as explanatory.}
+sequence:
+  - {anchors: [frame, numerals], nodes: [difference], function: Establish the levels of explanatory ambition with paired reconstructions.}
+  - {anchors: [alternations, conclusion], nodes: [conditions, reply], function: Reclassify proposed variants and return directly to the exchange with a respondent.}
+opening: {anchors: [frame], nodes: [difference]}
+ending: {anchors: [conclusion], nodes: [reply]}
+opening_to_ending: The methodological distinction raised in reply to critics is demonstrated and then restated in a critic's own characterization.

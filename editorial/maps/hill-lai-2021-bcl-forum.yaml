@@ -1,0 +1,36 @@
+version: 1
+source:
+  id: hill-lai-2021-bcl-forum
+  title: "Introduction to BCL Forum: Research of PRC Scholars on Selected Topics in Chinese Historical Linguistics"
+  authors: Nathan W. Hill and Lai Yunfan
+  genre: Joint forum introduction
+  venue: "Bulletin of Chinese Linguistics 14(1) (2021), 55–56; doi:10.1163/2405478X-01401002"
+  edition: "tcd:268019; local final-paginated Brill PDF, corpus/07 final published/Hill ar 2021 with Lai BCL intro.pdf"
+  locator: pages
+  sha256: eeeab06a12e85b2ced04821965285c7e3b31d7afcb8f52b70fd32430e6739d70
+review: {method: "Standard 1 close reading with visual checks and distinction from the separate marked proof", reviewer: Copilot, state: candidate for author review}
+anchors:
+  title: {pages: [55, 55], cue: "Brill masthead, title and subtitle, Nathan W. Hill then Lai Yunfan"}
+  access: {pages: [55, 55], cue: "French and Russian analogy, porous barrier and number of Old Chinese vowels"}
+  selection: {pages: [55, 55], cue: "December 2019 lectures, editorial board, Lai joins, three named surveys"}
+  conventions: {pages: [55, 55], cue: "Baxter 1992 and Baxter and Sagart 2014; no endorsement; translation not mechanical"}
+  close: {pages: [56, 56], cue: "competing views in comprehensible English; only a small part of the tradition"}
+  references: {pages: [56, 56], cue: "two reconstruction references and Hill's 2019 monograph"}
+nodes:
+  problem: {kind: claim, status: argued, attribution: Hill and Lai jointly, anchors: [access], statement: "Chinese-language work is not uniformly taken up in Western-language scholarship even where Chinese is read; scale matters and the porous language barrier is one contributor to distinct camps."}
+  origin: {kind: evidence, status: reported, attribution: Hill and Lai jointly, anchors: [selection, references], statement: "Hill's lectures and students' responses helped identify questions for commissioned critical surveys; the board agreed to the selection and Lai joined during review and editing."}
+  selection: {kind: claim, status: argued, attribution: Hill and Lai jointly, anchors: [access, selection], statement: "The three contributed papers make selected research traditions accessible through critical discussion, not an exhaustive survey or a verdict on the disputes."}
+  convention: {kind: warrant, status: conditional, attribution: Hill and Lai jointly, anchors: [conventions, references], statement: "Shared Middle and Old Chinese reconstruction notation improves access for Anglophone readers without endorsement by contributors or editors; terminology is harmonized only where comprehension benefits."}
+  limit: {kind: limitation, status: conditional, attribution: Hill and Lai jointly, anchors: [close], statement: "The editors report difficulty finding language both faithful to competing views and intelligible to non-specialists, and invite others to extend dialogue on the much larger body of work."}
+steps:
+  - {id: commission-a-selection-not-a-consensus, premises: [problem, origin], target: selection, relation: motivates, reading: explicit, anchors: [access, selection], reasoning: "Display local expertise by commissioning selective critical reviews, without implying that their traditions are homogeneous or that the three papers are representative."}
+  - {id: standardize-the-notation-without-endorsing-the-reconstruction, premises: [convention], target: selection, relation: supports, reading: explicit, anchors: [conventions, references], reasoning: "Standardize a reading interface while separating the shared notation from claims about historical truth and allowing translation exceptions."}
+  - {id: qualify-the-bridge-with-its-translation-cost, premises: [limit], target: selection, relation: qualifies, reading: reviewer_inference, anchors: [conventions, close], reasoning: "The caveat in the close supplies the condition under which shared notation and English improve rather than flatten access."}
+sequence:
+  - {anchors: [title, access], nodes: [problem], function: Make uneven circulation intelligible without treating language competence as an all-or-nothing barrier.}
+  - {anchors: [selection], nodes: [origin, selection], function: Trace commissioning and identify the three resulting review topics.}
+  - {anchors: [conventions], nodes: [convention], function: Give readers a common interface and delimit its scholarly force.}
+  - {anchors: [close, references], nodes: [limit], function: State the limits of the translation and topic selection and invite further work.}
+opening: {anchors: [access], nodes: [problem, selection]}
+ending: {anchors: [close], nodes: [limit]}
+opening_to_ending: The opening rationale for cross-tradition access yields three critical reviews with qualified editorial conventions; the ending asks for further dialogue rather than reporting convergence.

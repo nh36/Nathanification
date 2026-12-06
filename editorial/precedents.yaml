@@ -36,6 +36,150 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: distinguish-reprinting-from-reselecting
+    work: tsangyang-hill-fee-2013-love-songs
+    step: distinguish-reprinting-from-reselecting
+    functions: [audit-evidence-provenance, establish-textual-continuity]
+    move: Check the whole numbered sequence and source credit before interpreting changed apparatus as a change in selection.
+    preserve: Sequence continuity does not imply verbatim identity or independent corroboration.
+  - id: distinguish-gap-from-assurance
+    work: pa-tshab-hill-2007-khrom-chen
+    step: distinguish-gap-from-assurance
+    functions: [audit-evidence-provenance, qualify-at-point-of-use]
+    move: Explain both how visible damage is signaled and what an unmarked reading does not guarantee.
+    preserve: Keep the translated author's disclosure distinct from the translator's signed note.
+  - id: test-segmentation-against-word-order
+    work: hahn-hill-2008-tibetan-morphology
+    step: test-segmentation-against-word-order
+    functions: [test-collateral-predictions, compare-within-context]
+    move: Test a proposed morpheme boundary against the order of independent constituents.
+    preserve: Credit the original grammatical argument, not the translators, for the diagnostic.
+  - id: keep-lyric-and-biographical-authority-separate
+    work: tsangyang-hill-fee-2008-love-poems
+    step: keep-lyric-and-biographical-authority-separate
+    functions: [audit-evidence-provenance, limit-conclusion]
+    move: Give the reader a historical frame without substituting it for the particular voice of each lyric.
+    preserve: Do not assign a jointly translated phrasing to one translator.
+  - id: keep-quotation-diagnostics-visible-in-translation
+    work: hill-gu-ru-skyabs-2018-personal-pronouns
+    step: keep-quotation-diagnostics-visible-in-translation
+    functions: [design-evidence-display, establish-textual-continuity]
+    move: Keep the order and distinction of quotation tests inspectable across a change of language and journal framing.
+    preserve: A translation is a new witness, not independent confirmation of its source's reasoning.
+  - id: recast-theoretical-scope-without-losing-the-case
+    work: hill-review-tea-war
+    step: recast-theoretical-scope-without-losing-the-case
+    functions: [credit-and-redirect, change-subject-to-change-burden]
+    move: Change the explanatory framework and then name what the historical documentation still establishes.
+    preserve: Later theory is an analytical resource, not a work the earlier author ought to have cited.
+  - id: use-a-disordered-world-to-test-the-normal-role
+    work: hill-2013-lumbini-black-headed
+    step: use-a-disordered-world-to-test-the-normal-role
+    functions: [test-formula-by-inversion, compare-within-context]
+    move: Test what a recurrent role means by tracing its deliberate reversal in an imagined disorder.
+    preserve: The later publication reuses the evidence; do not count it as independent corroboration.
+  - id: distinguish-a-reconstruction-index-from-a-sequence-of-changes
+    work: fellner-hill-2019-differing-status
+    step: distinguish-a-reconstruction-index-from-a-sequence-of-changes
+    functions: [relative-chronology, test-evidential-sufficiency]
+    move: Show why a reconstructed label does not explain correspondence until the branch developments can produce the observed outcomes.
+    preserve: Incomplete derivation does not negate all evidence for a comparison.
+  - id: run-the-formative-through-inflection-before-comparing-it
+    work: hill-2014-tibetan-derivation
+    step: run-the-formative-through-inflection-before-comparing-it
+    functions: [handle-counterexample, allocate-evidential-weight]
+    move: Check whether an apparent formative recurs in the appropriate inflectional slots before lending it weight for historical derivation.
+    preserve: Other languages' evidence can stand even when this language must be withdrawn.
+  - id: retain-an-apparent-reversal-when-independent-evidence-orders-it
+    work: hill-2014-tibeto-burman-dz
+    step: retain-an-apparent-reversal-when-independent-evidence-orders-it
+    functions: [relative-chronology, weigh-repair-costs]
+    move: Use an independent comparator to test the order of two changes that seem to undo each other.
+    preserve: Apparent inelegance is not contradictory evidence where the operations have different dates.
+  - id: grade-the-conclusions-separately-within-a-single-study
+    work: hill-review-himalayan-languages
+    step: grade-the-conclusions-separately-within-a-single-study
+    functions: [allocate-evidential-weight, qualify-at-point-of-use]
+    move: Break a study's conclusions apart and assess the burden and evidence for each.
+    preserve: Failure on a broad explanatory claim does not erase a locally established distinction.
+  - id: keep-an-empty-column-recoverable-through-its-context
+    work: list-forkel-hill-2022-trimmed-alignments
+    step: keep-an-empty-column-recoverable-through-its-context
+    functions: [design-evidence-display, introduce-evidence-in-use]
+    move: Use an alignment with no evidence in the target column to motivate recording the information with an adjacent unit.
+    preserve: Recoverable evidence for prediction does not dictate the historical segmentation.
+  - id: check-anomalous-tokens-without-normalizing-the-source
+    work: garrett-et-al-2013-matrix-verbs
+    step: inspect-past-looking-tokens
+    functions: [handle-counterexample, audit-evidence-provenance]
+    move: Retain original spellings while checking whether contextual or phonological analysis explains an apparent exception.
+    preserve: Neither an unverified emendation nor a negative search result excludes the construction.
+  - id: show-which-analysis-the-other-rule-order-would-remove
+    work: garrett-et-al-2014-rule-based-tagger
+    step: guard-viable-analyses
+    functions: [relative-chronology, design-evidence-display]
+    move: Trace the same ambiguous item under a rival rule order to show exactly which viable output would be lost.
+    preserve: A workflow order is justified by its effect on the analysis, not by resemblance to source order.
+  - id: reject-a-diagnostic-before-discarding-the-distinction
+    work: garrett-hill-2015-constituent-order
+    step: rescue-a-distinction-with-new-evidence
+    functions: [separate-refutation-from-successor, test-evidential-sufficiency]
+    move: Replace a failed word-order test with an independent distributional check of the distinction it was meant to identify.
+    preserve: Failure of a diagnostic does not establish absence of its target.
+  - id: report-the-accuracy-of-the-tested-component
+    work: garrett-et-al-2015-corpus-lexicography
+    step: keep-evaluation-component-specific
+    functions: [limit-conclusion, qualify-at-point-of-use]
+    move: Put the preprocessing assumption beside the score that depends on it.
+    preserve: Testing presegmented input does not measure the unsegmented pipeline.
+  - id: separate-annotator-agreement-from-reconstruction-fit
+    work: list-hill-foster-2019-rhyme-judgments
+    step: separate-annotator-agreement-from-reconstruction-fit
+    functions: [design-evidence-display, test-evidential-sufficiency]
+    move: Report agreement among annotations separately from their fit to a historical reconstruction.
+    preserve: A consistently encoded judgment can still conflict with a historical proposal.
+  - id: make-expert-review-a-handoff
+    work: wu-et-al-2020-calc-state-of-the-art
+    step: make-expert-review-a-handoff
+    functions: [design-evidence-display, make-paragraph-hinge]
+    move: Place a visible correction stage between the outputs of one procedure and the inputs of the next.
+    preserve: An expert-corrected result is not the untouched output of the method.
+  - id: use-a-benchmark-without-awarding-a-winner
+    work: long-hill-2021-tibetan-nlp
+    step: use-a-benchmark-without-awarding-a-winner
+    functions: [qualify-at-point-of-use, weigh-repair-costs]
+    move: State what a comparison controls and use it to orient readers without expanding the ranking to heterogeneous tasks.
+    preserve: Relative performance does not settle practical fitness for all settings.
+  - id: standardize-the-notation-without-endorsing-the-reconstruction
+    work: hill-lai-2021-bcl-forum
+    step: standardize-the-notation-without-endorsing-the-reconstruction
+    functions: [design-for-two-readings, limit-conclusion]
+    move: Use compatible notation to lower the cost of reading multiple contributions without changing what their authors defend.
+    preserve: Editorial commensurability need not imply agreement.
+  - id: read-scores-within-recipe
+    work: adams-et-al-2021-elpis
+    step: read-scores-within-recipe
+    functions: [qualify-at-point-of-use, test-evidential-sufficiency]
+    move: Tie score comparisons to recipes and workloads rather than treating them as controlled solely by software choice.
+    preserve: Feasibility in a reported setting is not a deployment-wide gain.
+  - id: do-not-confuse-page-holdout-with-hand-transfer
+    work: oneill-hill-2022-pracalit
+    step: do-not-confuse-page-holdout-with-hand-transfer
+    functions: [limit-conclusion, audit-evidence-provenance]
+    move: Identify the witness property that actually varies across the training and evaluation split.
+    preserve: Holding out pages does not by itself hold out scribal hands.
+  - id: transfer-the-workflow-not-the-validation-score
+    work: li-hill-2023-chinese-ipa
+    step: transfer-the-workflow-not-the-validation-score
+    functions: [qualify-at-point-of-use, audit-evidence-provenance]
+    move: Specify the new source and its reading order before assessing what results transfer with the recognition workflow.
+    preserve: A percentage excluding one kind of text does not measure success on it.
+  - id: test-filter-on-its-originating-example
+    work: hill-list-2019-character-formation-graphs
+    step: test-filter-on-its-originating-example
+    functions: [test-evidential-sufficiency, handle-counterexample]
+    move: Run the eligibility filter on the cases that motivated the inquiry before interpreting a negative result.
+    preserve: If the filter misses the target cases, the output cannot refute their hypothesis.
   - id: screen-orthographic-solutions-by-their-collateral-predictions
     work: hill-2012-tibetan-palatalization
     step: test-the-fricative-outside-the-target-cluster

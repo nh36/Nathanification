@@ -1,0 +1,41 @@
+version: 1
+source:
+  id: long-hill-2021-tibetan-nlp
+  title: Recent Developments in Tibetan NLP
+  authors: Long Congjun and Nathan W. Hill
+  genre: Joint special-issue introduction
+  venue: "ACM Transactions on Asian and Low-Resource Language Information Processing 20(2) (2021), article 19, pp. 1–3; doi:10.1145/3453692"
+  edition: "soas:380545; local publisher PDF, corpus/07 final published/Long & Hill 2021 intro.pdf; article page 1 bears the article number, followed by 19:2 and 19:3"
+  locator: pages
+  sha256: b19ece1a51a1fcb949c05435fa114681ced0a761dc41b9a32a1273de3f655c1e
+review: {method: "Standard 1 close reading of ACM issue PDF; signatures checked against the citation block", reviewer: Copilot, state: candidate for author review}
+anchors:
+  follow-up: {pages: [1, 1], cue: "2016 Himalayan Linguistics issue; teams and funding explain geographic order"}
+  engineering: {pages: [1, 1], cue: "Cloud Search Tibet, Lhasa and Amdo speech recognition, neural Tibetan–Chinese translation"}
+  embeddings: {pages: [1, 1], cue: "syllable vectors versus training after segmentation; gold-standard scarcity"}
+  criterion: {pages: [2, 2], cue: "2017 word segmentation competition, 94.31%, transition to Tibetan treebank"}
+  historical: {pages: [2, 2], cue: "ancient xylographs, bilingual alignment, 185M-word Classical Tibetan corpus and Old Tibetan"}
+  portfolio: {pages: [2, 2], cue: "eight contributions framed by Sanskrit parsing and Rma glossing; note 1 on literacy"}
+  prospects: {pages: [2, 2], cue: "Open Science, avoiding duplicate labour, Active Learning"}
+  signatures: {pages: [3, 3], cue: "references followed by Long Congjun and Nathan W. Hill"}
+nodes:
+  progress: {kind: question, status: posed, attribution: Long and Hill jointly, anchors: [follow-up], statement: "What developed in Tibetan NLP since the 2016 issue, and which constraints remain for a small research field?"}
+  developments: {kind: evidence, status: reported, attribution: Long and Hill jointly, anchors: [follow-up, engineering], statement: "Teams and funding motivate China-first coverage; uptake of search, better speech recognition and larger parallel repositories indicate activity, not a common performance measure."}
+  representations: {kind: claim, status: argued, attribution: Long and Hill jointly, anchors: [embeddings], statement: "Syllable-based embedding composition avoids upstream segmentation errors; neural approaches are valuable but do not remove the need for large annotated modern datasets."}
+  foundation: {kind: evidence, status: reported, attribution: Long and Hill jointly, anchors: [criterion], statement: "A reported 94.31% segmentation result is indicative, without an unambiguous competition winner. Later pipeline work remains sporadic and the opening for fundamental annotation motivates continued treebank construction."}
+  differentiation: {kind: evidence, status: reported, attribution: Long and Hill jointly, anchors: [historical], statement: "The geographical contrast changes when attention shifts from modern Tibetan to historical material; the two areas have different resources and tasks."}
+  issue: {kind: claim, status: argued, attribution: Long and Hill jointly, anchors: [portfolio], statement: "Core Tibetan NLP articles and neighboring philological and fieldwork contributions illustrate the diversity of work, not a systematic inventory."}
+  future: {kind: hypothesis, status: conditional, attribution: Long and Hill jointly, anchors: [prospects], statement: "Open Science could reduce duplicated effort and encourage collaboration; Active Learning might help alleviate the gold-data bottleneck, but the editors report no trial."}
+steps:
+  - {id: report-adoption-without-claiming-a-benchmark, premises: [developments], target: representations, relation: motivates, reading: reviewer_inference, anchors: [engineering, embeddings], reasoning: "Activity and more raw material explain new methods without implying that they solve annotation or that their gains are uniform."}
+  - {id: use-a-benchmark-without-awarding-a-winner, premises: [foundation], target: representations, relation: supports, reading: reviewer_inference, anchors: [embeddings, criterion], reasoning: "The qualified task score and downstream resource gaps motivate continued foundational work, not a claim of definitive method ranking."}
+  - {id: change-the-survey-axis-when-the-data-change, premises: [differentiation], target: developments, relation: qualifies, reading: explicit, anchors: [follow-up, historical], reasoning: "Distinguish historic corpora from modern engineering before making further geographic comparisons."}
+  - {id: bring-a-resource-gap-back-as-a-testable-prospect, premises: [representations, foundation], target: future, relation: motivates, reading: explicit, anchors: [embeddings, criterion, prospects], reasoning: "Return to the bottleneck after the issue roster, identifying a cooperative next step and a tentative method, not a demonstrated outcome."}
+sequence:
+  - {anchors: [follow-up, engineering], nodes: [progress, developments], function: Establish the comparison period and survey expanding applications.}
+  - {anchors: [embeddings, criterion], nodes: [representations, foundation], function: Turn application progress into a question about data and basic resources.}
+  - {anchors: [historical, portfolio], nodes: [differentiation, issue], function: Change the scope of geographic comparison and organize the issue by contribution.}
+  - {anchors: [prospects, signatures], nodes: [future], function: Close with prospects and locate the prior work and editorial signatures.}
+opening: {anchors: [follow-up], nodes: [progress, developments]}
+ending: {anchors: [portfolio, prospects], nodes: [issue, future]}
+opening_to_ending: A five-year retrospective delivers a sample of expanding activity and locates the still-open data problem that its publication agenda returns to.

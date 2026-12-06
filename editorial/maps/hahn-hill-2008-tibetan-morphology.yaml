@@ -1,0 +1,47 @@
+version: 1
+source:
+  id: hahn-hill-2008-tibetan-morphology
+  title: Foundational Questions of Tibetan Morphology
+  authors: Michael Hahn (author); Nathan Hill (translator)
+  genre: English scholarly translation of a historical linguistics essay
+  venue: The Tibet Journal 33(2), 2008, pp. 3–19
+  edition: "Published English scan (local filename says 2009); tcd:267993 / https://soas-repository.worktribe.com/output/330402"
+  locator: pages
+  sha256: 4a101710fcf7a416ff6e43132c85e296dc41ab63632cd3212b629568cbf8168f
+review: {method: Read the English scan with local OCR and use printed folios and numbered examples; no German-source collation, reviewer: Copilot, state: candidate for author review}
+anchors:
+  credit: {pages: [3, 3], cue: German 1973 source citation and Translated by Nathan Hill}
+  program: {pages: [3, 6], cue: comparative grammar as long-term goal; adjective suffix and causative pairs; earlier scholarship}
+  word: {pages: [6, 9], cue: stems and particles, then thams cad and the position of rnams; examples 4–17}
+  script: {pages: [9, 12], cue: phoneme and transliteration tables, bsgrubs, graphical positions and lh exception}
+  infix: {pages: [12, 13], cue: subscripts versus infixes and honorific palatalization; examples 26–28}
+  alternation: {pages: [13, 15], cue: ablaut, cardinal directions and changes in articulation; examples 29–36}
+  assimilation: {pages: [15, 16], cue: log, ldog and zlog; past prefix before a labial; examples 37–39}
+  metathesis: {pages: [16, 16], cue: Simon's successfully explained cases versus new problems; example 40}
+  loss: {pages: [17, 18], cue: yon tan, two readings of ro, and proposed contractions yab and yum}
+  close: {pages: [18, 19], cue: list 47; rule-level work left to a monograph and etymological dictionary}
+nodes:
+  remit: {kind: question, status: posed, attribution: Hahn, anchors: [program], statement: "What regular word-formation processes can a critical internal analysis of Tibetan put on firmer ground before wider reconstruction?"}
+  affixes: {kind: evidence, status: reported, attribution: Hahn, anchors: [program, script], statement: "Recurrent form–function contrasts, including the adjectival -n series, intransitive/causative pairs and the sgrub family, motivate segmentation, but roles and allomorphy still need particulars."}
+  syntax: {kind: evidence, status: reported, attribution: Hahn, anchors: [word], statement: "Thams cad can follow the plural particle, where the compared attributives kun and ma lus pa cannot stand."}
+  adverb: {kind: claim, status: argued, attribution: Hahn, anchors: [word], statement: Hahn analyzes thams cad as adverbial and proposes an etymology involving two derived components and deaspiration at their boundary.}
+  positions: {kind: warrant, status: conditional, attribution: Hahn, anchors: [script, infix], statement: Graphic positions often guide analysis of stems and affixes but have no necessary one-to-one relation with morphology; some combinations write a single phoneme.}
+  variation: {kind: limitation, status: reported, attribution: Hahn, anchors: [infix, alternation, assimilation], statement: Sound variation may have a morphological function or result from phonological conditioning; palatalization can be real without licensing a derivation of every affricate.}
+  global: {kind: hypothesis, status: reported, attribution: Walter Simon as characterized by Hahn, anchors: [program, metathesis], statement: Superscript r and l are historically transposed subscripts.}
+  local: {kind: claim, status: argued, attribution: Hahn, anchors: [metathesis], statement: Some of Simon's cases justify retaining metathesis as a rare category without applying it to every relevant spelling.}
+  reduction: {kind: hypothesis, status: conditional, attribution: Hahn, anchors: [loss], statement: Elision can conceal a source form; contraction of independent stems is harder to show than familiar case contractions and is proposed for honorific yab and yum.}
+  framework: {kind: claim, status: argued, attribution: Hahn, anchors: [program, close], statement: Eleven categories supply a framework for studying interdependent regularities and building an etymological dictionary, not the fully specified rules or the dictionary itself.}
+steps:
+  - {id: establish-a-repeatable-contrast-first, premises: [affixes], target: framework, relation: motivates, reading: explicit, anchors: [program, script, close], reasoning: Recurring local oppositions make a system of regular processes more useful than a single principle pressed across the lexicon.}
+  - {id: test-segmentation-against-word-order, premises: [syntax, affixes], target: adverb, relation: supports, reading: explicit, anchors: [program, word], reasoning: Post-plural placement tests category independently, while deaspiration after s supplies a proposed phonological parallel for the etymology.}
+  - {id: do-not-read-off-a-morpheme-from-a-slot, premises: [positions], target: variation, relation: supports, reading: explicit, anchors: [script, infix], reasoning: A digraph or root written as a subscript can look like an affix, while palatalizing morphology can appear without a subscript.}
+  - {id: test-global-rule-by-cost-of-exceptions, premises: [local], target: global, relation: challenges, reading: explicit, anchors: [metathesis], reasoning: Solving a handful of etymologies does not justify the extra cases a universal rule would have to explain.}
+  - {id: separate-framework-from-uncertain-etymology, premises: [variation, reduction], target: framework, relation: qualifies, reading: reviewer_inference, anchors: [alternation, loss, close], reasoning: Neither acceptance of the inventory nor its utility depends on every proposed direction name or lexical contraction being correct.}
+sequence:
+  - {anchors: [credit, program], nodes: [remit, affixes, global], function: Narrow from family comparison to internal regularities and illustrate the danger of overgeneralization.}
+  - {anchors: [word, script], nodes: [syntax, adverb, positions, affixes], function: Test stem and particle analysis against syntax, then lay out the graphical and morphological systems.}
+  - {anchors: [infix, alternation, assimilation, metathesis], nodes: [variation, global, local], function: Work through internal alternations and constrain where phonology or metathesis can explain a pattern.}
+  - {anchors: [loss, close], nodes: [reduction, framework], function: Add subtractive and fusional processes and gather the categories into a research program.}
+opening: {anchors: [credit, program], nodes: [remit, affixes]}
+ending: {anchors: [close], nodes: [framework]}
+opening_to_ending: The opening makes family reconstruction conditional on careful work within languages; the ending offers the Tibetan framework for that work and explains why detailed rules and a dictionary are still needed.

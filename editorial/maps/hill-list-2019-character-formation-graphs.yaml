@@ -1,0 +1,46 @@
+version: 1
+source:
+  id: hill-list-2019-character-formation-graphs
+  title: Using Chinese Character Formation Graphs to Test Proposals in Chinese Historical Phonology
+  authors: Nathan W. Hill and Johann-Mattis List
+  genre: Joint research article
+  venue: "Bulletin of Chinese Linguistics 12(2), 186–200 (printed 2019); doi:10.1163/2405478X-01202008"
+  edition: "soas:419741 (also tcd:222765); publisher PDF corpus/07 final published/Hill ar 2019 (with List) Character Formation Graphs.pdf, printed pp. 186–200; Trinity dates the same edition 2020"
+  locator: pages
+  sha256: 8da533eb0f59d01bac74591bb6449045881318302390f7d8c1fe0a9d4b46dab9
+review: {method: Close reading of local Brill PDF with layout extraction and rendered display checks, reviewer: Copilot, state: candidate for author review}
+anchors:
+  warrants: {pages: [186, 188], cue: "§1, 被/皮, Duàn Yùcái, Odes and separate warrant for initials"}
+  flat-versus-direct: {pages: [188, 190], cue: "Table 1 and Fig. 1, Krankheitsverlauf; Table 2, direct 方/旁 contrast"}
+  graph-inputs: {pages: [190, 191], cue: "§3, Kawabata over Karlgren and Figure 2 可 → 奇 with A/B readings; footnote 7"}
+  filters: {pages: [191, 193], cue: "§4, Middle Chinese readings and compound truth filters; footnote 8, previous 70% rule"}
+  sagart: {pages: [193, 194], cue: "Table 3, 293 mixed-at-series-level results and selected clearer examples"}
+  pan: {pages: [194, 194], cue: "Table 4 and §5.2, 30 returns but missed known cases"}
+  starostin: {pages: [194, 195], cue: "Table 5 and §5.3, 釆 and 17 returned series, no subseries confirmation"}
+  haudricourt: {pages: [195, 196], cue: "Table 6 and §5.4, 入/內 and one returned series"}
+  gabelentz: {pages: [196, 196], cue: "Table 7 and §5.5, 13 series and 路 in #0766"}
+  scope: {pages: [196, 197], cue: "§6, Nishida’s sonus grammae, pragmatic overrides and local regularity"}
+  outlook: {pages: [197, 198], cue: "§7, date and place of first attestation, script stages, supplement and joint development credit"}
+nodes:
+  question: {kind: question, status: posed, attribution: Hill and List, statement: "Which proposed Old Chinese distinctions can be detected in direct phonophoric subseries rather than undifferentiated character families?", anchors: [warrants, flat-versus-direct]}
+  initial-warrant: {kind: warrant, status: argued, attribution: "Hill and List drawing on Duàn Yùcái, Li Fang-kuei and others", statement: "Odes rhyme can check rhyme agreement where words are attested; comparable initials have no analogous warrant from the Odes. Pooled series have been useful even so.", anchors: [warrants]}
+  graph: {kind: warrant, status: argued, attribution: Hill and List drawing on Xǔ Shèn, Karlgren and Kawabata, statement: "Keep the series boundary and add directed immediate phonophore relations: direct 方 and nested 旁 separate some A/B readings within #0740. For 5,142 digital Karlgren characters the Kawabata overlap supplies analyses of 3,783 across 625 series; edge judgments are not independently established by the graph.", anchors: [flat-versus-direct, graph-inputs]}
+  query: {kind: evidence, status: reported, attribution: Hill and List, statement: "Readings in Baxter’s notation are grouped by predicates and filtered at the whole-series level before inspecting purity within subseries. A return is not confirmation; criteria and assignments can change the output.", anchors: [filters]}
+  ab: {kind: evidence, status: reported, attribution: Hill and List testing a proposal associated with Sagart, statement: "The A/B query finds 293 eligible series, many with mixed subseries; a subset including #0001, #0094 and #0740 gives detectable contrasts, without deciding the phonetic realization of the distinction.", anchors: [graph-inputs, sagart]}
+  uvular: {kind: evidence, status: reported, attribution: Hill and List testing Pān’s proposal, statement: "Thirty hits fail to recover known motivating cases, including the basis for the 或/國 contrast. Filter failure blocks a strong negative inference about Old Chinese uvulars.", anchors: [pan]}
+  final-r: {kind: evidence, status: reported, attribution: Hill and List testing Starostin’s proposal, statement: "Seventeen reported returns include mixed series but no directly diagnostic subseries for *-r; other arguments for the final remain live.", anchors: [starostin]}
+  departing-tone: {kind: evidence, status: reported, attribution: Hill and List extending Haudricourt’s tone account, statement: "A -p/-t search finds one reported series, the motivating 入/內 example; no new subseries support for the proposed historical pathway follows.", anchors: [haudricourt]}
+  cluster: {kind: evidence, status: reported, attribution: Hill and List testing a contrast developed from Gabelentz’s observations, statement: "Thirteen returns contain sporadic lateral-pure branches such as 路, not a general pattern for velar versus lateral outcomes.", anchors: [gabelentz]}
+  conclusion: {kind: claim, status: argued, attribution: Hill and List drawing on Nishida, statement: "Some A/B choices leave traces in script structure; broader negative results are uneven. Script-implied phonology is not spoken phonology; reliable historical stratification needs independently dated and situated attestations and earlier graph types.", anchors: [sagart, scope, outlook]}
+steps:
+  - {id: keep-immediate-ancestry-inside-family, premises: [initial-warrant], target: graph, relation: motivates, reading: explicit, anchors: [warrants, flat-versus-direct, graph-inputs], reasoning: "Shared-family evidence survives while competing component analyses become visible."}
+  - {id: define-eligibility-before-reading-purity, premises: [graph], target: query, relation: motivates, reading: explicit, anchors: [graph-inputs, filters], reasoning: "Filter across whole series and then inspect whether their direct branches are homogeneous."}
+  - {id: test-filter-on-its-originating-example, premises: [query, uvular], target: conclusion, relation: qualifies, reading: explicit, anchors: [pan, scope], reasoning: "A missing known case indicts the operational filter before it can count against the historical hypothesis."}
+  - {id: scope-each-result-to-encoding, premises: [ab, final-r, departing-tone, cluster], target: conclusion, relation: supports, reading: reviewer_inference, anchors: [sagart, starostin, haudricourt, gabelentz, scope, outlook], reasoning: "Branch evidence concerns what the writing encodes on these data, not a comprehensive adjudication of the reconstructions."}
+sequence:
+  - {anchors: [warrants, flat-versus-direct, graph-inputs], nodes: [question, initial-warrant, graph], function: "Move from standard xiéshēng practice to a representation of immediate descent."}
+  - {anchors: [filters, sagart, pan, starostin, haudricourt, gabelentz], nodes: [query, ab, uvular, final-r, departing-tone, cluster], function: "Make criteria inspectable, then contrast the positive case with several kinds of weak result."}
+  - {anchors: [scope, outlook], nodes: [conclusion], function: "Explain the script/language distinction and name data that would improve historical inference."}
+opening: {anchors: [warrants, flat-versus-direct], nodes: [question, initial-warrant]}
+ending: {anchors: [scope, outlook], nodes: [conclusion]}
+opening_to_ending: Directed formation edges reveal some otherwise hidden distinctions; the ending retains this methodological gain while narrowing the historical claim to what these graphs and readings can show.

@@ -1,0 +1,27 @@
+version: 1
+source:
+  id: hill-review-himalayan-languages
+  title: Review of Himalayan Languages and Linguistics
+  authors: Nathan W. Hill
+  genre: Book review
+  venue: European Bulletin of Himalayan Research 39, 200–206
+  edition: Published local offprint
+  locator: pages
+  sha256: 180a9c0091cc8a4c779d8bf0efff841b6c05f0fbdf83e27b084c173c011220cc
+review: {method: Read signed review including evidence, qualifications and references, reviewer: Copilot, state: candidate for author review}
+anchors:
+  series: {pages: [200, 201], cue: expectations from the series and relation of prehistory to classification}
+  documentation: {pages: [201, 203], cue: merits of new descriptions and distinguishable forms of weakness}
+  results: {pages: [204, 205], cue: three conclusions assigned distinct evaluations and diagnostic for contrast}
+  close: {pages: [205, 206], cue: specialist readership and bibliography}
+nodes:
+  role: {kind: claim, status: argued, attribution: Hill, anchors: [series, documentation], statement: The descriptive and comparative contributions should be assessed according to the access and claims each provides.}
+  checks: {kind: evidence, status: observed, attribution: Hill, anchors: [results], statement: The same study can document a useful dialect difference while failing to establish a broader inference.}
+steps:
+  - {id: grade-the-conclusions-separately-within-a-single-study, premises: [checks], target: role, relation: supports, reading: reviewer_inference, anchors: [results, close], reasoning: Distinguish what the observations establish from what method or wider comparison is still needed.}
+sequence:
+  - {anchors: [series, documentation], nodes: [role], function: Situate the book and develop a differentiated appraisal of its contributions.}
+  - {anchors: [results, close], nodes: [checks, role], function: Test the longest contribution at separate scales and close for the prospective specialist reader.}
+opening: {anchors: [series], nodes: [role]}
+ending: {anchors: [close], nodes: [role]}
+opening_to_ending: Expectations set by a series are converted into distinctions prospective readers can apply to the contributions.

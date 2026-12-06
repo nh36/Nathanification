@@ -1,0 +1,26 @@
+version: 1
+source:
+  id: hill-2014-tibetan-derivation
+  title: "Sino-Tibetan: Part 2 Tibetan"
+  authors: Nathan W. Hill
+  genre: Signed handbook chapter component
+  venue: The Oxford Handbook of Derivational Morphology (2014), 620–630
+  edition: "Published scan includes complete Part 2 but not the full joint parent chapter"
+  locator: pages
+  sha256: e90a4c61ea741045e178078248a32b792b42ad92894ad15677e5ee6262cfead8
+review: {method: Read complete printed Tibetan section and check surrounding signed boundaries, reviewer: Copilot, state: candidate for author review}
+anchors:
+  scope: {pages: [620, 621], cue: Tibetan textual history and limit to survey}
+  distinctions: {pages: [622, 625], cue: voicing, reduplication, compounding and attested versus productive prefixation}
+  end: {pages: [628, 630], cue: competing lexical prefixes and the case of inflectional d before the change of author}
+nodes:
+  method: {kind: claim, status: argued, attribution: Hill, anchors: [scope, distinctions], statement: Attested derivations must be separated from claims about productivity and from typological parallels.}
+  negative: {kind: evidence, status: observed, attribution: Hill, anchors: [end], statement: A purported causative element is explicable as an inflectional present-stem marker in the compared paradigms.}
+steps:
+  - {id: run-the-formative-through-inflection-before-comparing-it, premises: [negative], target: method, relation: supports, reading: explicit, anchors: [distinctions, end], reasoning: Control the language-internal status of an apparent match before treating it as evidence for a family-level formative.}
+sequence:
+  - {anchors: [scope, distinctions], nodes: [method], function: Locate the corpus historically and survey productive and lexicalized derivation separately.}
+  - {anchors: [end], nodes: [negative], function: Test poorly grounded proposed affixes and delimit the use of Tibetan in a comparison.}
+opening: {anchors: [scope], nodes: [method]}
+ending: {anchors: [end], nodes: [negative]}
+opening_to_ending: The opening limits access to historical productivity and the final diagnostic withholds the strongest comparison when the Tibetan fact has a different internal analysis.

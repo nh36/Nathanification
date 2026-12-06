@@ -1,4 +1,38 @@
 # A work gets a stable ID. Each institutional record is assigned once.
+tcd:222767:
+  records: ['tcd:222767', 'soas:419806']
+  verified: true
+  authors: Hannes A. Fellner and Nathan W. Hill
+  genre: research reply
+  published_edition: https://doi.org/10.1163/19606028-04802006
+  source_state: usable
+  map: fellner-hill-2019-differing-status
+  note: Separate joint reply, Cahiers de Linguistique Asie Orientale 48(2), 159–172; do not conflate with the initial allofams article.
+tcd:222751:
+  records: ['tcd:222751']
+  verified: true
+  authors: Karen Steffen Chung, Nathan W. Hill and Jackson T.-S. Sun
+  published_edition: https://doi.org/10.1093/oxfordhb/9780199641642.013.0034
+  source_state: partial scan
+  note: Joint parent chapter verified by title page. Local scan ends at start of Part 3 (p. 630); pp. 631–650 required for whole-chapter completion. See soas:420722 for separately credited Tibetan section.
+soas:420722:
+  records: ['soas:420722']
+  verified: true
+  authors: Nathan W. Hill
+  genre: signed chapter component
+  source_state: usable
+  map: hill-2014-tibetan-derivation
+  note: "Part 2 of tcd:222751, pp. 620–630, explicitly signed to Hill. Analytical component, not an independent publication event."
+tcd:249966:
+  records: ['tcd:249966', 'tcd:268840']
+  verified: true
+  title: A New Framework for Fast Automated Phonological Reconstruction Using Trimmed Alignments and Sound Correspondence Patterns
+  authors: Johann-Mattis List, Robert Forkel and Nathan W. Hill
+  genre: conference paper
+  published_edition: https://doi.org/10.18653/v1/2022.lchange-1.9
+  source_state: usable
+  map: list-forkel-hill-2022-trimmed-alignments
+  note: Same workshop and work with variant title and byline order. Published ACL proceedings, pp. 89–96, control the citation.
 tcd:222788:
   records: ['tcd:222788', 'soas:330039']
   verified: true
@@ -125,6 +159,7 @@ tcd:222749:
 tcd:222764:
   records: ['tcd:222764', 'soas:419756']
   verified: true
+  map: wu-et-al-2020-calc-state-of-the-art
   title: "Computer-Assisted Language Comparison: State of the Art"
   authors: Mei-Shin Wu, Nathanael E. Schweikhard, Timotheus A. Bodt, Nathan W. Hill and Johann-Mattis List
   published_edition: https://doi.org/10.5334/johd.12
@@ -133,6 +168,7 @@ tcd:222764:
 tcd:268019:
   records: ['tcd:268019', 'soas:380556']
   verified: true
+  map: hill-lai-2021-bcl-forum
   title: "Introduction to BCL Forum: Research of PRC Scholars on Selected Topics in Chinese Historical Linguistics"
   authors: Nathan W. Hill and Yunfan Lai
   genre: editorial introduction
@@ -146,6 +182,7 @@ tcd:244738:
   genre: conference paper
   published_edition: https://doi.org/10.18653/v1/2022.sigtyp-1.7
   source_state: usable
+  map: list-et-al-2022-sigtyp
   note: SIGTYP 2022 proceedings, 52–62, confirmed by local byline and proceedings footer.
 tcd:225646:
   records: ['tcd:225646', 'soas:383978']
@@ -161,6 +198,7 @@ tcd:222770:
   authors: James Miles, Marc Miyake and Nathan W. Hill
   published_edition: https://doi.org/10.1016/j.ara.2018.09.001
   source_state: usable
+  map: miles-miyake-hill-2018-pyu-imaging
   note: Archaeological Research in Asia 16 (2018), 130–138; local DOI-bearing copy has an advance citation footer.
 tcd:249965:
   records: ['tcd:249965', 'soas:419498']
@@ -169,6 +207,7 @@ tcd:249965:
   genre: data paper
   published_edition: https://doi.org/10.5334/johd.90
   source_state: usable
+  map: oneill-hill-2022-pracalit
   note: Journal of Open Humanities Data 8 (2022), article 26, 1–6, per local citation block.
 tcd:226848:
   records: ['tcd:226848', 'soas:420404']
@@ -190,6 +229,7 @@ tcd:222773:
   authors: Johann-Mattis List, Jananan Sylvestre Pathmanathan, Nathan W. Hill, Eric Bapteste and Philippe Lopez
   published_edition: https://doi.org/10.1186/s40655-017-0021-8
   source_state: usable
+  map: list-et-al-2017-vowel-purity
   note: Published byline and DOI checked on the local witness.
 tcd:226852:
   records: ['tcd:226852', 'soas:420743']
@@ -250,10 +290,12 @@ tcd:257193:
   genre: data paper
   published_edition: https://doi.org/10.5334/johd.110
   source_state: usable
+  map: baley-hill-caldwell-2023-buddhist-transcriptions
   note: "Journal of Open Humanities Data 9 (2023), article 10, pp. 1–8, per the publisher's citation block."
 tcd:259545:
   records: ['tcd:259545', 'soas:419449']
   verified: true
+  map: li-hill-2023-chinese-ipa
   authors: Shihua Li and Nathan W. Hill
   genre: data paper
   published_edition: https://doi.org/10.5334/johd.119
@@ -262,24 +304,28 @@ tcd:259545:
 tcd:223004:
   records: ['tcd:223004', 'soas:420651']
   verified: true
+  map: garrett-et-al-2013-matrix-verbs
   authors: Edward Garrett, Nathan W. Hill and Abel Zadoks
   source_state: usable scan
   note: Bulletin of Tibetology 49(2); local scan contains the issue front matter.
 tcd:223005:
   records: ['tcd:223005', 'soas:420671']
   verified: true
+  map: garrett-et-al-2014-rule-based-tagger
   authors: Edward Garrett, Nathan W. Hill and Abel Zadoks
   published_edition: https://escholarship.org/uc/item/5jv3r0rn
   source_state: usable
 tcd:223006:
   records: ['tcd:223006', 'soas:420593']
   verified: true
+  map: garrett-et-al-2015-corpus-lexicography
   authors: Edward Garrett, Nathan W. Hill, Adam Kilgarriff, Ravikiran Vadlapudi and Abel Zadoks
   source_state: usable
   note: "Revue d’Etudes Tibétaines 32 (2015), 51–86. Five-author article; not the separate Garrett and Hill chapter on Tibetan lexicography."
 tcd:223007:
   records: ['tcd:223007', 'soas:419865']
   verified: true
+  map: list-hill-foster-2019-rhyme-judgments
   authors: Johann-Mattis List, Nathan W. Hill and Christopher J. Foster
   source_state: usable
   note: Printed offprint identifies Journal of Language Relationship 17(1), 26–43 (2019).
@@ -398,6 +444,8 @@ transcription-elpis:
   title: "User-Friendly Automatic Transcription of Low-Resource Languages: Plugging ESPnet into Elpis"
   genre: conference paper
   verified: true
+  source_state: usable
+  map: adams-et-al-2021-elpis
   published_edition: https://aclanthology.org/2021.computel-1.7
   note: Workshop proceedings are the publication. The arXiv DOI identifies a separate witness.
 grouping-sounds:
@@ -419,6 +467,7 @@ hill-2019-historical-phonology:
 soas:419741:
   records: ['tcd:222765', 'soas:419741']
   verified: true
+  map: hill-list-2019-character-formation-graphs
   authors: Nathan W. Hill and Johann-Mattis List
   published_edition: https://doi.org/10.1163/2405478X-01202008
   source_state: usable
@@ -476,6 +525,7 @@ tcd:267671:
   authors: Nathan W. Hill
   genre: review
   source_state: usable
+  map: hill-review-himalayan-languages
   note: One review by Hill of the Turin and Zeisler edited volume; local European Bulletin of Himalayan Research 39 offprint begins on p. 200.
 medieval-tibeto-burman-iv:
   records: ['tcd:262236', 'soas:330082']
@@ -508,6 +558,8 @@ hill-review-tea-war:
   records: ['tcd:257194', 'soas:419516']
   verified: true
   authors: Nathan W. Hill
+  source_state: usable
+  map: hill-review-tea-war
   published_edition: https://doi.org/10.1017/S0041977X23000435
 hill-2005-letter:
   records: ['tcd:222793', 'soas:330557']
@@ -530,6 +582,7 @@ hill-2006-fox:
 garrett-hill-2015-constituent-order:
   records: ['tcd:223009', 'soas:420421']
   verified: true
+  map: garrett-hill-2015-constituent-order
   authors: Edward Garrett and Nathan W. Hill
   published_edition: https://eprints.soas.ac.uk/20872/1/Hill%202015%20and%20Garrett%20NP.pdf
   note: Both records refer to SOAS Working Papers in Linguistics 17 (2015), 35–48. The TCD year appears only in its citation.
@@ -582,6 +635,8 @@ hill-2014-tibeto-burman-dz:
   authors: Nathan W. Hill
   title: Tibeto-Burman *dz- > Tibetan z- and related proposals
   published_edition: https://soas-repository.worktribe.com/output/420920/tibeto-burman-dz-tibetan-z-and-related-proposals
+  source_state: usable
+  map: hill-2014-tibeto-burman-dz
   note: Matching bibliography, editors and pages 167–178 establish one chapter despite the blank SOAS profile title.
 hill-2012-burmese-vowels:
   records: ['tcd:222756', 'soas:330110']
@@ -845,6 +900,7 @@ soas:419882:
   verified: true
   genre: translation
   source_state: usable scan
+  map: hill-gu-ru-skyabs-2018-personal-pronouns
   published_edition: https://soas-repository.worktribe.com/output/419882
   note: Tibetan translation of tcd:222800 by Gu ru skyabs, named on p. 114. Shared examples, ordering and reasoning, not a separate research argument.
 tcd:222758:
@@ -892,6 +948,7 @@ soas:420828:
   records: ['soas:420828']
   verified: true
   source_state: usable
+  map: hill-2013-lumbini-black-headed
   published_edition: https://soas-repository.worktribe.com/output/420828
   note: Printed Lumbini proceedings have the same main narrative evidence and closing inversion as the manuscript mapped under hill-2016-black-headed. Retain both publication events.
 tcd:267996:
@@ -961,25 +1018,41 @@ soas:380545:
   records: ['tcd:289216', 'soas:380545']
   authors: Congjun Long and Nathan W. Hill
   verified: true
+  map: long-hill-2021-tibetan-nlp
   published_edition: https://doi.org/10.1145/3453692
   note: Same ACM TALIP 20(2), 1–3. Trinity places both authors in the title field.
 tcd:267995:
   records: ['tcd:267995', 'soas:330461']
   verified: true
   genre: translation
+  source_state: usable
+  map: pa-tshab-hill-2007-khrom-chen
   note: Same Tibet Journal 32(3), 3–9; SOAS credits the original author.
 tcd:267993:
   records: ['tcd:267993', 'soas:330402']
   verified: true
   genre: translation
+  source_state: usable
+  map: hahn-hill-2008-tibetan-morphology
   note: Same Tibet Journal 33(2), 3–19; SOAS credits the original author.
 tcd:267994:
   records: ['tcd:267994', 'soas:330592']
   verified: true
   genre: translation
+  source_state: usable
+  map: tsangyang-hill-fee-2008-love-poems
   note: Same Harvard Advocate Winter 2008, 80–91. Distinct from the later book selection.
 tcd:267990:
   records: ['tcd:267990', 'soas:419981']
   verified: true
   genre: translation
   note: Same JSEALS 10(2), 1–10; SOAS credits the original author.
+tsangyang-hill-fee-2013-love-songs:
+  records: ['soas:421068', 'tcd:267992']
+  verified: true
+  title: Love Songs of the Sixth Dalai Lama
+  authors: Nathan Hill and Toby Fee (translators of Tsangyang Gyatso)
+  genre: translation
+  source_state: usable scan
+  map: tsangyang-hill-fee-2013-love-songs
+  note: Sources of Tibetan Tradition (2013), 557–559. Source line names both translators and the 2008 bilingual witness; all twelve numbered poems recur in order in the anthology.

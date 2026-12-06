@@ -1,0 +1,44 @@
+version: 1
+source:
+  id: garrett-hill-2015-constituent-order
+  title: Constituent order in the Tibetan noun phrase
+  authors: Edward Garrett and Nathan W. Hill
+  genre: Joint research article
+  venue: "SOAS Working Papers in Linguistics 17 (2015), 35–48"
+  edition: "garrett-hill-2015-constituent-order (tcd:223009; soas:420421); local published issue-layout copy"
+  locator: pages
+  sha256: aab7641f3b91d8c2ddf768af6750c2acce26b89470de4ebe70c826bbb58cdd73
+review: {method: Close reading of text, query illustration, tables and appendices, reviewer: Copilot, state: candidate for author review}
+anchors:
+  rival: {pages: [35, 35], cue: Beyer's seven positions and Hahn's evidence for both plural orders}
+  inventory: {pages: [35, 37], cue: reference and extended corpora and modifier categories}
+  window: {pages: [37, 38], cue: rightward shingle search with case marker or clitic in fourth position}
+  summary: {pages: [38, 38], cue: Table 1 partitions common-noun, proper-noun and pronoun structures}
+  contrasts: {pages: [38, 39], cue: two plural slots, demonstrative-first frequency and the missing adjective-ordinal combinations}
+  endpoints: {pages: [39, 39], cue: holy titles and apposition, ṅed constructions and three tentative conclusions}
+  reductions: {pages: [40, 41], cue: 348 adjacent count nouns and removal of final verbal nouns}
+  boundaries: {pages: [41, 42], cue: Marpa as single phrase versus multiple NPs with an absolutive constituent}
+  expansion: {pages: [42, 43], cue: optional trailing members, additional searches and removal of relator-noun endpoints}
+  tables: {pages: [43, 48], cue: Tables 5–7 from extracted to filtered patterns}
+nodes:
+  question: {kind: question, status: posed, attribution: Garrett and Hill, anchors: [rival, inventory], statement: "What constituent orders can a tagged corpus support, beyond impressions from individual examples?"}
+  prior: {kind: hypothesis, status: reported, attribution: Beyer as presented by Garrett and Hill, anchors: [rival], statement: "Seven positions distinguish, among other categories, plurals and semantically defined selectors; the claimed order of dag and rnams motivates separating them."}
+  rebuttal: {kind: evidence, status: reported, attribution: Hahn cited by Garrett and Hill, anchors: [rival], statement: "The Tibetan Buddhacarita supplies both rnams dag and dag rnams, invalidating the proposed asymmetry as an absolute order test."}
+  sample: {kind: limitation, status: reported, attribution: Garrett and Hill, anchors: [inventory, window], statement: "A rightward four-word shingle with a case or clitic endpoint samples plausible right edges in machine-tagged material with ambiguous assignments excluded; it is not a parser or an exhaustive sample of NPs."}
+  cleanup: {kind: warrant, status: argued, attribution: Garrett and Hill, anchors: [reductions, boundaries, tables], statement: "Project segmentation and inspection of underlying forms justify pruning many cross-boundary or out-of-scope patterns; some tag sequences remain compatible with more than one parse."}
+  schema: {kind: claim, status: argued, attribution: Garrett and Hill, anchors: [summary, expansion], statement: "The summary combines shorter patterns and evidence from supplementary searches, separating common-noun, proper-noun and personal-pronoun patterns and treating relator nouns as operating on a phrase."}
+  plurals: {kind: claim, status: argued, attribution: Garrett and Hill, anchors: [contrasts, endpoints], statement: "Lexical distributions within the shared plural tag support a possible plural-versus-selector distinction, with rnams on the plural side and no assurance that selectors are homogeneous."}
+  extra: {kind: claim, status: argued, attribution: Garrett and Hill, anchors: [contrasts, endpoints, boundaries], statement: "Proper names can take preceding as well as following modifiers; lack of adjective-plus-ordinal examples suggests possible incompatibility rather than proving it."}
+steps:
+  - {id: refute-the-order-diagnostic, premises: [rebuttal], target: prior, relation: challenges, reading: explicit, anchors: [rival], reasoning: Both orders cancel the absolute ordering test without deciding whether there are two lexical classes.}
+  - {id: filter-before-formalizing, premises: [sample, cleanup], target: schema, relation: requires, reading: explicit, anchors: [window, reductions, boundaries, expansion], reasoning: A right edge identifies a window, not its left edge, and aggregation must be checked against examples.}
+  - {id: reject-automatic-combination, premises: [sample], target: schema, relation: qualifies, reading: explicit, anchors: [contrasts, expansion], reasoning: The missing plural-plural-demonstrative combination and the high-frequency demonstrative-plural outlier show why adjacent patterns cannot be freely merged.}
+  - {id: rescue-a-distinction-with-new-evidence, premises: [schema], target: plurals, relation: motivates, reading: explicit, anchors: [contrasts], reasoning: Double-plural patterns invite a word-level check which supports a different classification from Beyer's.}
+  - {id: separate-existence-from-absence, premises: [sample, cleanup], target: extra, relation: qualifies, reading: reviewer_inference, anchors: [contrasts, endpoints, boundaries], reasoning: Checked proper-name examples establish a possibility; a missing adjective-ordinal sequence in a filtered search supports only a tentative restriction.}
+sequence:
+  - {anchors: [rival, inventory, window], nodes: [question, prior, rebuttal, sample], function: Replace a disputed order diagnostic with an explicit corpus and right-edge query.}
+  - {anchors: [summary, contrasts, endpoints], nodes: [schema, plurals, extra], function: Present the schematic outcome first and interpret contrasts, exceptions and absences.}
+  - {anchors: [reductions, boundaries, expansion, tables], nodes: [sample, cleanup, schema], function: Make the exclusions, residual ambiguities and supplementary examples recoverable in the appendices.}
+opening: {anchors: [rival, inventory], nodes: [question, prior, rebuttal]}
+ending: {anchors: [endpoints], nodes: [plurals, extra]}
+opening_to_ending: A counterexample invalidates a particular order test, but the ending retains a revised lexical distinction and two other tentative structural observations rather than a complete slot grammar.

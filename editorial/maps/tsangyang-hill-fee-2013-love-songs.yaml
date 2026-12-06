@@ -1,0 +1,26 @@
+version: 1
+source:
+  id: tsangyang-hill-fee-2013-love-songs
+  title: Love Songs of the Sixth Dalai Lama
+  authors: Tsangyang Gyatso; translated by Nathan Hill and Toby Fee
+  genre: Anthology translation reprint
+  venue: "Sources of Tibetan Tradition, Columbia University Press (2013), 557–559"
+  edition: Local printed anthology scan with title page, contents and source credit
+  locator: pages
+  sha256: 679194ad1d77d785ba1df3f887262930877c7484858f6627a6301379eb41fe0a
+review: {method: Read item and compare sequence, framing and credit with the 2008 bilingual publication, reviewer: Copilot, state: candidate for author review}
+anchors:
+  frame: {pages: [557, 558], cue: editorial biography and approach to the lyrics}
+  selection: {pages: [558, 559], cue: same twelve intermittently numbered lyrics as the 2008 edition}
+  credit: {pages: [559, 559], cue: Harvard Advocate credit and rebirth footnote}
+nodes:
+  continuity: {kind: evidence, status: observed, attribution: Collation of publications, anchors: [selection, credit], statement: All twelve poem numbers recur in order and the anthology credits the earlier publication.}
+  reframing: {kind: claim, status: argued, attribution: Dossier reading, anchors: [frame, selection, credit], statement: Genre and apparatus change how readers encounter the same sequence without supplying independent authority for it.}
+steps:
+  - {id: distinguish-reprinting-from-reselecting, premises: [continuity], target: reframing, relation: supports, reading: reviewer_inference, anchors: [frame, selection, credit], reasoning: Compare continuity at the scale of the numbered sequence separately from the changed introductory and closing apparatus.}
+sequence:
+  - {anchors: [frame], nodes: [reframing], function: Introduce the figure and contextualize the poetic idiom.}
+  - {anchors: [selection, credit], nodes: [continuity], function: Present the English sequence and identify its earlier publication and a traditional interpretation.}
+opening: {anchors: [frame], nodes: [reframing]}
+ending: {anchors: [credit], nodes: [continuity, reframing]}
+opening_to_ending: Historical framing is placed before the lyrics, with bibliographic and traditional interpretation apparatus kept distinct after the sequence.

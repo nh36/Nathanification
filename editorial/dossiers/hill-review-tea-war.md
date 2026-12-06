@@ -1,0 +1,11 @@
+# Review of Andrew B. Liu’s *Tea War*
+
+[Map](../maps/hill-review-tea-war.yaml) · [Precedents](../precedents.yaml)
+
+Hill's signed Cambridge advance review is paginated 1–2 and identifies DOI `10.1017/S0041977X23000435`. Its claims about Liu's book are distinguished from the alternative framework advocated by the reviewer, whose piece has no independent data collection reported.
+
+**Expository economy.** The opening travels from China to India and back through a reversal in the direction of technological borrowing. Short temporal subjects carry the change before the book becomes subject of the sentence that partitions its theoretical purpose. The review then paraphrases the reception-of-political-economy claim in a different vocabulary, making the alleged dependence of ideas on production conditions easy to locate. A contrastive opening to the next paragraph does not deny this first achievement; it makes the other thesis the subject of the remaining review.
+
+**Alternative use of the case.** The discussion of Mau explicitly exempts Liu from consulting a later publication. It nevertheless uses that account to distinguish whether the activity took part in a larger capitalist system from how labor was locally compelled. The paired examples from China and Assam make the distinction concrete. The next paragraph brings in Post on degrees and settings of technological innovation, first outlining the comparison in other regions and then proposing what the tea cases add. The cautious verb attached to the inference about overextension keeps the claim about theoretical scope distinct from the direct report of the cases. The two-page review embeds its sources and comparisons in prose; it does not display comparative measurements or establish a new economic series.
+
+**Close.** The opening's large-scale trade history is answered by a small technical detail: timing work by burning incense. A concessive clause keeps the theoretical objection explicit while the shift in grammatical subject to a concrete observation names an intellectual contribution the review does not want readers to miss. Retrieve `recast-theoretical-scope-without-losing-the-case`; compare [the van Schaik review](hill-review-van-schaik.md) for a related but differently scaled separation of local and overall judgment.

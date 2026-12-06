@@ -1,0 +1,40 @@
+version: 1
+source:
+  id: li-hill-2023-chinese-ipa
+  title: Printed Text Recognition for Lexical Lists in Chinese-International Phonetic Alphabet (IPA) Glossing
+  authors: Shihua Li and Nathan Hill
+  genre: Joint data paper
+  venue: "Journal of Open Humanities Data 9 (2023), article 15, pp. 1–8; doi:10.5334/johd.119"
+  edition: "tcd:259545 (also soas:419449); corpus/07 final published/Li and Hill 2023 Tujia.pdf, byte-identical to publisher-linked PDF 65291ff3bd5a3.pdf; printed pp. 1–8"
+  locator: pages
+  sha256: 82bcb6d39e720e393a313da7a3bca66f9edf59ac84609c030ec37e6ea84b056b
+review: {method: Close reading of local publisher-matched PDF with layout extraction and rendered figure checks, reviewer: Copilot, state: candidate for author review}
+anchors:
+  problem: {pages: [1, 2], cue: "Abstract and §1, Tujia research motivation, inconvenient scans, Burmish training material"}
+  model-scores: {pages: [2, 2], cue: "Fig. 1 and §2, 7.87% validation layout loss and 5.90% validation CER, 311/34 pp."}
+  layout-target: {pages: [3, 4], cue: "Figs. 2–3 and §2.1, omission of page number 98, reading order and split baseline"}
+  transcription-target: {pages: [4, 5], cue: "§2.2 and Table 1, eligible text lines, six languages, analogous glyphs and Chao tone letters"}
+  transfer-test: {pages: [5, 6], cue: "§3, Table 2 and footnote 1, 47-page layout, six transcribed pages, timed correction and CER denominators"}
+  release: {pages: [6, 6], cue: "§4, Zenodo data description and reuse beyond Tujia"}
+  errors-and-next: {pages: [6, 7], cue: "§5, unseen Chinese, tone 35/25, similar IPA symbols and Field Models"}
+  credit: {pages: [7, 7], cue: "Acknowledgements, funding and Author Contributions"}
+nodes:
+  need: {kind: question, status: posed, attribution: Shihua Li’s first-person context in Li and Hill, statement: "Can scanned lexical lists become searchable and reusable without retyping everything?", anchors: [problem]}
+  design: {kind: warrant, status: argued, attribution: Li and Hill, statement: "The intended output is a layout-aware transcription. Manually corrected regions and baselines encode whole-page coverage and lexical-row order, which determine what the recognizer can see.", anchors: [layout-target, transcription-target]}
+  training: {kind: evidence, status: reported, attribution: Li and Hill, statement: "Burmish lists adapted from Hill and Cooper supply 311 training and 34 validation pages. Layout and text training use 100 and 250 epochs respectively; validation loss (7.87%) and CER (5.90%) are distinct diagnostics, not competing accuracies.", anchors: [problem, model-scores, transcription-target]}
+  manual: {kind: evidence, status: reported, attribution: Li and Hill, statement: "Three linguistics PhD students transcribed for an hour; their entry counts were 64, 109 and 60, with CERs 1.62%, 0.32% and 1.22%. The fastest participant in this sample typed 109 entries.", anchors: [transfer-test]}
+  assisted: {kind: evidence, status: reported, attribution: Li and Hill, statement: "The Tujia run segmented 47 pages in one minute and transcribed the first six (131 entries) in 1:40 after layout correction. With roughly six minutes of layout correction and 28 minutes of transcription correction, the reported total is 36:40. Pre-correction CER is 8.65% excluding English and 19.5% including it.", anchors: [transfer-test]}
+  comparability: {kind: limitation, status: observed, attribution: Reviewer reading of §3 and footnote 1, statement: "The concluding comparison frames the assisted total as 109 entries although the model run covers 131; the article reports no exactly matched entry subset or final post-correction CER. Tujia times concern an assisted workflow, not separate controlled model tests.", anchors: [transfer-test]}
+  reuse-scope: {kind: claim, status: argued, attribution: Li and Hill, statement: "The release and timed case support assisted digitization of similar lists, while unfamiliar formats, unseen glyphs, tonal notation and English can increase work; Field Models and broader coverage are prospects.", anchors: [release, errors-and-next, transfer-test]}
+  roles: {kind: evidence, status: reported, attribution: Dataset description and author contributions, statement: "Li is named dataset creator and credited with curation, analysis, investigation, methodology, validation, visualization and original draft; Hill with conceptualization, methodology and supervision. Hill and Cooper are the credited training-list source.", anchors: [problem, release, credit]}
+steps:
+  - {id: specify-reading-order-before-text, premises: [need], target: design, relation: motivates, reading: explicit, anchors: [problem, layout-target, transcription-target], reasoning: "Whole-page region and row order reflect the intended tabular output; missing layout content cannot receive text."}
+  - {id: transfer-the-workflow-not-the-validation-score, premises: [design, training], target: assisted, relation: motivates, reading: reviewer_inference, anchors: [model-scores, transcription-target, transfer-test], reasoning: "Burmish development validation is not the Tujia application; the latter includes human correction at both stages."}
+  - {id: charge-correction-and-mark-denominators, premises: [manual, assisted, comparability], target: reuse-scope, relation: supports, reading: reviewer_inference, anchors: [transfer-test, errors-and-next], reasoning: "The comparison makes possible savings visible despite correction, without validating matched throughput, final accuracy or stage effects independently."}
+sequence:
+  - {anchors: [problem, model-scores], nodes: [need, training], function: "Move from the Tujia digitization need to Burmish training and distinct validation losses."}
+  - {anchors: [layout-target, transcription-target], nodes: [design], function: "Show exactly how default layout deviates from the desired object before explaining transcription."}
+  - {anchors: [transfer-test, release, errors-and-next, credit], nodes: [manual, assisted, comparability, reuse-scope, roles], function: "Compare workflows, then distinguish available materials from proposed extensions and assign credit."}
+opening: {anchors: [problem], nodes: [need]}
+ending: {anchors: [transfer-test, release, errors-and-next], nodes: [assisted, reuse-scope]}
+opening_to_ending: A benchmark-and-reuse promise becomes a small workflow demonstration with manual correction and explicit limits on reuse; the two model scores do not describe the accuracy of that workflow as a whole.
