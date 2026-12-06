@@ -1,6 +1,6 @@
 # Introduction: Tibetan natural language processing
 
-[Map](../maps/hill-jiang-2016-nlp-introduction.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-jiang-2016-nlp-introduction.yaml) · [Version 2 reading](hill-jiang-2016-nlp-introduction-prose.md) · [Precedents](../precedents.yaml)
 
 The local *Himalayan Linguistics* 15(1) PDF prints Nathan W. Hill and Di Jiang's separate affiliations on the title page; the 2016 introduction and editorship of the issue are separate publication activities. Interpret the claimed state of research at the date of this witness, not as a current inventory.
 

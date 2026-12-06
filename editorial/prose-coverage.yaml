@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-jiang-2016-nlp-introduction
-  witness: corpus/06 work published/2016 Tibetan NLP (Himalayan Linguistics)/version 4 HImLing finals/01 31516_Hill and Jiang Introduction.pdf
-  sha256: b3178daac2b0c569fad37ab2870506636cdfba1b06a78d143093f52d47abddd9
-  locus: Printed pp. 1–11.
-  remaining: Read the technical introduction as a jointly signed argument distinct from the arrangement of the issue.
+  map: hill-jiang-2016-nlp-issue
+  witness: outputs/reading/tibetan-nlp/himalayan-linguistics-15-1-assembled.pdf
+  sha256: 01a7c9fc0f4a19670f18e5067eea3ce1fda79b2cc3acab27905a2271b466177d
+  locus: Printed pp. 1–185 in the local assembly.
+  remaining: Compare applicable standards across the constituent studies and distinguish the editorial order from evidence of technical dependencies.
 records:
+  hill-jiang-2016-nlp-introduction:
+    status: substantially complete
+    reading: dossiers/hill-jiang-2016-nlp-introduction-prose.md
+    sha256: b3178daac2b0c569fad37ab2870506636cdfba1b06a78d143093f52d47abddd9
   hill-garrett-2017-tibetan-lexicography:
     status: substantially complete
     reading: dossiers/hill-garrett-2017-tibetan-lexicography-prose.md
