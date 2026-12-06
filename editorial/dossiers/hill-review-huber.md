@@ -1,6 +1,6 @@
 # Hill’s review of Toni Huber and Stuart Blackburn, *Origins and Migrations in the Extended Eastern Himalayas*
 
-[Argument map](../maps/hill-review-huber.yaml) · [Register](../catalog/coverage.tsv) (`tcd:222791`; `soas:420803`)
+[Argument map](../maps/hill-review-huber.yaml) · [Version 2 prose reading](hill-review-huber-prose.md) · [Register](../catalog/coverage.tsv) (`tcd:222791`; `soas:420803`)
 
 **Citation and witness.** Nathan W. Hill. 2015. Review of Toni Huber and Stuart Blackburn (eds.), *Origins and Migrations in the Extended Eastern Himalayas* (Brill, 2012). *Journal of the Royal Asiatic Society* 25(2): 366–368, online 4 June 2014. [DOI](https://doi.org/10.1017/S1356186314000261). `corpus/07 final published/Hill rv 2015 Huber review.pdf`, SHA-256 `eda7e679b7c4ddd8ec4827209cb32b4f5d9a56107ae3f32ccd6e8c85a0083ed4`. The Cambridge citation cover is followed by printed 366–368 (PDF pages 2–4). The body begins below Dominique Collon’s review and ends at Hill’s signature before *Tambora*; the Post citation at the foot of 368 is still note 7 of Hill’s review. The narrative and page boundaries are legible; the text layer damages some non-Latin glyphs and comparative notation, so it is not a diplomatic transcription. Working versions are not collated. Page references here are to the review unless otherwise marked.
 

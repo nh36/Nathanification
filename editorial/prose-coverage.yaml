@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-review-huber
-  witness: corpus/07 final published/Hill rv 2015 Huber review.pdf
-  sha256: eda7e679b7c4ddd8ec4827209cb32b4f5d9a56107ae3f32ccd6e8c85a0083ed4
-  locus: Journal copy with cover, printed pp. 366–368 (signed review only).
-  remaining: Assess the work of the organizing question, transitions across contributors and different warrants for migration; compare the named local draft to print.
+  map: hill-2015-tangut-review
+  witness: corpus/07 final published/Hill rv 2015 Tangut Jacques review.pdf
+  sha256: 97e45e31542e20f3f4704245f20e3172f25497ebdf19f9359b3e67dd0b0934c8
+  locus: Published review article, printed pp. 187–200.
+  remaining: Read how the review sets a comparative standard, stages corrections and closes on a programme of further work.
 records:
+  hill-review-huber:
+    status: substantially complete
+    reading: dossiers/hill-review-huber-prose.md
+    sha256: eda7e679b7c4ddd8ec4827209cb32b4f5d9a56107ae3f32ccd6e8c85a0083ed4
   hill-review-van-schaik:
     status: substantially complete
     reading: dossiers/hill-review-van-schaik-prose.md
