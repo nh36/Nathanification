@@ -1,6 +1,6 @@
 # Two notes on Proto-Ersuic
 
-[Map and edition pin](../maps/hill-2022-ersuic.yaml) · [Register](../catalog/coverage.tsv)
+[Map and edition pin](../maps/hill-2022-ersuic.yaml) · [Version 2 reading](hill-2022-ersuic-prose.md) · [Register](../catalog/coverage.tsv)
 
 The local publisher PDF of *Cahiers de Linguistique Asie Orientale* 51, 105–114 (2022), matches the pin. The opening names the new availability of Tosu data, credits the work of Yu, Chirkova and Handel, and explicitly restricts this investigation to Yu's utilized data and chiefly Tosu history. The product is a branch-sensitive partial chronology, not a replacement reconstruction of the entire subgroup.
 

@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2022-ersuic
-  witness: corpus/07 final published/Hill ar 2022 Two notes on Proto-Ersuic.pdf
-  sha256: 8a9a1d2f3da6913db753deea30d78a9cfdf41d2186181e0c27919c5424e97c30
-  locus: Printed pp. 105–114.
-  remaining: Read how different correspondence sets constrain the classification and relative order, and compare the two notes' evidential burdens.
+  map: hill-2022-honorifics
+  witness: corpus/07 final published/Hill 2022 e-grade honorifics.pdf
+  sha256: 38c9b92b62dcb255f9fdbbcc40cee6c55ffa8549ce23758ccc31c831625ce30a
+  locus: Printed pp. 479–483.
+  remaining: Examine what the note's lexical pairs establish and what they leave unresolved about the historical mechanism.
 records:
+  hill-2022-ersuic:
+    status: substantially complete
+    reading: dossiers/hill-2022-ersuic-prose.md
+    sha256: 8a9a1d2f3da6913db753deea30d78a9cfdf41d2186181e0c27919c5424e97c30
   hill-2022-accusative:
     status: substantially complete
     reading: dossiers/hill-2022-accusative-prose.md
