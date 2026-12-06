@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2005-write
-  witness: corpus/06 work published/2005 the verb to write/journal69.pdf
-  sha256: b85b04e2cf0186632cbb985c37e7e60148e2b804c5ce7216c94ca3b97c5c7f72
-  locus: Printed pp. 177–182, PDF leaves 4–9.
-  remaining: Read the scoped negative search, parallel root hypotheses and independent imperative diagnostic; distinguish editions quoted by Hill from his prose.
+  map: hill-2008-verba-moriendi
+  witness: corpus/07 final published/Hill ch 2008 Verba moriendi in the Old Tibetan Annals.pdf
+  sha256: 5b0b8581bf1404cba42882bd88985768dfe8fb5a370813e4178f32d028241eec
+  locus: Printed pp. 71–86 from PDF leaf 4.
+  remaining: Read the classification by agency, narrow exceptions and comparison between Annals wording and Hill's paraphrase; verify scanned loci visually.
 records:
+  hill-2005-write:
+    status: substantially complete
+    reading: dossiers/hill-2005-write-prose.md
+    sha256: b85b04e2cf0186632cbb985c37e7e60148e2b804c5ce7216c94ca3b97c5c7f72
   hill-review-modern-tibetan-literature:
     status: substantially complete
     reading: dossiers/hill-review-modern-tibetan-literature-prose.md

@@ -1,6 +1,6 @@
 # The Verb ‘bri “to write” in Old Tibetan
 
-[Map and edition pin](../maps/hill-2005-write.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2005-write.yaml) · [Version 2 reading](hill-2005-write-prose.md) · [Precedents](../precedents.yaml)
 
 The pinned witness is the full issue of *Journal of Asian and African Studies* 69, 177–182 (2005). Its text layer is usable with glyph checks; the separately held scan has different bytes and does not supply extractable article text. The treaty and Dunhuang passages here are read through the editions quoted in the article, not newly collated against the stone or manuscripts.
 
