@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2013-burmish-affricates
-  witness: corpus/07 final published/Hill ar 2013 Burmish c.pdf
-  sha256: 4ce6e98179e42ee8d2cf1218d4e0f8a99e13805ed63ce85eeb83bf74f53bfbf9
-  locus: Offprint opening through printed p. 345.
-  remaining: Trace the transfer of evidential priority from early attestation to comparative contrasts and the return from the merger to residual problems.
+  map: hill-2013-lumbini-black-headed
+  witness: corpus/06 work published/2013 Lumbini/Hill 2013 Lumbini paper.pdf
+  sha256: a32e0d1a2a75be2e309ce167cbe6a7a47e496f4c5a24fae9d1bbb8de60c56006
+  locus: Printed pp. 169–179; distinguish the separate editors' introduction.
+  remaining: Read the changing distribution of roles, the counterimage and the closing cross-cultural analogy, comparing the later article without double-counting the attestations.
 records:
+  hill-2013-burmish-affricates:
+    status: substantially complete
+    reading: dossiers/hill-2013-burmish-affricates-prose.md
+    sha256: 4ce6e98179e42ee8d2cf1218d4e0f8a99e13805ed63ce85eeb83bf74f53bfbf9
   hill-2013-bon-inaugural-issue:
     status: substantially complete
     reading: dossiers/hill-2013-bon-inaugural-issue-prose.md

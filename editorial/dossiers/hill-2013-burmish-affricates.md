@@ -1,6 +1,6 @@
 # The merger of Proto-Burmish *ts and *č in Burmese
 
-[Map and edition pin](../maps/hill-2013-burmish-affricates.yaml) · [Witness collation](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2013-burmish-affricates.yaml) · [Version 2 reading](hill-2013-burmish-affricates-prose.md) · [Witness collation](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
 
 The issue offprint is *SOAS Working Papers in Linguistics* 16 (2013), with printed folios 334–345 and an unnumbered opening. Earlier and later copies retain the principal displays and section order. Note 5 warns that a form in the Old Burmese column can be a reconstruction obtained by reversing known changes, not an early attestation.
 
