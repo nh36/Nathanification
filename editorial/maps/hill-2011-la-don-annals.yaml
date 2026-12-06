@@ -10,13 +10,13 @@ source:
   sha256: 8828e0949aca3afbef8f78640af8ce295425a6e6667a1293d0ff40258a320bb9
 review: {method: Reading of the printed scan with local extraction and visual spot-checks, reviewer: Copilot, state: candidate for author review}
 anchors:
-  formal-cases: {pages: [3, 5], cue: Traditional la-don grouping, rgyal-pa distribution example, and Jäschke's three-way distinction}
-  scope: {pages: [5, 7], cue: School grammar, Wierzbicka's metalanguage and the restriction to one text}
+  formal-cases: {pages: [3, 5], cue: "Traditional la-don grouping, rgyal-pa distribution example, and Jäschke's three-way distinction"}
+  scope: {pages: [5, 7], cue: "School grammar, Wierzbicka's metalanguage and the restriction to one text"}
   dating: {pages: [7, 8], cue: Dating formula with bab and the compressed variant sequence in note 6}
-  allative-uses: {pages: [8, 15], cue: Recipients, campaign, verb rection and allative where an ablative might be expected}
-  locative-uses: {pages: [15, 19], cue: After a number of years; locations with reside, stay and be interred}
-  terminative-places: {pages: [19, 29], cue: Motion, convening the council and incidental locations such as writing and accounting}
-  terminative-nonplaces: {pages: [30, 35], cue: Offices, brides, quantities, journey purpose, money recipient, fetters and adverbial uses}
+  allative-uses: {pages: [8, 15], cue: "Recipients, campaign, verb rection and allative where an ablative might be expected"}
+  locative-uses: {pages: [15, 19], cue: "After a number of years; locations with reside, stay and be interred"}
+  terminative-places: {pages: [19, 29], cue: "Motion, convening the council and incidental locations such as writing and accounting"}
+  terminative-nonplaces: {pages: [30, 35], cue: "Offices, brides, quantities, journey purpose, money recipient, fetters and adverbial uses"}
   overlaps: {pages: [35, 36], cue: Paired examples of journey objective and recipient}
   stay-or-go: {pages: [36, 37], cue: "Final mchis pair: the entries for 657 and 693"}
 nodes:

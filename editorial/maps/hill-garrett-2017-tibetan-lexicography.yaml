@@ -12,16 +12,16 @@ review: {method: Close reading of the typeset chapter including layout and code 
 anchors:
   agenda: {pages: [1, 2], cue: abstract on compilation methods and Tibetan language history}
   index: {pages: [2, 3], cue: numbered syllable slots and Unicode collation tailoring}
-  words: {pages: [3, 3], cue: phonemic word, syntactic word and page breaks}
-  method: {pages: [3, 4], cue: informal, traditional and modern methods}
+  words: {pages: [3, 3], cue: "phonemic word, syntactic word and page breaks"}
+  method: {pages: [3, 4], cue: "informal, traditional and modern methods"}
   tradition: {pages: [4, 5], cue: from translation glossaries to the Wörterbuch der tibetischen schriftsprache}
-  holdings: {pages: [5, 6], cue: BDRC, OTDO, Otani, ACIP, Derge and SOAS}
+  holdings: {pages: [5, 6], cue: "BDRC, OTDO, Otani, ACIP, Derge and SOAS"}
   lookup: {pages: [7, 7], cue: gyis as agentive marker or imperative of bgyid}
   rules: {pages: [7, 7], cue: "Constraint Grammar rules #056, #063 and #066"}
   limits: {pages: [7, 8], cue: "greater than 99.8 percent, 1.41 tags and about one million words"}
   lemma: {pages: [8, 8], cue: cut stem series and phulo}
   segmentation: {pages: [8, 9], cue: SBME labeling and maximal matching}
-  generalization: {pages: [9, 9], cue: unseen texts, new genres and epochs}
+  generalization: {pages: [9, 9], cue: "unseen texts, new genres and epochs"}
   close: {pages: [9, 9], cue: "shift to the modern method"}
 nodes:
   question: {kind: question, status: posed, attribution: Hill and Garrett, anchors: [agenda], statement: "Why have the available Tibetan corpora not yet produced a corpus-based dictionary, and what would enable one?"}

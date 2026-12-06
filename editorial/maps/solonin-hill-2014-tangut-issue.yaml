@@ -12,9 +12,9 @@ review: {method: Match all thematic contributions to issued sequence and examine
 anchors:
   apparatus: {pages: [1, 4], cue: publisher contents and separate reviews section}
   memorial: {pages: [5, 14], cue: Popova's opening biography of Kychanov}
-  grammar: {pages: [15, 51], cue: verb phrase description, modal contrast and grammaticalization}
-  texts: {pages: [52, 123], cue: object description, tract and contracts, textual parallels, ballad and military code}
-  history: {pages: [124, 176], cue: Buddhist institutions, religious transmission, historical biography and administrative records}
+  grammar: {pages: [15, 51], cue: "verb phrase description, modal contrast and grammaticalization"}
+  texts: {pages: [52, 123], cue: "object description, tract and contracts, textual parallels, ballad and military code"}
+  history: {pages: [124, 176], cue: "Buddhist institutions, religious transmission, historical biography and administrative records"}
 nodes:
   architecture: {kind: claim, status: argued, attribution: Dossier reading of contents, anchors: [apparatus, memorial, grammar, texts, history], statement: The thematic sequence moves from a scholarly inheritance through the analysis of forms and documents to historically situated uses of the evidence.}
   bridge: {kind: evidence, status: observed, attribution: Separately signed contributors, anchors: [grammar, texts, history], statement: Evidence used in one part recurs in different roles, and a military text marks the boundary between textual analysis and institutional history.}

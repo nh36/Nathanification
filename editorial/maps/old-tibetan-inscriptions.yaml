@@ -10,11 +10,11 @@ source:
   sha256: 2c1cdebfea9ff13729cbe138cc3f5ae2f986d3aa0b603f2d58b9e66662cb9529
 review: {method: Read preface and conventions; sample plates, major texts and minor records, reviewer: Copilot, state: candidate for author review}
 anchors:
-  preface: {pages: [5, 9], cue: history of publication, new images, scope and signed preface}
+  preface: {pages: [5, 9], cue: "history of publication, new images, scope and signed preface"}
   transcription: {pages: [17, 19], cue: retain historic spelling but reunite split syllables; distinguish uncertain reading from supplement}
   major: {pages: [68, 72], cue: documentation of the Treaty pillar and full text}
-  minor: {pages: [122, 122], cue: Gtam snyan and Dulan; separate location, date, condition, images and references}
-  closing: {pages: [136, 136], cue: the last objects, one in a private collection}
+  minor: {pages: [122, 122], cue: "Gtam snyan and Dulan; separate location, date, condition, images and references"}
+  closing: {pages: [136, 136], cue: "the last objects, one in a private collection"}
 nodes:
   problem: {kind: question, status: posed, attribution: Iwao and Hill, statement: "How can inscriptions be made usable when texts and images recur in editions with unevenly documented sources?", anchors: [preface]}
   coverage: {kind: limitation, status: reported, attribution: Iwao and Hill, statement: "The edition gives full transliterations for a selected corpus and records other inscriptions at an explicitly different evidence level.", anchors: [preface, major, minor]}

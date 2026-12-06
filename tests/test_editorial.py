@@ -77,3 +77,23 @@ def test_map_rejects_duplicate_yaml_keys(tmp_path):
 
     with pytest.raises(ValueError, match="Duplicate YAML key"):
         validate_map(candidate)
+
+
+def test_map_rejects_unquoted_comma_in_flow_cue(tmp_path):
+    record = (MAPS / "hay-canterbury.yaml").read_text(encoding="utf-8")
+    original = (
+        "  orders:\n    lines:\n    - 28\n    - 56\n"
+        "    cue: Did West Germanic gemination precede or follow the loss of final"
+    )
+    candidate = tmp_path / "map.yaml"
+    expected = "Gemination, loss, and chronology"
+    for cue in (f'"{expected}"', expected):
+        candidate.write_text(
+            record.replace(original, f"  orders: {{lines: [28, 56], cue: {cue}}}"),
+            encoding="utf-8",
+        )
+        if cue.startswith('"'):
+            assert validate_map(candidate)["anchors"]["orders"]["cue"] == expected
+        else:
+            with pytest.raises(ValueError, match="Unexpected fields in anchor orders"):
+                validate_map(candidate)

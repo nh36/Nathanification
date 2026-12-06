@@ -18,7 +18,7 @@ anchors:
   series: {pages: [93, 93], cue: displayed series from Sandberg to Tournadre}
   dialect: {pages: [93, 93], cue: the 1956 and 1958 descriptions}
   isogloss: {pages: [93, 94], cue: Miller’s retroflex diagnostic and the reported consonants}
-  source-notes: {pages: [93, 93], cue: notes 1–3 on tone, manuals and glottal stop}
+  source-notes: {pages: [93, 93], cue: "notes 1–3 on tone, manuals and glottal stop"}
 nodes:
   question:
     kind: question

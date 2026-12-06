@@ -10,18 +10,18 @@ source:
   sha256: c4e080c2357b691168f3d69a3f0813109c52f0757af42e44daad83653ff5a0f5
 review: {method: Close reading of the published article including linguistic examples, tables, software configurations and appendix, reviewer: Copilot, state: candidate for author review}
 anchors:
-  methods: {pages: [51, 51], cue: heuristic of informal, traditional and modern methods}
-  informal: {pages: [51, 53], cue: Goldstein, Zhang and the difference between inherited and traceable evidence}
-  traditional: {pages: [53, 55], cue: excerpt slips, methodological limitations and five Tibetan dictionaries}
-  search: {pages: [55, 57], cue: lemma planning, unequal corpora and the ambiguity of cig and mi}
-  analogue: {pages: [58, 59], cue: BNC chair by part of speech, word sketch and simplified thesaurus}
-  scope: {pages: [59, 60], cue: one million syllables, tokenization and POS but no current lemmatization}
-  categories: {pages: [60, 67], cue: pragmatic pilot inventory including compound versus apposition, phrag and trailing members}
-  exceptions: {pages: [67, 71], cue: negation, stems and verbal nouns, affix distinctions, case and converb exceptions, clitics}
-  page-context: {pages: [71, 72], cue: manuscript-page alignment, page transitions and words across page breaks}
-  pipeline: {pages: [72, 75], cue: datatags, SOLR processors, statistical and lexical tagging, regular-expression pruning}
-  evaluation: {pages: [76, 76], cue: eight page folds, 98.1 percent pilot accuracy and presegmented input}
-  close: {pages: [76, 77], cue: syllable-position segmentation, transfer challenges and appeal for digital resources}
+  methods: {pages: [51, 51], cue: "heuristic of informal, traditional and modern methods"}
+  informal: {pages: [51, 53], cue: "Goldstein, Zhang and the difference between inherited and traceable evidence"}
+  traditional: {pages: [53, 55], cue: "excerpt slips, methodological limitations and five Tibetan dictionaries"}
+  search: {pages: [55, 57], cue: "lemma planning, unequal corpora and the ambiguity of cig and mi"}
+  analogue: {pages: [58, 59], cue: "BNC chair by part of speech, word sketch and simplified thesaurus"}
+  scope: {pages: [59, 60], cue: "one million syllables, tokenization and POS but no current lemmatization"}
+  categories: {pages: [60, 67], cue: "pragmatic pilot inventory including compound versus apposition, phrag and trailing members"}
+  exceptions: {pages: [67, 71], cue: "negation, stems and verbal nouns, affix distinctions, case and converb exceptions, clitics"}
+  page-context: {pages: [71, 72], cue: "manuscript-page alignment, page transitions and words across page breaks"}
+  pipeline: {pages: [72, 75], cue: "datatags, SOLR processors, statistical and lexical tagging, regular-expression pruning"}
+  evaluation: {pages: [76, 76], cue: "eight page folds, 98.1 percent pilot accuracy and presegmented input"}
+  close: {pages: [76, 77], cue: "syllable-position segmentation, transfer challenges and appeal for digital resources"}
   apparatus: {pages: [77, 86], cue: alphabetical tag examples followed by bibliography}
 nodes:
   task: {kind: question, status: posed, attribution: Garrett, Hill, Kilgarriff, Vadlapudi and Zadoks, anchors: [methods, search, scope], statement: "What would electronic corpus methods add to Tibetan dictionary compilation, and what infrastructure does the current project supply?"}

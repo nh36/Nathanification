@@ -10,14 +10,14 @@ source:
   sha256: d7a44a268c29afed76db22d720a8830c72548182b9360c60b137ec5a81c096fe
 review: {method: Reading of the printed scan with local extraction and visual spot-checks, reviewer: Copilot, state: candidate for author review}
 anchors:
-  recovery: {pages: [83, 86], cue: Richardson's working materials, Densapa correspondence and the Das Studio folder}
-  film-index: {pages: [86, 90], cue: Eight frames, the diagram key, and the duplicated exposures}
+  recovery: {pages: [83, 86], cue: "Richardson's working materials, Densapa correspondence and the Das Studio folder"}
+  film-index: {pages: [86, 90], cue: "Eight frames, the diagram key, and the duplicated exposures"}
   red-ink: {pages: [90, 91], cue: Letter and later dbu can copy as evidence for ink color absent from monochrome negatives}
   groups: {pages: [91, 92], cue: Marginal pagination and Table I comparing the syllable khri}
   date: {pages: [92, 93], cue: Water-tiger colophon and the limits of the date 1422}
   copied-rkong: {pages: [93, 94], cue: Rkong po modernization and the editor's placement of the apostrophe in la' bab}
   treaty-lacunae: {pages: [94, 95], cue: West-face mkhyen and East-face conjecture checked against West-face phraseology}
-  keyed-edition: {pages: [95, 111], cue: Manuscript line starts, square-bracketed OTI line numbers, and notes on additions}
+  keyed-edition: {pages: [95, 111], cue: "Manuscript line starts, square-bracketed OTI line numbers, and notes on additions"}
   addendum: {pages: [111, 113], cue: Recent research and the Tashi Tsering facsimile entry}
 nodes:
   archive: {kind: evidence, status: observed, attribution: Manson and Hill, statement: The Bodleian recovery makes Richardson's negatives available; they photograph inscription copies, not the stones, and the manuscript itself is not recovered in this account., anchors: [recovery]}

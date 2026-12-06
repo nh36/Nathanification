@@ -12,8 +12,8 @@ review: {method: Read proceedings PDF including workflow, worked alignment, tabl
 anchors:
   setup: {pages: [89, 90], cue: difference between automated components and accessible tools}
   mismatch: {pages: [91, 92], cue: Latin ending with no independent column for its reflex}
-  tests: {pages: [92, 94], cue: context encodings, three measures and family panels}
-  closing: {pages: [94, 96], cue: controlled components, prospective tests and per-family appendix}
+  tests: {pages: [92, 94], cue: "context encodings, three measures and family panels"}
+  closing: {pages: [94, 96], cue: "controlled components, prospective tests and per-family appendix"}
 nodes:
   failure: {kind: evidence, status: observed, attribution: List and colleagues, anchors: [setup, mismatch], statement: "An independently missing segment can leave no input for recovering its own alignment column."}
   response: {kind: claim, status: argued, attribution: List and colleagues, anchors: [mismatch, tests], statement: "Trimming and enrichment retain a route to prediction through adjacent units and explicit contextual information."}

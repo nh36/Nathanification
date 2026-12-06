@@ -12,7 +12,7 @@ review: {method: Read complete introduction in assembled text, reviewer: Copilot
 anchors:
   comparative: {pages: [1, 2], cue: two worked demonstrations from Indo-European}
   impediments: {pages: [2, 3], cue: comparison of words and barriers to accessing scholarship}
-  programme: {pages: [3, 4], cue: symposium, afterlife narratives and an unexpected reader itinerary}
+  programme: {pages: [3, 4], cue: "symposium, afterlife narratives and an unexpected reader itinerary"}
 nodes:
   demonstration: {kind: evidence, status: reported, attribution: Hill reporting earlier comparative work, anchors: [comparative], statement: "Cross-language evidence can illuminate both texts and the reanalysis of morphological categories."}
   imbalance: {kind: claim, status: argued, attribution: Hill, anchors: [impediments], statement: "Comparison confined to word lists cannot substitute for comparison informed by the textual, grammatical and scholarly traditions."}

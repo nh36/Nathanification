@@ -13,11 +13,11 @@ anchors:
   promise: {pages: [249, 249], cue: Opening promise to distinguish number and date the archetype}
   second-person: {pages: [249, 251], cue: Conspirators and students followed by shifts of number in examples 3 and 4}
   first-person: {pages: [251, 253], cue: Humble pronouns and the scope of nged in examples 7–13}
-  copying: {pages: [253, 254], cue: Rāmāyaṇa spellings, Table 1 on German address and the Book of Mormon}
-  translation-pair: {pages: [254, 255], cue: Stanzas 74 and 26 in the Viśeṣastava and its commentary, examples 14–15}
-  inscriptions: {pages: [256, 257], cue: Zhwa’i lha khang and Skar-chung, examples 16–19}
+  copying: {pages: [253, 254], cue: "Rāmāyaṇa spellings, Table 1 on German address and the Book of Mormon"}
+  translation-pair: {pages: [254, 255], cue: "Stanzas 74 and 26 in the Viśeṣastava and its commentary, examples 14–15"}
+  inscriptions: {pages: [256, 257], cue: "Zhwa’i lha khang and Skar-chung, examples 16–19"}
   chronicle: {pages: [257, 257], cue: Imperial self-reference and the wife addressing her husband in example 20}
-  rama-a: {pages: [257, 258], cue: Brahmā and Sugrīva, examples 22–24 and the note on version E}
+  rama-a: {pages: [257, 258], cue: "Brahmā and Sugrīva, examples 22–24 and the note on version E"}
   later-uses: {pages: [258, 259], cue: Hospitality and party readings versus the Dge-bshes’s act of prostration}
   conclusion: {pages: [260, 260], cue: Chronicle on the early end and Rāmāyaṇa A somewhat later}
 nodes:

@@ -13,7 +13,7 @@ anchors:
   traditional: {pages: [155, 156], cue: diagnosis of traditional suffix model and paradigms under different finals}
   opacity: {pages: [156, 158], cue: consequences of Dempsey’s law and reservoirs of specialized old forms}
   onsets: {pages: [159, 160], cue: different histories across onset classes and caution over labials}
-  return: {pages: [160, 161], cue: ranked conclusions on cause, ordering and analogical extension}
+  return: {pages: [160, 161], cue: "ranked conclusions on cause, ordering and analogical extension"}
 nodes:
   input: {kind: evidence, status: observed, attribution: Hill, anchors: [traditional, opacity], statement: "Coexisting transparent and opaque forms do not provide equivalent evidence for the older stem inventory."}
   test: {kind: claim, status: argued, attribution: Hill, anchors: [opacity, onsets], statement: "Inherited e-grade need not coexist with the proposed reflex of d, and its onset consequences are conditioned."}

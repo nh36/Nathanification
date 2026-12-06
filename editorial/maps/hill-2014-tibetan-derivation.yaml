@@ -11,7 +11,7 @@ source:
 review: {method: Read complete printed Tibetan section and check surrounding signed boundaries, reviewer: Copilot, state: candidate for author review}
 anchors:
   scope: {pages: [620, 621], cue: Tibetan textual history and limit to survey}
-  distinctions: {pages: [622, 625], cue: voicing, reduplication, compounding and attested versus productive prefixation}
+  distinctions: {pages: [622, 625], cue: "voicing, reduplication, compounding and attested versus productive prefixation"}
   end: {pages: [628, 630], cue: competing lexical prefixes and the case of inflectional d before the change of author}
 nodes:
   method: {kind: claim, status: argued, attribution: Hill, anchors: [scope, distinctions], statement: Attested derivations must be separated from claims about productivity and from typological parallels.}

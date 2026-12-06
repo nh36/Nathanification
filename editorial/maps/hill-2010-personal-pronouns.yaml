@@ -10,22 +10,22 @@ source:
   sha256: 94edcc8d89f42c7e3cb705e3ea082bb83a9c728521b5b254edc23c6d672fac48
 review: {method: Close reading of the local printed article, reviewer: Copilot, state: candidate for author review}
 anchors:
-  scope: {pages: [549, 550], cue: modern descriptions, Mi la and the choice of dialogue and legal texts}
-  neutral: {pages: [550, 552], cue: domestic speech, lord and vassal, and rival generals}
+  scope: {pages: [549, 550], cue: "modern descriptions, Mi la and the choice of dialogue and legal texts"}
+  neutral: {pages: [550, 552], cue: "domestic speech, lord and vassal, and rival generals"}
   quotation: {pages: [552, 553], cue: Chronicle lines 21–26 and the speaker interpreting omens}
   humility: {pages: [553, 554], cue: three requests and an oath}
   shiji: {pages: [554, 556], cue: the campaign dispute and Pingyuanjun's self-reference}
   ned: {pages: [556, 557], cue: the lord of Dmu and the possible majestic plural}
   bdag-cag: {pages: [557, 558], cue: the Phywa messengers and Dbyi-tshab speaking for himself and his kinsmen}
   inclusive: {pages: [559, 559], cue: incorporation of the Phywa messengers and the switch to ’o-skol}
-  khyod: {pages: [559, 561], cue: neutral singular across families, conspirators and enemies}
+  khyod: {pages: [559, 561], cue: "neutral singular across families, conspirators and enemies"}
   calque: {pages: [561, 562], cue: the rare singular and Takeuchi's comparison to xiansheng}
   oath: {pages: [562, 563], cue: Dbyi-tshab alone versus with his clansmen}
   honorific: {pages: [563, 564], cue: earlier descriptions and the two Mi la examples}
   narrative-third: {pages: [564, 565], cue: kho-na and its feminine counterpart in the Chronicle}
   accused: {pages: [565, 566], cue: hunting law provisions with singular accused and the noun for plaintiff}
   group-preambles: {pages: [566, 567], cue: khon-ta with groups of officials in PT 1071}
-  reflexive: {pages: [567, 569], cue: magical weapons, Zu-tse and the scope qualification}
+  reflexive: {pages: [567, 569], cue: "magical weapons, Zu-tse and the scope qualification"}
   close: {pages: [568, 569], cue: Conclusion and comparison with the Mi la ras pa rnam thar}
 nodes:
   remit: {kind: question, status: posed, attribution: Hill, statement: "What is the Old Tibetan pronominal system, as a basis for diachronic comparison?", anchors: [scope]}

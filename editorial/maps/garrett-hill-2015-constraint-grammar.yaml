@@ -10,9 +10,9 @@ source:
   sha256: d1eb18e06fdd37e245a979a08b342424a29bc9e48aef41613b52ba447646771d
 review: {method: Read complete workshop paper and separate implementation, representation and evidence of performance, reviewer: Copilot, state: candidate for author review}
 anchors:
-  baseline: {pages: [19, 20], cue: ambiguity alongside retained tags, training split and rewrite into a new grammar formalism}
+  baseline: {pages: [19, 20], cue: "ambiguity alongside retained tags, training split and rewrite into a new grammar formalism"}
   position: {pages: [20, 20], cue: adaptation of 6+2 segmentation tags to attached Tibetan syllables}
-  rules: {pages: [20, 22], cue: syllable cohorts, monosyllable condition and distinct treatments of same surface material}
+  rules: {pages: [20, 22], cue: "syllable cohorts, monosyllable condition and distinct treatments of same surface material"}
   rationale: {pages: [22, 22], cue: why tolerate complexity and what a joint tagger would let the process revisit}
 nodes:
   prior: {kind: evidence, status: reported, attribution: Garrett and Hill, anchors: [baseline], statement: The earlier tagger deliberately retains ambiguity; translating its rules transfers the implementation without adding a performance result.}

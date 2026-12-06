@@ -11,7 +11,7 @@ source:
 review: {method: Read complete signed review and distinguish reviewer's framework from reviewed claims, reviewer: Copilot, state: candidate for author review}
 anchors:
   report: {pages: [1, 1], cue: two directions of influence and two theses}
-  contrast: {pages: [1, 2], cue: world-system participation, local labor and technological innovation}
+  contrast: {pages: [1, 2], cue: "world-system participation, local labor and technological innovation"}
   verdict: {pages: [2, 2], cue: theoretical reservation and historical significance of incense timing}
 nodes:
   history: {kind: evidence, status: reported, attribution: Liu as reported by Hill, anchors: [report], statement: Changes in tea production and labor regimes support distinct historical and theoretical claims.}

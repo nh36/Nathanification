@@ -10,9 +10,9 @@ source:
   sha256: 3504098980e7007f976a6b48ab9018f8aec798f4a7af828c3c30fdf1754ddde1
 review: {method: Read English edition and selectively compare its organization and framing with scans of 1975 and 1971 Japanese witnesses, reviewer: Copilot, state: candidate for author review}
 anchors:
-  editorial: {pages: [187, 187], cue: credit line, delimitation of predicate, and note on both Japanese papers}
+  editorial: {pages: [187, 187], cue: "credit line, delimitation of predicate, and note on both Japanese papers"}
   demonstration: {pages: [188, 193], cue: auxiliary table and graded changes in familiarity and perception}
-  synthesis: {pages: [222, 224], cue: objective and subjective meaning, nonparallel negatives and limits of analogy}
+  synthesis: {pages: [222, 224], cue: "objective and subjective meaning, nonparallel negatives and limits of analogy"}
 nodes:
   predicate: {kind: claim, status: argued, attribution: Yukawa, anchors: [editorial], statement: "A predicate is delimited by its independent sentence function and final position, not by including every dependent that normally occurs with it."}
   control: {kind: evidence, status: observed, attribution: Yukawa in the English edition, anchors: [demonstration], statement: "The same possession or existence frame can be used while varying familiarity, sensory access or the question's perspective."}

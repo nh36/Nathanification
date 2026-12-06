@@ -11,13 +11,13 @@ source:
 review: {method: Close reading of complete production chapter with selected page images, reviewer: Copilot, state: candidate for author review}
 anchors:
   graph: {pages: [383, 383], cue: "bsgrubs and the positions of the two letters in <gy> and <g.y>"}
-  alternatives: {pages: [383, 385], cue: five solutions, Indic letter values and assumption of graphic regularity}
-  schwa: {pages: [385, 387], cue: Benedict, Matisoff, snake and tsheg}
+  alternatives: {pages: [383, 385], cue: "five solutions, Indic letter values and assumption of graphic regularity"}
+  schwa: {pages: [385, 387], cue: "Benedict, Matisoff, snake and tsheg"}
   reflexes: {pages: [388, 390], cue: six lexical sets and Japhug auspicious/earth wall}
-  spirant: {pages: [390, 392], cue: Jäschke, Walleser's objection, stop reflexes and letter ḥ}
-  glottal: {pages: [392, 393], cue: Simon and Gong, foreign transcription and verbal g-}
-  feature: {pages: [393, 394], cue: rwa/rba, Walleser and Dragunov, and Miller's notation}
-  extension: {pages: [395, 395], cue: all three subscripts, Burmese ry-, and unresolved y/by alternations}
+  spirant: {pages: [390, 392], cue: "Jäschke, Walleser's objection, stop reflexes and letter ḥ"}
+  glottal: {pages: [392, 393], cue: "Simon and Gong, foreign transcription and verbal g-"}
+  feature: {pages: [393, 394], cue: "rwa/rba, Walleser and Dragunov, and Miller's notation"}
+  extension: {pages: [395, 395], cue: "all three subscripts, Burmese ry-, and unresolved y/by alternations"}
   close: {pages: [396, 396], cue: "phonetic distinction of [gʲ] and [gj]"}
 nodes:
   question: {kind: question, status: posed, attribution: Hill, anchors: [graph], statement: "What Old Tibetan phonetic distinction did stacked <gy> and horizontally sequenced <g.y> represent?"}

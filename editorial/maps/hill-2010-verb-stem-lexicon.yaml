@@ -15,7 +15,7 @@ anchors:
   coding: {pages: [8, 8], cue: brackets for implied information and parentheses for variants}
   morphology: {pages: [11, 17], cue: Brief overview of Tibetan Verb Morphology}
   entries: {pages: [31, 32], cue: printed pp. 1–2 and the present-stem organization}
-  index: {pages: [341, 341], cue: first index page, printed p. 311}
+  index: {pages: [341, 341], cue: "first index page, printed p. 311"}
 nodes:
   purpose: {kind: claim, status: argued, attribution: Hill, anchors: [preface], statement: Present the grammatical tradition’s testimony systematically without treating the result as an exhaustive description of Tibetan verb morphology.}
   marks: {kind: evidence, status: observed, attribution: Hill, anchors: [source-silence], statement: Some witnesses can discriminate between forms with and without a feature; sources with no such marking cannot supply equivalent evidence.}

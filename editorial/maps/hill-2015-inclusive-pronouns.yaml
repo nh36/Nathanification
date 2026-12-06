@@ -13,7 +13,7 @@ anchors:
   inventory: {pages: [241, 242], cue: credit and revise earlier inventories; begin with explicit pairs}
   respect: {pages: [242, 244], cue: deferential passages contrasted with the lord of Dmu addressing an inferior}
   number: {pages: [245, 246], cue: pair readings tested against a scene with more than two hunters}
-  limits: {pages: [247, 248], cue: speaker geography, bounded distribution and further comparative reading}
+  limits: {pages: [247, 248], cue: "speaker geography, bounded distribution and further comparative reading"}
 nodes:
   early: {kind: claim, status: argued, attribution: Hill, anchors: [inventory, respect], statement: "The evidence for inclusion does not itself establish a uniform value for number or deference."}
   falsifier: {kind: evidence, status: observed, attribution: Hill, anchors: [number], statement: "An overtly plural scene supplies an identifiable referent group larger than the pairs in preceding examples."}

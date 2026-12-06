@@ -12,7 +12,7 @@ review: {method: Read volume framing, contents, transitions among groups, and in
 anchors:
   contents: {pages: [5, 6], cue: introduction followed by three groups of chapters}
   rationale: {pages: [7, 9], cue: typological lacuna and reasons for a Tibetan-language family comparison}
-  conventions: {pages: [36, 38], cue: nomenclature and glossing, including contributors' own conventions}
+  conventions: {pages: [36, 38], cue: "nomenclature and glossing, including contributors' own conventions"}
   index: {pages: [467, 470], cue: thematic index with see-also links among partly overlapping terms}
 nodes:
   gap: {kind: claim, status: argued, attribution: Hill and Gawne, anchors: [rationale], statement: Broader access to Tibetan data can improve both documentation and typology, which had disproportionately relied on Lhasa Tibetan.}

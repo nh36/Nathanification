@@ -13,12 +13,12 @@ anchors:
   rival: {pages: [35, 35], cue: Beyer's seven positions and Hahn's evidence for both plural orders}
   inventory: {pages: [35, 37], cue: reference and extended corpora and modifier categories}
   window: {pages: [37, 38], cue: rightward shingle search with case marker or clitic in fourth position}
-  summary: {pages: [38, 38], cue: Table 1 partitions common-noun, proper-noun and pronoun structures}
-  contrasts: {pages: [38, 39], cue: two plural slots, demonstrative-first frequency and the missing adjective-ordinal combinations}
-  endpoints: {pages: [39, 39], cue: holy titles and apposition, ṅed constructions and three tentative conclusions}
+  summary: {pages: [38, 38], cue: "Table 1 partitions common-noun, proper-noun and pronoun structures"}
+  contrasts: {pages: [38, 39], cue: "two plural slots, demonstrative-first frequency and the missing adjective-ordinal combinations"}
+  endpoints: {pages: [39, 39], cue: "holy titles and apposition, ṅed constructions and three tentative conclusions"}
   reductions: {pages: [40, 41], cue: 348 adjacent count nouns and removal of final verbal nouns}
   boundaries: {pages: [41, 42], cue: Marpa as single phrase versus multiple NPs with an absolutive constituent}
-  expansion: {pages: [42, 43], cue: optional trailing members, additional searches and removal of relator-noun endpoints}
+  expansion: {pages: [42, 43], cue: "optional trailing members, additional searches and removal of relator-noun endpoints"}
   tables: {pages: [43, 48], cue: Tables 5–7 from extracted to filtered patterns}
 nodes:
   question: {kind: question, status: posed, attribution: Garrett and Hill, anchors: [rival, inventory], statement: "What constituent orders can a tagged corpus support, beyond impressions from individual examples?"}

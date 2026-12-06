@@ -10,10 +10,10 @@ source:
   sha256: 01a7c9fc0f4a19670f18e5067eea3ce1fda79b2cc3acab27905a2271b466177d
 review: {method: Compare issue progression and evidence regimes against the signed editors' introduction and constituent discussions, reviewer: Copilot, state: candidate for author review}
 anchors:
-  frame: {pages: [1, 11], cue: basic resource kit, survey and editors' account of the contributions}
+  frame: {pages: [1, 11], cue: "basic resource kit, survey and editors' account of the contributions"}
   input: {pages: [12, 40], cue: printed OCR and recognition from handwriting trajectories}
   categories: {pages: [41, 67], cue: verb types and competing analyses of constructions with suffixes}
-  annotation: {pages: [68, 148], cue: functional chunks, segmentation and speaker input, role labeling, names, light verb constructions}
+  annotation: {pages: [68, 148], cue: "functional chunks, segmentation and speaker input, role labeling, names, light verb constructions"}
   application: {pages: [149, 185], cue: reorder translation output and adapt corpus tools to teaching}
 nodes:
   collection: {kind: claim, status: argued, attribution: Editorial reading, anchors: [frame, input, categories, annotation, application], statement: A dependency-oriented introduction frames a collection of complementary interventions rather than a single reproducible pipeline.}

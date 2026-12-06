@@ -10,11 +10,11 @@ source:
   sha256: 5da008f7ab9b7cc4f32c8d086199b9524074be7672b5442207075d1ab1609436
 review: {method: Read the protocol and distinguish proposed outcomes from internal benchmark observations, reviewer: Copilot, state: candidate for author review}
 anchors:
-  aim: {pages: [1, 2], cue: target of retrodiction, annotated dataset and runnable procedure}
-  gaps: {pages: [2, 4], cue: input provenance, differential lexical coverage and prediction table schema}
+  aim: {pages: [1, 2], cue: "target of retrodiction, annotated dataset and runnable procedure"}
+  gaps: {pages: [2, 4], cue: "input provenance, differential lexical coverage and prediction table schema"}
   compare: {pages: [4, 5], cue: automatic output versus selected and corrected predictions}
-  assess: {pages: [5, 6], cue: elicitation and cognacy before comparison, semantic change and loss}
-  benchmark: {pages: [6, 7], cue: internal deletion tests, reported denominator and timeline}
+  assess: {pages: [5, 6], cue: "elicitation and cognacy before comparison, semantic change and loss"}
+  benchmark: {pages: [6, 7], cue: "internal deletion tests, reported denominator and timeline"}
 nodes:
   challenge: {kind: claim, status: argued, attribution: Bodt Hill and List, anchors: [aim, gaps], statement: Gaps in the field record give a prospective test for correspondence-based prediction, but they do not uniformly reflect surviving unrecorded cognates.}
   scoring: {kind: claim, status: conditional, attribution: Bodt Hill and List, anchors: [compare, assess], statement: Evaluate availability of a comparable cognate separately from predicting its form and keep expert correction distinct from automatic output.}

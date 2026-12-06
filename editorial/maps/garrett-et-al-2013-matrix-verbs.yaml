@@ -10,15 +10,15 @@ source:
   sha256: 7f46cbcb6f8e5caf37c37347bea9b48713c0d31d35fb44bd22f371e1f43961f5
 review: {method: Close reading of the article and appendix with folio and scan checks, reviewer: Copilot, state: candidate for author review}
 anchors:
-  programme: {pages: [35, 36], cue: annotated training material, larger overlapping test corpus and future statistical tagger}
+  programme: {pages: [35, 36], cue: "annotated training material, larger overlapping test corpus and future statistical tagger"}
   partial-tags: {pages: [36, 37], cue: gśegs after mi and the caution about invariant tagging}
-  query: {pages: [37, 37], cue: indirect infinitive with terminative converb, collated by rightward context}
-  affirmative: {pages: [37, 38], cue: eight mixed, six apparent present-selectors and six apparent future-selectors}
+  query: {pages: [37, 37], cue: "indirect infinitive with terminative converb, collated by rightward context"}
+  affirmative: {pages: [37, 38], cue: "eight mixed, six apparent present-selectors and six apparent future-selectors"}
   past: {pages: [39, 39], cue: past-looking spellings and terminative sandhi}
   rule: {pages: [39, 40], cue: candidate removal conditional on another interpretation and the gśegs exception}
   negatives: {pages: [40, 41], cue: bsgrub tu ma yoṅ-ba and gcod du mi ruṅ}
   close: {pages: [41, 41], cue: five future-selectors and the difficult boundary of the present class}
-  appendix: {pages: [42, 44], cue: tag-sequence listings, including matrix negation}
+  appendix: {pages: [42, 44], cue: "tag-sequence listings, including matrix negation"}
 nodes:
   question: {kind: question, status: posed, attribution: Garrett, Hill and Zadoks, anchors: [partial-tags, query], statement: "Can matrix context narrow the reading of a stem before the terminative converb in this indirect infinitive?"}
   sampling: {kind: evidence, status: reported, attribution: Garrett, Hill and Zadoks, anchors: [programme, query, appendix], statement: "Tagged subordinate-plus-terminative searches are grouped by the following matrix verb, including stem and nominalized matrix forms; the larger search corpus includes the training texts."}

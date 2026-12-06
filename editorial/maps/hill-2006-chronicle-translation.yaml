@@ -10,7 +10,7 @@ source:
   sha256: 5f6f1dd09674897c609821b5af96dfb850862d9ea915847be3815b7b9528bb97
 review: {method: Read the published translation and check paragraph and annotation loci, reviewer: Copilot, state: candidate for author review}
 anchors:
-  mandate: {pages: [89, 90], cue: preliminary status, base text, transliteration and repeated dialogue}
+  mandate: {pages: [89, 90], cue: "preliminary status, base text, transliteration and repeated dialogue"}
   adjudicate: {pages: [93, 97], cue: alternatives with particular lexical and grammatical advantages and omissions}
   close: {pages: [98, 101], cue: final song and references without a synthetic historical conclusion}
 nodes:

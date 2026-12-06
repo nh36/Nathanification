@@ -11,8 +11,8 @@ source:
 review: {method: Read the typeset chapter, four ablaut classes, derivations, closing table and appendix, reviewer: Copilot, state: candidate for author review}
 anchors:
   setup: {pages: [185, 187], cue: synchronic orientation and problems with the inherited explanation}
-  presents: {pages: [188, 192], cue: crossed prefix and suffix predictions, leveling and specialized remnants}
-  pasts: {pages: [192, 195], cue: a-o pasts, Kurtöp, conditioned changes and competing derivations}
+  presents: {pages: [188, 192], cue: "crossed prefix and suffix predictions, leveling and specialized remnants"}
+  pasts: {pages: [192, 195], cue: "a-o pasts, Kurtöp, conditioned changes and competing derivations"}
   comparison: {pages: [195, 201], cue: synoptic table and comparative appendix with explicit exclusions}
 nodes:
   present: {kind: claim, status: argued, attribution: Hill, anchors: [setup, presents], statement: "The observed prefix and suffix distributions do not identify the purported causes of the present vowel grades."}

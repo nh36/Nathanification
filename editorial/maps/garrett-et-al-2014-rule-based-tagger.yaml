@@ -10,16 +10,16 @@ source:
   sha256: e6859b0870cf42a5ba38a9272e718eb604e4d2521840a0c90a75776db026cd58
 review: {method: Close reading of the three-author Version 1.0 article including figures and rule displays, reviewer: Copilot, state: candidate for author review}
 anchors:
-  workflow: {pages: [9, 12], cue: contents, rule suggestions and the mi before sogs disagreement}
+  workflow: {pages: [9, 12], cue: "contents, rule suggestions and the mi before sogs disagreement"}
   lookup: {pages: [12, 15], cue: basic inventory and the three successive states of the same passage}
   representation: {pages: [16, 18], cue: traditional tense labels and deliberately partial stem resolution}
   execution: {pages: [18, 20], cue: regular expressions over serialized word-tag pairs and before-and-after rules}
-  guardrails: {pages: [20, 23], cue: mixed tags, word structure and removal of the temporary dunno tag}
-  infrastructure: {pages: [23, 30], cue: frequent lexical environments, proclausal adverbs and sandhi converbs}
-  categories: {pages: [30, 40], cue: noun versus verb, negation versus noun and the two stages of isolating case and converb}
-  nominals: {pages: [40, 42], cue: relator nouns, reflexives and names}
+  guardrails: {pages: [20, 23], cue: "mixed tags, word structure and removal of the temporary dunno tag"}
+  infrastructure: {pages: [23, 30], cue: "frequent lexical environments, proclausal adverbs and sandhi converbs"}
+  categories: {pages: [30, 40], cue: "noun versus verb, negation versus noun and the two stages of isolating case and converb"}
+  nominals: {pages: [40, 42], cue: "relator nouns, reflexives and names"}
   precedence: {pages: [42, 44], cue: phul lam and the priority of syntax over da-drag}
-  stems: {pages: [44, 49], cue: auxiliaries, converb co-occurrence, negation and da-drag}
+  stems: {pages: [44, 49], cue: "auxiliaries, converb co-occurrence, negation and da-drag"}
   compression: {pages: [49, 55], cue: consolidation by stem and reambiguation across lexemes}
   late-context: {pages: [55, 55], cue: la between imperatives and three adjacent possible cardinal numbers}
   close: {pages: [55, 57], cue: evaluation table and the prospective division of labor with statistical tagging}

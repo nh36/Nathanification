@@ -10,7 +10,7 @@ source:
   sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
 review: {method: Chapter architecture and selected evidence, reprise and conclusion passages, reviewer: Copilot, state: candidate for author review}
 anchors:
-  witnesses: {pages: [46, 54], cue: sections 2.1–2.4 distinguish Old Burmese, dictionary spelling and related languages}
+  witnesses: {pages: [46, 54], cue: "sections 2.1–2.4 distinguish Old Burmese, dictionary spelling and related languages"}
   retained-branch-evidence: {pages: [54, 59], cue: Nishi’s correspondences and the asymmetrical treatment of Achang and Xiandao}
   ordered-local: {pages: [69, 69], cue: §59 provisional order and two partial branch controls}
   coda-ambiguity: {pages: [71, 72], cue: §63b Tibetan lateral and different Chinese outcomes}

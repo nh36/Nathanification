@@ -12,8 +12,8 @@ review: {method: Read the introduction, contents, final chapter and index at vol
 anchors:
   contents: {pages: [7, 8], cue: sequence from macrohistory and subgrouping to individual languages and an orthography}
   framework: {pages: [9, 12], cue: typological enclave compared with a genealogical grouping}
-  contribution: {pages: [13, 16], cue: documentation, fieldwork and the final account of orthography}
-  routes: {pages: [449, 452], cue: cross-chapter index with languages, features and practice}
+  contribution: {pages: [13, 16], cue: "documentation, fieldwork and the final account of orthography"}
+  routes: {pages: [449, 452], cue: "cross-chapter index with languages, features and practice"}
 nodes:
   problem: {kind: question, status: posed, attribution: Owen-Smith and Hill, anchors: [framework], statement: "How can a regional collection connect typological, historical and descriptive work without presupposing a family tree?"}
   scope: {kind: claim, status: argued, attribution: Owen-Smith and Hill, anchors: [framework, contribution], statement: "A geographical label does not require agreement on subgrouping and permits research on neighboring families and contact."}

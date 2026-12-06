@@ -13,12 +13,12 @@ anchors:
   opening: {pages: [183, 184], cue: 1269 script introduction and Svantesson and colleagues' stop-or-hiatus interpretation}
   onset: {pages: [184, 186], cue: Ligeti's initial examples and their distribution before i and ii}
   dialect-test: {pages: [186, 189], cue: Ramstedt and Bese compared with Hattori and Nomura on what is actually glottal}
-  medial: {pages: [189, 192], cue: Intervocalic cognates and the successive hiatus, glottal stop, and length accounts}
-  transcription-test: {pages: [192, 195], cue: Sinograph transcriptions with y and w, Arabic evidence, and Persian loans}
+  medial: {pages: [189, 192], cue: "Intervocalic cognates and the successive hiatus, glottal stop, and length accounts"}
+  transcription-test: {pages: [192, 195], cue: "Sinograph transcriptions with y and w, Arabic evidence, and Persian loans"}
   dialect-bridge: {pages: [195, 196], cue: Shift from Old Tibetan to the presumed speech of the thirteenth-century inventor}
   mongolian-result: {pages: [196, 197], cue: Near-complementary distribution of the two laryngeal graphs and the Anlaut and Inlaut conclusion}
-  ying: {pages: [197, 200], cue: Karlgren's reconstruction, Korean transcription, and Pulleyblank's tonal-register argument}
-  fricative-option: {pages: [200, 201], cue: Voicing reversal in stops, its limits for fricatives, and the voiceless glottal proposal}
+  ying: {pages: [197, 200], cue: "Karlgren's reconstruction, Korean transcription, and Pulleyblank's tonal-register argument"}
+  fricative-option: {pages: [200, 201], cue: "Voicing reversal in stops, its limits for fricatives, and the voiceless glottal proposal"}
   stop-option: {pages: [201, 203], cue: Alternative values of the second onset sign and reuse of a surplus letter}
   ending: {pages: [203, 203], cue: Two unsatisfactory Chinese proposals immediately before Bibliography}
 nodes:

@@ -14,10 +14,10 @@ anchors:
   known-man: {pages: [65, 66], cue: maṅ-po adjective and finite and subordinate maṅ}
   compounds: {pages: [66, 67], cue: lo-maṅ and dge-sloṅ-maṅ before the Marpa examples}
   genitive: {pages: [67, 67], cue: the genitive before maṅ dag in example 8}
-  other: {pages: [67, 68], cue: gźan dag analogy, Lhasa lexicalization and note 8}
+  other: {pages: [67, 68], cue: "gźan dag analogy, Lhasa lexicalization and note 8"}
   local-policy: {pages: [68, 68], cue: project solution for maṅ dag}
   case-baseline: {pages: [68, 69], cue: four cases of yun riṅ-po and the polarity observations with lon}
-  verbal-ring: {pages: [70, 71], cue: imperfective converb, transitive morphology and parallel indirect infinitives}
+  verbal-ring: {pages: [70, 71], cue: "imperfective converb, transitive morphology and parallel indirect infinitives"}
   ambiguity: {pages: [70, 71], cue: example 25 and 26 revisited after nominal examples 29–32}
   nominal-ring: {pages: [71, 71], cue: indefinite marker on yun-riṅ and riṅ and bare adverbial uses}
   closing: {pages: [71, 71], cue: the two tag sequences and note 12}

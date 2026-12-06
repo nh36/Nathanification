@@ -10,7 +10,7 @@ source:
   sha256: 6b072e181bd15c38b66d27b87fad0fb18be2262c6c38b7d666eddc053c82ae78
 review: {method: Read complete jointly authored note with examples and footnotes, reviewer: Copilot, state: candidate for author review}
 anchors:
-  distribution: {pages: [117, 118], cue: lexicon counts, historical opacity and worked parallels}
+  distribution: {pages: [117, 118], cue: "lexicon counts, historical opacity and worked parallels"}
   diagnostics: {pages: [118, 120], cue: ten attributed examples grouped by proposed paradigm slot}
   residual: {pages: [120, 120], cue: closing paradigm with two presents and note 5}
 nodes:

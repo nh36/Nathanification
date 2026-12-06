@@ -10,11 +10,11 @@ source:
   sha256: 2daa2a35ea5e996405776092ebfa2a9386dda212d40a6c61fff982b27de0d02f
 review: {method: Read editorial front matter and trace the evidential and expository transitions among contributions, reviewer: Copilot, state: candidate for author review}
 anchors:
-  front: {pages: [1, 18], cue: chief editor's address, participant foreword and preface, and scholarly introduction}
-  traditions: {pages: [19, 98], cue: mythology, textual and ritual comparison, monastery history and local identity}
-  language: {pages: [99, 198], cue: scripts, physical and textual witnesses, and the limits of identifying Zhang-zhung}
-  historical: {pages: [199, 332], cue: narrative, terminology, material and mortuary evidence, and witnesses of an early tantra}
-  field: {pages: [333, 343], cue: separately presented notes from the field, photographs and qualifications}
+  front: {pages: [1, 18], cue: "chief editor's address, participant foreword and preface, and scholarly introduction"}
+  traditions: {pages: [19, 98], cue: "mythology, textual and ritual comparison, monastery history and local identity"}
+  language: {pages: [99, 198], cue: "scripts, physical and textual witnesses, and the limits of identifying Zhang-zhung"}
+  historical: {pages: [199, 332], cue: "narrative, terminology, material and mortuary evidence, and witnesses of an early tantra"}
+  field: {pages: [333, 343], cue: "separately presented notes from the field, photographs and qualifications"}
 nodes:
   remit: {kind: claim, status: argued, attribution: Des Jardins and signed front matter, anchors: [front], statement: The new venue accommodates scholarly inquiry and traditional or participant accounts without erasing their differences.}
   variety: {kind: evidence, status: observed, attribution: Separately signed contributions, anchors: [traditions, language, historical, field], statement: The issue uses different evidential regimes to address historical identity, texts, artifacts and living practices.}

@@ -10,12 +10,12 @@ source:
   sha256: 8037aba7a85f91cca853f6884b6b3a5de2b8e78e3cf7298d36e6b43c0710ef32
 review: {method: Full review with printed-page anchors and visual checks of the byline and sampled figures, reviewer: Copilot, state: candidate for author review}
 anchors:
-  mandate: {pages: [78, 79], cue: Translation automatique, Hegel, imperatives and Wilson}
+  mandate: {pages: [78, 79], cue: "Translation automatique, Hegel, imperatives and Wilson"}
   labels: {pages: [79, 80], cue: Wilson’s and Hackett’s opposed declarations; Giraudeau and Class V}
   tradition: {pages: [81, 82], cue: "Sanskrit first case, Inaba, Sum rtags and tha dad pa"}
   case-count: {pages: [82, 84], cue: "la don, Tournadre and DeLancey, Mongolian comitative and Figure 1"}
   axes: {pages: [84, 86], cue: "Participles, undefined transitivity and the shaded cell in Figure 2"}
-  lemma-audit: {pages: [86, 87], cue: Li’s preface, missing class for ’byang and transition to Figure 3}
+  lemma-audit: {pages: [86, 87], cue: "Li’s preface, missing class for ’byang and transition to Figure 3"}
   reclassification: {pages: [87, 89], cue: Figures 3–4 and the three case patterns concealed in Class IV}
   frame-test: {pages: [89, 90], cue: "Dying in hospital, the implied complement of dga’, and ’bul"}
   provisional: {pages: [90, 91], cue: Tournadre’s strength and limits in Figure 5 and synthesis in Figure 6}

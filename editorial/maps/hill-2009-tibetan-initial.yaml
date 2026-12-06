@@ -11,11 +11,11 @@ source:
 review: {method: Close reading of printed article and layout extract; phonetic symbols and the direction of change checked against the argument, reviewer: Copilot, state: candidate for author review}
 anchors:
   traditions: {pages: [115, 117], cue: From de Kőrös's fricative tradition to Jäschke's smooth onset analysis}
-  witnesses: {pages: [117, 123], cue: Four lexical dossiers for milk, light, fox and colt}
-  plain-tests: {pages: [123, 127], cue: Merger with ཨ, retention of clusters in fox, competing uvular and labiovelar accounts, and intervocalic k}
+  witnesses: {pages: [117, 123], cue: "Four lexical dossiers for milk, light, fox and colt"}
+  plain-tests: {pages: [123, 127], cue: "Merger with ཨ, retention of clusters in fox, competing uvular and labiovelar accounts, and intervocalic k"}
   crossing: {pages: [127, 128], cue: Two intersections of plausible reflexes and the shift from Common Tibetan sound to Old Tibetan phoneme}
   alphabet: {pages: [128, 128], cue: Table 1 and the voiced-fricative row opposite h}
-  positions: {pages: [128, 129], cue: Distribution across simple onset, cluster-initial and final position}
+  positions: {pages: [128, 129], cue: "Distribution across simple onset, cluster-initial and final position"}
   developments: {pages: [129, 131], cue: Prenasalization and compensatory lengthening; second subsection numbered 4.3 and note 16}
   onset-limit: {pages: [131, 132], cue: Rare q spellings and the absence of widely attested native controls}
   rebuttal: {pages: [132, 134], cue: Clauson and Yoshitake's four classes of evidence}

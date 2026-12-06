@@ -13,16 +13,16 @@ review:
   reviewer: Codex
   state: candidate for author review
 anchors:
-  setup: {pages: [79, 80], cue: Laufer, Benedict and Coblin}
-  initial: {pages: [80, 83], cue: ‘gutter’, ‘clear’ and ‘fox’}
+  setup: {pages: [79, 80], cue: "Laufer, Benedict and Coblin"}
+  initial: {pages: [80, 83], cue: "‘gutter’, ‘clear’ and ‘fox’"}
   expedition: {pages: [81, 82], cue: Prževalskij’s pronunciation statement omitted in French}
   medial: {pages: [83, 88], cue: Dunhuang forms and three classes of evidence}
   dialect-test: {pages: [85, 86], cue: ‘colt’ and ‘light’ compared with ‘fox’}
   closed: {pages: [88, 89], cue: closed spellings in -dwags and dwangs}
   transcriptions: {pages: [88, 88], cue: Chinese and Greek candidates for the name bod}
   compound: {pages: [89, 90], cue: Coblin’s Dunhuang vo-dom and the English analogy}
-  residual: {pages: [90, 90], cue: ‘put on clothes’, ‘span’ and ‘tooth’}
-  notes: {pages: [82, 89], cue: notes 7, 12, 15 and 18 on witness details}
+  residual: {pages: [90, 90], cue: "‘put on clothes’, ‘span’ and ‘tooth’"}
+  notes: {pages: [82, 89], cue: "notes 7, 12, 15 and 18 on witness details"}
 nodes:
   question: {kind: question, status: posed, attribution: Hill, statement: "What conditioned the change from Tibeto-Burman *wa to Tibetan o?", anchors: [setup, closed]}
   benedict: {kind: hypothesis, status: reported, attribution: Paul Benedict, statement: Initial *wa was retained while medial *wa regularly became o., anchors: [setup]}

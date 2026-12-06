@@ -17,7 +17,7 @@ anchors:
   final-count: {pages: [119, 121], cue: Zhol and Annals tokens; ten line breaks and six shad contexts among the 24 Annals examples}
   final-test: {pages: [121, 122], cue: bkavs versus bkas and the paragraph proposing retention of an archaic spelling}
   transcription: {pages: [122, 127], cue: Foreign transcription series and the discussion of the Tibetan transcribers' phonology}
-  economy: {pages: [127, 129], cue: Economy of symbolization, aspiration spellings, and the proposed graphic origins}
+  economy: {pages: [127, 129], cue: "Economy of symbolization, aspiration spellings, and the proposed graphic origins"}
   alternatives: {pages: [130, 130], cue: Eastern Kiranti analogy and two possible origins of the positional system}
   lateral: {pages: [130, 131], cue: ldug and ldog in the discussion of the change from fricative to nasal}
   appendix: {pages: [132, 134], cue: Annals citations and displayed boundary contexts at the start of the appendix}

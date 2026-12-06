@@ -11,7 +11,7 @@ source:
 review: {method: OCR-assisted reading of rendered scan with direct checks of forms and stemma, reviewer: Copilot, state: candidate for author review}
 anchors:
   competing-stems: {pages: [157, 157], cue: Dictionary selection and Jacques’s analogy with ḥdri ‘write’}
-  diagnostics: {pages: [157, 158], cue: Do agreement criterion and V-mkhan, ma, V-par bya and imperative converb}
+  diagnostics: {pages: [157, 158], cue: "Do agreement criterion and V-mkhan, ma, V-par bya and imperative converb"}
   parallel-passages: {pages: [158, 158], cue: Monks and nuns in the β and α displays}
   stemma: {pages: [160, 160], cue: Stammbaum with β and Do on separate branches of α}
   paradigm: {pages: [159, 159], cue: Opening paragraph on reg and regs and occasional past forms in -a-}

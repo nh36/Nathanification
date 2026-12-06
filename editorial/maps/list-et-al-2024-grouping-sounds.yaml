@@ -12,7 +12,7 @@ review: {method: Read revised report and version note and spot-check publication
 anchors:
   revision: {pages: [1, 3], cue: explicit versioning and distinction between compression and causal truth}
   aligned: {pages: [4, 5], cue: Chinese side-by-side alignment and reversible grouping display}
-  applications: {pages: [5, 8], cue: prescription, reconciliation, cross-family examples and scoped conclusion}
+  applications: {pages: [5, 8], cue: "prescription, reconciliation, cross-family examples and scoped conclusion"}
 nodes:
   problem: {kind: question, status: posed, attribution: List and colleagues, anchors: [revision], statement: "How can historical comparison test larger evolving combinations without giving up standardized sound-level transcription?"}
   change: {kind: evidence, status: observed, attribution: List and colleagues, anchors: [aligned, applications], statement: "On the same forms, comparison by constituent grouping produces correspondences or regularities not evident in the ungrouped alignments."}

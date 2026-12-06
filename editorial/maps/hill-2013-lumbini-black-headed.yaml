@@ -11,7 +11,7 @@ source:
 review: {method: Read proceedings chapter and editors' framing against the later study's dossier, reviewer: Copilot, state: candidate for author review}
 anchors:
   opening: {pages: [169, 171], cue: formula in origin narratives and relevant lexical relations}
-  trials: {pages: [171, 177], cue: permission to rule, practical benefit, and exceptional opponents or ministers}
+  trials: {pages: [171, 177], cue: "permission to rule, practical benefit, and exceptional opponents or ministers"}
   inverse: {pages: [178, 179], cue: apocalyptic reversal and tentative lexical definition}
 nodes:
   distinction: {kind: claim, status: argued, attribution: Hill, anchors: [opening, trials], statement: The designation depends on the situated relationship between subordinate people and rulers rather than being an interchangeable word for persons.}

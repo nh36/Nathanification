@@ -10,16 +10,16 @@ source:
   sha256: 9350d011248e6d88a078de2147a1511cf14e7184eaa96c589657bb33504769d0
 review: {method: Close reading of printed journal article and matching layout extract, reviewer: Copilot, state: candidate for author review}
 anchors:
-  gap: {pages: [110, 112], cue: Reference grammar gap, earlier survey, and the historical background}
+  gap: {pages: [110, 112], cue: "Reference grammar gap, earlier survey, and the historical background"}
   scope: {pages: [112, 113], cue: Four kinds of witness and the restriction to distinctions accessible through script}
-  graph-sound: {pages: [113, 115], cue: Indic correspondences, original ḥw in fox, and the voiced fricative series}
+  graph-sound: {pages: [113, 115], cue: "Indic correspondences, original ḥw in fox, and the voiced fricative series"}
   q: {pages: [115, 116], cue: Zhang's citation is reassigned to the description of y before the actual q passage}
-  vowels: {pages: [116, 117], cue: Reversed i, the genitive spelling in PT 1088, and Laufer's reconstructed front rounded vowel}
-  aspiration: {pages: [117, 117], cue: Manuscript spelling variation, khol versus gnam-kol, and the Chinese loan exceptions}
-  y: {pages: [117, 118], cue: The two positions of written y, the PT 1047 pair, and the distribution of palatals}
-  laterals: {pages: [118, 120], cue: Sun's cluster proposal, the read paradigm, and the voiced and voiceless lateral spellings}
+  vowels: {pages: [116, 117], cue: "Reversed i, the genitive spelling in PT 1088, and Laufer's reconstructed front rounded vowel"}
+  aspiration: {pages: [117, 117], cue: "Manuscript spelling variation, khol versus gnam-kol, and the Chinese loan exceptions"}
+  y: {pages: [117, 118], cue: "The two positions of written y, the PT 1047 pair, and the distribution of palatals"}
+  laterals: {pages: [118, 120], cue: "Sun's cluster proposal, the read paradigm, and the voiced and voiceless lateral spellings"}
   uvulars: {pages: [120, 120], cue: Eastern distribution and the criterion of matching lexical sets across independently descended varieties}
-  slots: {pages: [121, 121], cue: C3 as the core onset, d and g in C2, and s and d in C5; manuscript examples in notes}
+  slots: {pages: [121, 121], cue: "C3 as the core onset, d and g in C2, and s and d in C5; manuscript examples in notes"}
   voice: {pages: [122, 122], cue: Themchen onset pairs and voiced medial g in weaver and hole}
   conclusion: {pages: [122, 122], cue: Successive consonant inventories and the closing proposal for a suprasegmental treatment}
 nodes:

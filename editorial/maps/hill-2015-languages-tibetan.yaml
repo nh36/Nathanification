@@ -11,16 +11,16 @@ source:
 review: {method: Close reading of the two-column published offprint in reading order, reviewer: Copilot, state: candidate for author review}
 anchors:
   genealogy: {pages: [917, 917], cue: Figure 1 and warning that geographic groups need not be genetic}
-  writing: {pages: [917, 918], cue: Script origin, Źol and the possible earlier bell, Annals and Dunhuang materials}
+  writing: {pages: [917, 918], cue: "Script origin, Źol and the possible earlier bell, Annals and Dunhuang materials"}
   translation: {pages: [918, 918], cue: The Translation of Buddhist Texts and the opening of Standardization and Language Reform}
-  three-triples: {pages: [918, 919], cue: Three edicts, three treatises and three catalogues}
+  three-triples: {pages: [918, 919], cue: "Three edicts, three treatises and three catalogues"}
   reform-limit: {pages: [919, 919], cue: No securely pre-783 Buddhist baseline and las tsogs pa in the Derge Kanjur}
-  vocabulary: {pages: [919, 919], cue: mdo, de bzhin gshegs pa and dgra bcom pa}
-  case: {pages: [919, 920], cue: Reading According to Context, the ten-case list and Derge examples of case alignment}
-  other-grammar: {pages: [920, 920], cue: Four stems, evidentiality, clause marking and three verbs for speaking}
-  registers: {pages: [920, 921], cue: rab tu ’byung ba, indigenous prose and compressed relational marking in verse}
-  change: {pages: [921, 921], cue: Balti bzhi, old and Lhasa cluster realizations and singular khyed}
-  resources: {pages: [921, 922], cue: Grammars and Dictionaries, including page-and-line citations and bilingual indices}
+  vocabulary: {pages: [919, 919], cue: "mdo, de bzhin gshegs pa and dgra bcom pa"}
+  case: {pages: [919, 920], cue: "Reading According to Context, the ten-case list and Derge examples of case alignment"}
+  other-grammar: {pages: [920, 920], cue: "Four stems, evidentiality, clause marking and three verbs for speaking"}
+  registers: {pages: [920, 921], cue: "rab tu ’byung ba, indigenous prose and compressed relational marking in verse"}
+  change: {pages: [921, 921], cue: "Balti bzhi, old and Lhasa cluster realizations and singular khyed"}
+  resources: {pages: [921, 922], cue: "Grammars and Dictionaries, including page-and-line citations and bilingual indices"}
 nodes:
   family: {kind: claim, status: reported, attribution: Hill summarizing scholarship, statement: Tibetan is Bodish within Trans-Himalayan; provincial labels for modern Tibetan varieties are not a demonstrated genealogy., anchors: [genealogy]}
   witnesses: {kind: evidence, status: reported, attribution: Hill surveying paleographic and historical scholarship, statement: The chapter distinguishes the estimated introduction of writing from the age of surviving inscriptions and the physical Annals manuscript, and separates imperial and generally postimperial attestations., anchors: [writing]}

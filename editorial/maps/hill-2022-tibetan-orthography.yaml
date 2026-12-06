@@ -10,17 +10,17 @@ source:
   sha256: 670c61288d646e2ff52caf5d7337ecb05e03870190f4ceee2e0ba1430d06663b
 review: {method: Close reading of the published chapter and comparison of its evidence displays, reviewer: Copilot, state: candidate for author review}
 anchors:
-  stack: {pages: [313, 314], cue: Figure 1, b and s in the stack of bsgrubs}
-  four-morphemes: {pages: [314, 320], cue: Tables 1–5 on dpon, btsun, gzigs and blon}
+  stack: {pages: [313, 314], cue: "Figure 1, b and s in the stack of bsgrubs"}
+  four-morphemes: {pages: [314, 320], cue: "Tables 1–5 on dpon, btsun, gzigs and blon"}
   boundaries: {pages: [319, 320], cue: Note 7 on naṅ blon and guṅ blon and the comparison with linking elements}
   group-b: {pages: [321, 323], cue: Section 3.1 and Table 6 on initial btsan and internal brtsan}
   doublet: {pages: [322, 322], cue: LhVt e16 and Kuryłowicz’s fourth law of analogy}
   group-a: {pages: [322, 325], cue: Four environments in §3.2 and Table 7}
-  exceptions: {pages: [326, 328], cue: Tables 8 and 9 before and after setting aside the Genealogy, Chronicle and Prayers}
-  anchors-in-time: {pages: [326, 327], cue: Źol and the inscriptions of group B, followed by the contrast within the Prayers}
+  exceptions: {pages: [326, 328], cue: "Tables 8 and 9 before and after setting aside the Genealogy, Chronicle and Prayers"}
+  anchors-in-time: {pages: [326, 327], cue: "Źol and the inscriptions of group B, followed by the contrast within the Prayers"}
   bell: {pages: [328, 329], cue: Figures 3–4 and the prediction of rtsan in the emperor’s name}
-  classical: {pages: [329, 331], cue: Classical bcu, proposed compound etymologies and Table 10}
-  conclusion: {pages: [330, 331], cue: Fazit states two deletion rules, chronology and proposed rationale for the graphic distinction}
+  classical: {pages: [329, 331], cue: "Classical bcu, proposed compound etymologies and Table 10"}
+  conclusion: {pages: [330, 331], cue: "Fazit states two deletion rules, chronology and proposed rationale for the graphic distinction"}
 nodes:
   graphic-question: {kind: question, status: posed, attribution: Hill, statement: 'Does the graphical difference between a consonant written to the left and one written above reflect different phonological behavior?', anchors: [stack]}
   prescript-distribution: {kind: evidence, status: observed, attribution: Hill’s OTDO inventories, statement: The four morphemes generally retain the prescript word-initially and after vowels but drop it word-internally after consonants; there are exceptions, notably in dpon., anchors: [four-morphemes]}

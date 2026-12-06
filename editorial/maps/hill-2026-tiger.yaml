@@ -10,10 +10,10 @@ source:
   sha256: 10d3db59ba6f7081412c72f9aa21a7ad847ce644400e0bae5b6e0fab31fdd748
 review: {method: Read the signed publisher offprint and separate reconstruction from contact inference, reviewer: Copilot, state: candidate for author review}
 anchors:
-  problem: {pages: [179, 179], cue: ecology, early attestations and Vovin's dental-to-velar problem}
-  series: {pages: [180, 181], cue: common rhotic type, apparent exception and reconstructions in parallel}
+  problem: {pages: [179, 179], cue: "ecology, early attestations and Vovin's dental-to-velar problem"}
+  series: {pages: [180, 181], cue: "common rhotic type, apparent exception and reconstructions in parallel"}
   dialects: {pages: [181, 182], cue: Shang and Han comparison through dialect forms and lateral and uvular adjustments}
-  donation: {pages: [182, 182], cue: unrecorded eastern output, western attestation and the qualified borrowing proposal}
+  donation: {pages: [182, 182], cue: "unrecorded eastern output, western attestation and the qualified borrowing proposal"}
 nodes:
   constraints: {kind: evidence, status: reported, attribution: Hill and cited sources, anchors: [problem, series, dialects], statement: The proposed comparison must account for unlike initials and preserve the connections visible in the Chinese character series and dialect material.}
   reconstruction: {kind: claim, status: argued, attribution: Hill, anchors: [series, dialects], statement: A revised preinitial and resonant history can accommodate both the character series and the dialect forms.}

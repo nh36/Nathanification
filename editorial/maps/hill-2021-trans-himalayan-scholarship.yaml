@@ -11,23 +11,23 @@ source:
 review: {method: Close reading of chapter and selected rendered apparatus, reviewer: Copilot, state: candidate for author review}
 anchors:
   scope: {pages: [111, 111], cue: Myanmar and Thailand and the inclusion of some China-only subbranches}
-  profile: {pages: [111, 112], cue: Meillet, Rgyalrongic and the south-east typological gradient}
-  records: {pages: [112, 113], cue: Bailang delegation, Huáyí yìyǔ, colonial work, surveys and community texts}
-  test: {pages: [113, 113], cue: Nishida, tonal splits, and Arakanese r-}
-  morphology: {pages: [113, 114], cue: Japhug fall and bring down, LaPolla and DeLancey}
-  syntax: {pages: [114, 115], cue: Kuki-Chin verb stems, clause chaining and Tibetan switch reference}
-  technology: {pages: [115, 115], cue: automatic transcription, NLP and cognate detection}
-  tree: {pages: [115, 116], cue: subgroup caveat, figure 1 and Tangut comparisons}
-  naic: {pages: [116, 118], cue: Naic and Ersuic trees, preliminary reconstructions, new Tosu materials}
-  qiangic: {pages: [118, 119], cue: Qiangic sources, Tangut and Rgyalrongic figure 4}
-  burmish: {pages: [119, 121], cue: six/frighten, chicken/mouse, Hpun, Myazedi and reconstruction limitations}
-  loloish: {pages: [121, 122], cue: figure 6, Yi and Bradley's reconstruction}
-  chin: {pages: [123, 125], cue: Peterson's classification, northern rimes and southern onsets, figure 7}
-  karen: {pages: [124, 125], cue: omitted tree, Pa-o and Haudricourt's successive reconstructions}
+  profile: {pages: [111, 112], cue: "Meillet, Rgyalrongic and the south-east typological gradient"}
+  records: {pages: [112, 113], cue: "Bailang delegation, Huáyí yìyǔ, colonial work, surveys and community texts"}
+  test: {pages: [113, 113], cue: "Nishida, tonal splits, and Arakanese r-"}
+  morphology: {pages: [113, 114], cue: "Japhug fall and bring down, LaPolla and DeLancey"}
+  syntax: {pages: [114, 115], cue: "Kuki-Chin verb stems, clause chaining and Tibetan switch reference"}
+  technology: {pages: [115, 115], cue: "automatic transcription, NLP and cognate detection"}
+  tree: {pages: [115, 116], cue: "subgroup caveat, figure 1 and Tangut comparisons"}
+  naic: {pages: [116, 118], cue: "Naic and Ersuic trees, preliminary reconstructions, new Tosu materials"}
+  qiangic: {pages: [118, 119], cue: "Qiangic sources, Tangut and Rgyalrongic figure 4"}
+  burmish: {pages: [119, 121], cue: "six/frighten, chicken/mouse, Hpun, Myazedi and reconstruction limitations"}
+  loloish: {pages: [121, 122], cue: "figure 6, Yi and Bradley's reconstruction"}
+  chin: {pages: [123, 125], cue: "Peterson's classification, northern rimes and southern onsets, figure 7"}
+  karen: {pages: [124, 125], cue: "omitted tree, Pa-o and Haudricourt's successive reconstructions"}
   sal: {pages: [125, 126], cue: shared sun and Jingpho-Luish}
   nungish: {pages: [126, 126], cue: Trung deposit and no Proto-Nungish reconstruction}
   mruic: {pages: [126, 127], cue: Mru finals and numerals three to nine}
-  fragments: {pages: [127, 128], cue: Bailang heaven, Tibetan tiger, Pyu inscriptions}
+  fragments: {pages: [127, 128], cue: "Bailang heaven, Tibetan tiger, Pyu inscriptions"}
   close: {pages: [128, 128], cue: Bailang and Pyu pronouns versus Olekha and Puxi Qiang}
 nodes:
   question: {kind: question, status: posed, attribution: Hill, anchors: [scope], statement: "What has the scholarship established or made possible for regional Trans-Himalayan branches under a geographic selection rule?"}

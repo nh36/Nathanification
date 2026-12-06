@@ -18,7 +18,7 @@ anchors:
   ci: {pages: [481, 482], cue: Unaspirated prefix ci and comparison with German ge}
   comparanda: {pages: [482, 486], cue: Zho-ngu rope and strap forms; Japhug borrowing table}
   eligibility: {pages: [486, 489], cue: Written Tibetan candidates and earlier spu-smo in IO56 line 1}
-  end: {pages: [489, 489], cue: Earlier allophony, contrast emerging with loanwords, and materials still to be checked}
+  end: {pages: [489, 489], cue: "Earlier allophony, contrast emerging with loanwords, and materials still to be checked"}
 nodes:
   question: {kind: question, status: posed, attribution: Hill, statement: "Can the three written series be derived from a two-series system rather than assumed to reflect Proto-Tibeto-Burman contrast?", anchors: [frame]}
   rival: {kind: hypothesis, status: reported, attribution: Beyer as assessed by Hill, statement: Pairs such as ka and kha establish a syllable-onset contrast for Classical Tibetan; using them for Old Tibetan requires establishing that the relevant forms belong to that period., anchors: [prior, eligibility]}

@@ -60,6 +60,8 @@ def _validate(record: dict, source_path: Path | None) -> dict:
 
     anchors = record["anchors"]
     for name, anchor in anchors.items():
+        if set(anchor) - {locator, "cue"}:
+            raise ValueError(f"Unexpected fields in anchor {name}; quote cues containing commas")
         first, last = anchor[locator]
         if type(first) is not int or type(last) is not int or first < 1 or last < first:
             raise ValueError(f"Invalid {locator} range in anchor {name}")

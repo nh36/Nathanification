@@ -10,13 +10,13 @@ source:
   sha256: 06264674e22ed4c0513b0f62caa5fa70c381db22a8def56cf19dd9b05a15116d
 review: {method: Compare selected discourse and apparatus anchors in the printed Tibetan translation with the pinned English article; use the alternate local scan to clarify legibility, reviewer: Copilot, state: candidate for author review}
 anchors:
-  credit: {pages: [114, 114], cue: source author, Gu ru skyabs as translator from English, Tibetan abstract and keywords}
+  credit: {pages: [114, 114], cue: "source author, Gu ru skyabs as translator from English, Tibetan abstract and keywords"}
   genre: {pages: [114, 115], cue: modern and Mi la descriptions followed by dialogue sources and PT 1071}
-  quotation: {pages: [116, 116], cue: OTC lines 21–26, the omen and the first-person authorial judgment about quoted speech}
-  shiji: {pages: [117, 118], cue: kho bo and Takeuchi 1985, with Chinese characters in the parallel passage}
+  quotation: {pages: [116, 116], cue: "OTC lines 21–26, the omen and the first-person authorial judgment about quoted speech"}
+  shiji: {pages: [117, 118], cue: "kho bo and Takeuchi 1985, with Chinese characters in the parallel passage"}
   switch: {pages: [119, 119], cue: the Dmu ruler's plural and the envoys' incorporation; ’o-skol}
-  oath: {pages: [120, 122], cue: rare address first, then the emperor’s address to Dbyi-tshab and his kinsmen, Beyer and de Jong examples}
-  law: {pages: [122, 123], cue: PT 1071, people named in legal provisions, then the reflexive section}
+  oath: {pages: [120, 122], cue: "rare address first, then the emperor’s address to Dbyi-tshab and his kinsmen, Beyer and de Jong examples"}
+  law: {pages: [122, 123], cue: "PT 1071, people named in legal provisions, then the reflexive section"}
   close: {pages: [124, 125], cue: synthesis and Mi la comparison followed by references rather than English and French abstracts}
 nodes:
   roles: {kind: evidence, status: observed, attribution: Tibetan journal byline, anchors: [credit], statement: The byline assigns composition to Hill and translation from English to Gu ru skyabs; the opening first person belongs to the translated authorial voice.}

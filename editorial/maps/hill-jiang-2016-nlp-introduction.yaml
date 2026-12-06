@@ -12,7 +12,7 @@ review: {method: Read signed introduction and compare division of its issue surv
 anchors:
   origin: {pages: [1, 1], cue: project motivation and pivot from autobiography to history}
   framework: {pages: [2, 3], cue: basic language resource kit and eight domains}
-  audits: {pages: [5, 8], cue: syllable tagging and contrast of corpus search, download and encoding}
+  audits: {pages: [5, 8], cue: "syllable tagging and contrast of corpus search, download and encoding"}
   contents: {pages: [8, 8], cue: issue contents from input through annotation to applications}
 nodes:
   access: {kind: claim, status: argued, attribution: Hill and Jiang, anchors: [origin, framework], statement: "Results produced in different technical and language communities can remain inaccessible to their likely beneficiaries."}

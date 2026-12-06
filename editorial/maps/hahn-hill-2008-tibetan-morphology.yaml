@@ -12,13 +12,13 @@ review: {method: Read the English scan with local OCR and use printed folios and
 anchors:
   credit: {pages: [3, 3], cue: German 1973 source citation and Translated by Nathan Hill}
   program: {pages: [3, 6], cue: comparative grammar as long-term goal; adjective suffix and causative pairs; earlier scholarship}
-  word: {pages: [6, 9], cue: stems and particles, then thams cad and the position of rnams; examples 4–17}
-  script: {pages: [9, 12], cue: phoneme and transliteration tables, bsgrubs, graphical positions and lh exception}
+  word: {pages: [6, 9], cue: "stems and particles, then thams cad and the position of rnams; examples 4–17"}
+  script: {pages: [9, 12], cue: "phoneme and transliteration tables, bsgrubs, graphical positions and lh exception"}
   infix: {pages: [12, 13], cue: subscripts versus infixes and honorific palatalization; examples 26–28}
-  alternation: {pages: [13, 15], cue: ablaut, cardinal directions and changes in articulation; examples 29–36}
-  assimilation: {pages: [15, 16], cue: log, ldog and zlog; past prefix before a labial; examples 37–39}
+  alternation: {pages: [13, 15], cue: "ablaut, cardinal directions and changes in articulation; examples 29–36"}
+  assimilation: {pages: [15, 16], cue: "log, ldog and zlog; past prefix before a labial; examples 37–39"}
   metathesis: {pages: [16, 16], cue: Simon's successfully explained cases versus new problems; example 40}
-  loss: {pages: [17, 18], cue: yon tan, two readings of ro, and proposed contractions yab and yum}
+  loss: {pages: [17, 18], cue: "yon tan, two readings of ro, and proposed contractions yab and yum"}
   close: {pages: [18, 19], cue: list 47; rule-level work left to a monograph and etymological dictionary}
 nodes:
   remit: {kind: question, status: posed, attribution: Hahn, anchors: [program], statement: "What regular word-formation processes can a critical internal analysis of Tibetan put on firmer ground before wider reconstruction?"}

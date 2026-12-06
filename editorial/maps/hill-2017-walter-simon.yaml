@@ -11,8 +11,8 @@ source:
 review: {method: Read complete entry, signature and citations in typeset offprint, reviewer: Copilot, state: candidate for author review}
 anchors:
   career: {pages: [100, 100], cue: from Berlin institutions to London and career legacy}
-  reception: {pages: [100, 101], cue: coda revisions, comparative correspondences and pedagogy}
-  judgment: {pages: [101, 102], cue: late Tibetan scholarship, bibliography limits and final evaluation}
+  reception: {pages: [100, 101], cue: "coda revisions, comparative correspondences and pedagogy"}
+  judgment: {pages: [101, 102], cue: "late Tibetan scholarship, bibliography limits and final evaluation"}
 nodes:
   profile: {kind: evidence, status: reported, attribution: Hill, statement: The institutional trajectory and research trajectory are presented separately., anchors: [career, reception]}
   appraisal: {kind: claim, status: argued, attribution: Hill, statement: Research can remain valuable for observations and problems even where later scholarship prefers other analyses., anchors: [reception, judgment]}
