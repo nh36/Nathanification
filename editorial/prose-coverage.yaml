@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-mongolian-indirect
-  witness: corpus/07 final published/Hill ar 2013 Mong indirect.pdf
-  sha256: f2b4be5723cadc3bd525ca02fdcf3873c8ffe79b9645fcfab30b76ca92137785
-  locus: Printed pp. 11–18, excluding the JSTOR cover.
-  remaining: Read the diagnostic ordering, example-to-classification transitions, and limits on typological comparison.
+  map: hill-phags-pa
+  witness: corpus/07 final published/Hill ar 2009 The Ḥphags-pa letter ḥ & laryngeal phenomena in Mongolian & Chinese.pdf
+  sha256: d193c633447fe6eaac8abd2047748b950c841c9a0e356eaa5c841cc8acf7694e
+  locus: Printed pp. 183–205 after the cover and contents.
+  remaining: Check the scan and OCR, then trace changes in argumentative burden between the Tibetan, Mongolian and Chinese sections.
 records:
+  hill-mongolian-indirect:
+    status: substantially complete
+    reading: dossiers/hill-mongolian-indirect-prose.md
+    sha256: f2b4be5723cadc3bd525ca02fdcf3873c8ffe79b9645fcfab30b76ca92137785
   hill-latin-h:
     status: substantially complete
     reading: dossiers/hill-latin-h-prose.md

@@ -1,6 +1,6 @@
 # A Typological Perspective on Classical Mongolian Indirect Speech
 
-[Map and edition pin](../maps/hill-mongolian-indirect.yaml) · [Proof collation](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-mongolian-indirect.yaml) · [Version 2 reading](hill-mongolian-indirect-prose.md) · [Proof collation](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
 
 The pinned offprint has a JSTOR wrapper that dates *Central Asiatic Journal* 56 to 2012/2013; the profiles record 2014. The printed article occupies 11–18. Use the folios and the stable item identifier rather than inferring a chronological change in Hill's practice from the discrepant year.
 
