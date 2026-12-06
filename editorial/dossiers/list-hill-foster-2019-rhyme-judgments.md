@@ -1,6 +1,6 @@
 # Towards a standardized annotation of rhyme judgments in Chinese historical phonology (and beyond)
 
-[Argument map](../maps/list-hill-foster-2019-rhyme-judgments.yaml) · [List et al. 2017 reading](list-et-al-2017-vowel-purity.md)
+[Argument map](../maps/list-hill-foster-2019-rhyme-judgments.yaml) · [Version 2 reading](list-hill-foster-2019-rhyme-judgments-prose.md) · [List et al. 2017 reading](list-et-al-2017-vowel-purity.md)
 
 **Edition and attribution.** Johann-Mattis List, Nathan W. Hill and Christopher J. Foster, *Journal of Language Relationship* 17(1) (2019), 26–43 (`tcd:223007`, also `soas:419865`). The local `corpus/07 final published/Hill ar 2019 with List and Foster OC rhyme.pdf` prints the byline and journal range; the project-folder copy is byte-identical. SHA-256 `8c7874871d08d91e619fc614760b1d4c1ec3ffbf9ab694810125fc69f80604b7`. The page images are legible; layout extraction sometimes displaces superscripts and spacing, and the print itself uses “Table 11” at both pp. 38 and 40. The p. 41 data note retains prospective release wording despite journal pagination. No dataset replay is claimed. The reading is of the joint argument, not a division of drafting credit.
 
