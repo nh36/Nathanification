@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: garrett-et-al-2014-rule-based-tagger
-  witness: corpus/07 final published/Hill ar 2014 et al rule based.pdf
-  sha256: e6859b0870cf42a5ba38a9272e718eb604e4d2521840a0c90a75776db026cd58
-  locus: Numbered pp. 9–57, PDF leaves 3–51, with wrapper and abstract preceding.
-  remaining: Read the rule exposition, worked examples and results separately; distinguish joint attribution, training performance and the handling of ambiguity.
+  map: garrett-et-al-2015-corpus-lexicography
+  witness: corpus/07 final published/Hill ar 2015 Garrett et al tib dict.pdf
+  sha256: c4e080c2357b691168f3d69a3f0813109c52f0757af42e44daad83653ff5a0f5
+  locus: Printed pp. 51–86, PDF leaves 1–36.
+  remaining: Read the shift from dictionary citation to corpus lookup and grammatical sketches; distinguish demonstrator, implemented workflow and future work.
 records:
+  garrett-et-al-2014-rule-based-tagger:
+    status: substantially complete
+    reading: dossiers/garrett-et-al-2014-rule-based-tagger-prose.md
+    sha256: e6859b0870cf42a5ba38a9272e718eb604e4d2521840a0c90a75776db026cd58
   garrett-et-al-2013-matrix-verbs:
     status: substantially complete
     reading: dossiers/garrett-et-al-2013-matrix-verbs-prose.md

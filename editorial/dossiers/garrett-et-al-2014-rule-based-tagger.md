@@ -1,6 +1,6 @@
 # A rule-based part-of-speech tagger for Classical Tibetan
 
-[Version 1 map](../maps/garrett-et-al-2014-rule-based-tagger.yaml) · Register work `tcd:223005` (`soas:420671`)
+[Version 1 map](../maps/garrett-et-al-2014-rule-based-tagger.yaml) · [Version 2 reading](garrett-et-al-2014-rule-based-tagger-prose.md) · Register work `tcd:223005` (`soas:420671`)
 
 **Edition and scope.** Edward Garrett, Nathan W. Hill and Abel Zadoks, *Himalayan Linguistics* 13(2) (2014), 9–57, [repository record](https://escholarship.org/uc/item/5jv3r0rn). Local witness `corpus/07 final published/Hill ar 2014 et al rule based.pdf`, SHA-256 `e6859b0870cf42a5ba38a9272e718eb604e4d2521840a0c90a75776db026cd58`. The eScholarship wrapper and register give 13(2), but the PDF’s own unnumbered title/abstract and running mastheads give 13(1). Numbered folios 9–57 occupy PDF leaves 3–51; the wrapper and abstract are leaves 1–2. Figures and print are readable; extraction drops glyphs from Tibetan examples and regex displays, so the printed layout governs. The three-author published byline, not that of local five-author production files, governs. Observations belong to the joint report of Version 1.0, stable 6 January 2014, for Classical Tibetan; this is not the project’s cross-period corpus, tokenizer or prospective combined statistical tagger.
 
