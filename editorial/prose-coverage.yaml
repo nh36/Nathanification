@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2015-languages-tibetan
-  witness: corpus/07 final published/Hill ch 2015 Languages_Tibetan.pdf
-  sha256: 223f0046a8c71a8da153f2cd4c93af5a51bd190196465a5de75d8a1ba7e4f83e
-  locus: Printed pp. 917–924.
-  remaining: Analyze how the encyclopedia article distinguishes linguistic descent, mutual intelligibility, and the circulation of written and religious traditions.
+  map: hill-2015-pos-conundrums
+  witness: corpus/07 final published/Hill ar 2015 mang and yun ring.pdf
+  sha256: d5f42f6169af6769d67c7ea730fb1f678d1408672e70a03f09946af3f9f977c5
+  locus: Printed pp. 65–72.
+  remaining: Analyze how unexpected distributions force separate historical and synchronic decisions in the two case studies.
 records:
+  hill-2015-languages-tibetan:
+    status: substantially complete
+    reading: dossiers/hill-2015-languages-tibetan-prose.md
+    sha256: 223f0046a8c71a8da153f2cd4c93af5a51bd190196465a5de75d8a1ba7e4f83e
   hill-2015-hare:
     status: substantially complete
     reading: dossiers/hill-2015-hare-prose.md

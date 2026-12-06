@@ -1,6 +1,6 @@
 # Languages: Tibetan
 
-[Version 1 map](../maps/hill-2015-languages-tibetan.yaml) · Register work `tcd:226848` (`soas:420404`)
+[Version 1 map](../maps/hill-2015-languages-tibetan.yaml) · [Version 2 reading](hill-2015-languages-tibetan-prose.md) · Register work `tcd:226848` (`soas:420404`)
 
 Nathan W. Hill, “Languages: Tibetan,” in Jonathan A. Silk, Richard Bowring, Vincent Eltschinger and Michael Radich (eds.), *Brill’s Encyclopedia of Buddhism*, vol. 1, *Literature and Languages* (Leiden: Brill, 2015), 917–924. Witness: `corpus/07 final published/Hill ch 2015 Languages_Tibetan.pdf`, SHA-256 `223f0046a8c71a8da153f2cd4c93af5a51bd190196465a5de75d8a1ba7e4f83e`. The eight offprint leaves are printed pp. 917–924, with Hill’s byline at the end. Read each left column before its right column; extraction order can invert the opening.
 
