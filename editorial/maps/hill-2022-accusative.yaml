@@ -1,0 +1,35 @@
+version: 1
+source:
+  id: hill-2022-accusative
+  title: Accusative alignment in the Old Tibetan switch reference system
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Linguistics of the Tibeto-Burman Area 45(2), 300–311 (2022)
+  edition: Publisher offprint with cover sheet; https://doi.org/10.1075/ltba.22007.hil
+  locator: pages
+  sha256: dae9b0db51987df0982f14be5ae7bdbc88d1f7f0ad84c7a9fecb9287d6987f8f
+review: {method: Close reading of publisher offprint, reviewer: Copilot, state: candidate for author review}
+anchors:
+  question: {pages: [300, 301], cue: Tibetan ergativity and restriction to Version I}
+  demonstration: {pages: [301, 301], cue: "three monkeys, example 1"}
+  credit: {pages: [301, 302], cue: "Andersen, Zadoks, Haller, and Beer"}
+  diagnostics: {pages: [302, 305], cue: the four ordered pairs and the diagnostic A/S and S/A pairs}
+  allocation: {pages: [302, 303], cue: the paragraph after the four ordered pairs and the examples that follow}
+  switches: {pages: [305, 309], cue: parallel cases with -pa-daṅ}
+  ending: {pages: [310, 310], cue: the cross clausal indexing of subjecthood}
+nodes:
+  question: {kind: question, status: posed, attribution: Hill, statement: "Does a language with morphologically ergative case marking show an S/A syntactic pivot in this construction?", anchors: [question]}
+  contrasts: {kind: evidence, status: observed, attribution: Hill, statement: "In Version I of the Old Tibetan Rāmāyaṇa, -nas marks continuity across A/S and S/A transitions; -pa-daṅ occurs with a change of referent.", anchors: [demonstration, diagnostics, switches]}
+  allocation: {kind: warrant, status: argued, attribution: Hill, statement: A/A and S/S coreference complete the inventory but the mixed pairings diagnose alignment., anchors: [diagnostics]}
+  pivot: {kind: claim, status: argued, attribution: Hill, statement: The -nas pattern groups the transitive agent and sole intransitive argument as a subject for cross-clausal continuity., anchors: [ending]}
+  scope: {kind: limitation, status: unresolved, attribution: Hill, statement: The construction-specific result does not settle how a pivot analysis generalizes across all Tibetan clause chaining., anchors: [question, ending]}
+steps:
+  - {id: distinguish-diagnostic-cases, premises: [contrasts, allocation], target: pivot, relation: supports, reading: explicit, anchors: [diagnostics, ending], reasoning: Cross-type coreference shows the shared behavior that same-type pairs alone cannot establish.}
+  - {id: limit-typological-projection, premises: [scope], target: pivot, relation: qualifies, reading: explicit, anchors: [ending], reasoning: The evidence contradicts a blanket dismissal of a pivot but does not replace the other diagnostics on which Andersen relied.}
+sequence:
+  - {anchors: [question, demonstration, credit], nodes: [question, contrasts], function: "Distinguish case alignment from syntactic alignment, show both markers in one episode and locate what prior studies already established."}
+  - {anchors: [diagnostics, switches], nodes: [contrasts, allocation, pivot], function: Distribute examples across continuity and switch sections while signaling which cells carry the relevant inference.}
+  - {anchors: [ending], nodes: [pivot, scope], function: Revisit the older objection to the subject category while limiting the typological generalization to the diagnostic examined.}
+opening: {anchors: [question], nodes: [question, scope]}
+ending: {anchors: [ending], nodes: [pivot, scope]}
+opening_to_ending: A question about Tibetan subjecthood receives a positive answer for one construction, with the wider syntax left to further research.

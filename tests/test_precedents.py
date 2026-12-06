@@ -2,10 +2,10 @@
 
 from pathlib import Path
 
+import pytest
 import yaml
 
 from src.editorial.precedents import retrieve
-
 
 LIBRARY = Path(__file__).resolve().parents[1] / "editorial" / "precedents.yaml"
 
@@ -32,3 +32,24 @@ def test_exclude_work_from_precedents():
     assert retrieve(LIBRARY, function, excluded) == [
         row for row in all_results if row["work"] not in excluded
     ]
+
+
+def test_passage_retrieval_resolves_a_locator_without_a_reasoning_step():
+    result, = (
+        entry for entry in retrieve(LIBRARY, "allocate-evidential-weight")
+        if entry["id"] == "completeness-not-diagnosis"
+    )
+    assert result["work"] == "hill-2022-accusative"
+    assert result["anchors"][0]["pages"] == [302, 303]
+    assert "step" not in result and "reasoning" not in result
+
+
+def test_passage_retrieval_rejects_unknown_locators(tmp_path):
+    (tmp_path / "maps").symlink_to(LIBRARY.parent / "maps", target_is_directory=True)
+    library = tmp_path / "precedents.yaml"
+    index = yaml.safe_load(LIBRARY.read_text(encoding="utf-8"))
+    entry = next(row for row in index["precedents"] if "passage" in row)
+    entry["passage"] = "missing"
+    library.write_text(yaml.safe_dump(index), encoding="utf-8")
+    with pytest.raises(ValueError, match="Missing passage anchor"):
+        retrieve(library, entry["functions"][0])

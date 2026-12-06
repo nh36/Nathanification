@@ -1,0 +1,36 @@
+version: 1
+source:
+  id: hill-2015-sku-bla
+  title: The sku bla Rite in Imperial Tibetan Religion
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Cahiers d’Extrême-Asie 24, 49–58 (2015)
+  edition: Local corrected proof, proof pages 1–9 (not printed pagination); version of record https://doi.org/10.3406/asie.2015.1313
+  locator: pages
+  sha256: 0586d3e67accca9a18bb795fb29bbfc3d827d46bc3a6785096dd9d0a76c82824
+review: {method: Close reading of local proof, reviewer: Copilot, state: candidate for author review}
+anchors:
+  dispute: {pages: [1, 3], cue: Two views of the sku bla cult and its place in imperial Tibetan religion}
+  dates: {pages: [3, 4], cue: New Year and first month of summer}
+  actors: {pages: [4, 6], cue: the envoys ask the lord of Dmu to authorize the rite}
+  silence: {pages: [6, 7], cue: An obvious suggestion for why observance is lacking in the Old Tibetan Annals}
+  silence-paragraph: {pages: [6, 6], cue: An obvious suggestion followed by the contrast between vassals and court}
+  distinctions: {pages: [7, 9], cue: "De mo, sku lha, the Shangshu paraphrase, and the mountains"}
+  ending: {pages: [9, 9], cue: the spiritual counterpart of the Tibetan emperor}
+nodes:
+  prior: {kind: hypothesis, status: reported, attribution: Rolf Stein and Ariane Macdonald, statement: Both scholars treat the sku bla as a mountain deity but disagree on the rite's centrality and origin., anchors: [dispute]}
+  evidence: {kind: evidence, status: observed, attribution: Hill, statement: The envoys request performance and the lord of Dmu authorizes it; the central annals omit observance while provincial and other witnesses mention it., anchors: [actors, silence]}
+  rite: {kind: claim, status: argued, attribution: Hill, statement: The rite ratifies vassalage and belongs to imperial ideology even if the court did not itself perform it., anchors: [silence, ending]}
+  texts: {kind: evidence, status: observed, attribution: Hill, statement: The Shangshu paraphrase lists sku bla separately from mountains; the Rkong po text need not identify sku bla with De mo., anchors: [distinctions]}
+  deity: {kind: claim, status: argued, attribution: Hill, statement: The sku bla is the emperor's spiritual counterpart rather than a mountain deity., anchors: [distinctions, ending]}
+steps:
+  - {id: explain-silence-by-actors, premises: [evidence], target: rite, relation: supports, reading: explicit, anchors: [actors, silence], reasoning: A record of the emperor's activities need not mention a rite performed by those submitting to him; the actor roles come from positive evidence.}
+  - {id: test-referent, premises: [texts], target: deity, relation: supports, reading: explicit, anchors: [distinctions], reasoning: Revisit how the text coordinates or identifies referents before importing a category from later usage.}
+  - {id: split-scholarly-alignment, premises: [rite, deity], target: prior, relation: qualifies, reading: reviewer_inference, anchors: [dispute, silence, distinctions], reasoning: Agreement with Macdonald on political centrality does not entail accepting her identification of the deity.}
+sequence:
+  - {anchors: [dispute, dates], nodes: [prior, evidence], function: "Separate competing accounts, then establish observable details of the calendar before asking what the rite did."}
+  - {anchors: [actors, silence], nodes: [evidence, rite], function: Trace who requests and receives the rite and use that division to explain the distribution of testimony.}
+  - {anchors: [distinctions, ending], nodes: [texts, deity, rite], function: Reassess the identity of the deity and close by joining the political interpretation to its textual basis.}
+opening: {anchors: [dispute], nodes: [prior]}
+ending: {anchors: [ending], nodes: [rite, deity]}
+opening_to_ending: The closing account retains centrality from one earlier reading while rejecting the shared identification of the deity.

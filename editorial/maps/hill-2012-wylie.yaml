@@ -1,0 +1,31 @@
+version: 1
+source:
+  id: hill-2012-wylie
+  title: A note on the history and future of the 'Wylie' system
+  authors: Nathan W. Hill
+  genre: Sole-authored research note
+  venue: Revue d’Etudes Tibétaines 23, 103–105 (2012)
+  edition: https://d1i1jdw69xsqx0.cloudfront.net/digitalhimalaya/collections/journals/ret/pdf/ret_23_04.pdf
+  locator: pages
+  sha256: 476fae59e7bbc1535b88d26ef4c6a33dd7dbb2d55365c875ea4b5208641545bb
+review: {method: Close reading of journal PDF, reviewer: Copilot, state: candidate for author review}
+anchors:
+  design: {pages: [103, 103], cue: "two principles, three functions of h, and library catalogs"}
+  lineage: {pages: [103, 104], cue: Heinrich Laufer's circle and Berthold Laufer's diacritics}
+  audience: {pages: [104, 104], cue: "Tournadre, ä versus e, and the Irish example"}
+nodes:
+  task: {kind: question, status: posed, attribution: Hill, statement: "What is the history and continuing practical justification of the Wylie conventions?", anchors: [design]}
+  design: {kind: evidence, status: observed, attribution: Hill, statement: The absence of diacritics leaves multiple design choices open; the scheme both overloads h and cannot capitalize its apostrophe., anchors: [design]}
+  resemblance: {kind: evidence, status: observed, attribution: Hill, statement: Heinrich Laufer's earlier system is close to Nebesky-Wojkowitz's and differs notably in treatment of the twenty-third letter., anchors: [lineage]}
+  priority: {kind: claim, status: argued, attribution: Hill, statement: The diacriticless design predates Nebesky-Wojkowitz and Wylie., anchors: [lineage]}
+  criterion: {kind: claim, status: argued, attribution: Hill, statement: Romanization should be assessed against its actual purpose; replacing a distinct vowel symbol for reader convenience weakens a claim to phonetic accuracy., anchors: [design, audience]}
+steps:
+  - {id: trace-design-priority, premises: [resemblance], target: priority, relation: supports, reading: explicit, anchors: [lineage], reasoning: "The earlier documented design is evidence of precedent, not documentation of the later scholar's route of acquisition."}
+  - {id: separate-design-from-purpose, premises: [design], target: criterion, relation: supports, reading: reviewer_inference, anchors: [design, audience], reasoning: "The critique of choices available within a design principle prepares the later comparison of spelling, modern sound, and reader familiarity."}
+sequence:
+  - {anchors: [design], nodes: [task, design], function: "State the named principles, test their implementation, and compare practical alternatives."}
+  - {anchors: [lineage], nodes: [resemblance, priority], function: Turn from current utility to historical precedence and return to the claimed practical burden of diacritics.}
+  - {anchors: [audience], nodes: [criterion], function: "Contrast pronunciation, scholarly practice, and reader convenience, then close with an analogy about what other fields expect students to learn."}
+opening: {anchors: [design], nodes: [task, design]}
+ending: {anchors: [audience], nodes: [criterion]}
+opening_to_ending: The note moves from a scheme's stated aims to a challenge to the assumptions governing its successors, rather than ending with a replacement scheme.

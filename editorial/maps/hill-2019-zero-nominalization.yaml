@@ -1,0 +1,29 @@
+version: 1
+source:
+  id: hill-2019-zero-nominalization
+  title: Tibetan zero nominalization
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Revue d’Etudes Tibétaines 48, 5–9 (2019)
+  edition: https://d1i1jdw69xsqx0.cloudfront.net/digitalhimalaya/collections/journals/ret/pdf/ret_48_01.pdf
+  locator: pages
+  sha256: 262c2dc99cf20299cb2ff16ec4a348ce95c47cb4ba8d5fad7b99932827e06821
+review: {method: Close reading, reviewer: Copilot, state: candidate for author review}
+anchors:
+  opening: {pages: [5, 5], cue: reverse of nominalized forms in finite contexts}
+  pivot: {pages: [5, 6], cue: the possible noun and dgaḥ functioning both ways}
+  controls: {pages: [6, 8], cue: negation and verse versus prose and Old Tibetan}
+  close: {pages: [8, 8], cue: examples suffice to demonstrate existence}
+nodes:
+  goal: {kind: question, status: posed, attribution: Hill, statement: "Can apparently finite verb forms function as syntactic nominals without an overt nominalizer?", anchors: [opening]}
+  weak: {kind: hypothesis, status: conditional, attribution: Hill, statement: A first case may be a lexical noun derived without an affix rather than an inflectional construction., anchors: [pivot]}
+  diagnostic: {kind: evidence, status: observed, attribution: Hill, statement: Some tokens retain verbal syntax on one side and have a nominal distribution on the other., anchors: [pivot, controls]}
+  result: {kind: claim, status: argued, attribution: Hill, statement: Zero nominalization occurs in both Classical and Old Tibetan., anchors: [close]}
+steps:
+  - {id: strengthen-existence-witness, premises: [diagnostic], target: result, relation: supports, reading: explicit, anchors: [pivot, controls, close], reasoning: Establish both syntactic behaviors in the same construction rather than infer verbal status from morphology alone.}
+sequence:
+  - {anchors: [opening, pivot], nodes: [goal, weak, diagnostic], function: Introduce an example that reveals one side of the phenomenon and then require a stronger diagnostic.}
+  - {anchors: [controls, close], nodes: [diagnostic, result], function: Compare further constructions and periods and stop at a documented existence claim.}
+opening: {anchors: [opening], nodes: [goal]}
+ending: {anchors: [close], nodes: [result]}
+opening_to_ending: An initial ambiguity motivates stronger witnesses without changing the limited descriptive aim into a frequency or productivity claim.

@@ -1,0 +1,29 @@
+version: 1
+source:
+  id: hill-2019-present-prefix
+  title: The Derivation of the Tibetan Present Prefix g- from ḥ-
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Acta Orientalia Academiae Scientiarum Hungaricae 72(3), 325–332 (2019)
+  edition: Publisher offprint; https://doi.org/10.1556/062.2019.72.3.4
+  locator: pages
+  sha256: edfc02f11a3c6efda5766500ebf47f670bf46f74781b07b73559dfd9e7eb1a85
+review: {method: Close reading, reviewer: Copilot, state: candidate for author review}
+anchors:
+  setup: {pages: [325, 326], cue: arbitrary distribution and the Latin perfect}
+  table: {pages: [327, 328], cue: Table 1 and root-initial segmentation}
+  die: {pages: [329, 329], cue: Bialek and three tests of the older present of ‘die’}
+  residue: {pages: [329, 330], cue: denominatives and the fricative-only alternative}
+nodes:
+  problem: {kind: question, status: posed, attribution: Hill, statement: "Did g- and ḥ- have separate origins or a conditioned distribution?", anchors: [setup]}
+  counts: {kind: evidence, status: observed, attribution: Hill, statement: "The distribution is concentrated by root onset; some apparent tokens are root segments and not prefixes.", anchors: [table]}
+  witness: {kind: evidence, status: observed, attribution: Joanna Bialek as presented by Hill, statement: The older present of ‘die’ can be inferred from a compound and two syntactic contexts rather than the later paradigm alone., anchors: [die]}
+  direction: {kind: hypothesis, status: conditional, attribution: Hill, statement: "Present-prefix g- likely comes from ḥ-; conditioning by voiceless acutes or by voiceless fricatives remains unresolved.", anchors: [residue]}
+steps:
+  - {id: qualify-aggregate-with-tokens, premises: [counts, witness], target: direction, relation: supports, reading: explicit, anchors: [table, die, residue], reasoning: Check segmentation and early attestation before treating a tabulated exception as inherited.}
+sequence:
+  - {anchors: [setup, table], nodes: [problem, counts], function: Replace an apparently arbitrary split with a testable historical alternative and lay out the distribution.}
+  - {anchors: [die, residue], nodes: [witness, direction], function: Reclassify some tokens and compare the residual costs of two phonetic environments before withholding a choice.}
+opening: {anchors: [setup], nodes: [problem]}
+ending: {anchors: [residue], nodes: [direction]}
+opening_to_ending: The concluding preference is about direction of derivation and does not settle the full conditioning.

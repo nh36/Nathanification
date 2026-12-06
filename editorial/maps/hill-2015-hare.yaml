@@ -1,0 +1,30 @@
+version: 1
+source:
+  id: hill-2015-hare
+  title: "Hare lõ: the touchstone of mirativity"
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: SKASE Journal of Theoretical Linguistics 24–31 (2015); archive issue 12(2), PDF citation 13(2)
+  edition: https://www.skase.sk/Volumes/JTL28/pdf_doc/03.pdf
+  locator: pages
+  sha256: 89733f3a240bff662379c708096582de8611373ffd07741dbfc8031a39bcf6da
+review: {method: Close reading, reviewer: Copilot, state: candidate for author review}
+anchors:
+  touchstone: {pages: [24, 25], cue: Tibetan and Hare as successive touchstones}
+  audit: {pages: [25, 26], cue: previously omitted examples and footnote 5 concordance}
+  hearsay: {pages: [27, 28], cue: examples 7–8 and the distinction between elicitation and a corpus}
+  correction: {pages: [29, 29], cue: polite rather than grammatical in the musician example}
+  close: {pages: [29, 30], cue: case not yet made convincingly}
+nodes:
+  model: {kind: hypothesis, status: reported, attribution: Scott DeLancey, statement: Hare lõ supplies a touchstone for a pure mirative category., anchors: [touchstone]}
+  majority: {kind: evidence, status: observed, attribution: Hill, statement: Most cited cases are compatible with direct experience while only elicited examples permit hearsay in this sample., anchors: [audit, hearsay]}
+  bound: {kind: claim, status: argued, attribution: Hill, statement: "The evidence does not establish mirativity; direct evidential and mediative readings remain live.", anchors: [close]}
+steps:
+  - {id: audit-with-outliers, premises: [majority], target: bound, relation: supports, reading: explicit, anchors: [audit, hearsay, close], reasoning: Reopen the omitted cases before asking what the exceptions warrant and how they were obtained.}
+  - {id: stress-test-touchstone, premises: [bound], target: model, relation: challenges, reading: explicit, anchors: [touchstone, close], reasoning: The example cannot anchor the cross-language category until its own interpretation is credible.}
+sequence:
+  - {anchors: [touchstone, audit], nodes: [model, majority], function: Trace the changing exemplar and make the sample audit legible by identifying what the earlier critique omitted.}
+  - {anchors: [hearsay, correction, close], nodes: [majority, bound], function: Test hard cases and compare elicitation with attestation; distinguish felicity from grammaticality before leaving the analysis open.}
+opening: {anchors: [touchstone], nodes: [model]}
+ending: {anchors: [close], nodes: [bound]}
+opening_to_ending: A challenge to the status of an exemplary case ends with a bounded account of what its data can establish.

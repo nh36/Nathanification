@@ -1,0 +1,31 @@
+version: 1
+source:
+  id: hill-2017-singular-pronouns
+  title: Tibetan First Person Singular Pronouns
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Rocznik Orientalistyczny 70(2), 161–169 (2017)
+  edition: https://www.journals.pan.pl/Content/107699/PDF/7_ROrient%2070%20z.%202-17%209HILL.pdf
+  locator: pages
+  sha256: a295dd24d233fc4992b1aa63493a52758b35652e1eee985ebfea1d31aebc31ec
+review: {method: Close reading, reviewer: Copilot, state: candidate for author review}
+anchors:
+  sample: {pages: [161, 161], cue: earlier findings and Versions A and E}
+  pity: {pages: [164, 166], cue: bdag in appeals and Marīcī's three pronouns}
+  pair: {pages: [166, 168], cue: kho-bo and kho-mo and the repeated monk and nun story}
+  ending: {pages: [168, 168], cue: two points of unclearity}
+nodes:
+  goal: {kind: question, status: posed, attribution: Hill, statement: "What social or discourse differences do the singular pronouns express?", anchors: [sample]}
+  switch: {kind: evidence, status: observed, attribution: Hill, statement: Marīcī uses three forms of self-reference in one speech., anchors: [pity]}
+  witness: {kind: evidence, status: observed, attribution: Hill, statement: Later Kanjur witnesses contrast the monk and nun forms where the Dolpo witness uses the neutral form in both scenes., anchors: [pair]}
+  values: {kind: claim, status: argued, attribution: Hill, statement: "Status and appeals for pity affect pronoun choice; kho-bo and kho-mo distinguish speakers by gender.", anchors: [pity, pair, ending]}
+  open: {kind: limitation, status: unresolved, attribution: Hill, statement: "Use of bdag in thought and choice of gender-specific rather than neutral forms still require explanation.", anchors: [ending]}
+steps:
+  - {id: compare-within-context, premises: [switch, witness], target: values, relation: supports, reading: explicit, anchors: [pity, pair], reasoning: Use variation within a speech and near-parallel passages to separate pragmatic use from speaker identity.}
+  - {id: separate-value-and-choice, premises: [open], target: values, relation: qualifies, reading: explicit, anchors: [ending], reasoning: Establishing a gender contrast does not explain when speakers choose to mark it.}
+sequence:
+  - {anchors: [sample, pity], nodes: [goal, switch, values], function: Extend earlier work with a deliberately defined narrative sample and close contextual readings.}
+  - {anchors: [pair, ending], nodes: [witness, values, open], function: Shift witnesses where the initial text lacks relevant forms and conclude with both an inventory and unanswered usage questions.}
+opening: {anchors: [sample], nodes: [goal]}
+ending: {anchors: [ending], nodes: [values, open]}
+opening_to_ending: The paper establishes pragmatic and referential contrasts without claiming that the inventory predicts every choice.

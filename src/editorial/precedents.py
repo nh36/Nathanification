@@ -9,7 +9,9 @@ import yaml
 from .argument import validate_map
 
 
-def retrieve(library: Path, function: str, excluded: set[str] | frozenset[str] = frozenset()) -> list[dict]:
+def retrieve(
+    library: Path, function: str, excluded: set[str] | frozenset[str] = frozenset()
+) -> list[dict]:
     """Resolve references against edition-bound maps, in library order."""
     index = yaml.safe_load(library.read_text(encoding="utf-8"))
     functions = index["functions"]
@@ -30,17 +32,28 @@ def retrieve(library: Path, function: str, excluded: set[str] | frozenset[str] =
             if maps[work]["source"]["id"] != work:
                 raise ValueError(f"Map source ID differs from {work}")
         record = maps[work]
-        step = next((step for step in record["steps"] if step["id"] == entry["step"]), None)
-        if step is None:
-            raise ValueError(f"Missing reasoning step for {identifier}")
-        results.append({
+        if ("step" in entry) == ("passage" in entry):
+            raise ValueError(f"{identifier} must reference one reasoning step or passage")
+        result = {
             **entry,
             "source": record["source"],
             "review_state": record["review"]["state"],
-            "reading": step["reading"],
-            "reasoning": step["reasoning"],
-            "anchors": [record["anchors"][anchor] for anchor in step["anchors"]],
-        })
+        }
+        if "passage" in entry:
+            anchor = record["anchors"].get(entry["passage"])
+            if anchor is None:
+                raise ValueError(f"Missing passage anchor for {identifier}")
+            result.update(reading="reviewer_inference", anchors=[anchor])
+        else:
+            step = next((step for step in record["steps"] if step["id"] == entry["step"]), None)
+            if step is None:
+                raise ValueError(f"Missing reasoning step for {identifier}")
+            result.update(
+                reading=step["reading"],
+                reasoning=step["reasoning"],
+                anchors=[record["anchors"][anchor] for anchor in step["anchors"]],
+            )
+        results.append(result)
     return results
 
 

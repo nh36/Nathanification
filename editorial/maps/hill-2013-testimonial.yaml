@@ -1,0 +1,34 @@
+version: 1
+source:
+  id: hill-2013-testimonial
+  title: ḥdug as a testimonial marker in Classical and Old Tibetan
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Himalayan Linguistics 12(1), 1–16 (2013)
+  edition: eScholarship publisher PDF with repository cover sheet; https://doi.org/10.5070/H912123714
+  locator: pages
+  sha256: 88b4f12fc83ad54431135e79e7abe397654be1b113ba6ed74d5cf6ec3436e724
+review: {method: Close reading of journal PDF, reviewer: Copilot, state: candidate for author review}
+anchors:
+  setup: {pages: [1, 2], cue: competing historical claims from DeLancey and Hongladarom and Denwood}
+  filter: {pages: [4, 4], cue: scope of Classical Tibetan and direct quotation}
+  classical: {pages: [4, 7], cue: retellings of the founding myth and Milarepa's first-person narrative}
+  local: {pages: [7, 9], cue: contrasting uses in the Mdzaṅs blun}
+  early: {pages: [9, 12], cue: the four Chronicle examples and the dating of Sba bźed witnesses}
+  close: {pages: [12, 12], cue: early existential uses and a tentative historical trajectory}
+nodes:
+  issue: {kind: hypothesis, status: reported, attribution: Scott DeLancey and Krisadawan Hongladarom, statement: "The testimonial use is later than Classical Tibetan, where the lexical meaning was ‘sit’.", anchors: [setup]}
+  classical: {kind: claim, status: argued, attribution: Hill, statement: Testimonial uses occur in Classical Tibetan from the twelfth through the sixteenth centuries; this does not establish a full formal system for the entire period., anchors: [filter, classical]}
+  distribution: {kind: evidence, status: observed, attribution: Hill, statement: "Three of four Chronicle examples do not support a testimonial reading and one is compatible; the inscriptions have existential uses.", anchors: [early, close]}
+  sit: {kind: claim, status: argued, attribution: Hill, statement: "Within the surveyed texts the meaning ‘sit’ is confined to the Mdzaṅs blun; non-testimonial is not synonymous with ‘sit’.", anchors: [local, close]}
+  development: {kind: hypothesis, status: conditional, attribution: Hill, statement: "The attestation distribution tentatively places the rise of testimonial use within the Old Tibetan period.", anchors: [close]}
+steps:
+  - {id: prefer-diagnostic-voices, premises: [classical], target: issue, relation: challenges, reading: explicit, anchors: [filter, classical], reasoning: In direct speech the witness and the speaker can coincide; a testimonial use refutes absence without identifying a full paradigm.}
+  - {id: separate-non-testimonial-from-sit, premises: [distribution, sit], target: issue, relation: qualifies, reading: explicit, anchors: [local, early, close], reasoning: Absence of the later meaning is compatible with an earlier existential use rather than only with a lexical verb of posture.}
+  - {id: distinguish-attestation-and-emergence, premises: [distribution, classical], target: development, relation: supports, reading: explicit, anchors: [early, close], reasoning: The relative distribution suggests a trajectory, but one compatible early token and uncertain transmission do not date the innovation securely.}
+sequence:
+  - {anchors: [setup, filter, classical], nodes: [issue, classical], function: Present rival historical claims and use modern analysis to motivate a deliberately restricted literary diagnostic.}
+  - {anchors: [local, early, close], nodes: [distribution, sit, development], function: Test the counterexamples, distinguish kinds of earlier witnesses and then infer a tentative historical trajectory.}
+opening: {anchors: [setup], nodes: [issue]}
+ending: {anchors: [close], nodes: [classical, distribution, sit, development]}
+opening_to_ending: Demonstrate earlier testimonial uses and distinguish the still tentative chronology from both a complete grammatical system and a claim about the lexical source.

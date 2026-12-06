@@ -37,3 +37,7 @@ In this pair of passages, the precedent-guided version distinguishes the histori
 4. **Meaning preservation.** Have a separate reviewer compare each revision with the source map and source manuscript. Mark changed claims, evidence, attributions, chronology, citation scope, textual witnesses and uncertainty independently of the style ratings. Count an unauthorized substantive change as an error even when the new prose is preferred. Preserve cases in which a legitimate change in interpretation was separately approved. Track outcomes by genre, period, venue and source quality to avoid gains driven by a single easy subset.
 
 Current evidence consists of the published passage exercise, the hay diagnostic and the reviewed source analyses. A blinded comparison, independent scholarly scores and author feedback remain to be collected.
+
+## Evaluation dimensions for subsequent experiments
+
+Record three separate judgments rather than a composite success score: **scholarly fidelity** (forms, evidence, attribution, warrants, and scope survive); **expository quality** (the reader can follow the reasoning and use the displays); and **authorial fidelity** (the choices fit an endorsed preference or comparable published practice, not merely a generic stylistic ideal). A proposal may improve one dimension and regress in another. Record the affected passage and evidence for each judgment. See the [comparative publication readings](PUBLICATION_READINGS_II.md#comparative-findings-and-how-to-use-them).

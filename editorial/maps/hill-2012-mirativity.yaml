@@ -1,0 +1,34 @@
+version: 1
+source:
+  id: hill-2012-mirativity
+  title: "“Mirativity” does not exist: ḥdug in “Lhasa” Tibetan and other suspects"
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Linguistic Typology 16(3), 389–433 (2012)
+  edition: Local journal PDF; https://doi.org/10.1515/lingty-2012-0016
+  locator: pages
+  sha256: 107b02568048cd68f484393f0161e0cc1a6266f30b454bc34f3d25618a47e809
+review: {method: Close reading, reviewer: Copilot, state: candidate for author review}
+anchors:
+  opening: {pages: [389, 391], cue: advent of mirativity and previous sceptics}
+  inventory: {pages: [391, 402], cue: Lhasa verbal system and objections to a sensory account}
+  stale: {pages: [402, 404], cue: example 28 and reporting a dream after waking}
+  contrast: {pages: [405, 407], cue: money in the pocket and English I see}
+  broader: {pages: [407, 427], cue: separate reviews of the evidence offered by DeLancey and Aikhenvald}
+  planet: {pages: [428, 430], cue: planet analogy and mooring terms in language-specific phenomena}
+nodes:
+  hypothesis: {kind: hypothesis, status: reported, attribution: Scott DeLancey, statement: "The Tibetan morpheme belongs to a proposed category encoding new or surprising information.", anchors: [opening, inventory]}
+  known: {kind: evidence, status: observed, attribution: Hill, statement: The Tibetan morpheme is usable with sensory evidence even where the reported content is no longer new at speech time., anchors: [stale]}
+  account: {kind: claim, status: argued, attribution: Hill, statement: Sensory evidence is encoded and surprise may be a contextual consequence of choosing it over another available form., anchors: [contrast]}
+  cross: {kind: limitation, status: unresolved, attribution: Hill, statement: The proposed cross-language examples do not establish a single grammatical category; some cases deserve more investigation., anchors: [broader, planet]}
+steps:
+  - {id: decouple-novelty, premises: [known], target: hypothesis, relation: challenges, reading: explicit, anchors: [stale], reasoning: Evidence source and novelty at the time of utterance can vary independently.}
+  - {id: explain-shared-effect, premises: [known], target: account, relation: supports, reading: explicit, anchors: [stale, contrast], reasoning: Explain why a sensory form can suggest surprise in context without assigning surprise to every token.}
+  - {id: separate-typological-burden, premises: [cross], target: hypothesis, relation: qualifies, reading: explicit, anchors: [broader, planet], reasoning: Similar effects in translation do not suffice to show that separate systems encode the same meaning.}
+sequence:
+  - {anchors: [opening, inventory], nodes: [hypothesis], function: Give the category's history and enough of the Tibetan verbal system to make the comparison meaningful.}
+  - {anchors: [stale, contrast], nodes: [known, account], function: Separate cases incompatible with lexical novelty from cases in which sensory evidence pragmatically suggests it.}
+  - {anchors: [broader, planet], nodes: [cross], function: Reassess other languages and ask what data would warrant reforming or retaining the category.}
+opening: {anchors: [opening], nodes: [hypothesis]}
+ending: {anchors: [planet], nodes: [cross]}
+opening_to_ending: The categorical title frames a tested Tibetan analysis and a distinct challenge to the definition and anchoring of a typological category.

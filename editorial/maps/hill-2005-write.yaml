@@ -1,0 +1,32 @@
+version: 1
+source:
+  id: hill-2005-write
+  title: The Verb ‘bri “to write” in Old Tibetan
+  authors: Nathan W. Hill
+  genre: Sole-authored research note
+  venue: Journal of Asian and African Studies 69, 177–182 (2005)
+  edition: Local full issue PDF; article also catalogued at https://soas-repository.worktribe.com/output/330573
+  locator: pages
+  sha256: b85b04e2cf0186632cbb985c37e7e60148e2b804c5ce7216c94ca3b97c5c7f72
+review: {method: Close reading of issue PDF, reviewer: Copilot, state: candidate for author review}
+anchors:
+  problem: {pages: [177, 177], cue: Benedict and Matisoff followed by line 68 of the treaty}
+  indices: {pages: [178, 179], cue: Richardson and Thomas give equivalent dictionary forms not found in their texts}
+  readings: {pages: [179, 179], cue: Li and Coblin's supervisor reading and the conditional test of ri versus bri}
+  imperative: {pages: [179, 180], cue: r-initial comparanda and the two ris imperatives}
+  close: {pages: [180, 180], cue: reconstructed paradigm and subsequent retroflex merger}
+nodes:
+  comparator: {kind: hypothesis, status: reported, attribution: Benedict and Matisoff as discussed by Hill, statement: The received present spelling suggests a b that is relevant to comparative reconstruction., anchors: [problem]}
+  witnesses: {kind: evidence, status: observed, attribution: Hill interpreting published editions, statement: "'dri ‘write’ occurs where reference works cite 'bri; the early imperative ris and the noun ri-mo favor a root without b.", anchors: [indices, readings, imperative]}
+  paradigm: {kind: claim, status: argued, attribution: Hill, statement: "Early 'dri is an attested present of ‘write’ and the paradigm can be derived from root ri.", anchors: [readings, imperative, close]}
+  spelling: {kind: hypothesis, status: argued, attribution: Hill, statement: After the retroflex merger a reanalysis and analogical extension of b graphically distinguish ‘write’ from ‘ask’., anchors: [close]}
+steps:
+  - {id: restore-paradigm-from-witnesses, premises: [witnesses], target: paradigm, relation: supports, reading: explicit, anchors: [indices, readings, imperative], reasoning: Contrast index equivalence with what is written and ask which root predicts the independently attested imperative and present.}
+  - {id: distinguish-orthographic-repair, premises: [paradigm], target: spelling, relation: motivates, reading: explicit, anchors: [close], reasoning: Historical sound merger explains the opportunity for graphic differentiation; the spelling proposal is distinct from reading the early form.}
+  - {id: remove-modern-spelling-as-evidence, premises: [paradigm, spelling], target: comparator, relation: challenges, reading: explicit, anchors: [problem, close], reasoning: A late stem spelling cannot be assumed to represent an inherited segment.}
+sequence:
+  - {anchors: [problem, indices], nodes: [comparator, witnesses], function: Move from a comparative claim to a disputed inscription and corroborating texts.}
+  - {anchors: [readings, imperative, close], nodes: [witnesses, paradigm, spelling], function: Separate the interpretation from the alleged mistake and rebuild the paradigm before proposing orthographic history.}
+opening: {anchors: [problem], nodes: [comparator]}
+ending: {anchors: [close], nodes: [paradigm, spelling]}
+opening_to_ending: Reassess an apparently irregular comparative datum by distinguishing modern spelling from the earlier form and its function.

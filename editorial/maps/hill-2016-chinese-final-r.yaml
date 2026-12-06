@@ -1,0 +1,30 @@
+version: 1
+source:
+  id: hill-2016-chinese-final-r
+  title: The Evidence for Chinese *-r
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Bulletin of Chinese Linguistics 9(2), 190–204 (issue year 2016)
+  edition: Local corrected proof with matching pages 190–204 and 2017 imprint; https://doi.org/10.1163/2405478X-00902003
+  locator: pages
+  sha256: 5ff9a09ddad57dc872a43bc534ea4607b492576c38aaebf00151637f6015ef79
+review: {method: Close reading of corrected proof, reviewer: Copilot, state: candidate for author review}
+anchors:
+  notations: {pages: [190, 191], cue: bracket notation and confidence}
+  direct: {pages: [191, 192], cue: three types of direct evidence and their relative strength}
+  transfer: {pages: [192, 194], cue: xiéshēng membership versus nontransitive rhyme}
+  audit: {pages: [194, 198], cue: direct evidence in detail and indirect evidence in detail}
+  ranking: {pages: [199, 204], cue: list ordered by evidential strength beside Baxter and Sagart}
+nodes:
+  problem: {kind: question, status: posed, attribution: Hill, statement: "How securely can final *-r be assigned to a particular word and what supports that assignment?", anchors: [notations]}
+  classes: {kind: evidence, status: observed, attribution: Hill, statement: Traditional reports of dialect pronunciation differ in force from mixed readings and from poetic rhyme contact., anchors: [direct]}
+  transfer: {kind: warrant, status: argued, attribution: Hill, statement: The links through phonetic-series membership and through rhyme support different kinds of propagation., anchors: [transfer]}
+  result: {kind: claim, status: argued, attribution: Hill, statement: Item-level notation can expose the provenance of a reconstruction and disagreements about confidence make uncritical reuse premature., anchors: [audit, ranking]}
+steps:
+  - {id: encode-provenance, premises: [classes, transfer], target: result, relation: supports, reading: explicit, anchors: [direct, transfer, ranking], reasoning: Record kind and derivation of evidence rather than using a single undifferentiated confidence marker.}
+sequence:
+  - {anchors: [notations, direct, transfer], nodes: [problem, classes, transfer], function: Identify the limits of existing brackets and teach the kinds of evidence and their notation.}
+  - {anchors: [audit, ranking], nodes: [classes, transfer, result], function: Apply the notation to cases and close with a ranked inventory that exposes disagreement.}
+opening: {anchors: [notations], nodes: [problem]}
+ending: {anchors: [ranking], nodes: [result]}
+opening_to_ending: The article closes by making the audit reusable rather than delivering an unqualified verdict on every form.

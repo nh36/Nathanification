@@ -1,0 +1,31 @@
+version: 1
+source:
+  id: hill-2010-converb-las
+  title: The converb -las in Old Tibetan
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Bulletin of SOAS 73(2), 245–260 (2010)
+  edition: Publisher PDF; https://doi.org/10.1017/S0041977X10000078
+  locator: pages
+  sha256: 0c1ffd39fc7e94f8e2aed991dc1dbb8e7d9a1d3acc1560682e2bdd8f7d255b73
+review: {method: Close reading, reviewer: Copilot, state: candidate for author review}
+anchors:
+  opening: {pages: [245, 245], cue: grammars and the meaning of -las}
+  range: {pages: [246, 254], cue: changes of direction and pleasant surprises}
+  hinge: {pages: [255, 255], cue: Syntactic constructions involving the converb -las}
+  use: {pages: [255, 259], cue: reduplication and the three-clause pattern with -kyis}
+  close: {pages: [259, 259], cue: Conclusion before the Tibetan text references}
+nodes:
+  question: {kind: question, status: posed, attribution: Hill, statement: "What use of -las do existing descriptions miss?", anchors: [opening]}
+  cases: {kind: evidence, status: observed, attribution: Hill, statement: Narrative clauses following -las display both welcome and unwelcome departures from expectation., anchors: [range]}
+  function: {kind: claim, status: argued, attribution: Hill, statement: The primary Old Tibetan use marks the following clause as unexpected relative to the preceding frame., anchors: [opening, close]}
+  construction: {kind: claim, status: argued, attribution: Hill, statement: "The same contribution helps explain interrupted continuity after reduplication and a contrast reversed by the third clause with -kyis.", anchors: [hinge, use]}
+steps:
+  - {id: compare-contexts, premises: [cases], target: function, relation: supports, reading: explicit, anchors: [range, close], reasoning: Opposite emotional valences can share an expectation contrast.}
+  - {id: reuse-local-result, premises: [function], target: construction, relation: supports, reading: explicit, anchors: [hinge, use], reasoning: A descriptive result at clause scale becomes an explanatory resource at construction scale.}
+sequence:
+  - {anchors: [opening, range], nodes: [question, cases, function], function: Set out the gap in handbooks and compare several narrative contexts.}
+  - {anchors: [hinge, use, close], nodes: [function, construction], function: Reuse the generalization to explain recurring clause sequences and distinguish the claim of survival in later texts.}
+opening: {anchors: [opening], nodes: [question, function]}
+ending: {anchors: [close], nodes: [function, construction]}
+opening_to_ending: The proposed meaning accounts for construction patterns rather than just supplying a better isolated gloss.

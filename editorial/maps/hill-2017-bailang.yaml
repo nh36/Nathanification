@@ -1,0 +1,38 @@
+version: 1
+source:
+  id: hill-2017-bailang
+  title: "Songs of the Bailang: A New Transcription with Etymological Commentary"
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Bulletin de l’École française d’Extrême-Orient 103, 386–429 (2017)
+  edition: Local typeset proof with its own pagination starting at 345; version of record https://doi.org/10.3406/befeo.2017.6257
+  locator: pages
+  sha256: b69b1fa5d830f6dfa473b102689022b8083b32d0ec01e81c2ef1fd91db83c5b3
+review: {method: Close reading of local typeset proof, reviewer: Copilot, state: candidate for author review}
+anchors:
+  witnesses: {pages: [347, 348], cue: Li Xian on the order of transcription and translation}
+  rimes: {pages: [351, 353], cue: the second poem fares equally well or poorly and note 20}
+  display: {pages: [353, 354], cue: The Bailang version and its display conventions}
+  entries: {pages: [359, 380], cue: Etymological commentary keyed to song coordinates}
+  early-late: {pages: [370, 370], cue: tentative conclusions about the transcriptional dialect}
+  rhyme-restraint: {pages: [381, 383], cue: End rhyme in the Bailang songs and the danger of assuming a clear pattern}
+  chinese: {pages: [383, 383], cue: paired lists of changes already and not yet undergone}
+  family: {pages: [383, 384], cue: '“hundred”, “home”, “heart” and “wood”'}
+nodes:
+  task: {kind: question, status: posed, attribution: Hill, statement: "What can an explicit re-transcription tell us about the Chinese scribe's dialect and about Bailang?", anchors: [witnesses]}
+  text: {kind: evidence, status: observed, attribution: Hill, statement: The surviving source alternates transcription and translation; Li Xian reports that the earlier source gave the Bailang text priority., anchors: [witnesses]}
+  partial: {kind: warrant, status: argued, attribution: Hill, statement: Compare rhyme in the Chinese translation and possible etymologies and rhymes of the Bailang text without requiring a neat Bailang rhyme scheme., anchors: [rimes, early-late, rhyme-restraint]}
+  chronology: {kind: claim, status: argued, attribution: Hill, statement: The transcriptional dialect falls between different earlier and later Chinese sound changes rather than matching one reconstructed stage wholesale., anchors: [early-late, chinese]}
+  dissimilar: {kind: evidence, status: observed, attribution: Hill, statement: The Bailang reflex in ‘heart’ patterns with Tibetan and that in ‘wood’ with Burmish; ‘home’ supplies a possible Bailang–Burmese innovation., anchors: [family]}
+  family: {kind: limitation, status: unresolved, attribution: Hill, statement: The proposed relationship with Lolo-Burmese is not established by the possible shared loss of uvulars alone., anchors: [family]}
+steps:
+  - {id: orient-witness, premises: [text], target: partial, relation: motivates, reading: reviewer_inference, anchors: [witnesses, display], reasoning: Keeping the translation distinct from the transcription makes their separate evidential jobs inspectable.}
+  - {id: date-separate-changes, premises: [partial], target: chronology, relation: supports, reading: explicit, anchors: [rimes, early-late, chinese], reasoning: Compare changes individually and preserve cases where either reconstruction fits poorly.}
+  - {id: resist-subgrouping, premises: [dissimilar], target: family, relation: supports, reading: explicit, anchors: [family], reasoning: A promising comparison requires independent innovations and ambiguous etyma and conflicting distributions must be carried forward.}
+sequence:
+  - {anchors: [witnesses, rimes], nodes: [task, text, partial], function: "Establish the transmitted texts, introduce prior work and calibrate the Chinese readings against the rhyme evidence."}
+  - {anchors: [display, entries, early-late], nodes: [text, partial, chronology], function: Give readers a coordinate system for the Bailang data and develop alternative explanations entry by entry.}
+  - {anchors: [rhyme-restraint, chinese, family], nodes: [partial, chronology, dissimilar, family], function: Distinguish results for the Chinese dialect from hypotheses about Bailang rhyme and subgrouping.}
+opening: {anchors: [witnesses], nodes: [task, text]}
+ending: {anchors: [chinese, family], nodes: [chronology, family]}
+opening_to_ending: The new transcription supports separately traceable claims about the recorder's dialect without establishing a single rhyme interpretation or a Bailang subgroup.

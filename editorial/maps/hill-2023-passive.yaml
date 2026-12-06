@@ -1,0 +1,31 @@
+version: 1
+source:
+  id: hill-2023-passive
+  title: A Tibetan Passive Construction in the Old Tibetan Rāmāyaṇa
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Bulletin of Tibetology 54(1), 213–228 (2023)
+  edition: Local typeset proof pp. 9–24, not published pagination; https://soas-repository.worktribe.com/output/419466
+  locator: pages
+  sha256: a7233baf0aaf56b519bd64500621e0910fa18e6d237e1ec2b479274887ce7a8d
+review: {method: Close reading of local proof, reviewer: Copilot, state: candidate for author review}
+anchors:
+  poles: {pages: [9, 12], cue: recalled alignment result and example 3}
+  roadmap: {pages: [12, 12], cue: filling in a range of intermediate phenomena}
+  bridge: {pages: [14, 18], cue: explicit perception verbs and free indirect discourse}
+  inverse: {pages: [18, 22], cue: the letter and the objection about animacy}
+  return: {pages: [22, 23], cue: return to the sea and the king's order}
+nodes:
+  anomaly: {kind: question, status: posed, attribution: Hill, statement: "Why does -nas still occur where the argument identified by case or transitivity as the subject does not carry forward?", anchors: [poles]}
+  continuity: {kind: evidence, status: observed, attribution: Hill, statement: An experiencer may continue as protagonist with overt or contextually supplied perceptions., anchors: [bridge]}
+  inverse: {kind: claim, status: argued, attribution: Hill, statement: The inverse examples retain continuity of the affected party even when the missing perception-verb analysis does not fit., anchors: [inverse]}
+  passive: {kind: claim, status: argued, attribution: Hill, statement: The sea example treats the affected patient as if it were subject for -nas continuity despite overtly marked agents., anchors: [return]}
+steps:
+  - {id: build-bridge-with-limits, premises: [continuity], target: inverse, relation: motivates, reading: explicit, anchors: [bridge, inverse], reasoning: Compare a common discourse alignment while stating why the same syntactic analysis cannot simply be carried over.}
+  - {id: revisit-hard-case, premises: [inverse], target: passive, relation: supports, reading: explicit, anchors: [return], reasoning: The patient case is a subtype of affected-participant continuity and is not resolved by changing the case-marked readings.}
+sequence:
+  - {anchors: [poles, roadmap], nodes: [anomaly], function: Juxtapose a regular example and an apparent contradiction before explaining the order of intermediate cases.}
+  - {anchors: [bridge, inverse, return], nodes: [continuity, inverse, passive], function: Vary the evidence for a perceiver and for an affected party then return to the original hard case.}
+opening: {anchors: [poles], nodes: [anomaly]}
+ending: {anchors: [return], nodes: [passive]}
+opening_to_ending: The hard case becomes an extension of the continuity account rather than merely an instance of its earlier narrow formulation.

@@ -1,0 +1,36 @@
+version: 1
+source:
+  id: hill-2013-burmish-affricates
+  title: The merger of Proto-Burmish *ts and *č in Burmese
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: SOAS Working Papers in Linguistics 16, 334–345 (2013)
+  edition: Local typeset witness with printed pages 334–345 and unnumbered opening page; repository record https://soas-repository.worktribe.com/output/329469
+  locator: pages
+  sha256: c82edb39b1356c57bfc48405bdd88a73965e48778fe78211fa4b3d26daab3edc
+review: {method: Close reading of local typeset witness, reviewer: Copilot, state: candidate for author review}
+anchors:
+  tree: {pages: [334, 334], cue: Gothic and Akkadian as limits on the priority of early witnesses}
+  predecessors: {pages: [335, 339], cue: Burling and Matisoff and Table 6}
+  order: {pages: [338, 338], cue: summary below Table 6}
+  residue: {pages: [340, 342], cue: Achang and Xiandao and the Bola distribution}
+  conclusion: {pages: [342, 342], cue: four topics for future investigation}
+  appendix: {pages: [342, 345], cue: Mann and detailed reflexes from Nishi}
+nodes:
+  task: {kind: question, status: posed, attribution: Hill, statement: "Which Proto-Burmish affricate distinctions did Burmese merge?", anchors: [tree, predecessors]}
+  record: {kind: evidence, status: observed, attribution: Hill, statement: Atsi and Maru preserve a contrast between two correspondence classes that converge in Burmese., anchors: [predecessors, residue]}
+  outcomes: {kind: evidence, status: observed, attribution: Hill, statement: The descendants of inherited palatals and velar clusters converge in Atsi and Maru but not in Burmese., anchors: [order]}
+  merger: {kind: claim, status: argued, attribution: Hill, statement: The evidence supports separate Proto-Burmish alveolar and alveopalatal affricate series despite their Burmese merger., anchors: [predecessors, residue]}
+  palatalization: {kind: claim, status: argued, attribution: Hill, statement: The Burmese shift from c to s preceded the palatalization of ky because the results did not merge there as they did in Atsi and Maru., anchors: [order]}
+  open: {kind: limitation, status: unresolved, attribution: Hill, statement: "The distinction survives unresolved Achang and Xiandao patterns, partially conditioned Bola reflexes, and individual spelling and lexical problems.", anchors: [residue, appendix]}
+steps:
+  - {id: establish-distinction, premises: [record], target: merger, relation: supports, reading: explicit, anchors: [predecessors, residue], reasoning: Independent correspondences distinguish the series obscured by the Burmese outcome.}
+  - {id: order-without-merger, premises: [outcomes], target: palatalization, relation: supports, reading: explicit, anchors: [order], reasoning: The same superficially parallel palatalization has different merger consequences in the separate histories.}
+  - {id: turn-residue-into-questions, premises: [open], target: merger, relation: qualifies, reading: explicit, anchors: [residue, appendix], reasoning: Unresolved reflexes define additional research tasks rather than doing away with the comparative distinction.}
+sequence:
+  - {anchors: [tree, predecessors], nodes: [task, record], function: Move from the qualified priority of early witnesses to the specific feature on which Burmese is innovative.}
+  - {anchors: [predecessors, order], nodes: [record, merger, outcomes, palatalization], function: Put earlier reconstructions beside the same data and separate the merger from later palatalization.}
+  - {anchors: [residue, appendix], nodes: [merger, open], function: Identify residual problems and provide the audit trail for the main correspondence table.}
+opening: {anchors: [tree], nodes: [task]}
+ending: {anchors: [residue, appendix], nodes: [merger, open]}
+opening_to_ending: A methodological exception to the priority of early evidence becomes an instance of a recovered contrast with a concrete agenda for future work.

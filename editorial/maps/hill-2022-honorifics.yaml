@@ -1,0 +1,32 @@
+version: 1
+source:
+  id: hill-2022-honorifics
+  title: The e-grade in Tibetan Honorifics
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Bulletin of Chinese Linguistics 15, 479–483 (issue year 2022)
+  edition: Local typeset proof dated March 2023, proof pages 1–5 (not printed pagination); version of record https://doi.org/10.30184/BCL.202212_15.0032
+  locator: pages
+  sha256: 38c9b92b62dcb255f9fdbbcc40cee6c55ffa8549ce23758ccc31c831625ce30a
+review: {method: Close reading of local proof, reviewer: Copilot, state: candidate for author review}
+anchors:
+  objections: {pages: [1, 2], cue: Jacques's objections to the comparison with Chinese ‘see’}
+  mismatch: {pages: [2, 2], cue: "‘do’, ‘eat’, and the paradox of past morphology and present-grade vowels"}
+  bridge: {pages: [2, 2], cue: "‘go/come’, ‘thirst’ and the reanalysis of mñel"}
+  chronology: {pages: [3, 3], cue: six numbered steps after the discussion of mkhas}
+  ending: {pages: [3, 3], cue: If the reader finds this argument a strain on credulity}
+nodes:
+  objection: {kind: hypothesis, status: reported, attribution: Guillaume Jacques, statement: The Tibetan-only palatal honorific formative and the analysis of the Tibetan nasal as a suffix count against the proposed comparison., anchors: [objections, chronology]}
+  paradox: {kind: evidence, status: observed, attribution: Hill, statement: Some honorifics look like past stems but have the e-grade of presents; the archaic imperative of ‘go/come’ lacks the present markers., anchors: [mismatch, bridge]}
+  solution: {kind: hypothesis, status: conditional, attribution: Hill, statement: Inherited presents could specialize as honorifics and serve as the model for newer honorifics with past-like morphology., anchors: [bridge, chronology]}
+  possible: {kind: claim, status: argued, attribution: Hill, statement: The Tibetan–Chinese comparison need not be dismissed even if the full history of the honorific stems remains open., anchors: [ending]}
+steps:
+  - {id: develop-two-strata, premises: [paradox], target: solution, relation: supports, reading: explicit, anchors: [mismatch, bridge, chronology], reasoning: The forms support different histories; reanalysis of the nasal prefix supplies a possible route between them under either origin of that prefix.}
+  - {id: stay-dismissal, premises: [solution], target: possible, relation: supports, reading: explicit, anchors: [chronology, ending], reasoning: The article offers a plausible history adequate to keep a comparison open rather than treating it as a demonstrated full reconstruction.}
+sequence:
+  - {anchors: [objections], nodes: [objection], function: Separate two objections and ask what historical process could give rise to the synchronic honorific feature.}
+  - {anchors: [mismatch, bridge], nodes: [paradox, solution], function: "Compare paradigm sizes, bring out an internal mismatch, and propose an inherited and an analogical layer."}
+  - {anchors: [chronology, ending], nodes: [solution, possible], function: "Put assumptions and sound changes in chronological order, then state the narrower effect on the comparison."}
+opening: {anchors: [objections], nodes: [objection]}
+ending: {anchors: [ending], nodes: [solution, possible]}
+opening_to_ending: The reply to an objection establishes a viable possibility, not a requirement to accept every step of the offered history.

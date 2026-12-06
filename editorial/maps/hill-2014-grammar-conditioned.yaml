@@ -1,0 +1,31 @@
+version: 1
+source:
+  id: hill-2014-grammar-conditioned
+  title: Grammatically Conditioned Sound Change
+  authors: Nathan W. Hill
+  genre: Sole-authored research survey article
+  venue: Language and Linguistics Compass 8(6), 211–229 (2014)
+  edition: Local journal PDF; https://doi.org/10.1111/lnc3.12073
+  locator: pages
+  sha256: ad5560c71cf000da556deb3c18f27ffa702078b114755321c78f9e0742ab7dad
+review: {method: Close reading, reviewer: Copilot, state: candidate for author review}
+anchors:
+  debate: {pages: [211, 212], cue: Postal and King on the Neogrammarian position}
+  greek: {pages: [212, 213], cue: Curtius and Osthoff on aorist s}
+  casebook: {pages: [214, 224], cue: dated series of later proposals}
+  rivals: {pages: [221, 222], cue: Yiddish reborrowing and Paamese analogical restitution}
+  close: {pages: [224, 225], cue: the concluding methodological defense}
+nodes:
+  issue: {kind: question, status: posed, attribution: Hill, statement: "Do reported grammatical exceptions require sound change conditioned by grammar?", anchors: [debate]}
+  restoration: {kind: evidence, status: observed, attribution: Osthoff as presented by Hill, statement: Greek has aorists and futures that lost inherited intervocalic s and did not reinstate it., anchors: [greek]}
+  rivals: {kind: hypothesis, status: conditional, attribution: Hill, statement: Regular change with analogical restoration or renewed borrowing can sometimes produce the same observed distribution., anchors: [greek, rivals]}
+  conclusion: {kind: claim, status: argued, attribution: Hill, statement: The surveyed examples do not require grammatical conditioning and claimed cases should be tested individually., anchors: [casebook, close]}
+steps:
+  - {id: test-retention-against-repair, premises: [restoration], target: rivals, relation: supports, reading: explicit, anchors: [greek], reasoning: The non-restored forms are unexpected under blanket protection and a source for restoration survives outside the conditioning environment.}
+  - {id: keep-rival-mechanism-live, premises: [rivals], target: conclusion, relation: supports, reading: explicit, anchors: [rivals, close], reasoning: Failure to rule out the rival does not itself show that the rival occurred.}
+sequence:
+  - {anchors: [debate, greek], nodes: [issue, restoration, rivals], function: Establish the stakes and use the Greek exchange to demonstrate the diagnostic.}
+  - {anchors: [casebook, rivals, close], nodes: [rivals, conclusion], function: Reapply the burden case by case and close with a methodological recommendation rather than a proof of impossibility.}
+opening: {anchors: [debate], nodes: [issue]}
+ending: {anchors: [close], nodes: [conclusion]}
+opening_to_ending: The proposed counterexamples are audited individually; the cumulative endpoint concerns the weight of the evidence and choice of method.

@@ -1,0 +1,30 @@
+version: 1
+source:
+  id: hill-2013-fire
+  title: Old Chinese *sm- and the Old Tibetan Word for ‘Fire’
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Cahiers de Linguistique Asie Orientale 42(1), 60–71 (2013)
+  edition: Publisher PDF; https://doi.org/10.1163/15685322-0421P0004
+  locator: pages
+  sha256: 37afb09b021e9ca79d8a144f0c2b3c0e60f6d10490f452b9d17e947ebddfddf4
+review: {method: Close reading, reviewer: Copilot, state: candidate for author review}
+anchors:
+  citations: {pages: [60, 61], cue: Gong and Schuessler and Mei}
+  lexical: {pages: [61, 68], cue: examples of mye and smye in context}
+  images: {pages: [68, 69], cue: Thomas's reading and same-document stacks in Figures 1 and 2}
+  boundary: {pages: [70, 70], cue: ghost word and competing Chinese reconstructions}
+nodes:
+  claim: {kind: hypothesis, status: reported, attribution: Tsu-lin Mei and earlier comparatists, statement: An alleged Old Tibetan smye meaning ‘fire’ supports Old Chinese *sm-., anchors: [citations, boundary]}
+  texts: {kind: evidence, status: observed, attribution: Hill, statement: Old Tibetan uses mye for fire and smye in contexts of impurity or sin., anchors: [lexical]}
+  shape: {kind: evidence, status: observed, attribution: Hill, statement: The disputed manuscript character lacks the alignment shift of neighboring sm stacks and context favors fire over alternative myi readings., anchors: [images]}
+  result: {kind: claim, status: argued, attribution: Hill, statement: "Thomas's fire interpretation is sound locally but his initial s is not; the Tibetan comparison does not decide the Chinese reconstruction.", anchors: [images, boundary]}
+steps:
+  - {id: split-form-and-gloss, premises: [texts, shape], target: result, relation: supports, reading: explicit, anchors: [lexical, images], reasoning: Letter shape and semantic fit answer separate questions and converge on mye.}
+  - {id: withdraw-witness, premises: [result], target: claim, relation: challenges, reading: explicit, anchors: [boundary], reasoning: Removing a purported comparator is not a proof that Old Chinese lacked the cluster.}
+sequence:
+  - {anchors: [citations, lexical], nodes: [claim, texts], function: Trace a repeated comparison and establish the meanings of the two Tibetan forms from independent texts.}
+  - {anchors: [images, boundary], nodes: [shape, result], function: Check the cited document against its own letter forms and return to what the correction changes in Chinese comparison.}
+opening: {anchors: [citations], nodes: [claim]}
+ending: {anchors: [boundary], nodes: [result]}
+opening_to_ending: Restore the documentary evidence without turning a local negative into a verdict about the Chinese system.

@@ -1,0 +1,35 @@
+version: 1
+source:
+  id: hill-2012-burmese-vowels
+  title: Evolution of the Burmese Vowel System
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Transactions of the Philological Society 110(1), 64–79 (2012)
+  edition: Local second proof, paginated 64–79; version of record https://doi.org/10.1111/j.1467-968X.2011.01282.x
+  locator: pages
+  sha256: 32849b05ce7fe2126c49507afb4378e177059f1afe527c85a42b16d4e8cfada0
+review: {method: Close reading of local proof, reviewer: Copilot, state: candidate for author review}
+anchors:
+  intervention: {pages: [64, 65], cue: Burling's exclusion of written evidence and the example ‘snake’}
+  opening-turn: {pages: [64, 65], cue: the paragraph that turns the criticism of Burling on its proponents}
+  majority: {pages: [65, 66], cue: "‘fish’, ‘six’, and Table 1"}
+  stages: {pages: [66, 69], cue: Conventions and Written Burmese and Old Burmese}
+  comparison: {pages: [69, 77], cue: Burmese retentions and Old Burmese innovations}
+  inventory: {pages: [77, 78], cue: Table 22 and the list of missing rimes}
+nodes:
+  task: {kind: question, status: posed, attribution: Hill, statement: "Which Burmese vowels reflect retention and which are innovations?", anchors: [intervention, majority]}
+  witness: {kind: evidence, status: observed, attribution: Hill, statement: The Old Burmese form for ‘snake’ and other early evidence differ from Written Burmese forms used in reconstructions., anchors: [intervention, stages]}
+  method: {kind: warrant, status: argued, attribution: Hill, statement: "Compare Old Burmese directly with Old Tibetan and Old Chinese; agreement of two is a default, not a reason to erase an unexplained split.", anchors: [majority]}
+  inventory: {kind: claim, status: argued, attribution: Hill, statement: The comparison yields a provisional system of inherited rimes and changes in the three branches., anchors: [comparison, inventory]}
+  gap: {kind: limitation, status: unresolved, attribution: Hill, statement: Unfilled cells in the reconstructed system describe the evidence examined and do not prove historical absence., anchors: [inventory]}
+steps:
+  - {id: test-input, premises: [witness], target: method, relation: motivates, reading: explicit, anchors: [intervention, stages], reasoning: The problem is not a deliberate restriction of evidence but projection from a later standardized witness when the earlier record can change the comparison.}
+  - {id: infer-changes, premises: [method, witness], target: inventory, relation: supports, reading: explicit, anchors: [majority, comparison], reasoning: Sort retentions and innovations by recurrent correspondence while checking whether an unmatched distinction is independently explicable.}
+  - {id: read-blank-cells, premises: [gap], target: inventory, relation: qualifies, reading: explicit, anchors: [inventory], reasoning: Do not convert a partial result into a claim about the whole proto-language.}
+sequence:
+  - {anchors: [intervention, majority], nodes: [task, witness, method], function: "Defend Burling's limited design, redirect criticism to the treatment of early witnesses, and illustrate the comparative decision rule and its exception."}
+  - {anchors: [stages, comparison], nodes: [witness, method, inventory], function: Set up the writing systems and trace retentions and innovations through corresponding lexical sets.}
+  - {anchors: [inventory], nodes: [inventory, gap], function: "Display the reconstructed inventory, delimit its gaps, and summarize proposed changes by branch."}
+opening: {anchors: [intervention], nodes: [task, witness]}
+ending: {anchors: [inventory], nodes: [inventory, gap]}
+opening_to_ending: The initial criticism of witness choice becomes a bounded reconstruction rather than a claim to exhaustive reconstruction.

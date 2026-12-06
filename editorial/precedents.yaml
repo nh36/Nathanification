@@ -7,6 +7,20 @@ functions:
   handle-counterexample: Delimit an apparent counterexample and assess what it actually tests.
   test-evidential-sufficiency: State why an observation does not settle a stronger interpretation.
   limit-conclusion: Make the strength or domain of a conclusion explicit.
+  separate-refutation-from-successor: Make clear what defeats the earlier claim and what independently supports the replacement or keeps a comparison open.
+  make-paragraph-hinge: Begin a passage by turning an established point into a different task for the reader.
+  introduce-evidence-in-use: Let one interpreted example show readers what to look for in subsequent evidence.
+  allocate-evidential-weight: Tell readers which cases decide the question and which fill out the record.
+  credit-and-redirect: Retain the work a predecessor's observation does while changing how it is used.
+  design-evidence-display: Arrange a table or display so the reader can trace forms back to the comparison that uses them.
+  qualify-at-point-of-use: Name the missing test or unresolved condition where it matters to the inference.
+  compare-within-context: Hold a speaker or narrative setting constant while varying the form or discourse relation at issue.
+  audit-evidence-provenance: Trace an observation through its witnesses or transmission before deciding how much weight it bears.
+  establish-existence: Select cases that meet the diagnostic conditions for existence without implying prevalence or productivity.
+  revisit-opening-anomaly: Return to a recalcitrant opening example after preparing the distinctions needed to reassess it.
+  reopen-sample: Identify what an earlier analysis left out and assess what the recovered cases can actually decide.
+  turn-result-into-next-question: Reuse an established finding as a premise for the next stage of inquiry.
+  distinguish-attestation-from-emergence: Separate the first secure witness to a use from the date that use actually developed.
 precedents:
   - id: incompatible-effects
     work: hill-2016-stop-coda
@@ -74,3 +88,141 @@ precedents:
     functions: [handle-counterexample, test-evidential-sufficiency, limit-conclusion]
     move: Test a source-provenance explanation with an independent linguistic distinction and report when it fails to resolve the problem.
     preserve: Keep publication date, date of linguistic change and regional identification distinct.
+  - id: independent-refutation-and-repair
+    work: hill-2006-fox
+    step: separate-results
+    functions: [separate-refutation-from-successor, limit-conclusion]
+    move: Let the evidence against the old conditioning stand on its own, then give the narrower replacement its own evidence and counterexamples.
+    preserve: The proposed closed-syllable restriction may fail without restoring Benedict's explanation.
+  - id: enough-to-remain-possible
+    work: hill-2022-honorifics
+    step: stay-dismissal
+    functions: [separate-refutation-from-successor, test-evidential-sufficiency]
+    move: Give the reader a concrete chronology, then explicitly state that its function is to keep the comparison viable rather than prove the whole history.
+    preserve: This is a defense against dismissal, not the asymmetry of a secure refutation followed by a provisional successor.
+  - id: turn-the-objection
+    work: hill-2012-burmese-vowels
+    passage: opening-turn
+    functions: [make-paragraph-hinge, credit-and-redirect]
+    move: After explaining why Burling's restricted project was coherent, turn the same objection on a different practice and give a lexical example of the cost.
+    preserve: Deliberate exclusion of written evidence and reliance on a later written standard are distinct methodological choices.
+  - id: both-markers-one-scene
+    work: hill-2022-accusative
+    passage: demonstration
+    functions: [introduce-evidence-in-use]
+    move: Show a switch and a continuation in one episode; after the display, name who carries over and who does not.
+    preserve: Keep the textual locator, clause boundaries, and reader-facing role assignment with the example.
+  - id: completeness-not-diagnosis
+    work: hill-2022-accusative
+    passage: allocation
+    functions: [allocate-evidential-weight]
+    move: Before the reader meets the examples, distinguish the cross-type pairings that diagnose alignment from same-type pairings supplied for completeness.
+    preserve: An example can be genuine evidence of a pattern without distinguishing competing analyses.
+  - id: coordinate-system-for-commentary
+    work: hill-2017-bailang
+    passage: display
+    functions: [design-evidence-display, introduce-evidence-in-use]
+    move: Explain the recurring coordinates and notational layers before switching from a continuous reading to individually keyed entries.
+    preserve: Chinese translation, character transcription, and reconstructed readings do different work and must remain distinguishable.
+  - id: name-what-is-still-unexplained
+    work: hill-2013-burmish-affricates
+    passage: conclusion
+    functions: [qualify-at-point-of-use, limit-conclusion]
+    move: After restating the robust contrast, distinguish irregular reflexes, evidence still to be checked, and open questions of conditioning.
+    preserve: The residual list neither erases the reconstructed contrast nor licenses a uniform explanation of the anomalies.
+  - id: from-silence-to-scope
+    work: hill-2015-sku-bla
+    passage: silence-paragraph
+    functions: [make-paragraph-hinge, qualify-at-point-of-use]
+    move: Turn an absence into a question about whom this record follows, then test the proposal against a witness that identifies the actors.
+    preserve: The annals' silence is consistent with the interpretation; it is not independent proof of who performed the rite.
+  - id: separate-principle-and-implementation
+    work: hill-2012-wylie
+    passage: design
+    functions: [make-paragraph-hinge, credit-and-redirect]
+    move: State the predecessor's design requirements, then show that they allow more choices than the inherited implementation suggests.
+    preserve: Do not infer a direct line of borrowing from an earlier implementation or conflate modern phonetics with reversible spelling.
+  - id: clause-meaning-to-construction
+    work: hill-2010-converb-las
+    passage: hinge
+    functions: [make-paragraph-hinge, turn-result-into-next-question]
+    move: Close the comparison of contexts and make its semantic result the starting point for the next section on multi-clause constructions.
+    preserve: Unexpectedness is relative to a prior clause; it does not follow that the marker lexically encodes the speaker's surprise.
+  - id: synthesis-table-and-appendices
+    work: hill-2011-multiple-o
+    passage: final
+    functions: [design-evidence-display, qualify-at-point-of-use]
+    move: Give rival correspondence tables at the outset, replace them with a synthesis at the close, and put branch-by-branch rules in a separate appendix.
+    preserve: The proposed correspondence partition and the tentative subgrouping consequence have different evidential status.
+  - id: grant-effect-dispute-encoding
+    work: hill-2012-mirativity
+    passage: contrast
+    functions: [credit-and-redirect, handle-counterexample]
+    move: Accept that the situation can convey surprise while testing whether the form encodes surprise or contributes a sensory-evidential meaning.
+    preserve: A contextual inference and a grammatical meaning are not equivalent; evidence from Tibetan does not decide every typological case.
+  - id: check-same-hand-forms
+    work: hill-2013-fire
+    passage: images
+    functions: [audit-evidence-provenance, design-evidence-display, separate-refutation-from-successor]
+    move: Place the disputed manuscript graph against same-document comparanda; then use the passage to adjudicate meanings still compatible with its shape.
+    preserve: The correction withdraws one Tibetan comparator; it neither disproves the Chinese reconstruction nor establishes a replacement for it.
+  - id: keep-yiddish-reborrowing-live
+    work: hill-2014-grammar-conditioned
+    passage: rivals
+    functions: [test-evidential-sufficiency, qualify-at-point-of-use]
+    move: Distinguish evidence that contact was early from evidence that borrowing could not have happened again later.
+    preserve: A live rival limits the case for grammatical conditioning but is not proof of renewed borrowing.
+  - id: put-omissions-back-in-sample
+    work: hill-2015-hare
+    passage: hearsay
+    functions: [reopen-sample, audit-evidence-provenance, handle-counterexample]
+    move: After identifying neglected examples and giving a concordance, retain the inconvenient hearsay cases and ask why they only occur in elicitation in this sample.
+    preserve: The distribution could be accidental; an elicitation effect is a hypothesis, not a reason to discard the counterexamples.
+  - id: correct-the-test-not-the-question
+    work: hill-2015-hare
+    passage: correction
+    functions: [credit-and-redirect, qualify-at-point-of-use]
+    move: Acknowledge a predecessor's correction of your own diagnostic and restate the test as one of appropriateness rather than grammaticality.
+    preserve: The proposed judgment could discriminate between accounts but was not obtained by performing the proposed experiment.
+  - id: mark-paths-of-support
+    work: hill-2016-chinese-final-r
+    step: encode-provenance
+    functions: [audit-evidence-provenance, allocate-evidential-weight, design-evidence-display]
+    move: Code how a reconstruction is supported and arrange the inventory so a reader can recover why some assignments count as stronger.
+    preserve: A phonetic series and a chain of rhyme contacts do not license the same extensions; the notation is not a uniform confidence scale.
+  - id: one-speaker-several-pronouns
+    work: hill-2017-singular-pronouns
+    passage: pity
+    functions: [compare-within-context, introduce-evidence-in-use]
+    move: Follow pronoun changes through one speech, then use the surrounding actions and relationships to interpret the shifts.
+    preserve: Holding speaker identity constant makes a purely speaker-based account inadequate; it does not isolate every contextual variable.
+  - id: direction-without-environment
+    work: hill-2019-present-prefix
+    passage: residue
+    functions: [qualify-at-point-of-use, limit-conclusion]
+    move: Say which exceptions a narrower conditioning rule regularizes, which it creates, and which it leaves before stating the direction common to both rules.
+    preserve: Direction, precise phonetic environment, and historical explanations of individuals have separate burdens.
+  - id: strengthen-a-diagnostic-example
+    work: hill-2019-zero-nominalization
+    passage: pivot
+    functions: [establish-existence, introduce-evidence-in-use]
+    move: Admit a lexical reading of a first example, then introduce a stronger example that shows verbal behavior and nominal distribution independently.
+    preserve: The existence demonstration does not establish productivity or a single reason that speakers use the construction.
+  - id: cross-the-gap-and-return
+    work: hill-2023-passive
+    passage: roadmap
+    functions: [revisit-opening-anomaly, make-paragraph-hinge]
+    move: Show the hard case before the roadmap, order intermediate cases by what they let the reader infer, and return to the same example with a revised analysis.
+    preserve: Perception, affected-party continuity and the passive interpretation are distinct; proof pages are not final issue pages.
+  - id: keep-reading-replace-error
+    work: hill-2005-write
+    passage: readings
+    functions: [credit-and-redirect, audit-evidence-provenance]
+    move: Retain a predecessor's interpretation while replacing the supposition of a scribal error with a regular historical form; state what each possible root predicts.
+    preserve: The treaty reading, the earlier paradigm and the motivation for later spelling changes are separate claims.
+  - id: distinguish-witness-and-use-dates
+    work: hill-2013-testimonial
+    passage: early
+    functions: [distinguish-attestation-from-emergence, audit-evidence-provenance, qualify-at-point-of-use]
+    move: Distinguish a compatible example from a diagnostic one and a text's date of composition from the date of its surviving witnesses.
+    preserve: Late copies cannot safely date the linguistic use; the early non-testimonial uses support an existential reading, not necessarily a posture verb.

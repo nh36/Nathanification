@@ -2,6 +2,10 @@
 
 These readings cover sole-authored articles and a reply, a co-authored article and matched comparisons. Schuessler's reply helps identify norms shared in one exchange. The map links give the exact edition, locators, evidence-to-claim steps and order of exposition. Page references to the advance Latin paper count from its first page. The ablaut paper appeared online in 2019 and in the 2020 print issue.
 
+[The second batch](PUBLICATION_READINGS_II.md) adds seven sole-authored publications and follows the work individual paragraphs, displays and sentences do alongside the article-level maps.
+
+[The third batch](PUBLICATION_READINGS_III.md) adds thirteen sole-authored publications and compares what different evidential burdens license authors to conclude.
+
 | Paper | Architecture and argumentative development |
 |---|---|
 | [Hill 2016, stop codas](maps/hill-2016-stop-coda.yaml) | Seven flat sections support a refutation. The opening identifies Song's account and the empirical problem it addresses (p. 270). Separate stretches of argument address what Tibetan written forms and Sino-Japanese evidence can support (§§4–5). The last section addresses lexical diffusion and serves as the closing move. [Publication](https://doi.org/10.1075/ijchl.3.2.04hil) |

@@ -18,9 +18,10 @@ A packet begins with the argument's opening question, central result and remaini
 ```sh
 python -m src.editorial.precedents relative-chronology
 python -m src.editorial.precedents test-evidential-sufficiency --exclude-work hill-2007-aspiration
+python -m src.editorial.precedents make-paragraph-hinge
 ```
 
-[The index](precedents.yaml) links a passage's functions and editorial rationale to one map step. Results give the edition, source hash, review state, inference attribution and page range. Index order is editorial and there is no relevance score. Read the page and its surrounding evidence before transferring the move. Match the kind of uncertainty or comparison involved. For example, the Ersuic case distinguishes primary from secondary vowels to assess apparent counterexamples, whereas the request case distinguishes correlated syntactic factors.
+[The index](precedents.yaml) links each precedent to either a reasoning `step` or a `passage` (an anchor in the argument map). Passage records describe what the presentation does from the reviewer's perspective, without treating that observation as part of the author's logical argument. Results give the edition, source hash, review state, and locator. Index order is editorial; there is no relevance score. Read the passage and its surrounding evidence before transferring the move. Match the kind of uncertainty or comparison involved. For example, the Ersuic case distinguishes primary from secondary vowels to assess apparent counterexamples, whereas the request case distinguishes correlated syntactic factors.
 
 ## Author feedback
 

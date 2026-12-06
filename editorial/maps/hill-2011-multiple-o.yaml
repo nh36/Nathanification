@@ -1,0 +1,32 @@
+version: 1
+source:
+  id: hill-2011-multiple-o
+  title: Multiple Origins of Tibetan o
+  authors: Nathan W. Hill
+  genre: Sole-authored research article
+  venue: Language and Linguistics 12(3), 707–721 (2011)
+  edition: Local journal PDF; https://soas-repository.worktribe.com/output/330168
+  locator: pages
+  sha256: cceac900362efa2570f1fcd6c70d83c950b66cd6b9fa154c4b11ffd110503277
+review: {method: Close reading, reviewer: Copilot, state: candidate for author review}
+anchors:
+  problem: {pages: [707, 708], cue: Matisoff and Gong on the origins of Tibetan o}
+  wa: {pages: [708, 712], cue: split the Written Burmese wa correspondence}
+  other: {pages: [712, 715], cue: correspondences with Burmese o and u and ō}
+  velars: {pages: [712, 713], cue: Tables 10–13 and the prediction for Tibetan u}
+  final: {pages: [716, 716], cue: Table 20 and tentative Sino-Bodic inference}
+  laws: {pages: [717, 717], cue: Appendix 1 and proposed sound changes}
+nodes:
+  setup: {kind: question, status: posed, attribution: Hill, statement: "Which histories underlie Tibetan o and how can earlier analyses be reconciled?", anchors: [problem]}
+  conditioning: {kind: evidence, status: observed, attribution: Hill, statement: "Old Burmese medial o behind Written Burmese wa does not behave like inherited initial wa; Chinese comparisons distinguish further correspondence sets.", anchors: [wa, other]}
+  partition: {kind: claim, status: argued, attribution: Hill, statement: Tibetan o has five reconstructed sources and the familiar Tibetan o to Written Burmese wa equation divides into three correspondences., anchors: [final, laws]}
+  subgroup: {kind: hypothesis, status: conditional, attribution: Hill, statement: The merger of reconstructed *o and *ow in both Chinese and Tibetan tentatively supports Sino-Bodic subgrouping., anchors: [final]}
+steps:
+  - {id: split-correspondence, premises: [conditioning], target: partition, relation: supports, reading: explicit, anchors: [wa, velars, final], reasoning: Resolve the superficial equivalence using position and historically differentiated witnesses; regroup Burmese u and o2 using a separate test of prevelar lowering.}
+  - {id: tentative-subgroup, premises: [partition], target: subgroup, relation: supports, reading: explicit, anchors: [final], reasoning: The proposed histories suggest a shared merger without themselves establishing a subgroup.}
+sequence:
+  - {anchors: [problem, wa, other], nodes: [setup, conditioning], function: Set rival reconstructions side by side and work through different comparanda rather than argue over one undifferentiated correspondence.}
+  - {anchors: [final, laws], nodes: [partition, subgroup], function: Recombine the evidence in a cross-language table and keep the subgrouping consequence at lower confidence.}
+opening: {anchors: [problem], nodes: [setup]}
+ending: {anchors: [final, laws], nodes: [partition, subgroup]}
+opening_to_ending: An apparently unitary match dissolves into distinct histories from which a separate subgrouping suggestion follows only tentatively.
