@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: fellner-hill-2019-differing-status
-  witness: corpus/07 final published/Hill ar 2019 with Fellner allofams/Fellner and Hill 2019b differing status.pdf
-  sha256: ca908e40f3989e9de1f57f67da8bde5c7d90f16d978fe17cea3de97ab9cb943d
-  locus: Printed pp. 159–172.
-  remaining: Read the response as a separate refinement of the method, including corrections, concessions and unresolved cases.
+  map: garrett-hill-2015-constituent-order
+  witness: corpus/07 final published/Hill ar 2015 and Garrett NP.pdf
+  sha256: aab7641f3b91d8c2ddf768af6750c2acce26b89470de4ebe70c826bbb58cdd73
+  locus: Printed pp. 35–48.
+  remaining: Distinguish search output, validated structures and consequences for word-order generalizations.
 records:
+  fellner-hill-2019-differing-status:
+    status: substantially complete
+    reading: dossiers/fellner-hill-2019-differing-status-prose.md
+    sha256: ca908e40f3989e9de1f57f67da8bde5c7d90f16d978fe17cea3de97ab9cb943d
   fellner-hill-2019-allofams:
     status: substantially complete
     reading: dossiers/fellner-hill-2019-allofams-prose.md

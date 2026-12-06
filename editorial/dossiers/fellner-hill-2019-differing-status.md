@@ -1,6 +1,6 @@
 # The differing status of reconstruction in Trans-Himalayan and Indo-European
 
-[Map](../maps/fellner-hill-2019-differing-status.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/fellner-hill-2019-differing-status.yaml) · [Version 2 reading](fellner-hill-2019-differing-status-prose.md) · [Precedents](../precedents.yaml)
 
 The Brill PDF is the joint 2019 reply by Hannes A. Fellner and Nathan W. Hill (*Cahiers de Linguistique Asie Orientale* 48.2, 159–172). It is a separate publication from [the allofams paper](fellner-hill-2019-allofams.md). The readings here are attributed to the authors jointly.
 
