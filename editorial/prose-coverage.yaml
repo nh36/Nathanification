@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hahn-hill-2008-tibetan-morphology
-  witness: corpus/07 final published/Hill tr 2009 Translation of Hahn 1973, Foundational questions of Tibetan morphology.pdf
-  sha256: 4a101710fcf7a416ff6e43132c85e296dc41ab63632cd3212b629568cbf8168f
-  locus: English journal scan, printed pp. 3–19; wrapper names the German source.
-  remaining: Read Hahn’s argumentative progression separately from English realization; locate the German original locally before identifying any translator-specific choices.
+  map: pa-tshab-hill-2007-khrom-chen
+  witness: "corpus/07 final published/Hill tr 2007 Translation of Pa tshab pa sangs dbang 'dus 1997, An introduction to the text of the newly discovered Khrom chen stele.pdf"
+  sha256: c8bc12e8090547c5524a0e06097fef9ddaffe6a39c3646fecfccf486af8274f3
+  locus: English journal scan, printed pp. 3–9.
+  remaining: Compare the find report, face transcriptions, warning about the copy, and signed translator’s note without assigning the report’s English syntax to either writer in isolation.
 records:
+  hahn-hill-2008-tibetan-morphology:
+    status: substantially complete
+    reading: dossiers/hahn-hill-2008-tibetan-morphology-prose.md
+    sha256: 4a101710fcf7a416ff6e43132c85e296dc41ab63632cd3212b629568cbf8168f
   list-et-al-2017-vowel-purity:
     status: substantially complete
     reading: dossiers/list-et-al-2017-vowel-purity-prose.md

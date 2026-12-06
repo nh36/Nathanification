@@ -1,6 +1,6 @@
 # Foundational Questions of Tibetan Morphology
 
-[Map](../maps/hahn-hill-2008-tibetan-morphology.yaml) · `tcd:267993` / `soas:330402`
+[Map](../maps/hahn-hill-2008-tibetan-morphology.yaml) · [Version 2 reading](hahn-hill-2008-tibetan-morphology-prose.md) · `tcd:267993` / `soas:330402`
 
 **Edition and roles.** Michael Hahn, translated by Nathan Hill, *The Tibet Journal* 33(2) (2008), 3–19. The local final file is `Hill tr 2009 Translation of Hahn 1973, Foundational questions of Tibetan morphology.pdf`, SHA-256 `4a101710fcf7a416ff6e43132c85e296dc41ab63632cd3212b629568cbf8168f`; the catalogue/issue date is 2008, not the loose filename's 2009. The title wrapper and p. 3 agree on authorship and translation. PDF leaves 2–18 give the article, with printed numbering visible from 4 through 19 and the opening identified as p. 3. The title page specifies Hahn's *Grundfragen der tibetischen Morphologie*, *Zentralasiatische Studien* 7 (1973), 425–442. The opening's statistics and judgments are part of that historical argument, not Hill's update. This is a scan reading, not a collation of the German, and OCR is unreliable for tables and diacritics.
 

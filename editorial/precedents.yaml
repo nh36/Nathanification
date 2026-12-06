@@ -138,7 +138,13 @@ precedents:
     step: test-segmentation-against-word-order
     functions: [test-collateral-predictions, compare-within-context]
     move: Test a proposed morpheme boundary against the order of independent constituents.
-    preserve: Credit the original grammatical argument, not the translators, for the diagnostic.
+    preserve: Credit Hahn for the grammatical argument; the English witness is Hill’s translation.
+  - id: test-global-rule-by-cost-of-exceptions
+    work: hahn-hill-2008-tibetan-morphology
+    step: test-global-rule-by-cost-of-exceptions
+    functions: [test-evidential-sufficiency, limit-conclusion]
+    move: Give the rival credit for the cases it explains, assign the new burden to the universal rule, and retain the local examples under the narrower conclusion.
+    preserve: Reject the scope without rejecting the phenomenon; the approximate case counts are Hahn’s estimates as translated.
   - id: keep-lyric-and-biographical-authority-separate
     work: tsangyang-hill-fee-2008-love-poems
     step: keep-lyric-and-biographical-authority-separate
