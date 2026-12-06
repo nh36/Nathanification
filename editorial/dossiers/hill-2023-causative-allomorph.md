@@ -1,6 +1,6 @@
 # Origin of the r- Allomorph of the Tibetan Causative s-
 
-[Argument map and edition pin](../maps/hill-2023-causative-allomorph.yaml) · [Register](../catalog/coverage.tsv) · [Precedent index](../precedents.yaml)
+[Argument map and edition pin](../maps/hill-2023-causative-allomorph.yaml) · [Version 2 reading](hill-2023-causative-allomorph-prose.md) · [Register](../catalog/coverage.tsv) · [Precedent index](../precedents.yaml)
 
 **Witness.** The supplied typeset *Histories of Tibet* chapter opens on printed p. 109 in both the contents and the chapter itself; the argument ends on 112 and the references occupy 113. Institutional listings give 106–114. The supplied front matter retains production placeholders, so these observed folios should not be treated as independent confirmation of every detail of the final volume. The byline is Nathan W. Hill; individual contributions acknowledged below are not a second byline.
 

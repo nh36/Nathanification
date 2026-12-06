@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2023-causative-allomorph
-  witness: corpus/07 final published/Hill ch 2023 r allomorph.pdf
-  sha256: 51a6c38ec7a248e3fa7fcff1f9eaf0e8fc1a44a755724d17a46e7b2405e2d3b7
-  locus: Printed pp. 109–112.
-  remaining: Read the local allomorph account alongside the earlier handbook’s unexplained r- cases; distinguish attestation, restoration and reconstructed steps.
+  map: hill-2022-shave
+  witness: corpus/07 final published/HIll ch 2022 shave.pdf
+  sha256: fd380d8bda11698cd007f5adca3d2e6c6fdd55a5787645b18e61b50bb59a4163
+  locus: Printed pp. 157–160.
+  remaining: Check the two diagnostics and the rendered stemma; distinguish the relation between stem assignment and textual transmission.
 records:
+  hill-2023-causative-allomorph:
+    status: substantially complete
+    reading: dossiers/hill-2023-causative-allomorph-prose.md
+    sha256: 51a6c38ec7a248e3fa7fcff1f9eaf0e8fc1a44a755724d17a46e7b2405e2d3b7
   hill-2014-voicing:
     status: substantially complete
     reading: dossiers/hill-2014-voicing-prose.md
