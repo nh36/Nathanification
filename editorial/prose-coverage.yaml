@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2013-contextual-semantics
-  witness: outputs/reading/remaining/context.pdf
-  sha256: 96cd9e5ae097810168bdf60316ca9f7fcd323ce8a6fdfe17353b2ecd2975bc5a
-  locus: Printed pp. 47–54; journal PDF.
-  remaining: Analyze the role of designed contrasts, shifts from felicity to default, and the boundary of the distributional claim.
+  map: hill-2016-chinese-final-r
+  witness: corpus/07 final published/Hill ar 2016 evidence for r.pdf
+  sha256: b9543f6738758f153072f62a7fdf088e8e002480503033fde05c52f42dba3eb8
+  locus: Published pp. 190–204.
+  remaining: Read the transfer limits across rhyme, phonetic series and comparative evidence and the split verdict on category versus members.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -67,6 +67,14 @@ records:
     status: substantially complete
     reading: dossiers/hill-2012-las-nas-bas-prose.md
     sha256: a551084648717af0300c036a7bda4ba0b868d78a88e89c92999968b72acde9fb
+  hill-2013-contextual-semantics:
+    status: substantially complete
+    reading: dossiers/hill-2013-contextual-semantics-prose.md
+    sha256: 96cd9e5ae097810168bdf60316ca9f7fcd323ce8a6fdfe17353b2ecd2975bc5a
+  hill-2013-laufer:
+    status: substantially complete
+    reading: dossiers/hill-2013-laufer-prose.md
+    sha256: 721f78e0989fb6e81faea1780fb8a1cf877d5ea4b3ea4396a91f0ea687eb75c4
   hill-2014-kuki-chin:
     status: substantially complete
     reading: dossiers/hill-2014-kuki-chin-prose.md

@@ -1,6 +1,6 @@
 # Three notes on Laufer’s law
 
-[Map and edition pin](../maps/hill-2013-laufer.yaml) · [Proof/published comparison](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2013-laufer.yaml) · [Proof/published comparison](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2013-laufer-prose.md)
 
 **Witness.** Nathan W. Hill, *Linguistics of the Tibeto-Burman Area* 36(1), 57–72 (April 2013). The published folios, not the local filename's 2012 label or proof pagination, govern these loci. Published n. 17 records which related papers appeared in production; the comparison does not identify who added the note.
 

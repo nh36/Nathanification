@@ -1,6 +1,6 @@
 # Contextual semantics of ‘Lhasa’ Tibetan evidentials
 
-[Map and edition pin](../maps/hill-2013-contextual-semantics.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2013-contextual-semantics.yaml) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2013-contextual-semantics-prose.md)
 
 The pinned SKASE issue PDF is 10(3), 47–54 (2013), with the main argument ending on 52. The published-folder copy has a different hash; citations below follow the pinned folios. Note 1 credits Sonam Dugdak and Sonam Tsering with checking and discussing examples; the constructed scenes are not a naturalistic corpus. Note 2 makes the quotation marks around ‘Lhasa’ a limitation of the descriptions under discussion, not a precise survey of regional usage.
 

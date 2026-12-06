@@ -613,6 +613,12 @@ precedents:
     functions: [audit-evidence-provenance, design-evidence-display]
     move: Re-audit inherited comparisons under changed input reconstructions without treating corrected readings, empty cells and rejected cognacies alike.
     preserve: An improved vowel fit does not validate the whole etymology.
+  - id: crosswalk-before-and-after-regrouping
+    work: hill-2012-six-vowels
+    passage: crosswalk
+    functions: [design-evidence-display, audit-evidence-provenance]
+    move: Preserve old and new identifiers in a lookup separate from the grouping used to argue the case; mark additions, many-to-one mappings and omissions explicitly.
+    preserve: Traceability is not an assertion of one-to-one equivalence or of the correctness of the underlying comparisons.
   - id: test-protection-with-unrestored-forms
     work: hill-2014-grammar-conditioned
     passage: greek
