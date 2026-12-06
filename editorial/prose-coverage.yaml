@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2014-dempsey
-  witness: corpus/07 final published/Hill ar 2014 Dempsey exceptions.pdf
-  sha256: fc63c46aff43207a557bf51b93bb9b2028fc354af607aa2ce50908852a06c3fd
-  locus: Printed pp. 91–101.
-  remaining: Read the formulation of the law, independent evidence for merger, analogical comparison and bounded exceptions in the common six-field format.
+  map: hill-2012-six-vowels
+  witness: corpus/07 final published/Hill ar 2012 six vowels.pdf
+  sha256: 6db6aac0b3ae520bc222792a47574197225024bc0d63233b1487791b18cad80b
+  locus: Printed pp. 1–69; scan with cover.
+  remaining: Read the architecture and major diagnostic transitions, checking the published scan against the local transcription aid where notation matters.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -55,6 +55,10 @@ records:
     status: substantially complete
     reading: dossiers/hill-2012-burmese-vowels-prose.md
     sha256: ae1e34675514e08650168c0ce511bb4de36871c0ff924988c1650cbd37bee28d
+  hill-2013-laterals:
+    status: substantially complete
+    reading: dossiers/hill-2013-laterals-prose.md
+    sha256: 9072248a6af2a7055df8a8c2ebe77340866954710dcf77444f7e6906bc928da5
   hill-2014-kuki-chin:
     status: substantially complete
     reading: dossiers/hill-2014-kuki-chin-prose.md
@@ -63,6 +67,10 @@ records:
     status: substantially complete
     reading: dossiers/hill-2014-chinese-codas-prose.md
     sha256: d9c961a140f92383bea703bd4335d8748acefd98be93f40b2fbbc9c098509bac
+  hill-2014-dempsey:
+    status: substantially complete
+    reading: dossiers/hill-2014-dempsey-prose.md
+    sha256: fc63c46aff43207a557bf51b93bb9b2028fc354af607aa2ce50908852a06c3fd
   hill-2015-chinese-transcription:
     status: substantially complete
     reading: dossiers/hill-2015-chinese-transcription-prose.md

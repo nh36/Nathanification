@@ -1,6 +1,6 @@
 # Some Tibetan verb forms that violate Dempsey’s law
 
-[Map and published witness](../maps/hill-2014-dempsey.yaml) · [Precedents](../precedents.yaml)
+[Map and published witness](../maps/hill-2014-dempsey.yaml) · [Version 2 prose reading](hill-2014-dempsey-prose.md) · [Precedents](../precedents.yaml)
 
 The local offprint of *Revue d’Etudes Tibétaines* 29, 91–101 (2014) matches the pin. The argument and paradigm summary run through 99. Several extracted Tibetan glyphs are corrupt: use the rendered article and the accompanying transliteration to distinguish stems and written witnesses.
 

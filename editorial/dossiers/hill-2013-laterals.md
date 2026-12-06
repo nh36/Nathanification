@@ -1,6 +1,6 @@
 # Relative Ordering of Tibetan Sound Changes Affecting Laterals
 
-[Map and edition pin](../maps/hill-2013-laterals.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2013-laterals.yaml) · [Version 2 prose reading](hill-2013-laterals-prose.md) · [Precedents](../precedents.yaml)
 
 The exact reading copy is the journal PDF, *Language and Linguistics* 14(1), 193–209 (2013). The published-folder copy has a different hash and is not the pin. The argumentative close is on 204–205. Note 1 specifies normalization across the languages and points to the verb lexicon for forms; note 4 corrects the author's own earlier assignment of priority.
 
