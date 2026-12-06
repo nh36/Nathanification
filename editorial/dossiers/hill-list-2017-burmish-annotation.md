@@ -1,6 +1,6 @@
 # Hill and List’s Burmish annotation and analysis
 
-[Version 1 map](../maps/hill-list-2017-burmish-annotation.yaml) · Register work `soas:420023`
+[Version 1 map](../maps/hill-list-2017-burmish-annotation.yaml) · [Version 2 prose reading](hill-list-2017-burmish-annotation-prose.md) · Register work `soas:420023`
 
 Nathan W. Hill and Johann-Mattis List, “Challenges of annotation and analysis in computer-assisted language comparison: A case study on Burmish languages,” *Yearbook of the Poznań Linguistic Meeting* 3 (2017), 47–76, DOI `10.1515/yplm-2017-0003`. Published witness: `corpus/07 final published/Hill ar 2017 and List Challenges.pdf`, SHA-256 `d57b28bbfe75ed31745b3c5a407cf7bd47f076882748f81862c428cd658a28be`. PDF leaves 1–30 correspond to printed pp. 47–76. The issue header, byline and download watermark are in the local copy. Figure and table colours carry interpretive information that plain layout extraction does not preserve. The database and interpretive cases are collaborative.
 
@@ -17,7 +17,6 @@ Nathan W. Hill and Johann-Mattis List, “Challenges of annotation and analysis 
 | ID and map anchor | Functions | Preserve |
 |---|---|---|
 | `compare-coding-loss-on-the-same-forms` · `exact-coding` | `design-evidence-display`, `test-evidential-sufficiency` | Show what strict and loose codings lose before proposing a representation that preserves components. |
-| `support-cognacy-without-explaining-the-exception` · `man-good` | `allocate-evidential-weight`, `qualify-at-point-of-use` | Independent compound structure supports cognacy but does not regularize the sound correspondence. |
 | `test-compound-subgrouping-against-regional-records` · `wolf-contact` | `test-collateral-predictions`, `audit-evidence-provenance` | Look for independent regional evidence before turning a shared pattern into a shared innovation. |
 
 **Version 1 judgment:** The article’s annotation design and three historical uses are mapped against the pinned PDF. Underlying lexical sources, supplementary code and quantitative results were not independently checked.

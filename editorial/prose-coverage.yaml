@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-list-2017-burmish-annotation
-  witness: corpus/07 final published/Hill ar 2017 and List Challenges.pdf
-  sha256: d57b28bbfe75ed31745b3c5a407cf7bd47f076882748f81862c428cd658a28be
-  locus: Published journal PDF, printed pp. 47–76.
-  remaining: Read how the collaborative paper keeps partial cognacy and historical interpretation distinct, including the color-dependent displays and cases where automation stops.
+  map: hill-list-2019-character-formation-graphs
+  witness: corpus/07 final published/Hill ar 2019 (with List) Character Formation Graphs.pdf
+  sha256: 8da533eb0f59d01bac74591bb6449045881318302390f7d8c1fe0a9d4b46dab9
+  locus: Brill PDF, printed pp. 186–200.
+  remaining: Read immediate graph edges versus flat series, reported simulation conditions, and what the tests permit about contrasts rather than phonetic values.
 records:
+  hill-list-2017-burmish-annotation:
+    status: substantially complete
+    reading: dossiers/hill-list-2017-burmish-annotation-prose.md
+    sha256: d57b28bbfe75ed31745b3c5a407cf7bd47f076882748f81862c428cd658a28be
   meelen-hill-2017-memory-based-tagger:
     status: substantially complete
     reading: dossiers/meelen-hill-2017-memory-based-tagger-prose.md

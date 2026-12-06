@@ -1087,6 +1087,12 @@ precedents:
     functions: [audit-evidence-provenance, qualify-at-point-of-use]
     move: Compare the account readers meet in the narrative with the evidential correction found only in the notes; check explicitly for cases where the body already gives the correction.
     preserve: Narrating a tradition is not necessarily endorsing it, and a note can be an appropriate home for detail that does not alter the main claim.
+  - id: support-cognacy-without-explaining-the-exception
+    work: hill-list-2017-burmish-annotation
+    passage: man-good
+    functions: [allocate-evidential-weight, qualify-at-point-of-use]
+    move: Test common origin using an independently distinctive compound structure while retaining the irregularity and stating which free forms remain uncertain.
+    preserve: Cognacy is not regularity. Align the prose and the display before assigning row-level judgments.
   - id: test-preferred-rule-against-its-survivors
     work: hill-tibetan-as-os
     passage: transfer
