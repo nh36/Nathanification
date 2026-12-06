@@ -1,0 +1,33 @@
+version: 1
+source:
+  id: hill-2019-historical-phonology-chinese
+  title: Chinese (chapter 3 of The Historical Phonology of Tibetan, Burmese, and Chinese)
+  authors: Nathan W. Hill
+  genre: Monograph chapter
+  venue: Cambridge University Press (2019), pp. 84–210
+  edition: Published Cambridge PDF; https://doi.org/10.1017/9781316550939
+  locator: pages
+  sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+review: {method: Chapter architecture and targeted reading of source introduction, reconstruction exercise and comparison boundary, reviewer: Copilot, state: candidate for author review}
+anchors:
+  sources: {pages: [84, 112], cue: visible antiquity of the texts versus indirect access to pronunciation}
+  source-contrast: {pages: [107, 109], cue: Proto-Mǐn outcomes not predictable from Qièyùn categories alone}
+  reconstruction: {pages: [113, 188], cue: simplex initials, pre-initials, medials, vowels, tones and finals}
+  workshop: {pages: [188, 194], cue: §190 steps for rimes and onsets and the horse/hemp comparison}
+  boundary: {pages: [194, 194], cue: §191 methodological separation before cross-branch comparison}
+  reprise: {pages: [210, 210], cue: §§203–204 no relative order inferred from noninteracting changes}
+nodes:
+  sources: {kind: evidence, status: observed, attribution: Hill, anchors: [sources, source-contrast], statement: Early texts and later sound-classification systems constrain different parts of the reconstruction, and Proto-Mǐn and early loans extend the evidence.}
+  system: {kind: warrant, status: argued, attribution: Hill working from Baxter and Sagart, anchors: [reconstruction, workshop], statement: An explicit system can be operationalized as tests without requiring that every word have a uniquely determined output.}
+  disambiguation: {kind: evidence, status: observed, attribution: Hill using Schuessler’s series as a comparison, anchors: [workshop], statement: A phonetic series can constrain competing rime origins, but its membership is itself an analysis and not every series decides the choice.}
+  constraint: {kind: limitation, status: argued, attribution: Hill, anchors: [boundary, reprise], statement: Fix what is inferable for Old Chinese before reusing it in deeper comparison; presence of several changes does not show their relative order.}
+steps:
+  - {id: turn-system-into-workflow, premises: [sources, disambiguation], target: system, relation: supports, reading: explicit, anchors: [workshop], reasoning: Start with the later reading, ask whether the mapping has multiple origins, and identify evidence that can choose rather than assuming inversion is unique.}
+  - {id: stage-comparison-after-branch-analysis, premises: [system], target: constraint, relation: motivates, reading: explicit, anchors: [boundary, reprise], reasoning: The independent reconstruction sets limits on the evidence available for deeper comparison.}
+sequence:
+  - {anchors: [sources, source-contrast], nodes: [sources], function: Give non-specialist readers the historical background and explain provenance before relying on the classifications.}
+  - {anchors: [reconstruction, workshop], nodes: [system, disambiguation], function: Treat the component systems and then reverse the perspective from system exposition to a reader reconstructing a word.}
+  - {anchors: [boundary, reprise], nodes: [constraint], function: Mark the inference boundary before cross-branch comparison and distinguish an unordered inventory from a dated sequence.}
+opening: {anchors: [sources], nodes: [sources]}
+ending: {anchors: [reprise], nodes: [constraint]}
+opening_to_ending: The apparent immediacy of early writing gives way to an independently constrained and explicitly limited account of earlier pronunciation.

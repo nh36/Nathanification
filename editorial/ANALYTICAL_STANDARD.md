@@ -1,4 +1,4 @@
-# Common analytical standard
+# Common analytical standard, version 1
 
 [Dimension coverage](dimension-coverage.tsv) distinguishes bibliographic coverage, the quality of the actual reading witness, dimensions documented in the map, and close reading rechecked under this standard. Its rows include every existing map, including the separately classified reply, joint work, comparator and draft. The [publication register](catalog/coverage.tsv) remains the authority for work identity and coverage. A blank work ID means the reading unit is not separately registered, not that it has a new independent bibliographic identity.
 
@@ -16,6 +16,10 @@ For each dimension, carry over useful readings, locate the decisive source and n
 | Retrieval; connections | Index transferable moves at the scale at which they work; preserve their limits. Link comparable works and counterexamples, recording the chronology and confounds rather than declaring a general pattern from resemblance alone. |
 
 The generated baseline uses `documented`, `mapped`, `anchored`, `indicated`, `indexed` and `held out` for observable evidence already present. `Unassessed` means no assessment under this standard is entered; it is not a claim that the feature does not occur or that old prose contains no useful remarks. `Reviewed` requires a linked, source-anchored reading in [dimension-reviews.yaml](dimension-reviews.yaml). It means targeted analytical work on that dimension, not final review of every paragraph. Record a justified absence in the linked reading rather than silently dropping a dimension. The stage can remain **map baseline** or **targeted review** without any record being labeled substantially complete: that judgment requires a reviewer to confirm that the account covers this work’s consequential moves at appropriate granularity, not a count of marked cells.
+
+A **substantially complete** reading records an explicit completion judgment against version 1, with all dimensions reviewed and the edition SHA-256 that the judgment applies to. This is an assessment of the reading, not author approval or certification that the pinned witness is the version of record. A proof can support substantial provisional analysis; its edition status remains visible separately. On a witness change, recollate before renewing the completion judgment. Holdout exclusions take precedence over publishing a dossier with retrieval examples.
+
+Start with the [dossier index](dossiers/README.md) to recover a reading by publication. Keep the argument graph canonical in its map, the edition identification in the register and map, and the precedent entries in their index; the dossier connects these while supplying the interpretive judgments they do not encode. The comparative synthesis is a separate resource, not a prerequisite reading order for using a dossier.
 
 Regenerate from the checkout root after changes to maps, the catalog, or review links:
 

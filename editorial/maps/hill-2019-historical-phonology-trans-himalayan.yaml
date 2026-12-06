@@ -1,0 +1,33 @@
+version: 1
+source:
+  id: hill-2019-historical-phonology-trans-himalayan
+  title: Trans-Himalayan (chapter 4 of The Historical Phonology of Tibetan, Burmese, and Chinese)
+  authors: Nathan W. Hill
+  genre: Monograph chapter
+  venue: Cambridge University Press (2019), pp. 211–258
+  edition: Published Cambridge PDF; https://doi.org/10.1017/9781316550939
+  locator: pages
+  sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+review: {method: Chapter architecture and targeted reading of evidence-weighting and concluding passages, reviewer: Copilot, state: candidate for author review}
+anchors:
+  inventory: {pages: [211, 212], cue: §205 schematic inventory and Figure 4.1}
+  manner: {pages: [212, 213], cue: §206 defunct morphology and need for more languages}
+  missing-diagnostic: {pages: [234, 235], cue: §220e missing Lashi cognates and ambiguous preglottalization}
+  vowels: {pages: [241, 243], cue: §228a Burmese evidence against the shared vowel merger}
+  finals: {pages: [254, 256], cue: §243 irregular finals against expected correspondences}
+  close: {pages: [257, 258], cue: §§244–245 branch dockets and explicit derivations for eight}
+nodes:
+  comparison: {kind: claim, status: argued, attribution: Hill, anchors: [inventory], statement: Combine the results of the independent branch exercises, but treat the segmental inventory as schematic.}
+  unequal: {kind: limitation, status: argued, attribution: Hill, anchors: [manner, missing-diagnostic, finals], statement: Initial manner is unusually opaque, and the absence of a witness preserving a distinction can leave even individual etymologies underdetermined.}
+  diagnostic: {kind: evidence, status: observed, attribution: Hill in response to Handel, anchors: [vowels], statement: The Burmese contrast in a specified environment prevents using a blanket merger of two vowels to diagnose a single non-Chinese branch.}
+  benchmark: {kind: claim, status: argued, attribution: Hill, anchors: [close], statement: A reconstruction should explain attested reflexes; explicit branch derivations can improve accountability without yielding a unique proto-form.}
+steps:
+  - {id: separate-missing-from-negative, premises: [unequal, diagnostic], target: comparison, relation: qualifies, reading: reviewer_inference, anchors: [missing-diagnostic, vowels], reasoning: A missing contrast-preserving witness leaves alternatives open, whereas a surviving contrast in a stated environment rules out a universal merger.}
+  - {id: test-inventory-at-a-single-etymon, premises: [comparison, unequal], target: benchmark, relation: motivates, reading: explicit, anchors: [inventory, close], reasoning: Use a concrete derivation to show where explicit comparison has advanced and where unification still lacks support.}
+sequence:
+  - {anchors: [inventory, manner], nodes: [comparison, unequal], function: State what is inherited from the earlier chapters, then qualify the inventory before adding detailed evidence.}
+  - {anchors: [missing-diagnostic, vowels, finals], nodes: [unequal, diagnostic], function: Move through initials, vowels and finals while distinguishing ambiguity, negative evidence and irregular outcomes.}
+  - {anchors: [close], nodes: [unequal, benchmark], function: Sort local and cross-branch unknowns, then test the work’s methodological contribution on one hard comparison.}
+opening: {anchors: [inventory], nodes: [comparison]}
+ending: {anchors: [close], nodes: [unequal, benchmark]}
+opening_to_ending: The opening says why the independent reconstructions do not simply coincide; the ending shows what explicitness can achieve even without that convergence.

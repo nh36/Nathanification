@@ -1,32 +1,66 @@
 holdouts: [hill-2007-aspiration, hill-2009-tibetan-initial, hill-2010-synchronic]
 reviews:
+  hill-2022-honorifics:
+    dimensions: &all [edition, contribution, inference, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, retrieval, connections]
+    reading: dossiers/hill-2022-honorifics.md
+    completion:
+      standard: 1
+      sha256: 38c9b92b62dcb255f9fdbbcc40cee6c55ffa8549ce23758ccc31c831625ce30a
+      judgment: All three substantive proof pages and their notes reviewed; final production changes unknown.
   hill-2006-fox:
     dimensions: [passages, evidence, scholarship, confidence, paragraphs, sentences, connections]
     reading: MULTIDIMENSIONAL_READING.md#one-correction-across-three-scales
   hill-2011-inventory:
     dimensions: [passages, scholarship, confidence, paragraphs, sentences, connections]
     reading: MULTIDIMENSIONAL_READING.md#what-a-survey-leaves-behind
+  hill-2010-verb-stem-lexicon:
+    dimensions: [edition, contribution, exposition, passages, evidence, confidence, opening_close, apparatus, paragraphs, sentences, connections]
+    reading: dossiers/hill-2010-verb-stem-lexicon.md
   hill-2013-laufer:
     dimensions: [edition, passages, scholarship, confidence, apparatus, paragraphs, sentences, connections]
     reading: MULTIDIMENSIONAL_READING.md#one-correction-across-three-scales
   hill-2015-chinese-transcription:
-    dimensions: [edition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
-    reading: MULTIDIMENSIONAL_READING.md#what-a-parallel-display-can-test
+    dimensions: *all
+    reading: dossiers/chinese-transcription.md#2015-graphic-analysis-of-early-chinese
+    completion:
+      standard: 1
+      sha256: d597d22bf910a70bef3a0e1bb7e746af84b5a01b05f963289add2087dce75a23
+      judgment: Opening critique, teaching sequence, disputed applications, connected display and appendix assessed.
+  hill-2015-tangut-review:
+    dimensions: [contribution, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
+    reading: dossiers/hill-2015-tangut-review.md
   hill-2016-black-headed:
     dimensions: [edition, passages, apparatus, paragraphs, sentences, connections]
     reading: MULTIDIMENSIONAL_READING.md#a-formula-reversed-not-a-lexeme-repeated
   hill-2019-historical-phonology:
     dimensions: [contribution, exposition, opening_close, apparatus, connections]
-    reading: MULTIDIMENSIONAL_READING.md#book-and-chapter-architecture
+    reading: dossiers/hill-2019-historical-phonology.md
   hill-2019-historical-phonology-tibetan:
     dimensions: [passages, exposition, evidence, apparatus, paragraphs, sentences, connections]
     reading: MULTIDIMENSIONAL_READING.md#book-and-chapter-architecture
+  hill-2019-historical-phonology-burmese:
+    dimensions: [inference, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
+    reading: dossiers/hill-2019-historical-phonology.md#burmese-what-a-reprise-is-allowed-to-order
+  hill-2019-historical-phonology-chinese:
+    dimensions: [inference, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
+    reading: dossiers/hill-2019-historical-phonology.md#chinese-turn-a-reference-system-into-a-readers-workflow
+  hill-2019-historical-phonology-trans-himalayan:
+    dimensions: [inference, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
+    reading: dossiers/hill-2019-historical-phonology.md#trans-himalayan-not-all-incompleteness-is-the-same
   hill-2023-passive:
     dimensions: [edition, passages, confidence, paragraphs, sentences, connections]
     reading: MULTIDIMENSIONAL_READING.md#a-roadmap-after-the-problem
   hill-2023-causative-allomorph:
-    dimensions: [edition, passages, evidence, scholarship, confidence, apparatus, paragraphs, sentences, connections]
-    reading: MULTIDIMENSIONAL_READING.md#from-a-paradigm-to-independent-textual-evidence
+    dimensions: *all
+    reading: dossiers/hill-2023-causative-allomorph.md
+    completion:
+      standard: 1
+      sha256: 51a6c38ec7a248e3fa7fcff1f9eaf0e8fc1a44a755724d17a46e7b2405e2d3b7
+      judgment: Paradigms, independent textual tests, conclusion and notes assessed on the supplied typeset witness.
   hill-2023-transcription:
-    dimensions: [edition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, connections]
-    reading: MULTIDIMENSIONAL_READING.md#what-a-parallel-display-can-test
+    dimensions: *all
+    reading: dossiers/chinese-transcription.md#2023-compatible-notation-for-middle-chinese-categories
+    completion:
+      standard: 1
+      sha256: bc0341b99e699bfc2ad6911d359fd82818e567b41b60eec919681c22acb69420
+      judgment: Audience problem, rival convention, component-wise design and concluding displays assessed.

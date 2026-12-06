@@ -11,6 +11,7 @@ DIMENSIONS = (
     "scholarship", "confidence", "opening_close", "apparatus", "paragraphs",
     "sentences", "retrieval", "connections",
 )
+STANDARD_VERSION = 1
 
 
 def inventory(editorial):
@@ -37,6 +38,19 @@ def inventory(editorial):
         observed = set(findings.get("dimensions", ()))
         if observed - set(DIMENSIONS) or (observed and not findings.get("reading")):
             raise ValueError(f"Unknown dimension or missing reading: {identifier}")
+        completion = findings.get("completion")
+        stage = "targeted review" if observed else "map baseline"
+        if completion is not None:
+            if (
+                observed != set(DIMENSIONS)
+                or identifier not in indexed
+                or completion.get("standard") != STANDARD_VERSION
+                or completion.get("sha256") != record["source"]["sha256"]
+                or not completion.get("judgment")
+                or not (editorial / findings["reading"].partition("#")[0]).is_file()
+            ):
+                raise ValueError(f"Incomplete or stale completion judgment: {identifier}")
+            stage = "substantially complete"
         nodes = record["nodes"].values()
         status = dict.fromkeys(DIMENSIONS, "unassessed")
         status.update(
@@ -56,7 +70,7 @@ def inventory(editorial):
         status.update(dict.fromkeys(observed, "reviewed"))
         yield [
             identifier, row.get("work_id", ""), row.get("source_state", ""), *status.values(),
-            "targeted review" if observed else "map baseline", findings.get("reading", ""),
+            stage, findings.get("reading", ""),
         ]
 
 

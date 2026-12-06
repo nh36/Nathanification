@@ -1,0 +1,34 @@
+version: 1
+source:
+  id: hill-2019-historical-phonology-burmese
+  title: Burmese (chapter 2 of The Historical Phonology of Tibetan, Burmese, and Chinese)
+  authors: Nathan W. Hill
+  genre: Monograph chapter
+  venue: Cambridge University Press (2019), pp. 46–83
+  edition: Published Cambridge PDF; https://doi.org/10.1017/9781316550939
+  locator: pages
+  sha256: 246079da0f64359208568c45b62d13485131c0d36fc18a95456805887987e254
+review: {method: Chapter architecture and selected evidence, reprise and conclusion passages, reviewer: Copilot, state: candidate for author review}
+anchors:
+  witnesses: {pages: [46, 54], cue: sections 2.1–2.4 distinguish Old Burmese, dictionary spelling and related languages}
+  retained-branch-evidence: {pages: [54, 59], cue: Nishi’s correspondences and the asymmetrical treatment of Achang and Xiandao}
+  ordered-local: {pages: [69, 69], cue: §59 provisional order and two partial branch controls}
+  coda-ambiguity: {pages: [71, 72], cue: §63b Tibetan lateral and different Chinese outcomes}
+  wider: {pages: [82, 82], cue: §75 forward Trans-Himalayan to Proto-Burmish reprise}
+  docket: {pages: [82, 83], cue: §76 exceptions and unsafe loan presumption}
+nodes:
+  input: {kind: evidence, status: observed, attribution: Hill with Nishi, anchors: [witnesses], statement: Dictionary spellings are an idealized standard; inscriptional distinctions and daughter-language correspondences supply different checks.}
+  scope: {kind: limitation, status: argued, attribution: Hill, anchors: [witnesses, retained-branch-evidence], statement: Burmish comparanda can recover distinctions lost in Burmese; the poorly predictive Loloish reconstructions are not used as inputs.}
+  local: {kind: claim, status: argued, attribution: Hill, anchors: [retained-branch-evidence, ordered-local], statement: Different participation in sound changes distinguishes Burmese innovations from the earlier common stage and limits the possible order of branch separation.}
+  broader: {kind: hypothesis, status: conditional, attribution: Hill, anchors: [coda-ambiguity, wider], statement: Cross-branch comparisons recover additional distinctions, but a Tibetan lateral does not uniquely identify which original final was lost in Burmese.}
+  residue: {kind: limitation, status: argued, attribution: Hill, anchors: [docket], statement: Exceptions and unverified loan attributions are research problems, not eliminated by the account of regular change.}
+steps:
+  - {id: distinguish-participation-by-change, premises: [input, scope], target: local, relation: supports, reading: explicit, anchors: [retained-branch-evidence, ordered-local], reasoning: Distinguish positive evidence of participation and nonparticipation from cases that do not decide.}
+  - {id: do-not-collapse-coda-origins, premises: [local], target: broader, relation: motivates, reading: reviewer_inference, anchors: [coda-ambiguity, wider], reasoning: A branch merger is not evidence that its inputs were identical; an independent contrast can differentiate them.}
+sequence:
+  - {anchors: [witnesses], nodes: [input, scope], function: Establish the status of the witnesses and select the comparisons the chapter can use.}
+  - {anchors: [retained-branch-evidence, ordered-local], nodes: [local], function: Work back to Proto-Burmish and replay the innovations in approximate forward order.}
+  - {anchors: [coda-ambiguity, wider, docket], nodes: [broader, residue], function: Project from Proto-Burmish to the deeper comparison, reverse the order again and leave a docket of unresolved problems.}
+opening: {anchors: [witnesses], nodes: [input, scope]}
+ending: {anchors: [wider, docket], nodes: [broader, residue]}
+opening_to_ending: The early restrictions on source use reappear at the close as specific gaps that a provisional inventory cannot fill.

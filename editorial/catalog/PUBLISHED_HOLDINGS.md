@@ -31,3 +31,20 @@ Thirteen of the fourteen provisional article maps were collated at their recorde
 - Keep other scholars' reviews of the Cambridge phonology book, the verb-stem lexicon, the inscription collection and the edited volumes separate from Hill's own reviews. Responses in the allofams exchange can provide disciplinary comparators; they do not establish Hill's choices or co-author contributions. The Chinese historical phonology files dated 2023, 2025 and 2026 are candidate translation-stage witnesses, not automatically separate authored books or versions of record. The two ODTs are working documents, not outgoing publications.
 
 The four sets in circulation—availability, bibliographic identity, textual collation and depth of analysis—are distinct. For example, an authoritative scanned witness may be available while individual graphemes still need verification, and a freshly repinned map may still have no sentence-level assessment.
+
+## Manual checks of weak title leads
+
+The front matter is not always the title of the contribution. The following decisions used the chapter opening, a review byline, an explicit attribution, or the volume colophon rather than the guessed title match.
+
+| Holding or lead | Disposition |
+|---|---|
+| ‘Shave’; *Pluralis majestatis*; survey of Trans-Himalayan scholarship | Confirmed sole-authored chapters (`tcd:267635`, `tcd:226851`, `tcd:233255`). The first required reading the scanned chapter title, not the empty font extraction. |
+| ‘brtsan’ | The filename designates an example, not the title. The printed work on pre- and superscription in Tibetan orthography is `tcd:267636`; its 2022 colophon takes precedence over the filename. |
+| Manson offprint | The joint *Gter ma of Negatives* chapter is `tcd:226852`; the editors' names and volume title are not its byline. |
+| Hill/Fee anthology excerpt | The 2013 anthology credits the Hill and Fee translation in *The Harvard Advocate* (Winter 2008). Keep the anthology witness and the earlier translation distinct from a new original argument. |
+| Tangut and Turin/Zeisler reviews | Each had two profile rows. The title and byline identify one *Archiv Orientální* review article and one *European Bulletin of Himalayan Research* review respectively; merged without merging the genres. |
+| Other weak review matches | The Sommerschuh, van Schaik, Thangmi, Huber/Blackburn and Baxter/Sagart offprints match the subjects of the existing review records. The scanned critique of the 2010 verb-stem lexicon is review context, not a Hill-authored review. |
+| *Working with Dead Languages* | Joint chapter by James Clackson and Nathan W. Hill, Wiley (2026), DOI `10.1002/9781119898023.wbcdl061`; no matching institutional snapshot row found. Retain this identity separately pending a register entry. |
+| Chinese versions of the Cambridge book | The title pages show the author's name separately from translator credits. The 2023 file names one translator; the 2025 and 2026 files list three. These are distinct local stages, not evidence of three separately published books. |
+
+This resolves several low-scoring matches but is not certification of every holding. The remaining source-level queue includes scans where the title or byline has not been read from a legible page, further chapter and review cluster checks, and determining final publication status for the Chinese translation stages.

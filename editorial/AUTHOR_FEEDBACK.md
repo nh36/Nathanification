@@ -1,4 +1,4 @@
-# Three decisions for author review
+# Decisions for author review
 
 This slate is for calibration, not full-corpus sign-off. A response can consist of an ID, `accept`, `modify`, `defer`, or `reject`, and one sentence explaining the decision. Record a reading and a proposed editing rule separately in the [decision record](feedback-template.yaml). If the judgment is intended only for this task, genre or passage, do not promote it to a general preference.
 
@@ -9,3 +9,12 @@ This slate is for calibration, not full-corpus sign-off. A response can consist 
 | `inverse-hinge` | [Passive p. 216 and pp. 226–227](maps/hill-2023-passive.yaml): the concession in the roadmap is an inferential boundary, not just navigation. | Keep the boundary in the roadmap, move it into the relevant section where the evidence is visible, or retain it in both places? |
 
 These choices would meaningfully affect how precedents transfer; none asks for review of an entire map. An answer about preferences is distinct from the question of who made a textual change between editions.
+
+## One concrete passage pair: converging alternatives
+
+`prefix-branch-order` uses the [honorifics proof, p. 2](dossiers/hill-2022-honorifics.md). These are diagnostic paraphrases for comparison, not revisions already applied:
+
+- **Branch first:** If the *m-* of *mñel* is inherited as an honorific prefix, its presence needs no new account. If it instead spread from common honorifics, its presence can be analogical. Either way, it could be reanalysed as the nasal form of *b-*.
+- **Result first:** The *m-* of *mñel* could be reanalysed as the nasal form of *b-*, whether it was inherited as an honorific prefix or spread by analogy from common honorifics.
+
+The first lets a reader inspect the alternatives before seeing what they share; the second foregrounds the premise needed by the following paragraph. Assess which order better serves this argument separately from whether the paraphrases faithfully capture what remains unresolved. This is not evaluation material from either scored holdout.

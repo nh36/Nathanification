@@ -1,0 +1,31 @@
+version: 1
+source:
+  id: hill-2010-verb-stem-lexicon
+  title: A Lexicon of Tibetan Verb Stems as Reported by the Grammatical Tradition
+  authors: Nathan W. Hill
+  genre: Sole-authored scholarly lexicon
+  venue: Bayerische Akademie der Wissenschaften (2010)
+  edition: Published Munich volume; anchors count PDF leaves to include Roman-numbered front matter
+  locator: pages
+  sha256: 85b7d4b6ca38a88f7802a7a37444b9863a1e965173d5f67509e5b3a75b8ae7cc
+review: {method: Read the editorial preface and morphology frame, then sample entry and index design, reviewer: Copilot, state: candidate for author review}
+anchors:
+  preface: {pages: [7, 10], cue: Preface and sources reporting any particular piece of information}
+  source-silence: {pages: [9, 9], cue: some sources give da drag while others never report it}
+  morphology: {pages: [11, 17], cue: Brief overview of Tibetan Verb Morphology}
+  entries: {pages: [31, 32], cue: printed pp. 1–2 and the present-stem organization}
+  index: {pages: [341, 341], cue: first index page, printed p. 311}
+nodes:
+  purpose: {kind: claim, status: argued, attribution: Hill, anchors: [preface], statement: Present the grammatical tradition’s testimony systematically without treating the result as an exhaustive description of Tibetan verb morphology.}
+  marks: {kind: evidence, status: observed, attribution: Hill, anchors: [source-silence], statement: Some witnesses can discriminate between forms with and without a feature; sources with no such marking cannot supply equivalent evidence.}
+  frame: {kind: limitation, status: argued, attribution: Hill, anchors: [morphology], statement: Classification based on dictionary entries has limits; analysis of actual usage could require revising the inherited stem classification.}
+  access: {kind: claim, status: argued, attribution: Hill, anchors: [preface, entries, index], statement: Source-attributed entries group stems under the present; the index recovers paradigms from other stems.}
+steps:
+  - {id: calibrate-absence-to-witness, premises: [marks], target: purpose, relation: qualifies, reading: explicit, anchors: [source-silence], reasoning: Interpret absence only after checking whether the source would normally record the relevant feature.}
+  - {id: distinguish-reference-from-analysis, premises: [frame, access], target: purpose, relation: supports, reading: reviewer_inference, anchors: [morphology, entries, index], reasoning: Readers can use the organized reports without adopting the inherited grammar as a final analysis.}
+sequence:
+  - {anchors: [preface, source-silence, morphology], nodes: [purpose, marks, frame], function: Explain source selection, encoding and the limits of the initial morphological orientation.}
+  - {anchors: [entries, index], nodes: [access], function: Supply two routes into source-attributed paradigms; the index is a change in access key rather than a terminal theorem.}
+opening: {anchors: [preface], nodes: [purpose]}
+ending: {anchors: [index], nodes: [access]}
+opening_to_ending: The methodological preface promises access to reported stems; the back index delivers access from a form that is not the main lemma.

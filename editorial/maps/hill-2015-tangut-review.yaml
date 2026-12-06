@@ -1,0 +1,33 @@
+version: 1
+source:
+  id: hill-2015-tangut-review
+  title: The Contribution of Tangut to Trans-Himalayan Comparative Linguistics
+  authors: Nathan W. Hill
+  genre: Review article
+  venue: Archiv Orientální 83(1) (2015), 187–200
+  edition: Local paginated journal PDF
+  locator: pages
+  sha256: 97e45e31542e20f3f4704245f20e3172f25497ebdf19f9359b3e67dd0b0934c8
+review: {method: Review architecture and selected comparative and apparatus readings, reviewer: Copilot, state: candidate for author review}
+anchors:
+  appreciation: {pages: [187, 188], cue: attribution of named sound laws and strength of first-hand philology}
+  pronoun: {pages: [189, 189], cue: Tangut pronoun does not match the outcome predicted by apparent cognacy}
+  vowel: {pages: [189, 190], cue: different environments preserve a distinction in Tangut and Burmese}
+  added-comparisons: {pages: [190, 195], cue: add comparanda and make selected alternative histories visible}
+  verifiability: {pages: [197, 197], cue: fieldwork citation without a route to the underlying material}
+  close: {pages: [197, 200], cue: judgment of the contribution followed by a Chinese index}
+nodes:
+  strengths: {kind: claim, status: argued, attribution: Hill assessing Jacques, anchors: [appreciation, pronoun], statement: Tangut historical phonology can rule out seemingly obvious cognates and improve broader comparative work.}
+  contrast: {kind: evidence, status: observed, attribution: Hill extending Jacques, anchors: [vowel], statement: Tangut and Burmese retain evidence of separate vowel outcomes in specified environments.}
+  subgroup: {kind: claim, status: argued, attribution: Hill responding to Handel, anchors: [vowel, added-comparisons], statement: A claimed universal non-Chinese merger fails as stated; that finding is separate from the support for particular alternative subgroups.}
+  judgment: {kind: claim, status: argued, attribution: Hill, anchors: [appreciation, verifiability, close], statement: Specific access and presentation defects do not cancel the comparative contribution; a missing Chinese access route can partly be repaired by the review itself.}
+steps:
+  - {id: use-a-review-to-extend-a-diagnostic, premises: [strengths, contrast], target: subgroup, relation: supports, reading: explicit, anchors: [pronoun, vowel, added-comparisons], reasoning: Use the reviewed work’s results as evidence, then show what independent Burmese comparisons add without requiring identical outcomes.}
+  - {id: repair-reference-gap-in-review, premises: [strengths], target: judgment, relation: motivates, reading: reviewer_inference, anchors: [verifiability, close], reasoning: Retain credit for the scholarship while giving readers a concrete route to the previously unindexed comparisons.}
+sequence:
+  - {anchors: [appreciation, pronoun], nodes: [strengths], function: Explain why the book matters and demonstrate its method on a deceptive similarity.}
+  - {anchors: [vowel, added-comparisons], nodes: [contrast, subgroup], function: Extend selected comparisons, challenge a subgrouping diagnostic and try additional analyses.}
+  - {anchors: [verifiability, close], nodes: [judgment], function: Separate problems of verifiability and use from the general assessment; supply an index in the review’s own back matter.}
+opening: {anchors: [appreciation], nodes: [strengths]}
+ending: {anchors: [close], nodes: [judgment]}
+opening_to_ending: High evaluation of the methods survives specific criticisms; the index gives the reader a repair rather than only identifying a defect.

@@ -32,7 +32,62 @@ functions:
   use-two-orders-for-two-tasks: Present how a reconstruction is reached separately from the forward sequence it predicts.
   qualify-inside-the-transition: State the limit of the mechanism while the prose carries its useful result into the next stage.
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
+  converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: repair-the-missing-lookup-route
+    work: hill-2015-tangut-review
+    passage: close
+    functions: [design-evidence-display, credit-and-redirect]
+    move: Follow an apparatus criticism with a cross-index, distinguishing the reviewer's additional comparisons from the book's own examples.
+    preserve: A lookup repair does not imply that the original contribution fails or that the additional comparisons belong to its author.
+  - id: check-whether-the-source-marks-it
+    work: hill-2010-verb-stem-lexicon
+    passage: source-silence
+    functions: [audit-evidence-provenance, test-evidential-sufficiency]
+    move: Contrast a source that can indicate the absence of a feature with a source whose convention is never to indicate it.
+    preserve: An unmarked form is negative evidence only where the witness would normally record the positive feature.
+  - id: order-only-what-participation-decides
+    work: hill-2019-historical-phonology-burmese
+    passage: ordered-local
+    functions: [expose-partial-order, qualify-at-point-of-use]
+    move: Reprise a set of changes and distinguish participation, nonparticipation and undecidability for the same related witnesses.
+    preserve: Do not promote an approximate ordering to a dated sequence or force unknown into a negative result.
+  - id: show-how-to-use-the-system
+    work: hill-2019-historical-phonology-chinese
+    passage: workshop
+    functions: [design-for-two-readings, introduce-evidence-in-use]
+    move: After laying out a system, reorder it as a reader's procedure and work an example where another evidence source must decide.
+    preserve: An explicit procedure may still stop with alternatives when a diagnostic is absent or disputed.
+  - id: name-the-missing-discriminator
+    work: hill-2019-historical-phonology-trans-himalayan
+    passage: missing-diagnostic
+    functions: [test-evidential-sufficiency, qualify-at-point-of-use]
+    move: Identify what the unavailable witness would preserve that the extant comparison cannot distinguish.
+    preserve: A missing discriminator is not an observed counterexample.
+  - id: make-alternative-branches-converge
+    work: hill-2022-honorifics
+    passage: bridge
+    functions: [converge-without-resolving, qualify-at-point-of-use]
+    move: Use paired conditionals for two origins of the nasal prefix, then state the reanalysis each permits.
+    preserve: A common downstream step does not establish the upstream origin of the prefix.
+  - id: change-evidence-after-a-local-close
+    work: hill-2023-causative-allomorph
+    passage: inscription
+    functions: [turn-result-into-next-question, qualify-at-point-of-use]
+    move: Conclude the paradigm argument locally before asking what dated textual evidence independently permits.
+    preserve: Compatibility with dates is not confirmation of the inferred analogy.
+  - id: conditionalize-competing-graphic-readings
+    work: hill-2015-chinese-transcription
+    passage: chu-return
+    functions: [qualify-at-point-of-use, revisit-opening-anomaly]
+    move: Return to a single graph and vary the historical reader's analysis in parallel conditional clauses.
+    preserve: A graphic subcomponent need not have been productive or recognized at the time.
+  - id: diagnose-symbol-friction-from-own-examples
+    work: hill-2023-transcription
+    passage: book-comparisons
+    functions: [introduce-evidence-in-use, make-paragraph-hinge]
+    move: Announce two mappings before the examples and carry each direction into the explanation after the display.
+    preserve: Cumulative reading friction is not evidence that readers misidentify phonetic categories.
   - id: incompatible-effects
     work: hill-2016-stop-coda
     step: voicing

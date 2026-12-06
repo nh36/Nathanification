@@ -116,7 +116,7 @@ hill-2019-historical-phonology:
   published_edition: https://doi.org/10.1017/9781316550939
   source_state: usable
   map: hill-2019-historical-phonology
-  note: Book-level map and separate chapter 1 map pin the same published Cambridge PDF. The three other chapter maps are pending.
+  note: Book map and four internal chapter maps pin the same published Cambridge PDF.
 soas:419741:
   records: ['tcd:222765', 'soas:419741']
   verified: true
@@ -129,14 +129,51 @@ tcd:222777:
   verified: true
   published_edition: https://soas-repository.worktribe.com/output/330251
   source_state: usable
-  note: Published Munich lexicon witness available, introduction and lexicon not yet comprehensively mapped.
+  map: hill-2010-verb-stem-lexicon
+  note: Published Munich lexicon; map and dossier cover reference architecture and sampled entries. Tibetan extraction requires rendered-page checking.
 tcd:267634:
   records: ['tcd:267634', 'soas:419577']
   verified: true
   published_edition: https://soas-repository.worktribe.com/output/419577
   source_state: usable
   map: hill-2023-causative-allomorph
-  note: Local Histories of Tibet offprint starts the chapter at printed p. 109, discussion ends at 112 and references are on 113; profiles cite 106–114.
+  note: Local Histories of Tibet typeset witness starts the chapter at printed p. 109, discussion ends at 112 and references are on 113; profiles cite 106–114. Volume front matter retains production placeholders.
+tcd:267635:
+  records: ['tcd:267635', 'soas:419553']
+  verified: true
+  title: Two Notes on Tibetan √reg ‘shave’
+  source_state: usable scan
+  note: Chapter title and Hill byline checked on the Guruparampara offprint.
+tcd:226851:
+  records: ['tcd:226851', 'soas:420971']
+  verified: true
+  source_state: usable
+  note: Chapter title and Hill byline checked in Nepalica-Tibetica, volume 1.
+tcd:233255:
+  records: ['tcd:233255', 'soas:380534']
+  verified: true
+  published_edition: https://doi.org/10.1515/9783110558142-007
+  source_state: usable
+tcd:267636:
+  records: ['tcd:267636', 'soas:595563']
+  verified: true
+  source_state: usable
+  note: Local filename says 2023; printed Festschrift for Dieter Schuh says 2022, chapter pp. 313–333.
+tcd:267670:
+  records: ['tcd:267670', 'soas:420474']
+  verified: true
+  authors: Nathan W. Hill
+  genre: review article
+  source_state: usable
+  map: hill-2015-tangut-review
+  note: One locally authenticated review article named as such in Archiv Orientální 83(1), 187–200 (2015).
+tcd:267671:
+  records: ['tcd:267671', 'soas:329649']
+  verified: true
+  authors: Nathan W. Hill
+  genre: review
+  source_state: usable
+  note: One review by Hill of the Turin and Zeisler edited volume; local European Bulletin of Himalayan Research 39 offprint begins on p. 200.
 medieval-tibeto-burman-iv:
   records: ['tcd:262236', 'soas:330082']
   verified: true
