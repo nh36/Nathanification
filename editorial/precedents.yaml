@@ -1249,3 +1249,9 @@ precedents:
     functions: [compare-reconstructions, turn-result-into-next-question]
     move: Open the next section with the obligation created by moving one set into a category already occupied in the older account, then test a separate prediction for the displaced set.
     preserve: A better analysis of the first set does not settle the new assignments.
+  - id: local-checks-do-not-add-up-to-a-benchmark
+    work: wu-et-al-2020-calc-state-of-the-art
+    step: recover-a-pattern-without-declaring-a-benchmark
+    functions: [test-evidential-sufficiency, limit-conclusion]
+    move: After a worked recovery, distinguish checks of individual stages, agreement with a familiar classification, and the matched comparison still needed for a workflow-level performance claim.
+    preserve: An input omitted from the example cannot count as a failed recovery; neither partial agreement nor a reproducible workflow supplies an end-to-end accuracy estimate.

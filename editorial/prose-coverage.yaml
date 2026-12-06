@@ -1,12 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
-next:
-  map: wu-et-al-2020-calc-state-of-the-art
-  witness: corpus/07 final published/Wu 2020 CALC state of the art.pdf
-  sha256: 54c16f666bd15ab91ddbb8e7eb8b6b825e078d3e75ff602ccad571aa8ea566a8
-  locus: Article 2, printed pp. 1–14.
-  remaining: Read the staged human/computer decisions and evidential scope of the concluding workflow; audit all v2 records after this unit.
+next: null
 records:
+  wu-et-al-2020-calc-state-of-the-art:
+    status: substantially complete
+    reading: dossiers/wu-et-al-2020-calc-state-of-the-art-prose.md
+    sha256: 54c16f666bd15ab91ddbb8e7eb8b6b825e078d3e75ff602ccad571aa8ea566a8
   list-hill-foster-2019-rhyme-judgments:
     status: substantially complete
     reading: dossiers/list-hill-foster-2019-rhyme-judgments-prose.md

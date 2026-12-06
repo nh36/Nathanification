@@ -1,6 +1,6 @@
 # Computer-Assisted Language Comparison: State of the Art
 
-[Argument map](../maps/wu-et-al-2020-calc-state-of-the-art.yaml) · [Burmish annotation reading](hill-list-2017-burmish-annotation.md)
+[Argument map](../maps/wu-et-al-2020-calc-state-of-the-art.yaml) · [Version 2 reading](wu-et-al-2020-calc-state-of-the-art-prose.md) · [Burmish annotation reading](hill-list-2017-burmish-annotation.md)
 
 **Edition and attribution.** Mei-Shin Wu, Nathanael E. Schweikhard, Timotheus A. Bodt, Nathan W. Hill and Johann-Mattis List, *Journal of Open Humanities Data* 6 (2020), article 2, 1–14, [DOI](https://doi.org/10.5334/johd.12) (`tcd:222764`, also `soas:419756`). The local `corpus/07 final published/Wu 2020 CALC state of the art.pdf` prints this citation and the 22 May publication date on p. 14; the extraneous “W” in the institutional title is not present. SHA-256 `54c16f666bd15ab91ddbb8e7eb8b6b825e078d3e75ff602ccad571aa8ea566a8`. Font warnings and mangled glyphs in some extracted figures require the rendered display. The p. 12 contribution statement distinguishes initiation, drafting the workflow, implementation, testing and writing; no sentence or argument here is assigned to one author.
 
