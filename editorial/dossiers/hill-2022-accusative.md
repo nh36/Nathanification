@@ -1,6 +1,6 @@
 # Accusative alignment in the Old Tibetan switch reference system
 
-[Map and edition pin](../maps/hill-2022-accusative.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2022-accusative.yaml) · [Version 2 reading](hill-2022-accusative-prose.md) · [Precedents](../precedents.yaml)
 
 Nathan W. Hill, *Linguistics of the Tibeto-Burman Area* 45(2) (2022), 300–311, DOI `10.1075/ltba.22007.hil`. Read the offprint with a separate publisher cover, `corpus/06 work published/2022 ar Tibetan subjecthood/Hill 2022 accusative.pdf`, SHA-256 `dae9b0db51987df0982f14be5ae7bdbc88d1f7f0ad84c7a9fecb9287d6987f8f`. Use the printed folios rather than PDF ordinals or the differently hashed coverless copy. Tibetan and gloss columns are more reliable on the page than in linear extraction. The primary text is Version I (D + A) of de Jong's edition; n. 3 supplies the two shelfmarks.
 

@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2022-accusative
-  witness: corpus/06 work published/2022 ar Tibetan subjecthood/Hill 2022 accusative.pdf
-  sha256: dae9b0db51987df0982f14be5ae7bdbc88d1f7f0ad84c7a9fecb9287d6987f8f
-  locus: Printed pp. 300–311.
-  remaining: Follow the separation of case marking and syntactic subjecthood, and test the strength and limits of the individual passage diagnostics.
+  map: hill-2022-ersuic
+  witness: corpus/07 final published/Hill ar 2022 Two notes on Proto-Ersuic.pdf
+  sha256: 8a9a1d2f3da6913db753deea30d78a9cfdf41d2186181e0c27919c5424e97c30
+  locus: Printed pp. 105–114.
+  remaining: Read how different correspondence sets constrain the classification and relative order, and compare the two notes' evidential burdens.
 records:
+  hill-2022-accusative:
+    status: substantially complete
+    reading: dossiers/hill-2022-accusative-prose.md
+    sha256: dae9b0db51987df0982f14be5ae7bdbc88d1f7f0ad84c7a9fecb9287d6987f8f
   hill-2021-trans-himalayan-scholarship:
     status: substantially complete
     reading: dossiers/hill-2021-trans-himalayan-scholarship-prose.md
