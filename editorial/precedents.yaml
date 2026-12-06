@@ -36,6 +36,30 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: separate-the-source-of-an-attested-output-from-a-donor-branch
+    work: hill-2026-tiger
+    step: separate-the-source-of-an-attested-output-from-a-donor-branch
+    functions: [compare-reconstructions, limit-conclusion]
+    move: Give the provenance of the recorded outcome and the inferred donor separately when they depend on distinct dialect developments.
+    preserve: A possible donor form establishes compatibility under an account, not the historical occurrence or date of borrowing.
+  - id: change-the-review-order-without-changing-the-model
+    work: barnett-et-al-2021-newspaper-ner
+    step: change-the-review-order-without-changing-the-model
+    functions: [design-evidence-display, separate-grammar-from-annotation]
+    move: Put recurrent terms side by side to allow a consistency check that sequence order makes hard.
+    preserve: Changing the inspection interface does not establish model improvement or cross-corpus performance.
+  - id: use-a-boundary-case-to-connect-editorial-groups
+    work: solonin-hill-2014-tangut-issue
+    step: use-a-boundary-case-to-connect-editorial-groups
+    functions: [make-paragraph-hinge, design-for-two-readings]
+    move: Place a case interpreted first as a text and then as evidence of institutional practice near the transition between the groups.
+    preserve: Interpret the effect of order separately from any claim about the editors' intentions or the authorship of individual studies.
+  - id: score-availability-before-predictive-fit
+    work: bodt-hill-list-2018-kho-bwa
+    step: score-availability-before-predictive-fit
+    functions: [allocate-evidential-weight, test-evidential-sufficiency]
+    move: Specify whether a future observation creates an opportunity to compare before asking how well it fits.
+    preserve: Missingness and semantic shift are not segment prediction errors; a benchmark on known forms does not observe prospective field returns.
   - id: distinguish-editorial-dependencies-from-shared-evaluation
     work: hill-jiang-2016-nlp-issue
     step: distinguish-editorial-dependencies-from-shared-evaluation

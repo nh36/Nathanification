@@ -910,6 +910,34 @@ reviews:
       standard: 1
       sha256: 679194ad1d77d785ba1df3f887262930877c7484858f6627a6301379eb41fe0a
       judgment: Sequence continuity, translation credit, historical frame, lyric syntax and anthology apparatus assessed against the bilingual publication.
+  hill-2026-tiger:
+    dimensions: *all
+    reading: dossiers/hill-2026-tiger.md
+    completion:
+      standard: 1
+      sha256: 10d3db59ba6f7081412c72f9aa21a7ad847ce644400e0bae5b6e0fab31fdd748
+      judgment: Official witness, phonetic and dialect tests, inferential displays, eastern donor and local confidence assessed.
+  barnett-et-al-2021-newspaper-ner:
+    dimensions: *all
+    reading: dossiers/barnett-et-al-2021-newspaper-ner.md
+    completion:
+      standard: 1
+      sha256: 6bde4adce198db6a35512b1297ab3775757577daeab77064aea13bec573daa0f
+      judgment: Both posted witnesses, visual progression, correction logic, reported metric and unfinished scope assessed.
+  solonin-hill-2014-tangut-issue:
+    dimensions: *all
+    reading: dossiers/solonin-hill-2014-tangut-issue.md
+    completion:
+      standard: 1
+      sha256: ace9f907ed1a6a6a81dd312b5a8ce17acb8118f833ff47e3707e68aecce87030
+      judgment: Official issue order, joint attribution and all thematic contributions assessed using production witnesses; typeset collation remains separate.
+  bodt-hill-list-2018-kho-bwa:
+    dimensions: *all
+    reading: dossiers/bodt-hill-list-2018-kho-bwa.md
+    completion:
+      standard: 1
+      sha256: 5da008f7ab9b7cc4f32c8d086199b9524074be7672b5442207075d1ab1609436
+      judgment: Protocol identity, prediction displays, evidence and eligibility, outcome grammar and internal calibration assessed.
   hill-jiang-2016-nlp-issue:
     dimensions: *all
     reading: dossiers/hill-jiang-2016-nlp-issue.md

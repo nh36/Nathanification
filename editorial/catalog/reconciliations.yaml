@@ -1,4 +1,14 @@
 # A work gets a stable ID. Each institutional record is assigned once.
+soas:362531:
+  records: ['soas:362531']
+  verified: true
+  title: Prediction experiment for missing words in Western Kho-Bwa language data
+  authors: Timotheus A. Bodt, Nathan W. Hill and Johann-Mattis List
+  genre: registered research protocol
+  published_edition: https://osf.io/evcbp/
+  source_state: usable co-author-hosted registration PDF
+  map: bodt-hill-list-2018-kho-bwa
+  note: PDF credits Bodt, Hill and List in that order, dates the protocol October 2018 and identifies the OSF registration. Not a results article.
 soas:335538:
   records: ['soas:335538']
   excluded: true
@@ -28,8 +38,9 @@ soas:420636:
   authors: Kirill J. Solonin and Nathan W. Hill (guest co-editors)
   genre: edited issue
   published_edition: https://www.harrassowitz-verlag.de/titel_975.ahtml
-  source_state: publisher identity verified; collate local constituent PDFs against issued contents
-  note: Harrassowitz lists the issue as 2014 and credits both co-editors. The 2015 local folder label does not establish a separate edition.
+  source_state: official contents plus complete thematic production set; typeset collation outstanding
+  map: solonin-hill-2014-tangut-issue
+  note: Harrassowitz lists the issue as 2014 and credits both co-editors. All fifteen thematic contributions match the publisher contents. Regular reviews and editor's note are outside the assembled thematic section.
 soas:420438:
   records: ['soas:420438']
   verified: true
@@ -117,7 +128,6 @@ soas:420243:
   authors: Nathan W. Hill and Di Jiang
   genre: editorial introduction
   source_state: usable
-  map: miles-miyake-hill-2018-pyu-imaging
   map: hill-jiang-2016-nlp-introduction
   note: Signed journal PDF, Himalayan Linguistics 15(1), 1–11. Keep the introduction distinct from the whole issue.
 tcd:226847:
@@ -137,22 +147,24 @@ tcd:284312:
   genre: book chapter
   published_edition: https://hdl.handle.net/2262/112368
   source_state: usable
-  map: list-et-al-2022-sigtyp
   map: hill-2025-root-a
   note: Signed typeset chapter matches the Academia Sinica 2025 volume and pp. 185–202.
 tcd:289218:
   records: ['tcd:289218', 'soas:952180']
+  verified: true
   title: Words for ‘Tiger’ in Chinese, Tibetan and Japanese
   authors: Nathan W. Hill
-  source_state: production files
-  note: Both profiles identify the Hazod Festschrift (SOAS gives pp. 179–183). Local folder contains manuscript and template PDF; seek a paginated published witness before edition verification.
+  genre: book chapter
+  published_edition: https://epub.oeaw.ac.at/0xc1aa5572_0x00417081.pdf
+  source_state: usable publisher offprint
+  map: hill-2026-tiger
+  note: Publisher offprint confirms Hill's byline and the Hazod Festschrift, 179–183. Local manuscript and template PDF are separate witnesses.
 tcd:222748:
   records: ['tcd:222748', 'soas:420138']
   verified: true
   authors: Nathan W. Hill
   genre: encyclopedia entry
   source_state: usable
-  map: list-et-al-2017-vowel-purity
   map: hill-2017-walter-simon
   note: Signed Brill author's offprint, Encyclopedia of Chinese Language and Linguistics 4 (2017), pp. 100–102.
 tcd:223013:
@@ -162,7 +174,6 @@ tcd:223013:
   authors: Nathan W. Hill
   genre: book chapter
   source_state: usable
-  map: baley-hill-caldwell-2023-buddhist-transcriptions
   map: hill-2012-medieval-introduction
   note: Both records describe Brill 2012, pp. 1–4. The assembled local production text bears Hill's byline; publisher-version collation remains outstanding.
 tcd:267672:
@@ -493,11 +504,14 @@ hill-review-sommerschuh:
   note: Indo-Iranian Journal 53(3), 251–264, establishes one work across conflicting profile genres.
 tibetan-mongolian-ner:
   records: ['tcd:289214', 'tcd:289215']
+  verified: true
   authors: R. J. Barnett, Christian Faggionato, Marieke Meelen, Sargai Yunshaab, Tsering Samdrup, Nathan W. Hill and Hildegard Diemberger
   title: Named Entity Recognition (NER) for Tibetan and Mongolian Newspapers
-  genre: preprint
-  source_state: publication unverified
-  note: Two OSF preprint witnesses. Keep both; no version of record established.
+  genre: posted research poster
+  published_edition: https://doi.org/10.33774/coe-2021-xhw9l-v2
+  source_state: both posted PDFs verified; no journal publication established
+  map: barnett-et-al-2021-newspaper-ner
+  note: Two registered Cambridge Open Engage versions of a one-leaf research poster. Identity verified at the posted genre, not as a peer-reviewed article.
 transcription-elpis:
   records: ['tcd:226846', 'soas:419675']
   authors: Oliver Adams, Benjamin Galliot, Guillaume Wisniewski, Nicholas Lambourne, Ben Foley, Rahasya Sanders-Dwyer, Janet Wiles, Alexis Michaud, Séverine Guillaume, Laurent Besacier, Christopher Cox, Katya Aplonova, Guillaume Jacques and Nathan W. Hill

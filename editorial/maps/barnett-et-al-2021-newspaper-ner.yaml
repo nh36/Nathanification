@@ -1,0 +1,27 @@
+version: 1
+source:
+  id: barnett-et-al-2021-newspaper-ner
+  title: NER for Tibetan and Mongolian Newspapers
+  authors: Robert Barnett, Christian Faggionato, Marieke Meelen, Sargai Yunshaab, Tsering Samdrup, Nathan Hill and Hildegard Diemberger
+  genre: Posted research poster
+  venue: Cambridge Open Engage, 2021
+  edition: "Revision 2 PDF, DOI 10.33774/coe-2021-xhw9l-v2; one A0 leaf"
+  locator: pages
+  sha256: 6bde4adce198db6a35512b1297ab3775757577daeab77064aea13bec573daa0f
+review: {method: Compare both complete poster leaves and read the panels with their diagrams and qualifications, reviewer: Copilot, state: candidate for author review}
+anchors:
+  survey: {pages: [1, 1], cue: "Top and stage 1: two challenges and unequal resources"}
+  tests: {pages: [1, 1], cue: "Stage 2: Classical Tibetan segmentation errors, tagset and examples"}
+  results: {pages: [1, 1], cue: "Stage 3: offline correction, results, future tasks and references"}
+nodes:
+  unequal: {kind: claim, status: argued, attribution: Barnett and colleagues, anchors: [survey, tests], statement: Similar research needs across the two newspaper languages do not imply equivalent resources or experiments.}
+  workflow: {kind: claim, status: argued, attribution: Barnett and colleagues, anchors: [tests, results], statement: Character-based Tibetan annotation bypasses obligatory early segmentation but needs independent checking for annotation consistency.}
+  limits: {kind: claim, status: argued, attribution: Dossier reading, anchors: [results], statement: Neither the Tibetan model score nor a dataset deposit establishes transfer to other scripts, historical newspapers or untagged classes.}
+steps:
+  - {id: change-the-review-order-without-changing-the-model, premises: [workflow], target: limits, relation: supports, reading: reviewer_inference, anchors: [results], reasoning: Grouping repeat terms exposes consistency problems in the annotation, a separate test from reporting the model score.}
+sequence:
+  - {anchors: [survey], nodes: [unequal], function: State shared newspaper research needs and survey resources separately.}
+  - {anchors: [tests, results], nodes: [workflow, limits], function: Show Tibetan diagnostics, then separate what was built, what was measured and what remains.}
+opening: {anchors: [survey], nodes: [unequal]}
+ending: {anchors: [results], nodes: [limits]}
+opening_to_ending: Two parallel resource questions end in intentionally asymmetric results and next tasks.

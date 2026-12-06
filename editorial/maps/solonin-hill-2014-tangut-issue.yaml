@@ -1,0 +1,29 @@
+version: 1
+source:
+  id: solonin-hill-2014-tangut-issue
+  title: Central Asiatic Journal 57(1–2), Special Tangut Edition
+  authors: Kirill J. Solonin and Nathan W. Hill (guest co-editors); separately signed contributions
+  genre: Edited journal issue
+  venue: Central Asiatic Journal 57(1–2), nominal year 2014
+  edition: Publisher contents with the fifteen local production manuscripts assembled in issued order; locators are composite PDF leaves
+  locator: pages
+  sha256: ace9f907ed1a6a6a81dd312b5a8ce17acb8118f833ff47e3707e68aecce87030
+review: {method: Match all thematic contributions to issued sequence and examine changes of scale and evidence, reviewer: Copilot, state: candidate for author review}
+anchors:
+  apparatus: {pages: [1, 4], cue: publisher contents and separate reviews section}
+  memorial: {pages: [5, 14], cue: Popova's opening biography of Kychanov}
+  grammar: {pages: [15, 51], cue: verb phrase description, modal contrast and grammaticalization}
+  texts: {pages: [52, 123], cue: object description, tract and contracts, textual parallels, ballad and military code}
+  history: {pages: [124, 176], cue: Buddhist institutions, religious transmission, historical biography and administrative records}
+nodes:
+  architecture: {kind: claim, status: argued, attribution: Dossier reading of contents, anchors: [apparatus, memorial, grammar, texts, history], statement: The thematic sequence moves from a scholarly inheritance through the analysis of forms and documents to historically situated uses of the evidence.}
+  bridge: {kind: evidence, status: observed, attribution: Separately signed contributors, anchors: [grammar, texts, history], statement: Evidence used in one part recurs in different roles, and a military text marks the boundary between textual analysis and institutional history.}
+steps:
+  - {id: use-a-boundary-case-to-connect-editorial-groups, premises: [bridge], target: architecture, relation: supports, reading: reviewer_inference, anchors: [texts, history], reasoning: An object that demands both dating and institutional interpretation can bridge the purposes of two adjacent groups without abolishing their distinction.}
+sequence:
+  - {anchors: [apparatus, memorial, grammar], nodes: [architecture], function: Establish the commemorative setting and begin with grammatical analyses.}
+  - {anchors: [texts], nodes: [bridge], function: Move from physical witnesses and relations across languages to textual genre and function.}
+  - {anchors: [history], nodes: [architecture, bridge], function: End the special section by using documents to study institutions, debates and historical conditions.}
+opening: {anchors: [memorial], nodes: [architecture]}
+ending: {anchors: [history], nodes: [bridge]}
+opening_to_ending: The collection opens by situating a scholar and ends by using the kinds of evidence his field preserved to investigate frontier administration.

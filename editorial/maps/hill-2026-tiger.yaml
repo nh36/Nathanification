@@ -1,0 +1,29 @@
+version: 1
+source:
+  id: hill-2026-tiger
+  title: Words for ‘Tiger’ in Chinese, Tibetan and Japanese
+  authors: Nathan Hill
+  genre: Festschrift chapter
+  venue: "Recent Research on Tibet, Austrian Academy of Sciences Press (2026), 179–183"
+  edition: "Publisher offprint: https://epub.oeaw.ac.at/0xc1aa5572_0x00417081.pdf"
+  locator: pages
+  sha256: 10d3db59ba6f7081412c72f9aa21a7ad847ce644400e0bae5b6e0fab31fdd748
+review: {method: Read the signed publisher offprint and separate reconstruction from contact inference, reviewer: Copilot, state: candidate for author review}
+anchors:
+  problem: {pages: [179, 179], cue: ecology, early attestations and Vovin's dental-to-velar problem}
+  series: {pages: [180, 181], cue: common rhotic type, apparent exception and reconstructions in parallel}
+  dialects: {pages: [181, 182], cue: Shang and Han comparison through dialect forms and lateral and uvular adjustments}
+  donation: {pages: [182, 182], cue: unrecorded eastern output, western attestation and the qualified borrowing proposal}
+nodes:
+  constraints: {kind: evidence, status: reported, attribution: Hill and cited sources, anchors: [problem, series, dialects], statement: The proposed comparison must account for unlike initials and preserve the connections visible in the Chinese character series and dialect material.}
+  reconstruction: {kind: claim, status: argued, attribution: Hill, anchors: [series, dialects], statement: A revised preinitial and resonant history can accommodate both the character series and the dialect forms.}
+  contact: {kind: claim, status: conditional, attribution: Hill, anchors: [problem, donation], statement: The inferred eastern output supplies a possible intermediary between a Southeast Asian velar initial and Tibetan and Japanese dental initials.}
+steps:
+  - {id: separate-the-source-of-an-attested-output-from-a-donor-branch, premises: [constraints, reconstruction], target: contact, relation: supports, reading: explicit, anchors: [dialects, donation], reasoning: Use the attested western reflex and an independently motivated eastern development for different jobs without presenting the latter as observed.}
+sequence:
+  - {anchors: [problem], nodes: [constraints], function: Use ecological and attestation context to pose a contact question and identify its sound problem.}
+  - {anchors: [series, dialects], nodes: [constraints, reconstruction], function: Reconstruct the Chinese input by confronting two different representations of the evidence.}
+  - {anchors: [donation], nodes: [contact], function: Return to the other languages with an eastern output and leave the Tibetan prefix speculative.}
+opening: {anchors: [problem], nodes: [constraints]}
+ending: {anchors: [donation], nodes: [contact]}
+opening_to_ending: What first looked unlike in the observed languages is compatible under one proposed transmission route, not converted into a directly attested chain.
