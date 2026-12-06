@@ -1,6 +1,6 @@
 # Hill’s review of Sam van Schaik, *Tibet: A History*
 
-[Argument map](../maps/hill-review-van-schaik.yaml) · [Register](../catalog/coverage.tsv) (`tcd:226855`; `soas:330128`)
+[Argument map](../maps/hill-review-van-schaik.yaml) · [Version 2 prose reading](hill-review-van-schaik-prose.md) · [Register](../catalog/coverage.tsv) (`tcd:226855`; `soas:330128`)
 
 **Citation and witness.** Nathan Hill. 2012. Review of Sam van Schaik, *Tibet: A History* (Yale University Press, 2011). *Bulletin of the School of Oriental and African Studies* 75(1): 190–192. [DOI](https://doi.org/10.1017/S0041977X11001108). Read the three printed pages in `corpus/07 final published/Hill rv 2012 van Schaik_review.pdf`, SHA-256 `251f07f66af8a1adf6a19946ca28ce973ac4839801020b65222ac3f17540ef6c`. The journal title block follows Peter Jackson’s signature at the foot of 190; Hill signs before the Xinru Liu review on 192. The text is legible in the layout extract. The separate corrections file and working versions are not this witness and are not collated here. Unqualified page references below are to the review; book pages are identified as such.
 

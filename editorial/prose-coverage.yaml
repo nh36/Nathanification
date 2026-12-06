@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-review-van-schaik
-  witness: corpus/07 final published/Hill rv 2012 van Schaik_review.pdf
-  sha256: 251f07f66af8a1adf6a19946ca28ce973ac4839801020b65222ac3f17540ef6c
-  locus: Journal excerpt, printed pp. 190–192 (signed review only).
-  remaining: Read the distinct burdens on a readable synthesis, a popular traditional story and a precise historical attribution; align the local correction list only where verifiable.
+  map: hill-review-huber
+  witness: corpus/07 final published/Hill rv 2015 Huber review.pdf
+  sha256: eda7e679b7c4ddd8ec4827209cb32b4f5d9a56107ae3f32ccd6e8c85a0083ed4
+  locus: Journal copy with cover, printed pp. 366–368 (signed review only).
+  remaining: Assess the work of the organizing question, transitions across contributors and different warrants for migration; compare the named local draft to print.
 records:
+  hill-review-van-schaik:
+    status: substantially complete
+    reading: dossiers/hill-review-van-schaik-prose.md
+    sha256: 251f07f66af8a1adf6a19946ca28ce973ac4839801020b65222ac3f17540ef6c
   hill-review-walter:
     status: substantially complete
     reading: dossiers/hill-review-walter-prose.md

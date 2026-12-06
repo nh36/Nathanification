@@ -1081,6 +1081,12 @@ precedents:
     functions: [test-collateral-predictions, compare-reconstructions]
     move: After establishing a parallel paradigm, ask what an account predicts for an independently motivated form.
     preserve: Some rival implementations can also accommodate the form (n. 2); the independent Tibetan test and potentially supportive Kurtöp timing carry different burdens.
+  - id: check-which-account-the-body-privileges
+    work: hill-review-van-schaik
+    passage: tradition
+    functions: [audit-evidence-provenance, qualify-at-point-of-use]
+    move: Compare the account readers meet in the narrative with the evidential correction found only in the notes; check explicitly for cases where the body already gives the correction.
+    preserve: Narrating a tradition is not necessarily endorsing it, and a note can be an appropriate home for detail that does not alter the main claim.
   - id: test-preferred-rule-against-its-survivors
     work: hill-tibetan-as-os
     passage: transfer
