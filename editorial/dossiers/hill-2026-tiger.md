@@ -1,6 +1,6 @@
 # Words for ‘Tiger’ in Chinese, Tibetan and Japanese
 
-[Map](../maps/hill-2026-tiger.yaml) · [Publisher chapter](https://epub.oeaw.ac.at/0xc1aa5572_0x00417081.pdf) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2026-tiger.yaml) · [Version 2 reading](hill-2026-tiger-prose.md) · [Publisher chapter](https://epub.oeaw.ac.at/0xc1aa5572_0x00417081.pdf) · [Precedents](../precedents.yaml)
 
 The publisher's five-page offprint identifies Nathan Hill and the 2026 Hazod Festschrift, 179–183. It supersedes local manuscript and template witnesses for this reading. The lexical family and proposed route are distinct outcomes; a more plausible phonological path cannot by itself date or document a loan.
 

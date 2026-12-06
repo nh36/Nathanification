@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2026-tiger
-  witness: outputs/reading/tiger/published.pdf
-  sha256: 10d3db59ba6f7081412c72f9aa21a7ad847ce644400e0bae5b6e0fab31fdd748
-  locus: Printed pp. 179–183.
-  remaining: Trace the transition from loan plausibility to phonological intermediaries and separate route from demonstrated history.
+  map: hill-garrett-2017-tibetan-lexicography
+  witness: corpus/07 final published/Hill ar 2017 w Garrett LexicographyOfTibetan.pdf
+  sha256: 29793025288e60793ff36b43bbcd0009761cc61237035bb91c298a07c3e72320
+  locus: Local chapter folios 1–11.
+  remaining: Analyze the progression from dictionary history to usable guidance and the division between shared exposition and individually attributable material.
 records:
+  hill-2026-tiger:
+    status: substantially complete
+    reading: dossiers/hill-2026-tiger-prose.md
+    sha256: 10d3db59ba6f7081412c72f9aa21a7ad847ce644400e0bae5b6e0fab31fdd748
   hill-2026-e-grade-stems:
     status: substantially complete
     reading: dossiers/hill-2026-e-grade-stems-prose.md
