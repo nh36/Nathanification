@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: trans-himalayan-linguistics
-  witness: corpus/07 final published/Hill bk 2014 Transhimalayan.pdf
-  sha256: 3fbd942d4a927f985e27a62522391de768573265c064eddb6fd45a54a6de413a
-  locus: PDF leaves 7–8 and 449–452, the opening chapters, and the closing Tshangla chapter.
-  remaining: Compare contents, chapter transitions and index routes to the signed introduction without attributing contributor prose to the editors.
+  map: simon-hill-2015-evaluative-tibetan
+  witness: corpus/07 final published/Hill ch 2015 with Simon Tibetan.pdf
+  sha256: 927af630a32f958a414e98b6c546a372e12aa54afb70646b5a159a6137c109d1
+  locus: Printed pp. 381–388 plus selected handbook references.
+  remaining: Read how the handbook chapter distinguishes evaluative structure from mere form recurrence, with appropriate limits on joint authorship.
 records:
+  trans-himalayan-linguistics:
+    status: substantially complete
+    reading: dossiers/trans-himalayan-linguistics-prose.md
+    sha256: 3fbd942d4a927f985e27a62522391de768573265c064eddb6fd45a54a6de413a
   owen-smith-hill-2014-introduction:
     status: substantially complete
     reading: dossiers/owen-smith-hill-2014-introduction-prose.md
