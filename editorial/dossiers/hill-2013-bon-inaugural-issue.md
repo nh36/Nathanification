@@ -1,6 +1,6 @@
 # Journal of the International Association for Bon Research, inaugural issue
 
-[Map](../maps/hill-2013-bon-inaugural-issue.yaml) · [Full issue at Digital Himalaya](https://www.digitalhimalaya.com/collections/journals/jiabr/index.php?selection=1) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2013-bon-inaugural-issue.yaml) · [Version 2 reading](hill-2013-bon-inaugural-issue-prose.md) · [Full issue at Digital Himalaya](https://www.digitalhimalaya.com/collections/journals/jiabr/index.php?selection=1) · [Precedents](../precedents.yaml)
 
 The December 2013 issue's colophon names Nathan W. Hill as issue editor. J.F. Marc des Jardins is chief editor and signs the opening address; neither its first-person statements nor those of the separately signed contributors are Hill's prose. The Digital Himalaya PDF contains 340 leaves; use the printed folios. The contents gives 219 for the second Cantwell–Mayer article, but its actual opening is 319, after Aldenderfer and before the field notes. The issue's title pages, editorial credits and final printed p. 343 identify the complete witness.
 

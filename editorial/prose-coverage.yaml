@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2013-bon-inaugural-issue
-  witness: outputs/reading/bon/jiabr-2013.pdf
-  sha256: 2daa2a35ea5e996405776092ebfa2a9386dda212d40a6c61fff982b27de0d02f
-  locus: Printed pp. 1–343 in the complete archived issue.
-  remaining: Analyze editorial framing and the progression among contributor sections, keeping editorial architecture and signed prose apart.
+  map: hill-2013-burmish-affricates
+  witness: corpus/07 final published/Hill ar 2013 Burmish c.pdf
+  sha256: 4ce6e98179e42ee8d2cf1218d4e0f8a99e13805ed63ce85eeb83bf74f53bfbf9
+  locus: Offprint opening through printed p. 345.
+  remaining: Trace the transfer of evidential priority from early attestation to comparative contrasts and the return from the merger to residual problems.
 records:
+  hill-2013-bon-inaugural-issue:
+    status: substantially complete
+    reading: dossiers/hill-2013-bon-inaugural-issue-prose.md
+    sha256: 2daa2a35ea5e996405776092ebfa2a9386dda212d40a6c61fff982b27de0d02f
   hill-2012-tibetan-palatalization:
     status: substantially complete
     reading: dossiers/hill-2012-tibetan-palatalization-prose.md
