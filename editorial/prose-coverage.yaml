@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-review-himalayan-languages
-  witness: corpus/07 final published/Hill rv 2011 Zeisler and Turin Review.pdf
-  sha256: 180a9c0091cc8a4c779d8bf0efff841b6c05f0fbdf83e27b084c173c011220cc
-  locus: Printed pp. 200–206.
-  remaining: Read the transition from comparative prehistory to documentary and analytical judgments; compare the local alternate witness only where useful.
+  map: hill-review-modern-tibetan-literature
+  witness: "corpus/07 final published/Hill rv 2010 Review of Hartley & Schiaffini-Vedani 2008, Modern Tibetan literature & social change.pdf"
+  sha256: c5f60862ecc2bf62ed73359302c4961f3ff7c48852211169737d142b655ed432
+  locus: Printed pp. 185–189 after the Project MUSE cover.
+  remaining: Read the scope of modern literature, the balance of linguistic and literary judgments, and the distinctions among author, editor and contributor voices.
 records:
+  hill-review-himalayan-languages:
+    status: substantially complete
+    reading: dossiers/hill-review-himalayan-languages-prose.md
+    sha256: 180a9c0091cc8a4c779d8bf0efff841b6c05f0fbdf83e27b084c173c011220cc
   hill-review-hackett:
     status: substantially complete
     reading: dossiers/hill-review-hackett-prose.md

@@ -1,6 +1,6 @@
 # Review of *Himalayan Languages and Linguistics*
 
-[Map](../maps/hill-review-himalayan-languages.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-review-himalayan-languages.yaml) · [Version 2 reading](hill-review-himalayan-languages-prose.md) · [Precedents](../precedents.yaml)
 
 The signed *European Bulletin of Himalayan Research* 39 review, pp. 200–206, concerns the volume edited by Mark Turin and Bettina Zeisler. They are not the authors of the review. The review includes its own references and numbered notes.
 
