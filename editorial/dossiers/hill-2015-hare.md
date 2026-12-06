@@ -1,6 +1,6 @@
 # Hare lõ: the touchstone of mirativity
 
-[Map and published witness](../maps/hill-2015-hare.yaml) · [Precedents](../precedents.yaml)
+[Map and published witness](../maps/hill-2015-hare.yaml) · [Version 2 reading](hill-2015-hare-prose.md) · [Precedents](../precedents.yaml)
 
 The pinned SKASE offprint uses folios 24–31 (2015); its volume label differs from the archive listing, so the folios and precise witness identify the reading. The substantive close is on 30. The opening note standardizes inherited gloss conventions only as far as the sources permit; the `MIR` label in a display is not proof of the analysis being tested.
 
