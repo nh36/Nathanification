@@ -13,7 +13,7 @@ anchors:
   witnesses: {pages: [387, 388], cue: Li Xian on the order of transcription and translation}
   rimes: {pages: [391, 393], cue: the second poem fares equally well or poorly and note 20}
   display: {pages: [393, 394], cue: The Bailang version and its display conventions}
-  entries: {pages: [399, 420], cue: Etymological commentary keyed to song coordinates}
+  entries: {pages: [399, 421], cue: Etymological commentary keyed to song coordinates}
   early-late: {pages: [410, 410], cue: tentative conclusions about the transcriptional dialect}
   rhyme-restraint: {pages: [421, 423], cue: End rhyme in the Bailang songs and the danger of assuming a clear pattern}
   chinese: {pages: [423, 423], cue: paired lists of changes already and not yet undergone}

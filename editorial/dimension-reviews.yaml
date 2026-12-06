@@ -1,7 +1,42 @@
 holdouts: [hill-2007-aspiration, hill-2009-tibetan-initial, hill-2010-synchronic]
 reviews:
-  hill-2022-honorifics:
+  hill-2007-milarepa-pronouns:
     dimensions: &all [edition, contribution, inference, exposition, passages, evidence, scholarship, confidence, opening_close, apparatus, paragraphs, sentences, retrieval, connections]
+    reading: dossiers/hill-2007-milarepa-pronouns.md
+    completion:
+      standard: 1
+      sha256: 5074b88fb5e2d9af07005faebfbac6993df73191a7416af007aed7120d72c5a4
+      judgment: Controlled switches, number and respect, resegmentation, apparatus and chapter scope assessed in the printed scan.
+  hill-2010-personal-pronouns:
+    dimensions: *all
+    reading: dossiers/hill-2010-personal-pronouns.md
+    completion:
+      standard: 1
+      sha256: 94edcc8d89f42c7e3cb705e3ea082bb83a9c728521b5b254edc23c6d672fac48
+      judgment: Pronoun inventory, dialogue controls, conjectural speech boundaries, calque risks and sparse attestations assessed.
+  hill-2017-singular-pronouns:
+    dimensions: *all
+    reading: dossiers/hill-2017-singular-pronouns.md
+    completion:
+      standard: 1
+      sha256: a295dd24d233fc4992b1aa63493a52758b35652e1eee985ebfea1d31aebc31ec
+      judgment: Stance within one speech, text and witness contrasts, philological apparatus and limits of the gender distinction assessed.
+  hill-2022-accusative:
+    dimensions: *all
+    reading: dossiers/hill-2022-accusative.md
+    completion:
+      standard: 1
+      sha256: dae9b0db51987df0982f14be5ae7bdbc88d1f7f0ad84c7a9fecb9287d6987f8f
+      judgment: Contrast demonstration, diagnostic asymmetry, ambiguous serial cases and corpus inventory assessed.
+  hill-requests:
+    dimensions: *all
+    reading: dossiers/hill-requests.md
+    completion:
+      standard: 1
+      sha256: 6a14736e38133002ef7a59124c010e514cd5721c22a0bd6b496fdbc0a71ef758
+      judgment: Request and assent structures, variable social and grammatical factors, and the conditional exclusion in the closing example assessed.
+  hill-2022-honorifics:
+    dimensions: *all
     reading: dossiers/hill-2022-honorifics.md
     completion:
       standard: 1
@@ -14,6 +49,69 @@ reviews:
       standard: 1
       sha256: 3cd3fd681fc1d56043fda14ff63b272df5e675b69072f1ff3448f683747bfb7f
       judgment: Parallel systems, divergent reconstruction burdens, loss of diagnostic information, priority, and residual correspondence displays assessed.
+  hill-2005-letter:
+    dimensions: *all
+    reading: dossiers/hill-2005-letter.md
+    completion:
+      standard: 1
+      sha256: 450931ae31cb9eb32ae19da770c115819e7a053b336c30ce4dd1799fea17c2a1
+      judgment: Positional inventories, graphic and phonological evidence, parallel Annals examples, historical alternatives and apparatus assessed.
+  hill-2015-sku-bla:
+    dimensions: *all
+    reading: dossiers/hill-2015-sku-bla.md
+    completion:
+      standard: 1
+      sha256: 3a2093bad2481c0ecbf7e504a1c062438595809236152eed4090062bf847fb36
+      judgment: Annals pattern, qualified archival silence, explanatory alternatives and later textual distinctions assessed.
+  hill-2017-bailang:
+    dimensions: *all
+    reading: dossiers/hill-2017-bailang.md
+    completion:
+      standard: 1
+      sha256: 31fc0c591b38654a85e9006529b7a9523e7edbd94aa6baa82a1d0a13a96a0211
+      judgment: Text and display architecture, rhyme diagnostics, partial decipherment, relative chronology and lexical commentary assessed.
+  hill-phags-pa:
+    dimensions: *all
+    reading: dossiers/hill-phags-pa.md
+    completion:
+      standard: 1
+      sha256: d193c633447fe6eaac8abd2047748b950c841c9a0e356eaa5c841cc8acf7694e
+      judgment: Script evidence, dialect controls, graded alternatives and differing strengths of the Mongolian and Chinese conclusions assessed.
+  hill-2012-mirativity:
+    dimensions: *all
+    reading: dossiers/hill-2012-mirativity.md
+    completion:
+      standard: 1
+      sha256: 107b02568048cd68f484393f0161e0cc1a6266f30b454bc34f3d25618a47e809
+      judgment: Origin and scope of the category, stale reports, translation alternatives, comparison languages and limits of the refutation assessed.
+  hill-2012-six-vowels:
+    dimensions: *all
+    reading: dossiers/hill-2012-six-vowels.md
+    completion:
+      standard: 1
+      sha256: 6db6aac0b3ae520bc222792a47574197225024bc0d63233b1487791b18cad80b
+      judgment: Input systems, audit of the inherited sets, corrected and negative cases, displays and final correspondence limits assessed.
+  hill-2014-grammar-conditioned:
+    dimensions: *all
+    reading: dossiers/hill-2014-grammar-conditioned.md
+    completion:
+      standard: 1
+      sha256: ad5560c71cf000da556deb3c18f27ffa702078b114755321c78f9e0742ab7dad
+      judgment: Greek restitution, exposure of competing mechanisms, further case histories and asymmetric scope of conclusion assessed.
+  hill-2016-chinese-final-r:
+    dimensions: *all
+    reading: dossiers/hill-2016-chinese-final-r.md
+    completion:
+      standard: 1
+      sha256: b9543f6738758f153072f62a7fdf088e8e002480503033fde05c52f42dba3eb8
+      judgment: Rival historical accounts, levels and transfer of rhyme evidence, tabular provenance and ranking limitations assessed.
+  hill-tibetan-as-os:
+    dimensions: *all
+    reading: dossiers/hill-tibetan-as-os.md
+    completion:
+      standard: 1
+      sha256: 5deea5db0babca7a9e766e535eef01b3250f25c16e56c66635ce5ec55aac528b
+      judgment: Individual paradigm repairs, independent diagnostic, comparative support, edition discrepancy and limits of inference assessed.
   hill-2006-fox:
     dimensions: *all
     reading: dossiers/hill-2006-fox.md

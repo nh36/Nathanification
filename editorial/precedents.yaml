@@ -36,6 +36,96 @@ functions:
   test-change-with-parallel-renderings: Hold the source passage fixed so a reader can see what a representational change adds or preserves.
   converge-without-resolving: Show how two unresolved alternatives license the same next inference without making either alternative the default.
 precedents:
+  - id: exclude-a-combination-without-choosing-a-reading
+    work: hill-requests
+    passage: final-case
+    functions: [converge-without-resolving, qualify-at-point-of-use]
+    move: List the combinations ruled out under the grammatical hypothesis, then leave the surviving role assignments open.
+    preserve: Exclusion depends on the hypothesis; the remaining readings are not a resolved interpretation of the example.
+  - id: separate-access-from-report-time
+    work: hill-2012-mirativity
+    passage: stale
+    functions: [handle-counterexample, limit-conclusion]
+    move: Distinguish when the speaker acquired the information from when they report it before diagnosing novelty.
+    preserve: Preserve the source of the example and do not export the Tibetan diagnosis as a universal template.
+  - id: audit-inherited-sets-under-new-inputs
+    work: hill-2012-six-vowels
+    passage: patterns
+    functions: [audit-evidence-provenance, design-evidence-display]
+    move: Re-audit inherited comparisons under changed input reconstructions without treating corrected readings, empty cells and rejected cognacies alike.
+    preserve: An improved vowel fit does not validate the whole etymology.
+  - id: test-protection-with-unrestored-forms
+    work: hill-2014-grammar-conditioned
+    passage: greek
+    functions: [test-collateral-predictions, compare-reconstructions]
+    move: Put unrestored forms next to the candidate analogical donor before inferring why other forms appear exempt from a change.
+    preserve: A theoretically regular intermediate need not be attested; restitution is not protection.
+  - id: bound-inference-across-rhyme-links
+    work: hill-2016-chinese-final-r
+    passage: transfer
+    functions: [audit-evidence-provenance, limit-conclusion]
+    move: Mark the kind and direction of the link through which an inference passes rather than treat all linked rhyme examples as one equivalence class.
+    preserve: The inference remains defeasible even where series membership itself is transitive.
+  - id: supply-paradigm-slots-from-context
+    work: hill-tibetan-as-os
+    passage: chew
+    functions: [introduce-evidence-in-use, reopen-sample]
+    move: Establish what sentence environments show about each spelling, including the omitted imperative, before setting two paradigms side by side.
+    preserve: A repaired paradigm can make a historical proposal viable without proving the sound law.
+  - id: switch-from-tally-to-phonological-test
+    work: hill-2005-letter
+    passage: final-test
+    functions: [make-paragraph-hinge, test-evidential-sufficiency]
+    move: After counting final spellings, ask what behavior could independently show whether the difference remained audible.
+    preserve: Survival of a letter and survival of its consonant are separate claims.
+  - id: grant-a-reading-test-the-list
+    work: hill-2015-sku-bla
+    passage: distinctions
+    functions: [retest-diagnostic-after-concession, separate-refutation-from-successor]
+    move: Bracket the disputed lexical identification and ask what the coordinated items can establish from their relation in the passage.
+    preserve: Distinguishing two concepts in the list does not by itself reconstruct their historical relationship.
+  - id: preserve-the-rhyme-limit
+    work: hill-2017-bailang
+    passage: rhyme-restraint
+    functions: [qualify-at-point-of-use, test-evidential-sufficiency]
+    move: Use rhyme to constrain the phonological interpretation but state what the constraint cannot decide before the lexical comparisons.
+    preserve: Better internal segmentation and matching need not settle historical pronunciation or family membership.
+  - id: test-transcriptions-under-the-rival
+    work: hill-phags-pa
+    passage: transcription-test
+    functions: [retest-diagnostic-after-concession, allocate-evidential-weight]
+    move: Distinguish transcriptions compatible with either sound value from the cases that make the rival predict a different result.
+    preserve: Do not count the same equivocal example for both positions or transfer the stronger Mongolian result to Chinese.
+  - id: move-the-boundary-not-the-words
+    work: hill-2007-milarepa-pronouns
+    passage: witnesses
+    functions: [audit-evidence-provenance, handle-counterexample]
+    move: Reconsider where speech ends before treating a token as a counterexample to a pronoun's distribution.
+    preserve: The revised reading depends on a defensible resegmentation, not a change to the pronoun or universal proof of the rule.
+  - id: locate-speech-without-locating-its-edges
+    work: hill-2010-personal-pronouns
+    passage: quotation
+    functions: [limit-conclusion, introduce-evidence-in-use]
+    move: Use singular self-reference to diagnose speech and rule out a joint speaker, then mark the proposed opening of the speech as a separate editorial judgment.
+    preserve: Evidence that the narrator yields the floor does not identify a unique speaker or either boundary.
+  - id: compare-source-and-adaptation-by-feature
+    work: hill-2010-personal-pronouns
+    passage: shiji
+    functions: [audit-evidence-provenance, test-evidential-sufficiency]
+    move: Compare parallel episodes for the particular inference each pronoun licenses rather than transfer a single judgment about translation fidelity to the whole text.
+    preserve: A correspondence in how a speaker expresses deference does not establish shared grammatical categories across the languages.
+  - id: hold-the-scene-vary-the-witness
+    work: hill-2017-singular-pronouns
+    passage: pair
+    functions: [compare-within-context, audit-evidence-provenance]
+    move: Compare the pronouns for the same participants in parallel recensions, preserving the variant that complicates the generalization.
+    preserve: A local distinction in the earlier pair does not make the later witnesses uniform.
+  - id: reclassify-a-case-without-losing-the-pattern
+    work: hill-2022-accusative
+    passage: diagnostics
+    functions: [handle-counterexample, allocate-evidential-weight]
+    move: Ask whether a serial-verb analysis removes a diagnostic token and then reassess the direction-matched comparisons that remain.
+    preserve: A weaker example need not invalidate the pattern, and a whole inventory is not equally diagnostic.
   - id: move-the-evidence-not-the-burden
     work: hill-2019-historical-phonology
     passage: appendix

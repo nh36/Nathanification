@@ -48,6 +48,9 @@ anchors:
     - 38
     - 38
     cue: conclusion
+  final-case:
+    pages: [37, 38]
+    cue: the last example and the limits on its possible readings
 nodes:
   question:
     kind: question

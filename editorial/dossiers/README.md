@@ -4,6 +4,20 @@ Find a mapped publication by title or map ID in the [register](../catalog/covera
 
 | Reading unit | Dossier |
 |---|---|
+| The Old Tibetan letter འ | [Position, sound value and the final test](hill-2005-letter.md) |
+| Personal pronouns in the third chapter of Milarepa’s biography | [Controlled switches and speech boundaries](hill-2007-milarepa-pronouns.md) |
+| Personal Pronouns in Old Tibetan | [Dialogue contrasts, quotation and calque](hill-2010-personal-pronouns.md) |
+| The sku bla Rite in Imperial Tibetan Religion | [Actors, scope and textual distinctions](hill-2015-sku-bla.md) |
+| The Bailang songs | [Partial decipherment and the commentary](hill-2017-bailang.md) |
+| Tibetan First Person Singular Pronouns | [Local stance and parallel witnesses](hill-2017-singular-pronouns.md) |
+| Accusative alignment in the Old Tibetan switch reference system | [Diagnostic pairs and serial alternatives](hill-2022-accusative.md) |
+| Making and agreeing to requests in Old Tibetan | [Overlapping conditions and a conditional exclusion](hill-requests.md) |
+| The letter ḫ in Ḥphags-pa Mongolian and Chinese | [Transcription diagnostics and asymmetric conclusions](hill-phags-pa.md) |
+| Mirativity does not exist | [Evidence, timing and a disputed typological category](hill-2012-mirativity.md) |
+| The six vowel hypothesis and Old Chinese comparison | [Re-auditing inherited sets](hill-2012-six-vowels.md) |
+| Grammatically conditioned sound change | [Protection, restitution and rival accounts](hill-2014-grammar-conditioned.md) |
+| Evidence for Old Chinese final *-r* | [Paths and limits of rhyme evidence](hill-2016-chinese-final-r.md) |
+| Tibetan *-as* and *-os* | [Paradigms, independent diagnostics and inference](hill-tibetan-as-os.md) |
 | The Verb ‘bri “to write” in Old Tibetan | [Reading, paradigm and late graphic differentiation](hill-2005-write.md) |
 | Tibetan vwa ‘fox’ | [Refutation and separate replacement](hill-2006-fox.md) |
 | A note on the phonetic evolution of yod-pa-red in Central Tibet | [Dates and speaker provenance](hill-2010-yod-pa-red.md) |
