@@ -1,6 +1,6 @@
 # Trans-Himalayan Linguistics
 
-[Volume map](../maps/trans-himalayan-linguistics.yaml) · [Introduction map](../maps/owen-smith-hill-2014-introduction.yaml) · [Precedents](../precedents.yaml)
+[Volume map](../maps/trans-himalayan-linguistics.yaml) · [Introduction map](../maps/owen-smith-hill-2014-introduction.yaml) · [Introduction prose reading](owen-smith-hill-2014-introduction-prose.md) · [Precedents](../precedents.yaml)
 
 ## Volume
 
