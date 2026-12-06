@@ -1,6 +1,6 @@
 # Dugdak and Hill’s *Share the sweets*
 
-[Version 1 map](../maps/dugdak-hill-2019-share-the-sweets.yaml) · Register work `tcd:223008` (also `soas:419790`)
+[Version 1 map](../maps/dugdak-hill-2019-share-the-sweets.yaml) · [Version 2 reading](dugdak-hill-2019-share-the-sweets-prose.md) · Register work `tcd:223008` (also `soas:419790`)
 
 Sonam Dugdak and Nathan W. Hill, “‘Share the sweets’, An introspective analysis of copulas following adjectives in Modern Standard Tibetan,” *Revue d’Etudes Tibétaines* 52 (October 2019), 185–192. Published witness: `corpus/07 final published/Hill ar 2019 share the candy.pdf`, SHA-256 `e69b06d95127d7eadf8b678f28d674d4b788621079abfe69457630f97bb51f2b`. PDF leaves 1–8 are pp. 185–192. The opening display title takes priority over the printed citation block’s typographical duplication. The Tibetan of the bilingual story does not extract reliably; the displayed PDF preserves it. Dugdak provides the named introspective perspective; the grammatical framing and interpretation are read as a joint article.
 

@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: dugdak-hill-2019-share-the-sweets
-  witness: corpus/07 final published/Hill ar 2019 share the candy.pdf
-  sha256: e69b06d95127d7eadf8b678f28d674d4b788621079abfe69457630f97bb51f2b
-  locus: Printed pp. 185–192 (PDF leaves 1–8).
-  remaining: Read the joint exposition, the attributed introspective judgments, and the effect of narrative perspective on copula contrasts.
+  map: fellner-hill-2019-allofams
+  witness: corpus/06 work published/2019 ar on wordfamilies Cahiers/Hill ar 2019 with Fellner allofams/Fellner and Hill 2019 Word families, allofams, and the comparative method.pdf
+  sha256: 7501ec3a5dab390aa6ae5131c888a5cdb58d2996f6da9a41a99f9fa6bf9994a4
+  locus: Printed pp. 91–124.
+  remaining: Read the jointly authored attack on a method and distinguish rejected inference from successful alternative etymology.
 records:
+  dugdak-hill-2019-share-the-sweets:
+    status: substantially complete
+    reading: dossiers/dugdak-hill-2019-share-the-sweets-prose.md
+    sha256: e69b06d95127d7eadf8b678f28d674d4b788621079abfe69457630f97bb51f2b
   simon-hill-2015-evaluative-tibetan:
     status: substantially complete
     reading: dossiers/simon-hill-2015-evaluative-tibetan-prose.md
