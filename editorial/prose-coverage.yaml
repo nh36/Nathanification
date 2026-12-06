@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2016-stop-coda
-  witness: corpus/07 final published/Hill ar 2016 Song refutation.pdf
-  sha256: 88d624fe49aba8317f006eeb45656ea708734875af83e9a54c8408ae86fb7f67
-  locus: Published pp. 270–281.
-  remaining: Read the reciprocal diagnoses, distribution of objections, and how the last contrast limits the refutation's claim.
+  map: hill-2016-black-headed
+  witness: corpus/07 final published/Hill ar 2016 black heads.pdf
+  sha256: a2872bb9033c99d4ce86ab98223d04a2086fb318c08a865cc5b762bda44eca53
+  locus: Published pp. 203–216.
+  remaining: Read the progression from a local formula to comparisons of changing actors, direction and purpose; distinguish recurring diction from structural inversion.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -83,6 +83,14 @@ records:
     status: substantially complete
     reading: dossiers/hill-2021-envoys-prose.md
     sha256: 88d9b7d2b235717fc7c6090f40ed5724d05789ffdddbb256411004618ea2baa1
+  hill-2016-stop-coda:
+    status: substantially complete
+    reading: dossiers/hill-2016-stop-coda-prose.md
+    sha256: 88d624fe49aba8317f006eeb45656ea708734875af83e9a54c8408ae86fb7f67
+  hill-2013-fire:
+    status: substantially complete
+    reading: dossiers/hill-2013-fire-prose.md
+    sha256: 37afb09b021e9ca79d8a144f0c2b3c0e60f6d10490f452b9d17e947ebddfddf4
   hill-2014-kuki-chin:
     status: substantially complete
     reading: dossiers/hill-2014-kuki-chin-prose.md

@@ -2,7 +2,7 @@
 
 [Map and edition pin](../maps/hill-2005-letter.yaml) · [Version 2 prose reading](hill-2005-letter-prose.md) · [Precedents](../precedents.yaml)
 
-Nathan W. Hill, *Linguistics of the Tibeto-Burman Area* 28(2), 111–141 (Fall 2005). This reading uses the pinned publication-layout PDF, not the separate issue scan. Pagination and Latin prose are recoverable from a fresh layout extraction, but the Tibetan and some phonetic signs are unreliable as extracted text. The paper's *v* refers to འ, and *q* to ཨ; nn. 2 and 4 explicitly set that notation. Neither the older issue witness nor the underlying inscription and manuscript readings have been independently collated here.
+Nathan W. Hill, *Linguistics of the Tibeto-Burman Area* 28(2), 107–137 (Fall 2005). This reading uses the pinned publication-layout PDF, whose folios are 111–141; the discussion below cites those layout folios, not the separate issue scan. Pagination and Latin prose are recoverable from a fresh layout extraction, but the Tibetan and some phonetic signs are unreliable as extracted text. The paper's *v* refers to འ, and *q* to ཨ; nn. 2 and 4 explicitly set that notation. Neither the issue witness nor the underlying inscription and manuscript readings have been fully collated here.
 
 The [revision reading](../REVISION_READINGS.md) verifies one substantive difference at two corresponding issue loci: the printed issue includes initial *vu-* both when describing simple initial environments and when summarizing positional values. The observations below remain bound to the layout witness; neither a full issue collation nor a map repin is implied.
 

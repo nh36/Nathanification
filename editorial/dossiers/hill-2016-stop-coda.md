@@ -1,6 +1,6 @@
 # A refutation of Song’s explanation of the Old Chinese stop coda problem
 
-[Map and published witness](../maps/hill-2016-stop-coda.yaml) · [Precedents](../precedents.yaml)
+[Map and published witness](../maps/hill-2016-stop-coda.yaml) · [Precedents](../precedents.yaml) · [Version 2 prose reading](hill-2016-stop-coda-prose.md)
 
 The exact witness is the publisher offprint, *International Journal of Chinese Linguistics* 3(2), 270–281 (2016). The argument ends on 279; the following pages are references. Some phonetic characters do not survive text extraction; the parallel notation specified in n. 1 and the page image matter when checking forms.
 

@@ -2,7 +2,7 @@
 
 [Publication dossier](hill-2005-letter.md) · [Map and edition](../maps/hill-2005-letter.yaml)
 
-Sole-authored, *Linguistics of the Tibeto-Burman Area* 28(2), 111–141. The mapped publication-layout witness is `The letter achung.pdf`, SHA-256 `450931ae31cb9eb32ae19da770c115819e7a053b336c30ce4dd1799fea17c2a1`. The argument ends on 131. The separately held scanned issue copy is not the mapped witness, and the chapter below does not assume their text is identical.
+Sole-authored, *Linguistics of the Tibeto-Burman Area* 28(2), 107–137. The mapped publication-layout witness is `The letter achung.pdf`, SHA-256 `450931ae31cb9eb32ae19da770c115819e7a053b336c30ce4dd1799fea17c2a1`. All loci below use its distinct folios, 111–141; the argument ends on layout p. 131. The separately held scanned issue copy is not the mapped witness, and this reading does not assume their text is identical.
 
 | Witness and scope | Intellectual relation | Grammatical realization | Progression | Counterfactual contrast | Transfer and limits |
 |---|---|---|---|---|---|

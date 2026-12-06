@@ -656,7 +656,7 @@ hill-2005-letter:
   published_edition: https://soas-repository.worktribe.com/output/330557
   source_state: extraction needs repair
   map: hill-2005-letter
-  note: Printed issue 28(2), 111–141. The profile titles use different representations of the letter.
+  note: Issue 28(2), 107–137, verified at the first and last article folios of the local issue scan. The mapped layout is paginated 111–141; profile titles use different representations of the letter.
 hill-2006-fox:
   records: ['tcd:222794', 'soas:330613']
   verified: true

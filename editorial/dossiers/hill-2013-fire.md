@@ -1,6 +1,6 @@
 # Old Chinese *sm- and the Old Tibetan Word for ‘Fire’
 
-[Map and edition pin](../maps/hill-2013-fire.yaml) · [Register](../catalog/coverage.tsv)
+[Map and edition pin](../maps/hill-2013-fire.yaml) · [Register](../catalog/coverage.tsv) · [Version 2 prose reading](hill-2013-fire-prose.md)
 
 The journal copy of *Cahiers de Linguistique Asie Orientale* 42(1), 60–71 (2013), matches the local published holding. The paper removes one putative Tibetan witness from Chinese reconstruction; it neither proves that Old Chinese lacked *sm-* nor makes the precise route of the erroneous citation recoverable.
 
