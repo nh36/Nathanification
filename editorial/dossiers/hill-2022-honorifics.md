@@ -1,6 +1,6 @@
 # The e-grade in Tibetan Honorifics
 
-[Argument map and edition pin](../maps/hill-2022-honorifics.yaml) · [Published holdings reconciliation](../catalog/PUBLISHED_HOLDINGS.md) · [Precedent index](../precedents.yaml)
+[Argument map and edition pin](../maps/hill-2022-honorifics.yaml) · [Version 2 reading](hill-2022-honorifics-prose.md) · [Published holdings reconciliation](../catalog/PUBLISHED_HOLDINGS.md) · [Precedent index](../precedents.yaml)
 
 **Witness.** The sole-authored article appears in *Bulletin of Chinese Linguistics* 15 (2022), 479–483, DOI `10.30184/BCL.202212_15.0032`. The locally available March 2023 proof is legible, has the article and its notes, and is identical to the file in the final folder. Locators below are proof pages, not the presumed final folios. The unresolved witness issue is not a missing argumentative passage; no claim is made about production changes.
 
