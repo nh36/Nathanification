@@ -1,6 +1,6 @@
 # Introduction to BCL Forum: Research of PRC Scholars on Selected Topics in Chinese Historical Linguistics
 
-[Argument map](../maps/hill-lai-2021-bcl-forum.yaml) · [2016 Tibetan NLP introduction](hill-jiang-2016-nlp-introduction.md)
+[Argument map](../maps/hill-lai-2021-bcl-forum.yaml) · [Version 2 reading](hill-lai-2021-bcl-forum-prose.md) · [2016 Tibetan NLP introduction](hill-jiang-2016-nlp-introduction.md)
 
 **Edition and attribution.** Nathan W. Hill and Lai Yunfan (Yunfan Lai in the register), *Bulletin of Chinese Linguistics* 14(1) (2021), 55–56, [DOI](https://doi.org/10.1163/2405478X-01401002) (`tcd:268019`, also `soas:380556`). The local `corpus/07 final published/Hill ar 2021 with Lai BCL intro.pdf` has the Brill masthead, final pagination and DOI with no visible proof banner. SHA-256 `eeeab06a12e85b2ced04821965285c7e3b31d7afcb8f52b70fd32430e6739d70`. The project copy named `Hill-Lai 2021 proof-final.pdf` is byte-identical. The separate May `proof-01` has production headers and pp. 1–2; do not use its pagination. The final-layout copy has been repackaged with PDFtk, so print identifiers establish the edition rather than metadata or an independently checked publisher checksum. The byline and account of who joined when do not assign wording or scholarly judgments to either editor separately.
 
