@@ -1,6 +1,6 @@
 # Hill’s review of Mark Turin, *A Grammar of the Thangmi Language*
 
-[Argument map and exact pin](../maps/hill-review-turin.yaml) · [Register](../catalog/coverage.tsv) (`tcd:222754`; SOAS `329807`)
+[Argument map and exact pin](../maps/hill-review-turin.yaml) · [Version 2 reading](hill-review-turin-prose.md) · [Register](../catalog/coverage.tsv) (`tcd:222754`; SOAS `329807`)
 
 **Canonical citation:** Nathan W. Hill. 2013. Review of Mark Turin, *A Grammar of the Thangmi Language: With an Ethnolinguistic Introduction to the Speakers and Their Culture* (Brill, 2012). *Bulletin of the School of Oriental and African Studies* 76(1): 148–150. [doi:10.1017/S0041977X12001656](https://doi.org/10.1017/S0041977X12001656).
 

@@ -1,6 +1,6 @@
 # Hill, “The State of Sino-Tibetan”
 
-[Argument map](../maps/hill-review-state-of-sino-tibetan.yaml) · [Publication register](../catalog/coverage.tsv) (`tcd:267676`; `soas:419994`)
+[Argument map](../maps/hill-review-state-of-sino-tibetan.yaml) · [Version 2 reading](hill-review-state-of-sino-tibetan-prose.md) · [Publication register](../catalog/coverage.tsv) (`tcd:267676`; `soas:419994`)
 
 **Citation:** Nathan W. Hill. 2017. “The State of Sino-Tibetan.” Review of Graham Thurgood and Randy J. LaPolla (eds.), *The Sino-Tibetan Languages*, 2nd ed. (Routledge, 2017). *Archiv Orientální* 85(2): 305–315. Hill is the sole review author; the names in some catalogue titles belong to the volume editors.
 
