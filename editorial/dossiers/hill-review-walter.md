@@ -1,6 +1,6 @@
 # Hill’s review of Michael Walter, *Buddhism and Empire*
 
-[Argument map and exact pin](../maps/hill-review-walter.yaml) · [Register](../catalog/coverage.tsv) (`tcd:222759`; SOAS `330295`)
+[Argument map and exact pin](../maps/hill-review-walter.yaml) · [Version 2 prose reading](hill-review-walter-prose.md) · [Register](../catalog/coverage.tsv) (`tcd:222759`; SOAS `330295`)
 
 **Canonical citation:** Nathan W. Hill. 2010. Review of Michael Walter, *Buddhism and Empire* (Brill, 2009). *Journal of the Royal Asiatic Society* 20(4): 559–562. [doi:10.1017/S1356186310000350](https://doi.org/10.1017/S1356186310000350).
 

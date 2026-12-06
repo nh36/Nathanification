@@ -1,12 +1,20 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-review-sommerschuh
-  witness: corpus/07 final published/Hill rv 2010 Review of Sommerschuh 2008, Einführung in die tibetische Schriftsprache.pdf
-  sha256: 785b9fb85c011faaaa6ce80d441b234509af3414ff5f5625735dbf0904d0c6c5
-  locus: Journal offprint, printed pp. 251–264.
-  remaining: Read the relation between the pedagogical recommendation and the philological corrections, including the Tibetan specimen in the page image.
+  map: hill-review-van-schaik
+  witness: corpus/07 final published/Hill rv 2012 van Schaik_review.pdf
+  sha256: 251f07f66af8a1adf6a19946ca28ce973ac4839801020b65222ac3f17540ef6c
+  locus: Journal excerpt, printed pp. 190–192 (signed review only).
+  remaining: Read the distinct burdens on a readable synthesis, a popular traditional story and a precise historical attribution; align the local correction list only where verifiable.
 records:
+  hill-review-walter:
+    status: substantially complete
+    reading: dossiers/hill-review-walter-prose.md
+    sha256: 3ce6750cf4633ab0a41aee2ece566d32601ffc41a9f2fc1e73306d1172f86c5d
+  hill-review-sommerschuh:
+    status: substantially complete
+    reading: dossiers/hill-review-sommerschuh-prose.md
+    sha256: 785b9fb85c011faaaa6ce80d441b234509af3414ff5f5625735dbf0904d0c6c5
   hill-2019-ablaut:
     status: substantially complete
     reading: dossiers/hill-2019-ablaut-prose.md

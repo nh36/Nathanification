@@ -1,6 +1,6 @@
 # Hill’s review of Christine Sommerschuh, *Einführung in die tibetische Schriftsprache*
 
-[Argument map and exact pin](../maps/hill-review-sommerschuh.yaml) · [Register](../catalog/coverage.tsv) (`hill-review-sommerschuh`; TCD `222761` and `267674`; SOAS `330312`)
+[Argument map and exact pin](../maps/hill-review-sommerschuh.yaml) · [Version 2 prose reading](hill-review-sommerschuh-prose.md) · [Register](../catalog/coverage.tsv) (`hill-review-sommerschuh`; TCD `222761` and `267674`; SOAS `330312`)
 
 **Canonical citation:** Nathan W. Hill. 2010. Review of Christine Sommerschuh, *Einführung in die tibetische Schriftsprache: Lehrbuch für den Unterricht und das vertiefende Selbststudium* (Books on Demand GmbH, 2008). *Indo-Iranian Journal* 53(3): 251–264. [doi:10.1163/001972409X12645171001974](https://doi.org/10.1163/001972409X12645171001974).
 
