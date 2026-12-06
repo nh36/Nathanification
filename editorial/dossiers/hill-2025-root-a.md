@@ -1,6 +1,6 @@
 # Tibetan verbs with root *-a-*
 
-[Map](../maps/hill-2025-root-a.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2025-root-a.yaml) · [Version 2 reading](hill-2025-root-a-prose.md) · [Precedents](../precedents.yaml)
 
 The signed typeset chapter is in Jonathan P. Evans's 2025 Jackson T.-S. Sun Festschrift, *New Discoveries in Tibeto-Burman Linguistics*, pp. 185–202, *Language and Linguistics Monograph Series* 69. The witness includes the author imprint, appendix and references. It is distinct from Hill's shorter treatment of e-grade presents in another venue.
 
