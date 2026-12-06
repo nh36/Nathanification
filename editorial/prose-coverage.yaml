@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-requests
-  witness: corpus/07 final published/Hill ar 2023 gsol and gnang.pdf
-  sha256: 6a14736e38133002ef7a59124c010e514cd5721c22a0bd6b496fdbc0a71ef758
-  locus: Printed pp. 29–39.
-  remaining: Read how changing the construction and its embedded subject reshapes the analysis of request and agreement; compare the available submission witnesses selectively.
+  map: hill-review-neil3
+  witness: corpus/06 work published/2012 rv NEIL3 review/Hill_NEIL3Review_EBHR_40_13.pdf
+  sha256: d62ad1cf13bdbc2b84c73940cf03dbb84a0903ebc27b403c98e8cef6f0ee0169
+  locus: Printed pp. 134–138.
+  remaining: Read the changes in standard between volume appraisal, individual chapter critique, and comparative claims.
 records:
+  hill-requests:
+    status: substantially complete
+    reading: dossiers/hill-requests-prose.md
+    sha256: 6a14736e38133002ef7a59124c010e514cd5721c22a0bd6b496fdbc0a71ef758
   hill-phags-pa:
     status: substantially complete
     reading: dossiers/hill-phags-pa-prose.md

@@ -1,6 +1,6 @@
 # Making and agreeing to requests in Old Tibetan
 
-[Map and edition pin](../maps/hill-requests.yaml) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-requests.yaml) · [Version 2 reading](hill-requests-prose.md) · [Precedents](../precedents.yaml)
 
 Nathan W. Hill, *Himalayan Linguistics* 21(1), 29–39, DOI `10.5070/H921156970`. Read the issue PDF with eScholarship cover, `corpus/07 final published/Hill ar 2023 gsol and gnang.pdf`, SHA-256 `6a14736e38133002ef7a59124c010e514cd5721c22a0bd6b496fdbc0a71ef758`. The issue and repository cover say 2022; the register records 2023 from institutional records. Use volume, issue and printed folios rather than PDF ordinals or the local filename as citation evidence. Stacked glosses and occasional Tibetan extraction errors make the PDF layout authoritative. The analysis is on de Jong's Version I (D + A); p. 29 n. 4 supplies the manuscript shelfmarks.
 
