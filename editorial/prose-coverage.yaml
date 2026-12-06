@@ -1,11 +1,11 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-2012-burmese-vowels
-  witness: Published issue offprint identified in the dossier and publication holdings.
-  sha256: ae1e34675514e08650168c0ce511bb4de36871c0ff924988c1650cbd37bee28d
-  locus: Printed pp. 64–79.
-  remaining: Complete the prose reading and compare the second proof with the issue at selected loci.
+  map: clackson-hill-working-with-dead-languages
+  witness: corpus/07 final published/Hill ch 2026 Dead Languages.pdf
+  sha256: e8899afe7752a3b89299a20c3eb29a843ebf98fc292c157ef2bb20b06b74f653
+  locus: Printed pp. 1–15.
+  remaining: Read the joint prose and align documented draft and proof stages without assigning individual authorship from the examples.
 records:
   hill-2005-letter:
     status: substantially complete
@@ -19,6 +19,10 @@ records:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#fox-strong-local-judgment-open-comparative-proposal
     sha256: 6bfbfc73d5581a58d84a8d4f863acff21c26ec38527da3105da5d319628ce154
+  hill-2006-chronicle-translation:
+    status: substantially complete
+    reading: dossiers/hill-2006-chronicle-translation-prose.md
+    sha256: 5f6f1dd09674897c609821b5af96dfb850862d9ea915847be3815b7b9528bb97
   hill-2007-aspiration:
     status: substantially complete
     reading: dossiers/hill-2007-aspiration-prose.md
@@ -39,6 +43,10 @@ records:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#wylie-assess-a-convention-against-what-it-is-meant-to-do
     sha256: 476fae59e7bbc1535b88d26ef4c6a33dd7dbb2d55365c875ea4b5208641545bb
+  hill-2012-burmese-vowels:
+    status: substantially complete
+    reading: dossiers/hill-2012-burmese-vowels-prose.md
+    sha256: ae1e34675514e08650168c0ce511bb4de36871c0ff924988c1650cbd37bee28d
   hill-2023-passive:
     status: substantially complete
     reading: PROSE_READINGS_V2.md#passive-keep-the-comparison-while-changing-the-explanation

@@ -1,6 +1,6 @@
 # Evolution of the Burmese Vowel System
 
-[Map and edition pin](../maps/hill-2012-burmese-vowels.yaml) · [Proof collation](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
+[Map and edition pin](../maps/hill-2012-burmese-vowels.yaml) · [Version 2 prose reading](hill-2012-burmese-vowels-prose.md) · [Proof collation](../catalog/PUBLISHED_HOLDINGS.md) · [Precedents](../precedents.yaml)
 
 The published issue offprint is *Transactions of the Philological Society* 110(1), 64–79 (2012). The principal displays and their folios were already collated with the second proof. The text layer drops some Chinese graphs and distorts phonetic signs; consult the rendered tables for the notation. Section 1.1 distinguishes the sources for older forms and the forms inferred from later spelling; the title of a column must not be treated as proof that each entry is attested.
 

@@ -1,6 +1,6 @@
 # The Old Tibetan Chronicle: Chapter I
 
-[Map](../maps/hill-2006-chronicle-translation.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-2006-chronicle-translation.yaml) · [Version 2 prose reading](hill-2006-chronicle-translation-prose.md) · [Precedents](../precedents.yaml)
 
 The local published witness is *Revue d’Etudes Tibétaines* 10 (2006), pp. 89–101. The Chronicle is the anonymous source; Nathan W. Hill contributes the translation and philological notes. The preamble identifies Wang and Bsod nams skyid's edition and comparison to facsimiles, states divergences from Wylie, and acknowledges incomplete engagement with Chinese work. These statements establish the declared source basis; this reading does not re-edit the manuscript or independently verify every rendering.
 

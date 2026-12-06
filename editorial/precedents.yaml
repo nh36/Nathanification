@@ -1159,3 +1159,15 @@ precedents:
     functions: [test-change-with-parallel-renderings, design-evidence-display]
     move: Align old and new notations against the same text and translation so readers can judge the scale of the change.
     preserve: A worked comparison demonstrates visible differences, not measured gains in usability.
+  - id: interpret-the-empty-cell-at-the-table
+    work: hill-2012-burmese-vowels
+    passage: inventory
+    functions: [design-evidence-display, qualify-at-point-of-use, limit-conclusion]
+    move: Follow the recovered inventory with an explicit distinction between a gap in the tested evidence and an absence from the reconstructed language.
+    preserve: A later grouped list makes proposals findable but does not make their warrants equally strong.
+  - id: keep-the-invariant-under-a-rival-parse
+    work: hill-2006-chronicle-translation
+    passage: adjudicate
+    functions: [test-evidential-sufficiency, qualify-at-point-of-use]
+    move: In the note on p. 94 name the locally disputed assignments and then state what the following sentence establishes under either reading.
+    preserve: Later narrative continuity is not evidence that decides the earlier grammatical subject; the inherited narrative and Hill's annotation are separate voices.
