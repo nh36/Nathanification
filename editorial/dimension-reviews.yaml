@@ -21,6 +21,34 @@ reviews:
       standard: 1
       sha256: a2cf22504e55c9e00f2a1a6ac8a60ab984a8b71880052f81553b4094197e6c2e
       judgment: Rules and laws, ordered evidential dependencies, representative successive tests, apparatus and closing research docket assessed on the printed witness.
+  hill-2019-ablaut:
+    dimensions: *all
+    reading: dossiers/hill-2019-ablaut.md
+    completion:
+      standard: 1
+      sha256: 9585e9b40aaf233da0396cb4e7f1eaccc53bd83ddebc124c0253c1ca052520ba
+      judgment: Worked analogies, all four extended cases, search exclusions and both final inventories assessed with case-specific confidence.
+  hill-mongolian-indirect:
+    dimensions: *all
+    reading: dossiers/hill-mongolian-indirect.md
+    completion:
+      standard: 1
+      sha256: f2b4be5723cadc3bd525ca02fdcf3873c8ffe79b9645fcfab30b76ca92137785
+      judgment: Cross-language baseline, all three Mongolian tests, two inventory analyses and the open classification assessed on the journal witness.
+  hill-2011-alternances:
+    dimensions: *all
+    reading: dossiers/hill-2011-alternances.md
+    completion:
+      standard: 1
+      sha256: 871b8ec76ccc3357b87c5518a8f27f8c7ada9b5cb247db7074ebbe372d824494
+      judgment: Four lexical cases and the change to positional analysis assessed; the common and local stages retain different support.
+  hill-2014-dempsey:
+    dimensions: *all
+    reading: dossiers/hill-2014-dempsey.md
+    completion:
+      standard: 1
+      sha256: fc63c46aff43207a557bf51b93bb9b2028fc354af607aa2ce50908852a06c3fd
+      judgment: Both comparative displays and all four paradigm histories assessed with distinct attestation and reconstruction limits.
   hill-2005-write:
     dimensions: *all
     reading: dossiers/hill-2005-write.md
