@@ -1,6 +1,6 @@
 # Manson and Hill’s *A Gter ma of Negatives*
 
-[Version 1 map](../maps/manson-hill-2014-gter-ma-negatives.yaml) · Register work `tcd:226852` (`soas:420743`)
+[Version 1 map](../maps/manson-hill-2014-gter-ma-negatives.yaml) · [Version 2 reading](manson-hill-2014-gter-ma-negatives-prose.md) · Register work `tcd:226852` (`soas:420743`)
 
 Charles Manson and Nathan W. Hill, “A Gter ma of Negatives,” in Kurt Tropper (ed.), *Epigraphic Evidence in the Pre-modern Buddhist World* (Vienna: Arbeitskreis für Tibetische und Buddhistische Studien, 2014), 83–115. This is a joint chapter, as the contents and opening byline show. The witness is `corpus/07 final published/Hill ch 2014 Manson Gterma.pdf`, SHA-256 `d7a44a268c29afed76db22d720a8830c72548182b9360c60b137ec5a81c096fe`. PDF leaves 3–35 correspond to printed pp. 83–115. The local scan is a witness to the publication; it is not the negatives, a surrogate for their image resolution, or an independent inspection of the Bodleian material.
 
