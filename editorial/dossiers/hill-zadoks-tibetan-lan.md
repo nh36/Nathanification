@@ -1,6 +1,6 @@
 # Tibetan √lan ‘reply’
 
-[Map](../maps/hill-zadoks-tibetan-lan.yaml) · [Precedents](../precedents.yaml)
+[Map](../maps/hill-zadoks-tibetan-lan.yaml) · [Version 2 reading](hill-zadoks-tibetan-lan-prose.md) · [Precedents](../precedents.yaml)
 
 The Cambridge offprint prints both Nathan W. Hill and Abel Zadoks, *JRAS* 25.1, pp. 117–121, and separates the 2014 copyright/advance date from the 2015 issue date. This reading attributes the reasoning and presentation to the joint publication, not either author individually. The separately registered correction is not treated as part of this exact witness.
 

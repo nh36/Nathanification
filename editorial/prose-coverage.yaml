@@ -1,12 +1,16 @@
 version: 2
 scope: All analytical units in dimension-coverage.tsv; unlisted units are not assessed.
 next:
-  map: hill-zadoks-tibetan-lan
-  witness: corpus/07 final published/Hill ar 2014 and Zadoks Tibetan lan.pdf
-  sha256: 6b072e181bd15c38b66d27b87fad0fb18be2262c6c38b7d666eddc053c82ae78
-  locus: Printed pp. 117–121 after the Cambridge cover sheet.
-  remaining: Trace the joint note’s reconstruction from lexical sense, argument roles and cited examples.
+  map: jacques-2012-tibetan
+  witness: outputs/reading/jacques-2012.pdf
+  sha256: 2e1fe514dc894ca3e79733a7b06abfb0d9a047fa7c8d667b708a0671a6690c0e
+  locus: Printed pp. 212–224.
+  remaining: Read Jacques’s internal reconstruction as an external comparator, not as evidence of Hill’s authorial prose.
 records:
+  hill-zadoks-tibetan-lan:
+    status: substantially complete
+    reading: dossiers/hill-zadoks-tibetan-lan-prose.md
+    sha256: 6b072e181bd15c38b66d27b87fad0fb18be2262c6c38b7d666eddc053c82ae78
   hill-review-neil3:
     status: substantially complete
     reading: dossiers/hill-review-neil3-prose.md
