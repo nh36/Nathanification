@@ -13,6 +13,17 @@ pip install -e ".[dev]"
 
 ## Usage
 
+### Rewrite scholarly prose locally
+
+For local model setup and blind comparisons, see
+[rewriting and experiments](editorial/REWRITING.md).
+
+```sh
+nathanify rewrite draft.md --output revised.md \
+  --config config/rewrite/local-v1.yaml \
+  --endpoint http://127.0.0.1:18088/v1
+```
+
 ### Analyze a document
 
 ```bash

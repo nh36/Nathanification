@@ -1,0 +1,51 @@
+version: 1
+name: nohara-akitani-mosquito-introduction
+input_sha256: dbfad431dd9f3f96270910ec04a77a85025d3c37f1fbf043643dbc07d21f3c69
+model: mlx-community/Qwen3-4B-Instruct-2507-4bit
+settings:
+  temperature: 0.35
+  top_p: 0.9
+  max_tokens: 2100
+  seed: 4289
+intervention: moderate
+preferences: >-
+  Let the disputed form or finding, rather than the paper or an empty subject,
+  carry a sentence when it clarifies the argument. Credit prior scholars precisely.
+  Keep alternative accounts and degrees of certainty distinct. Prefer continuous
+  paragraphs in which the evidence motivates the next question; avoid redundant
+  signposts. Make economical changes, and retain useful existing transitions.
+lock_blocks:
+  - '^\*\*'
+  - '^Beijing '
+  - '^蟁:'
+  - '^蟁，'
+exclude:
+  - nohara-akitani-2025-mosquito
+functions:
+  - test-evidential-sufficiency
+  - audit-evidence-provenance
+example_limit: 1
+examples:
+  - work: hill-review-baxter-sagart
+    general: true
+    functions: []
+    path: corpus/07 final published/Hill rv 2017 Baxter and Sagart.pdf
+    pdf_page: 1
+    locus: p. 135, opening sentences
+    start: New ideas about the reconstruction
+    stop: Sergei Jaxontov, an early adherent
+  - work: hill-2014-chinese-codas
+    functions: [audit-evidence-provenance]
+    path: corpus/07 final published/Hill ar 2014 OChi r n.pdf
+    pdf_page: 3
+    locus: p. 93, justification and interpretation of comparative notation
+    start: In the absence of this discussion
+    stop: Benedict (1972
+    precedents: [mark-comparatively-selected-readings]
+    v2:
+      source: editorial/prose-coverage.yaml#hill-2014-chinese-codas
+      summary: >-
+        A temporal qualification defers independent verification while the first-person
+        change of notation keeps agency with the analyst. The transition from another
+        account's uncertainty to a comparative selection must not turn that selection
+        into new independent support.

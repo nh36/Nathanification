@@ -1,0 +1,11 @@
+version: 1
+model: mlx-community/Qwen3-4B-Instruct-2507-4bit
+settings:
+  temperature: 0.35
+  top_p: 0.9
+  max_tokens: 2100
+intervention: moderate
+preferences: >-
+  Give the evidence or contested claim an explicit grammatical subject when helpful.
+  Let the sequence of the evidence carry the argument. Avoid redundant signposts
+  and do not strengthen claims or change whom they are attributed to.
