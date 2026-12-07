@@ -216,7 +216,9 @@ that rendering the unchanged document produces identical bytes. For a
 Pandoc manuscript, `pandoc_inline: true` makes simple `\emph{…}` and
 `\textsuperscript{…}` spans, bracketed spellings, phonemic forms and
 numbered references available to the protection scanner. Footnote
-definitions stay read-only. `literal_abstract: true` opts in to editing
+definitions and `: ` pipe-table captions stay read-only. Use
+`lock_blocks: ['^: ']` to omit caption slots from generation entirely.
+`literal_abstract: true` opts in to editing
 the first paragraph of a two-space-indented literal YAML abstract; all
 other front matter remains read-only.
 

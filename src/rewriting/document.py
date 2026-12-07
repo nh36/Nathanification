@@ -66,8 +66,10 @@ class Block:
 
     def normalize_revision(self, text: str, *, masked: bool) -> str:
         """Preserve exact atoms while allowing order changes subject to fresh review."""
-        if not masked and text == self.original:
-            return text
+        if text == self.original or (masked and text == self.masked):
+            return self.original
+        if self.pandoc and self.original.startswith(": "):
+            raise ValueError(f"{self.id}: keep the Pandoc table caption unchanged")
         text = " ".join(line.strip() for line in text.strip().splitlines())
         if masked:
             tokens = TOKEN.findall(text)

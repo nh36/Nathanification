@@ -48,6 +48,15 @@ def test_opt_in_literal_abstract_edit_does_not_touch_other_metadata():
     assert doc.local_context(["abstract"], 0).endswith("---\n\n")
 
 
+def test_pandoc_caption_cannot_become_ordinary_prose():
+    source = "| A |\n|---|\n| B |\n\n: The evidence.\n"
+    doc = Document.prepare(source, flexible=True, pandoc=True)
+    [caption] = doc.blocks
+    with pytest.raises(ValueError, match="table caption"):
+        caption.normalize_revision("The evidence.", masked=False)
+    assert caption.normalize_revision(caption.original, masked=False) == caption.original
+
+
 @pytest.mark.parametrize("ids", [("C1",), ("C1", "C1"), ("C1", "unknown"), ("C2", "C1")])
 def test_identified_review_requires_exact_coverage(ids):
     result = review(json_text({
