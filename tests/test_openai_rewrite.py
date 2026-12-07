@@ -5,13 +5,57 @@ from pathlib import Path
 import pytest
 
 from src.rewriting.backend import Reply
+from src.rewriting.document import Document
 from src.rewriting.experiment import execute, inputs, load_config
 from src.rewriting.openai_backend import OpenAIResponses
 from src.rewriting.pipeline import json_text
 from src.rewriting.prompt_plan import PromptPlan
+from src.rewriting.prose import review
 from src.rewriting.resources import sha
 
 PLAN = Path("config/rewrite/mosquito-openai-v3.yaml")
+
+
+def test_pandoc_edit_preserves_notation_note_and_locked_apparatus():
+    original = (
+        "# Evidence\n\nThe form \\emph{*hei}[^stem] corresponds to ⟨hei⟩ and /hej/ "
+        "in Section 2.\n\n[^stem]: Evidence stays fixed.\n"
+    )
+    doc = Document.prepare(original, flexible=True, pandoc=True)
+    [block] = doc.blocks
+    assert doc.reconstruct({block.id: block.masked}) == original
+    assert doc.local_context([block.id], 0) == original
+    valid = block.original.replace("corresponds to", "is compatible with")
+    rendered = doc.render({block.id: block.normalize_revision(valid, masked=False)})
+    assert rendered == original.replace("corresponds to", "is compatible with")
+    for wrong in (valid.replace("⟨hei⟩", "⟨heg⟩"),
+                  valid.replace(r"\emph", r"\textsuperscript"),
+                  valid.replace(r"\emph{*hei}[^stem]", r"\emph{*hei}") + "[^stem]"):
+        with pytest.raises(ValueError):
+            block.normalize_revision(wrong, masked=False)
+
+
+def test_opt_in_literal_abstract_edit_does_not_touch_other_metadata():
+    source = "---\ntitle: Example\nabstract: |\n  We read the\n  evidence.\n---\n\nBody.\n"
+    doc = Document.prepare(source, flexible=True, pandoc=True, abstract=True)
+    abstract, _ = doc.blocks
+    assert abstract.id == "abstract"
+    assert doc.reconstruct({b.id: b.masked for b in doc.blocks}) == source
+    draft = abstract.normalize_revision("We examine the evidence.", masked=False)
+    assert doc.render({"abstract": draft}) == source.replace(
+        "We read the\n  evidence.", "We examine the evidence.",
+    )
+    assert doc.local_context(["abstract"], 0).endswith("---\n\n")
+
+
+@pytest.mark.parametrize("ids", [("C1",), ("C1", "C1"), ("C1", "unknown"), ("C2", "C1")])
+def test_identified_review_requires_exact_coverage(ids):
+    result = review(json_text({
+        "verdict": "pass", "issues": [],
+        "commitments": [{"id": key, "label": "Witness", "original": "attested",
+                         "revised": "attests", "status": "preserved"} for key in ids],
+    }), "It is attested.", "The witness attests it.", assess=True, expected_ids={"C1", "C2"})
+    assert result["verdict"] == ("pass" if ids == ("C2", "C1") else "uncertain")
 
 
 def official_client(handler):

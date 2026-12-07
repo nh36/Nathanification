@@ -80,20 +80,23 @@ def call_totals(directory: Path) -> dict:
 def inputs(path, config, conditions, repeats, root):
     modern = config.get("version") in (2, 3)
     modular = config.get("version") == 3
-    document = Document.read(path, config.get("lock_blocks"), flexible=modern)
+    document = Document.read(path, config.get("lock_blocks"), flexible=modern,
+                             pandoc=modular and config.get("pandoc_inline", False),
+                             abstract=modular and config.get("literal_abstract", False))
     if config.get("input_sha256", sha(document.text)) != sha(document.text):
         raise ValueError("Input checksum differs from the fixed experimental baseline")
     if modular and set(conditions) - set("ABCDE"):
         raise ValueError("Version 3 conditions are A through E")
     resources = {"general": [], "targeted": [], "analysis": []}
-    if set(conditions) & set("CDEF") and config.get("examples"):
+    enriched = config.get("enriched_conditions", "CD") if modular else "CDE"
+    if set(conditions) & (set(enriched) | set("EF")) and config.get("examples"):
         args = (root, config["examples"], config.get("functions", []),
                 set(config.get("exclude", [])), config.get("example_limit", 2))
         resources = prepare_resources(*args, include_pool="E" in conditions) if modular \
             else prepare_resources(*args)
     for c in conditions:
         key = "targeted" if modular or c != "C" else "general"
-        if c in ("CD" if modular else "CDE") and not resources[key]:
+        if c in enriched and not resources[key]:
             raise ValueError(f"Condition {c} has no eligible {key} examples")
     scope = {
         "input_sha256": sha(document.text), "conditions": list(conditions), "repeats": repeats,

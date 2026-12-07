@@ -208,3 +208,39 @@ A–E, then inspect the blind text for real changes and manually check the
 intellectual commitments. Replicate C/D only if the results are worth
 judging; calibrate verification before letting machine passes shape any
 release decision. Only then move to an introduction-level rewrite.
+
+## Anchored manuscripts
+
+Freeze the exact source, keep it outside the tracked tree, and confirm
+that rendering the unchanged document produces identical bytes. For a
+Pandoc manuscript, `pandoc_inline: true` makes simple `\emph{…}` and
+`\textsuperscript{…}` spans, bracketed spellings, phonemic forms and
+numbered references available to the protection scanner. Footnote
+definitions stay read-only. `literal_abstract: true` opts in to editing
+the first paragraph of a two-space-indented literal YAML abstract; all
+other front matter remains read-only.
+
+Keep an approved, compact intellectual representation in
+`manuscript_plan`, and include that component only in stages that need
+it. `target_groups` partitions the ordered target IDs into individual
+generation calls, while `context_radius` bounds each prompt and
+verification to an editable-block neighborhood and its intervening
+apparatus. Without a radius the whole source stays in context.
+`enriched_conditions`, `commentary_conditions`, `preference_conditions`,
+and `tasks` let comparisons change the model independently of the
+authorial guidance. Set the verifier models explicitly when comparing
+generation models.
+
+For the `identified_scholarly_review` schema, include `v1/commitment-ids`
+and supply `commitments` as a mapping from paragraph ID to a nonempty
+mapping of commitment ID to description. The release check rejects missing,
+duplicate and unknown IDs. Matching IDs does not imply a correct historical
+judgment. Grouped generation still returns one paragraph per original
+slot; propose paragraph splits, merges and movements separately rather than
+changing their traceability implicitly.
+
+Use `v1/manuscript-plan` to read a separately cleared complete source and
+`v1/manuscript-audit` for a final independent assembled comparison. Store
+those calls with the editing ledger. Run the source project's exposition
+validator and publication build in a separate staging checkout. Author
+review, not the API verifier or a successful build, controls release.

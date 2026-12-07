@@ -28,12 +28,19 @@ _LEGACY_EMPHASIS = r"(?<!\w)\*[^*\n]+\*"
 FLEX_RAW = re.compile(RAW.pattern.replace(
     _LEGACY_EMPHASIS, r"(?<![\w\\])\*(?![\s*])[^*\n]*?(?<!\s)\*(?![\p{L}\p{M}])"
 ))
+PANDOC_INLINE = r"\\(?:emph|textsuperscript)\{[^{}\r\n\\]+\}"
+PANDOC_RAW = re.compile(
+    PANDOC_INLINE + r"|⟨[^⟨⟩\r\n]+⟩|(?<![\w/])/[^/\s]+/(?![\w/])|"
+    r"\b(?:Section|Appendix|Table|Figure) (?:\d+|[A-Z])\b|" + FLEX_RAW.pattern
+)
+NOTE_DEFINITION = re.compile(r"(?m)^ {0,3}\[\^[^\]\n]+\]:")
+LITERAL_ABSTRACT = re.compile(r"(?m)^abstract: \|\n  (?P<text>\S[^\n]*(?:\n  \S[^\n]*)*)")
 NOTE = re.compile(r"[⁰¹²³⁴⁵⁶⁷⁸⁹]+|\[\^[^\]\n]+\]")
 
 
-def note_anchors(text: str) -> Counter:
+def note_anchors(text: str, scanner=FLEX_RAW) -> Counter:
     """Track callouts immediately attached to a recognized form or quoted gloss."""
-    matches = list(FLEX_RAW.finditer(text))
+    matches = list(scanner.finditer(text))
     return Counter(
         (left[0], right[0]) for left, right in zip(matches, matches[1:])
         if NOTE.fullmatch(right[0]) and not NOTE.fullmatch(left[0])
@@ -55,6 +62,7 @@ class Block:
     original: str
     masked: str
     spans: dict[str, str]
+    pandoc: bool = False
 
     def normalize_revision(self, text: str, *, masked: bool) -> str:
         """Preserve exact atoms while allowing order changes subject to fresh review."""
@@ -66,14 +74,16 @@ class Block:
             if Counter(tokens) != Counter(self.spans.keys()):
                 raise ValueError(f"{self.id}: protected placeholders lost, added or duplicated")
             text = TOKEN.sub(lambda m: self.spans[m[0]], text)
-        found = [m[0] for m in FLEX_RAW.finditer(text)]
+        scanner = PANDOC_RAW if self.pandoc else FLEX_RAW
+        found = [m[0] for m in scanner.finditer(text)]
         if Counter(found) != Counter(self.spans.values()):
             raise ValueError(f"{self.id}: protected forms, citations or markers changed")
-        if note_anchors(text) != note_anchors(self.original):
+        if note_anchors(text, scanner) != note_anchors(self.original, scanner):
             raise ValueError(f"{self.id}: note marker detached from its protected anchor")
-        remainder = FLEX_RAW.sub("", text)
+        remainder = scanner.sub("", text)
         if (not text or STRUCTURE.match(text)
-                or re.search(r"[*_`<>|⟦⟧]|\[[^\]]*\]", remainder)):
+                or re.search(r"[*_`<>|⟦⟧]|\[[^\]]*\]", remainder)
+                or (self.pandoc and re.search(r"[\\${}⟨⟩]", remainder))):
             raise ValueError(f"{self.id}: expected ordinary prose without new markup")
         for punctuation in ("..", ",,", ".;", ".,"):
             if text.count(punctuation) > self.original.count(punctuation):
@@ -115,32 +125,24 @@ class Document:
     blocks: list[Block]
 
     @classmethod
-    def read(cls, path: Path, locks: list[str] | None = None, *, flexible=False) -> "Document":
+    def read(cls, path: Path, locks: list[str] | None = None, *,
+             flexible=False, pandoc=False, abstract=False) -> "Document":
         if path.suffix.lower() not in {".md", ".markdown", ".txt"}:
             raise ValueError("Only UTF-8 .md, .markdown, and .txt are supported")
-        return cls.prepare(path.read_bytes().decode("utf-8"), locks, flexible=flexible)
+        return cls.prepare(path.read_bytes().decode("utf-8"), locks,
+                           flexible=flexible, pandoc=pandoc, abstract=abstract)
 
     @classmethod
-    def prepare(cls, text: str, locks: list[str] | None = None, *, flexible=False) -> "Document":
+    def prepare(cls, text: str, locks: list[str] | None = None, *,
+                flexible=False, pandoc=False, abstract=False) -> "Document":
         if "⟦" in text or "⟧" in text:
             raise ValueError("Input contains reserved protection delimiters")
         explicit = [re.compile(pattern) for pattern in locks or []]
         blocked = [(m.start(), m.end()) for m in SPECIAL.finditer(text)]
         blocks = []
-        reference_section = False
-        for number, match in enumerate(re.finditer(r"(?s)\S.*?(?=\r?\n[ \t]*\r?\n|\Z)", text)):
-            original = match[0].rstrip()
-            if re.match(r"(?i)^#{1,6}\s+(?:notes|references|bibliography)\b", original):
-                reference_section = True
-            elif re.match(r"^#{1,6}\s", original):
-                reference_section = False
-            if (reference_section or STRUCTURE.search(original)
-                    or any(match.start() < end and match.end() > start for start, end in blocked)
-                    or any(pattern.search(original) for pattern in explicit)
-                    or not re.search(r"[a-zA-Z]{2}", original)
-                    or re.search(r"(?m)^(?:\s*[-=]{3,}|\s{2}\S)", original)
-                    or re.search(r"\[\w+\]:|!\[|\\[a-zA-Z]+\{|\$[^$]+\$", original)):
-                continue
+        scanner = PANDOC_RAW if pandoc else FLEX_RAW if flexible else RAW
+
+        def make_block(identifier, original, start):
             spans = {}
 
             def mask(span):
@@ -148,14 +150,37 @@ class Document:
                 spans[key] = span[0]
                 return key
 
+            masked = re.sub(r"\r?\n", " ", scanner.sub(mask, original))
+            return Block(identifier, start, start + len(original), original, masked, spans, pandoc)
+
+        if abstract:
+            frontmatter = SPECIAL.match(text) if text.startswith("---\n") else None
+            match = LITERAL_ABSTRACT.search(frontmatter[0]) if frontmatter else None
+            if not match:
+                raise ValueError("Expected a single-paragraph indented literal YAML abstract")
+            blocks.append(make_block("abstract", match["text"], match.start("text")))
+        reference_section = False
+        for number, match in enumerate(re.finditer(r"(?s)\S.*?(?=\r?\n[ \t]*\r?\n|\Z)", text)):
+            original = match[0].rstrip()
+            if re.match(r"(?i)^#{1,6}\s+(?:notes|references|bibliography)\b", original):
+                reference_section = True
+            elif re.match(r"^#{1,6}\s", original):
+                reference_section = False
+            untrusted_markup = re.sub(PANDOC_INLINE, "", original) if pandoc else original
+            if (reference_section or STRUCTURE.search(original)
+                    or (pandoc and NOTE_DEFINITION.search(original))
+                    or any(match.start() < end and match.end() > start for start, end in blocked)
+                    or any(pattern.search(original) for pattern in explicit)
+                    or not re.search(r"[a-zA-Z]{2}", original)
+                    or re.search(r"(?m)^(?:\s*[-=]{3,}|\s{2}\S)", original)
+                    or re.search(r"\[\w+\]:|!\[|\\[a-zA-Z]+\{|\$[^$]+\$", untrusted_markup)):
+                continue
             if len(original) >= 100000:
                 raise ValueError("Paragraph too large; split the input into smaller sections")
-            scanner = FLEX_RAW if flexible else RAW
-            masked = re.sub(r"\r?\n", " ", scanner.sub(mask, original))
-            if not re.search(r"[a-zA-Z]{2}", TOKEN.sub("", masked)):
+            block = make_block(f"p{number + 1}", original, match.start())
+            if not re.search(r"[a-zA-Z]{2}", TOKEN.sub("", block.masked)):
                 continue
-            blocks.append(Block(f"p{number + 1}", match.start(), match.start() + len(original),
-                                original, masked, spans))
+            blocks.append(block)
         return cls(text, blocks)
 
     def reconstruct(self, revisions: dict[str, str]) -> str:
@@ -183,6 +208,22 @@ class Document:
                 end = self.blocks[index + 1].start if index + 1 < len(self.blocks) else None
                 return self.text[block.end:end].strip()
         raise ValueError("Unknown target")
+
+    def local_context(self, identifiers: list[str], radius: int | None = None) -> str:
+        if radius is None:
+            return self.text
+        first, last = self.context_bounds(identifiers, radius)
+        start = self.blocks[first - 1].end if first else 0
+        end = self.blocks[last + 1].start if last + 1 < len(self.blocks) else None
+        return self.text[start:end]
+
+    def context_bounds(self, identifiers: list[str], radius: int) -> tuple[int, int]:
+        if type(radius) is not int or radius < 0:
+            raise ValueError("context_radius must be a nonnegative integer")
+        positions = [i for i, block in enumerate(self.blocks) if block.id in identifiers]
+        first = max(0, min(positions) - radius)
+        last = min(len(self.blocks) - 1, max(positions) + radius)
+        return first, last
 
     def context(self, editable: set[str], revisions: dict[str, str] | None = None) -> list[dict]:
         """Expose the complete section in reading order, including immutable apparatus."""

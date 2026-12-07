@@ -13,6 +13,9 @@ class Modular:
         self.backend = backend
         self.plan = PromptPlan(config, condition)
 
+    def context(self, document, identifiers):
+        return document.local_context(identifiers, self.config.get("context_radius"))
+
     def invoke(self, operation, key, model, settings, components):
         model, settings, system, payload, templates = self.plan.request(
             operation, model, settings, components
@@ -21,23 +24,27 @@ class Modular:
                     templates=templates)
 
     def editorial_data(self, group, payload, document, model, settings):
-        curated = self.resources["targeted"] if self.condition in "CD" else []
-        analysis = self.resources["analysis"] if self.condition == "D" else []
+        enriched = self.config.get("enriched_conditions", "CD")
+        curated = self.resources["targeted"] if self.condition in enriched else []
+        commentary = self.config.get("commentary_conditions", "D")
+        analysis = self.resources["analysis"] if self.condition in commentary else []
         data = {
-            "task": {
+            "task": self.config.get("tasks", {}).get(self.condition, {
                 "A": "Ordinary scholarly copyedit; change only what improves the text.",
                 "B": "Edit using the stated preferences.",
                 "C": "Edit using the authentic prose examples.",
                 "D": "Edit using the authentic prose examples.",
                 "E": "Edit using the prior editorial work and selected guidance.",
-            }[self.condition],
-            "read_only_context": document.text,
+            }[self.condition]),
+            "read_only_context": self.context(document, group),
+            "manuscript_plan": self.config.get("manuscript_plan"),
             "target": "\n\n".join(payload["editable"][key] for key in group),
             "target_ids": group,
             "protected": payload["protected"],
             "commitments": {key: self.config.get("commitments", {}).get(key) for key in group
                             if key in self.config.get("commitments", {})},
-            "preferences": self.config.get("preferences") if self.condition in "BE" else None,
+            "preferences": self.config.get("preferences")
+            if self.condition in self.config.get("preference_conditions", "BE") else None,
             "conventions": self.config.get("conventions"),
             "function": self.config.get("target_functions", {}).get(group[0]),
             "intervention": self.config.get("intervention") if self.condition != "A" else None,

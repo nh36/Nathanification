@@ -81,7 +81,7 @@ def split_prose(reply: str) -> list[str]:
     return [paragraph.strip() for paragraph in re.split(r"\n[ \t]*\n+", text.strip())]
 
 
-def review(value: str, original: str, candidate: str, *, assess=False) -> dict:
+def review(value: str, original: str, candidate: str, *, assess=False, expected_ids=None) -> dict:
     try:
         result = parse_object(value)
         verdict, issues = result["verdict"], result["issues"]
@@ -124,6 +124,11 @@ def review(value: str, original: str, candidate: str, *, assess=False) -> dict:
                     raise ValueError("Commitment assessment lacks a valid label or locus")
             if any(row["status"] != "preserved" for row in rows) and verdict == "pass":
                 raise ValueError("Passing verdict conflicts with individual commitments")
+            if expected_ids is not None:
+                seen = [row.get("id") for row in rows]
+                if (not all(isinstance(key, str) for key in seen)
+                        or len(seen) != len(set(seen)) or set(seen) != set(expected_ids)):
+                    raise ValueError("Missing, duplicate or unknown commitment IDs")
         return result
     except (KeyError, ValueError) as exc:
         return {"verdict": "uncertain", "issues": [], "format_error": str(exc)}
@@ -134,19 +139,34 @@ def check(
     modular=None,
 ):
     block = next(b for b in document.blocks if b.id == identifier)
+    neighbors = {k: v for k, v in proposed.items() if k != identifier}
+    if modular and modular.config.get("context_radius") is not None:
+        first, last = document.context_bounds([identifier], modular.config["context_radius"])
+        nearby = {b.id for b in document.blocks[first:last + 1]}
+        neighbors = {k: v for k, v in neighbors.items() if k in nearby}
     payload = {
         "section": document.context({identifier}), "target": identifier,
         "original": block.original, "revised": proposed[identifier],
-        "neighbor_revisions": {k: v for k, v in proposed.items() if k != identifier},
+        "neighbor_revisions": neighbors,
     }
     checks = {}
     for name, prompt in (("scholarship", SCHOLARSHIP), ("grammar", GRAMMAR)):
+        schema = modular.plan.stage(name).get("schema") if modular else None
+        expected_ids = None
+        if schema == "identified_scholarly_review":
+            if not isinstance(claims, dict) or not claims or not all(
+                isinstance(key, str) and key.strip() and isinstance(value, str) and value.strip()
+                for key, value in claims.items()
+            ):
+                raise ValueError(f"{identifier}: expected a nonempty mapping of commitment IDs")
+            expected_ids = claims.keys()
         scoped = {**payload, "commitment_checklist": claims} if name == "scholarship" and claims \
             else payload
         key = f"{identifier}-{name}{suffix}"
         if modular:
             answer = modular.invoke(name, key, model, settings, {
-                "read_only_context": document.text, "target_id": identifier,
+                "read_only_context": modular.context(document, [identifier]),
+                "manuscript_plan": modular.config.get("manuscript_plan"), "target_id": identifier,
                 "original": block.original, "revised": proposed[identifier],
                 "neighbors": payload["neighbor_revisions"],
                 "commitments": claims if name == "scholarship" else None,
@@ -154,9 +174,10 @@ def check(
         else:
             answer = call(directory, key, backend, model, settings, prompt + SCHEMA, scoped)
         try:
-            assess = bool(modular and modular.plan.stage(name).get("schema") == "scholarly_review")
+            assess = schema in ("scholarly_review", "identified_scholarly_review")
             checks[name] = review(
                 response_text(answer), block.original, proposed[identifier], assess=assess,
+                expected_ids=expected_ids,
             )
         except ValueError as exc:
             checks[name] = {"verdict": "uncertain", "issues": [], "format_error": str(exc)}
@@ -212,6 +233,11 @@ def revise(
     proposed = {}
     records = {}
     groups = [[key] for key in targets] if granularity == "paragraph" else [targets]
+    if modular and "target_groups" in config:
+        groups = config["target_groups"]
+        flattened = [key for group in groups for key in group]
+        if any(not group for group in groups) or flattened != targets:
+            raise ValueError("target_groups must partition the targets in document order")
     for group in groups:
         payload = {**common, "section": document.context(set(group)), "order": group,
                    "editable": {key: by_id[key].masked if mode == "masked" else
@@ -292,7 +318,8 @@ def revise(
             }
             if modular:
                 answer = modular.invoke("repair", f"{key}-repair", model, settings, {
-                    **repair_payload, "read_only_context": document.text,
+                    **repair_payload, "read_only_context": modular.context(document, [key]),
+                    "manuscript_plan": config.get("manuscript_plan"),
                     "protected": list(by_id[key].spans.values()), "commitments": claims,
                 })
             else:

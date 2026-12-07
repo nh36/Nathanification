@@ -43,6 +43,23 @@ COMMITMENT_SCHEMA = {
         }},
     },
 }
+IDENTIFIED_COMMITMENT_SCHEMA = {
+    **COMMITMENT_SCHEMA,
+    "properties": {
+        **COMMITMENT_SCHEMA["properties"],
+        "commitments": {
+            **COMMITMENT_SCHEMA["properties"]["commitments"],
+            "items": {
+                **COMMITMENT_SCHEMA["properties"]["commitments"]["items"],
+                "required": ["id", "label", "original", "revised", "status"],
+                "properties": {
+                    **COMMITMENT_SCHEMA["properties"]["commitments"]["items"]["properties"],
+                    "id": {"type": "string"},
+                },
+            },
+        },
+    },
+}
 
 
 class PromptPlan:
@@ -96,6 +113,7 @@ class PromptPlan:
                 "type": "json_schema", "name": schema, "strict": True,
                 "schema": {
                     "review": REVIEW_SCHEMA, "scholarly_review": COMMITMENT_SCHEMA,
+                    "identified_scholarly_review": IDENTIFIED_COMMITMENT_SCHEMA,
                     "retrieval": RETRIEVAL_SCHEMA,
                 }[schema],
             }}
