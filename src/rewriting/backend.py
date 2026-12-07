@@ -15,6 +15,10 @@ class Reply:
     cost: float | None = None
     finish_reason: str | None = None
     fingerprint: str | None = None
+    response_id: str | None = None
+    request_id: str | None = None
+    cost_source: str | None = None
+    billing_model: str | None = None
 
 
 class Backend(Protocol):

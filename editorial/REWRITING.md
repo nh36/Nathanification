@@ -1,5 +1,8 @@
 # Local scholarly rewriting
 
+For the principal hosted backend, modular prompts, and transmission
+approval procedure, see [API-based scholarly rewriting](REWRITING_API.md).
+
 ## Version 2 plans: write prose, not JSON
 
 The first run's [failure inventory](REWRITE_FAILURES_V1.md) distinguishes

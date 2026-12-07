@@ -13,6 +13,12 @@ pip install -e ".[dev]"
 
 ## Usage
 
+### Rewrite with the OpenAI API
+
+See [API setup and the synthetic preflight](editorial/REWRITING_API.md)
+before sending any manuscript or excerpt. Install the optional SDK with
+`pip install -e '.[llm]'`.
+
 ### Rewrite scholarly prose locally
 
 For local model setup and blind comparisons, see

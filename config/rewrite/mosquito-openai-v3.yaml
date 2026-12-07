@@ -1,0 +1,119 @@
+version: 3
+name: mosquito-api-three-targets
+backend: openai
+input_sha256: dbfad431dd9f3f96270910ec04a77a85025d3c37f1fbf043643dbc07d21f3c69
+# Confirm access using rewrite-api-check. Public listing does not imply account access.
+model: gpt-6.2-astra
+settings: {max_output_tokens: 1600, reasoning: {effort: medium}}
+verify_settings: {max_output_tokens: 2400}
+openai:
+  max_usd: 12
+  timeout_seconds: 180
+  max_retries: 1
+  pricing_source: https://developers.openai.com/api/docs/pricing
+  pricing_usd_per_million:
+    gpt-6.2-astra: {input: 8, cached_input: 0.4, output: 40}
+interface: natural
+granularity: paragraph
+targets: [p4, p11, p15]
+lock_blocks: ['^\*\*', '^Beijing ', '^蟁:', '^蟁，']
+preferences: >-
+  Give the evidence or contested form grammatical prominence when that makes
+  the progression clearer. Let evidence rather than metadiscourse motivate
+  transitions. Keep agency and qualifications with the claims they govern.
+conventions: >-
+  An asterisk marks reconstruction, not emphasis by itself. Do not normalize
+  phonetic values, scripts, tone marks or reference styles. Preserve the authors'
+  interpretation; this is not translation correction.
+target_functions:
+  p4: Establish the received account without prejudging the later objection.
+  p11: Move from regular later developments to the qualified textual obstacle.
+  p15: State the aim and historical proposal without presenting the aim as proof already given.
+commitments:
+  p4:
+    - The consensus is general, not unanimous. The two cited scholars' forms and references are distinct.
+    - The Middle Chinese reflex is compatible with either of two reconstructed finals.
+    - The dialect reflexes are generally explicable, not exhaustive proof of the conventional assignment.
+  p11:
+    - Later developments present no obstacle; the named dictionary entry is probably the only obstacle.
+  p15:
+    - Two kinds of evidence are used with the aim of establishing the older form.
+    - The written innovation postdates the change in rhyme-group membership.
+    - Irregularities in the phonetic series are an ancillary topic, not an established new result.
+planning:
+  E: [comprehension, diagnosis, retrieval]
+operations:
+  comprehension:
+    templates: [v1/comprehension]
+    components: [read_only_context, target]
+  diagnosis:
+    templates: [v1/diagnosis]
+    components: [read_only_context, comprehension, function, target]
+  retrieval:
+    templates: [v1/retrieval]
+    components: [diagnosis, comprehension, offered_functions, target]
+    schema: retrieval
+  rewrite:
+    templates: [v1/rewrite]
+    components: [task, read_only_context, protected, conventions, output, target]
+  scholarship:
+    templates: [v1/scholarship, v1/review-format, v1/commitment-format]
+    components: [read_only_context, target_id, neighbors, commitments, original, revised]
+    schema: scholarly_review
+  grammar:
+    templates: [v1/grammar, v1/review-format]
+    components: [read_only_context, target_id, neighbors, original, revised]
+    schema: review
+  repair:
+    templates: [v1/repair]
+    components: [read_only_context, protected, commitments, original, issues, editable, format]
+conditions:
+  B:
+    rewrite:
+      templates: [v1/rewrite, v1/authorial]
+      components: [task, preferences, read_only_context, protected, conventions, output, target]
+  C:
+    rewrite:
+      templates: [v1/rewrite, v1/authorial]
+      components: [task, examples, read_only_context, protected, conventions, output, target]
+  D:
+    rewrite:
+      templates: [v1/rewrite, v1/authorial]
+      components: [task, examples, analysis, read_only_context, protected, conventions, output, target]
+  E:
+    rewrite:
+      templates: [v1/rewrite, v1/authorial]
+      components: [task, preferences, conventions, function, comprehension, diagnosis, examples,
+                   analysis, commitments, read_only_context, protected, intervention, output, target]
+exclude: [nohara-akitani-2025-mosquito]
+functions: [test-evidential-sufficiency, audit-evidence-provenance]
+example_limit: 1
+examples:
+  - work: hill-review-baxter-sagart
+    functions: [test-evidential-sufficiency]
+    path: corpus/07 final published/Hill rv 2017 Baxter and Sagart.pdf
+    pdf_page: 4
+    locus: p. 138, from objections about individual assignments to an independently supported contrast
+    start: Unfortunately, their proposals are not sufficiently explicit
+    stop: '3. Starostin motivated'
+    precedents: [separate-the-contrast-from-item-predictions]
+    v2:
+      source: editorial/dossiers/hill-review-baxter-sagart-prose.md#let-the-strongest-evidence-govern-the-scope-of-agreement-138
+      summary: >-
+        A correspondence contrast becomes the subject of the concessive turn.
+        Its predicate supports the system-level contrast, not every specific
+        assignment; transfer the distinction, not the original degree of certainty.
+  - work: hill-2014-chinese-codas
+    functions: [audit-evidence-provenance]
+    path: corpus/07 final published/Hill ar 2014 OChi r n.pdf
+    pdf_page: 3
+    locus: p. 93, rationale for the comparative notation
+    start: In the absence of this discussion
+    stop: Benedict (1972
+    precedents: [mark-comparatively-selected-readings]
+    v2:
+      source: editorial/dossiers/hill-2014-chinese-codas-prose.md#2-add-a-notation-without-inventing-an-independent-warrant
+      summary: >-
+        Separate authority for possible readings from the author's comparative
+        selection and from future independent confirmation. A first-person
+        change of notation names the analyst, not a new evidential warrant.

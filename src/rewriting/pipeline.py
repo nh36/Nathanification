@@ -104,17 +104,25 @@ def response_text(record: dict) -> str:
 
 def call(
     directory: Path, stage: str, backend: Backend, model: str, settings: dict,
-    system: str, payload: dict | str,
+    system: str, payload: dict | str, *, templates: dict | None = None,
 ) -> dict:
     request = {"model": model, "settings": settings, "system": system,
                "payload": json_text(payload) if isinstance(payload, dict) else payload,
                "backend": backend.identity, "kind": backend.kind}
+    if templates is not None:
+        request.update(templates=templates, provider=getattr(backend, "provider", "local"),
+                       input_sha256=sha(system + "\n\n" + request["payload"]))
     path = directory / f"{stage}.json"
     if path.exists():
         previous = json.loads(path.read_text(encoding="utf-8"))
         if previous["request"] != request:
             raise ValueError(f"{stage}: checkpoint request differs")
         return previous
+    pending = directory / f"{stage}-pending.json"
+    if request.get("provider") == "openai":
+        if pending.exists() and json.loads(pending.read_text("utf-8")) != request:
+            raise ValueError(f"{stage}: pending request differs")
+        atomic(pending, json_text(request))
     start = time.monotonic()
     try:
         reply = backend.generate(model, settings, system, request["payload"])
@@ -126,7 +134,11 @@ def call(
         atomic(failures, json_text(prior))
         raise
     record = {"request": request, "reply": asdict(reply), "elapsed_seconds": time.monotonic()-start}
+    if templates is not None:
+        record["output_sha256"] = sha(reply.text)
     atomic(path, json_text(record))
+    if request.get("provider") == "openai":
+        pending.unlink(missing_ok=True)
     return record
 
 

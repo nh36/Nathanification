@@ -14,7 +14,8 @@ def sha(data: bytes | str) -> str:
 
 
 def prepare_resources(
-    root: Path, entries: list[dict], functions: list[str], excluded: set[str], limit: int
+    root: Path, entries: list[dict], functions: list[str], excluded: set[str], limit: int,
+    *, include_pool: bool = False,
 ) -> dict:
     """Rank a curated excerpt pool by exact editorial functions, without semantic guessing."""
     pool = [entry for entry in entries if not (
@@ -54,7 +55,7 @@ def prepare_resources(
                            ("id", "move", "preserve", "anchors", "reading", "review_state")})
         return result
 
-    return {
+    result = {
         "general": [read(entry) for entry in general],
         "targeted": [read(entry) for entry in targeted],
         "analysis": [
@@ -62,3 +63,12 @@ def prepare_resources(
             for entry in targeted
         ],
     }
+    if include_pool:
+        result["pool"] = [
+            {
+                "functions": entry["functions"], "example": read(entry),
+                "analysis": {"work": entry["work"], "v1": analyses(entry), "v2": entry["v2"]},
+            }
+            for score, entry in ranked if score
+        ]
+    return result

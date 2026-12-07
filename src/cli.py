@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from .rules.engine import RuleEngine
 from .ingest.extractor import extract_text
 from .reports.generator import generate_markdown_report, save_report
-from .rewriting.cli import experiment, feedback, review_packet, rewrite
+from .rewriting.cli import api_check, api_scope, experiment, feedback, review_packet, rewrite
 
 
 console = Console()
@@ -331,6 +331,8 @@ main.add_command(rewrite)
 main.add_command(experiment)
 main.add_command(feedback)
 main.add_command(review_packet)
+main.add_command(api_check)
+main.add_command(api_scope)
 
 if __name__ == "__main__":
     main()

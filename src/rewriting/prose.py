@@ -4,6 +4,7 @@ import re
 
 from .backend import Backend
 from .document import Document
+from .modular import Modular
 from .pipeline import FIDELITY, atomic, call, json_text, parse_object, response_text
 from .resources import sha
 
@@ -80,7 +81,7 @@ def split_prose(reply: str) -> list[str]:
     return [paragraph.strip() for paragraph in re.split(r"\n[ \t]*\n+", text.strip())]
 
 
-def review(value: str, original: str, candidate: str) -> dict:
+def review(value: str, original: str, candidate: str, *, assess=False) -> dict:
     try:
         result = parse_object(value)
         verdict, issues = result["verdict"], result["issues"]
@@ -102,13 +103,35 @@ def review(value: str, original: str, candidate: str) -> dict:
             i["certainty"] == "established" for i in issues
         ):
             raise ValueError("Verdict does not match issue certainty")
-        return {"verdict": verdict, "issues": issues}
+        result = {"verdict": verdict, "issues": issues, **(
+            {"commitments": result["commitments"]} if assess else {}
+        )}
+        if assess:
+            rows = result["commitments"]
+            if not isinstance(rows, list) or not rows:
+                raise ValueError("Missing individual commitment assessments")
+            for row in rows:
+                if (not isinstance(row, dict)
+                        or not all(isinstance(row.get(k), str) for k in
+                                   ("label", "original", "revised"))
+                        or not row["label"].strip()
+                        or row.get("status") not in ("preserved", "changed", "uncertain")
+                        or row["original"] not in original or row["revised"] not in candidate
+                        or not (row["original"] or row["revised"])
+                        or (row["status"] == "preserved" and not (
+                            row["original"] and row["revised"]
+                        ))):
+                    raise ValueError("Commitment assessment lacks a valid label or locus")
+            if any(row["status"] != "preserved" for row in rows) and verdict == "pass":
+                raise ValueError("Passing verdict conflicts with individual commitments")
+        return result
     except (KeyError, ValueError) as exc:
         return {"verdict": "uncertain", "issues": [], "format_error": str(exc)}
 
 
 def check(
     directory, backend, model, settings, document, identifier, proposed, suffix="", claims=None,
+    modular=None,
 ):
     block = next(b for b in document.blocks if b.id == identifier)
     payload = {
@@ -120,10 +143,21 @@ def check(
     for name, prompt in (("scholarship", SCHOLARSHIP), ("grammar", GRAMMAR)):
         scoped = {**payload, "commitment_checklist": claims} if name == "scholarship" and claims \
             else payload
+        key = f"{identifier}-{name}{suffix}"
+        if modular:
+            answer = modular.invoke(name, key, model, settings, {
+                "read_only_context": document.text, "target_id": identifier,
+                "original": block.original, "revised": proposed[identifier],
+                "neighbors": payload["neighbor_revisions"],
+                "commitments": claims if name == "scholarship" else None,
+            })
+        else:
+            answer = call(directory, key, backend, model, settings, prompt + SCHEMA, scoped)
         try:
-            answer = call(directory, f"{identifier}-{name}{suffix}", backend, model, settings,
-                          prompt + SCHEMA, scoped)
-            checks[name] = review(response_text(answer), block.original, proposed[identifier])
+            assess = bool(modular and modular.plan.stage(name).get("schema") == "scholarly_review")
+            checks[name] = review(
+                response_text(answer), block.original, proposed[identifier], assess=assess,
+            )
         except ValueError as exc:
             checks[name] = {"verdict": "uncertain", "issues": [], "format_error": str(exc)}
     return checks
@@ -145,7 +179,11 @@ def revise(
     if "seed" in settings:
         settings["seed"] += replicate - 1
     verify_model = config.get("verify_model") or model
-    verify_settings = {**settings, **config.get("verify_settings", {}), "temperature": 0}
+    modular = Modular(config, condition, resources, directory, backend) if config["version"] == 3 \
+        else None
+    verify_settings = {**settings, **config.get("verify_settings", {})}
+    if not modular:
+        verify_settings["temperature"] = 0
     mode = config.get("interface", "natural")
     if mode not in ("natural", "masked"):
         raise ValueError("Interface must be natural or masked")
@@ -166,7 +204,7 @@ def revise(
         common["examples"] = resources["targeted"]
     if condition in "EF":
         common["analysis"] = resources["analysis"]
-    if condition == "F":
+    if condition == "F" and not modular:
         diagnosis = call(directory, "diagnosis", backend, model, settings,
                          "Diagnose the target's argument and a defensible stylistic edit. "
                          "Avoid changing scholarship. Do not write the revision.", common)
@@ -192,7 +230,15 @@ def revise(
             )
             payload["z_edit_brief"] = config["scope_brief"]
         stage = f"{group[0]}-generation"
-        if presentation == "target-last":
+        if modular:
+            try:
+                data = modular.editorial_data(group, payload, document, model, settings)
+            except ValueError as exc:
+                for key in group:
+                    records[key] = {"generation": "invalid", "reason": f"Planning: {exc}"}
+                continue
+            answer = modular.invoke("rewrite", stage, model, settings, data)
+        elif presentation == "target-last":
             answer = call(directory, stage, backend, model, settings, SCOPED_EDIT,
                           target_last(document, group, payload))
         else:
@@ -229,7 +275,7 @@ def revise(
             continue
         claims = config.get("commitments", {}).get(key)
         checks = check(directory, backend, verify_model, verify_settings, document, key,
-                       proposed, claims=claims)
+                       proposed, claims=claims, modular=modular)
         row["initial_review"] = checks
         if all(result["verdict"] == "pass" for result in checks.values()):
             approved[key] = text
@@ -239,18 +285,27 @@ def revise(
         if config.get("repair", True) and all(
             r["issues"] and all(i["repairable"] for i in r["issues"]) for r in failed
         ):
-            answer = call(directory, f"{key}-repair", backend, model, settings, EDIT, {
+            repair_payload = {
                 "task": "Fix the localized defects only; preserve useful parts of the revision.",
                 "section": document.context({key}), "editable": text, "issues": failed,
                 "original": by_id[key].original, "format": "Return one plain paragraph.",
-            })
+            }
+            if modular:
+                answer = modular.invoke("repair", f"{key}-repair", model, settings, {
+                    **repair_payload, "read_only_context": document.text,
+                    "protected": list(by_id[key].spans.values()), "commitments": claims,
+                })
+            else:
+                answer = call(directory, f"{key}-repair", backend, model, settings, EDIT,
+                              repair_payload)
             try:
                 repaired = by_id[key].normalize_revision(response_text(answer), masked=False)
             except ValueError as exc:
                 row["repair_error"] = str(exc)
             else:
                 repair_checks = check(directory, backend, verify_model, verify_settings, document,
-                                      key, {**proposed, key: repaired}, "-repaired", claims)
+                                      key, {**proposed, key: repaired}, "-repaired", claims,
+                                      modular)
                 row["repair_review"] = repair_checks
                 if all(r["verdict"] == "pass" for r in repair_checks.values()):
                     if repaired != by_id[key].original:
@@ -265,7 +320,8 @@ def revise(
         final = dict(approved)
         for key in approved:
             checks = check(directory, backend, verify_model, verify_settings, document, key,
-                           approved, "-assembled", config.get("commitments", {}).get(key))
+                           approved, "-assembled", config.get("commitments", {}).get(key),
+                           modular)
             records[key]["assembled_review"] = checks
             if any(r["verdict"] != "pass" for r in checks.values()):
                 final.pop(key)

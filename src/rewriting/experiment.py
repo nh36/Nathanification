@@ -14,14 +14,15 @@ import yaml
 from .backend import Backend
 from .document import Document
 from .pipeline import VERSION, atomic, json_text, run
+from .prompt_plan import PromptPlan
 from .prose import revise
 from .resources import prepare_resources, sha
 
 
 def load_config(path: Path) -> dict:
     config = yaml.safe_load(path.read_text(encoding="utf-8"))
-    if not isinstance(config, dict) or config.get("version") not in (1, 2):
-        raise ValueError("Expected rewrite configuration version 1 or 2")
+    if not isinstance(config, dict) or config.get("version") not in (1, 2, 3):
+        raise ValueError("Expected rewrite configuration version 1, 2 or 3")
     if not isinstance(config.get("settings"), dict) or not config.get("model"):
         raise ValueError("Configuration requires model and settings")
     return config
@@ -49,25 +50,78 @@ def diff(original: str, candidate: str) -> str:
                    for line in lines)
 
 
+def call_totals(directory: Path) -> dict:
+    stages = []
+    failures = 0
+    for path in directory.glob("*.json"):
+        entry = json.loads(path.read_text("utf-8"))
+        if path.stem.endswith("-transport-failures"):
+            failures += len(entry)
+        elif isinstance(entry, dict) and "reply" in entry and "request" in entry:
+            stages.append(entry)
+    replies = [s["reply"] for s in stages]
+    totals = {}
+    for field in ("input_tokens", "output_tokens", "total_tokens"):
+        reported = [r["usage"][field] for r in replies if field in r["usage"]]
+        totals[field] = sum(reported) if reported else None
+    cached = [(r["usage"].get("input_tokens_details") or {}).get("cached_tokens")
+              for r in replies]
+    costs = [r["cost"] for r in replies if r["cost"] is not None]
+    return {
+        "completed_responses": len(replies), "transport_failure_records": failures,
+        "reported_tokens": {**totals, "cached_input_tokens": sum(x for x in cached if x is not None)
+                            if any(x is not None for x in cached) else None},
+        "estimated_usd_for_metered_responses": round(sum(costs), 6) if costs else None,
+        "responses_without_cost": len(replies) - len(costs),
+        "recorded_seconds": sum(s["elapsed_seconds"] for s in stages),
+    }
+
+
+def inputs(path, config, conditions, repeats, root):
+    modern = config.get("version") in (2, 3)
+    modular = config.get("version") == 3
+    document = Document.read(path, config.get("lock_blocks"), flexible=modern)
+    if config.get("input_sha256", sha(document.text)) != sha(document.text):
+        raise ValueError("Input checksum differs from the fixed experimental baseline")
+    if modular and set(conditions) - set("ABCDE"):
+        raise ValueError("Version 3 conditions are A through E")
+    resources = {"general": [], "targeted": [], "analysis": []}
+    if set(conditions) & set("CDEF") and config.get("examples"):
+        args = (root, config["examples"], config.get("functions", []),
+                set(config.get("exclude", [])), config.get("example_limit", 2))
+        resources = prepare_resources(*args, include_pool="E" in conditions) if modular \
+            else prepare_resources(*args)
+    for c in conditions:
+        key = "targeted" if modular or c != "C" else "general"
+        if c in ("CD" if modular else "CDE") and not resources[key]:
+            raise ValueError(f"Condition {c} has no eligible {key} examples")
+    scope = {
+        "input_sha256": sha(document.text), "conditions": list(conditions), "repeats": repeats,
+        "config_sha256": sha(json_text(config)), "resources_sha256": sha(json_text(resources)),
+        "templates": PromptPlan(config).hashes() if modular else {},
+    }
+    if modular:
+        scope["implementation"] = revision_manifest()["files"]
+    return document, resources, scope
+
+
 def execute(
     path: Path, config: dict, workspace: Path, backend: Backend,
     conditions: tuple[str, ...], repeats: int, root: Path = Path("."),
     recover_from: Path | None = None,
+    authorization: dict | None = None,
 ) -> tuple[Path, list[dict]]:
-    modern = config.get("version") == 2
-    document = Document.read(path, config.get("lock_blocks"), flexible=modern)
-    if config.get("input_sha256", sha(document.text)) != sha(document.text):
-        raise ValueError("Input checksum differs from the fixed experimental baseline")
-    resources = {"general": [], "targeted": [], "analysis": []}
-    if set(conditions) & set("CDEF") and config.get("examples"):
-        resources = prepare_resources(
-            root, config["examples"], config.get("functions", []),
-            set(config.get("exclude", [])), config.get("example_limit", 2),
-        )
-    for c in conditions:
-        key = "general" if c == "C" else "targeted"
-        if c in "CDE" and not resources[key]:
-            raise ValueError(f"Condition {c} has no eligible {key} examples")
+    modern = config.get("version") in (2, 3)
+    modular = config.get("version") == 3
+    document, resources, scope = inputs(path, config, conditions, repeats, root)
+    remote = getattr(backend, "provider", None) == "openai"
+    if remote:
+        if (not modular or not isinstance(authorization, dict)
+                or authorization.get("provider") != "openai"
+                or authorization.get("permission_to_transmit") is not True
+                or authorization.get("scope_sha256") != sha(json_text(scope))):
+            raise ValueError("OpenAI submission requires matching explicit transmission approval; "
+                             "see rewrite-api-scope and the API guide")
     manifest = {
         "pipeline_version": VERSION, "config": config, "backend": backend.identity,
         "kind": backend.kind, "input_sha256": sha(document.text), "resources": resources,
@@ -81,6 +135,12 @@ def execute(
         if snapshots is not None and models - snapshots.keys():
             raise ValueError("Model override has no declared snapshot in this plan")
         manifest.update(pipeline_version=3, implementation=revision_manifest())
+    if modular:
+        manifest.update(pipeline_version=4, prompt_templates=scope["templates"])
+    if remote:
+        manifest.update(provider="openai", sdk_version=backend.sdk_version,
+                        authorized_scope_sha256=sha(json_text(scope)),
+                        final_release_authority="author")
     if recover_from is not None:
         old = json.loads((recover_from / "private" / "manifest.json").read_text("utf-8"))
         comparable = {**manifest, "config": {**old["config"]}}
@@ -114,6 +174,9 @@ def execute(
                 changes = diff(document.text, proposed.read_text("utf-8"))
                 atomic(run_dir / "changes.diff", changes)
             record["id"] = run_id
+            if remote:
+                record["author_decision"] = "pending"
+                record["api_totals"] = call_totals(run_dir)
             atomic(run_dir / "result.json", json_text(record))
             results.append(record)
     atomic(directory / "private" / "results.json", json_text(results))
@@ -145,25 +208,53 @@ def package_review(directory: Path, sessions: list[Path]) -> None:
             if digest != row["output_sha256"]:
                 raise ValueError("Candidate hash does not match the run record")
             if digest not in candidates:
-                candidates[digest] = (candidate, [])
+                candidates[digest] = (candidate, [], [])
             candidates[digest][1].append({"session": session.name, "run": row["id"]})
+            if "api_totals" in row:
+                candidates[digest][2].append(row["targets"])
     if original is None:
         raise ValueError("At least one completed session is required")
     items = list(candidates.values())
     random.SystemRandom().shuffle(items)
     packet = directory / "review"
     labels = {}
+    reading_copy = []
     atomic(packet / "baseline.md", original)
-    for text, provenance in items:
+    for text, provenance, verification in items:
         label = f"candidate-{secrets.token_hex(6)}"
         labels[label] = provenance
         atomic(packet / f"{label}.md", text)
         atomic(packet / "diffs" / f"{label}.diff", diff(original, text))
+        if verification:
+            reading_copy.append(f"## {label}\n\n{text.rstrip()}\n")
+            # Report final judgments, without details that reveal which prompts were used.
+            checks = {}
+            for record in verification:
+                for paragraph, row in record.items():
+                    if not isinstance(row, dict) or row.get("outcome") not in (
+                        "accepted", "repaired",
+                    ):
+                        continue
+                    final = (row.get("assembled_review") or row.get("repair_review")
+                             or row.get("initial_review") or {})
+                    checks[paragraph] = {name: result["verdict"] for name, result in final.items()}
+            atomic(packet / "verification" / f"{label}.json", json_text({
+                "automatic_gate": "eligible for author review",
+                "author_decision": "pending",
+                "changed_paragraph_checks": checks,
+            }))
+    if reading_copy:
+        atomic(packet / "reading-copy.md", "\n".join([
+            "# Author review\n", f"## Unchanged baseline\n\n{original.rstrip()}\n",
+            *reading_copy,
+        ]))
     atomic(packet / "review-order.json", json_text(list(labels)))
     atomic(packet / "README.txt", (
         "Read the baseline and the clean Markdown candidates in review-order.json. "
         "Judge scholarly fidelity, expository quality and authorial fidelity independently. "
-        "The unchanged baseline may be preferable. Diffs are in a separate folder.\n"
+        "The unchanged baseline may be preferable. Diffs are in a separate folder. "
+        "API alternatives are also collected in reading-copy.md when available; "
+        "see verification/ for the final machine checks.\n"
     ))
     with ZipFile(directory / "author-review.zip", "w", compression=ZIP_DEFLATED) as archive:
         for file in sorted(packet.rglob("*")):
