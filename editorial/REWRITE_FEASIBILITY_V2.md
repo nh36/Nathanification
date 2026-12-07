@@ -47,6 +47,19 @@ The runner now allows a separate reviewer token budget and asks for short,
 localized findings. That avoids conflating editor budget with reviewer
 budget but does not solve reviewer accuracy.
 
+## Follow-up status
+
+The blind packet contains the baseline and one distinct, released rewrite;
+it is not yet a set of several useful candidates. The versioned
+`mosquito-guidance-v2.yaml` plan holds the excerpt and review constant for
+ordinary editing, preferences, excerpts alone, and excerpts plus analysis.
+It did not complete: the local server continued listing models but stopped
+completing inference requests. A fresh process and a CPU probe did not
+restore inference. The reasoning-enabled 8B probe also timed out, and the
+14B download was not completed. No results from these incomplete runs enter
+the comparison. Resume with a responsive offline server and the recorded
+settings before assessing a benefit from analytical guidance.
+
 **Recommendation.** Use natural prose with one tightly scoped target at a
 time, place the editable passage after the complete read-only section, and
 use a short human-confirmed checklist on high-risk claims. Keep an ordinary
