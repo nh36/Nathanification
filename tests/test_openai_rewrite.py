@@ -1,13 +1,19 @@
 import json
 import sqlite3
+from decimal import Decimal
+from functools import partial
 from pathlib import Path
+from zipfile import ZipFile
 
 import pytest
+from click.testing import CliRunner
 
+from src.cli import main
+from src.rewriting import prepared as prepared_runner
 from src.rewriting.backend import Reply
 from src.rewriting.document import Document
 from src.rewriting.experiment import execute, inputs, load_config
-from src.rewriting.openai_backend import OpenAIResponses
+from src.rewriting.openai_backend import Budget, OpenAIResponses
 from src.rewriting.pipeline import json_text
 from src.rewriting.prompt_plan import PromptPlan
 from src.rewriting.prose import review
@@ -146,6 +152,186 @@ def test_retry_reserves_budget_and_redacts_provider_errors(tmp_path, monkeypatch
     with pytest.raises(OSError, match="spending limit"):
         resumed.generate("gpt-6.2-astra", {"max_output_tokens": 100}, "Edit.", "Synthetic data.")
     assert len(attempts) == 1
+
+
+@pytest.fixture
+def prepared_trial(tmp_path, monkeypatch):
+    monkeypatch.delenv("OPENAI_API_KEY", raising=False)
+    monkeypatch.delenv("OPENAI_LOG", raising=False)
+    original = "The synthetic original."
+    rejected = "The synthetic rejected revision."
+    requests = {
+        arm: {
+            "instructions": f"Synthetic {arm} prompt.",
+            "input": f"<target>\n{original}\n</target>",
+            "model": "gpt-6.2-astra", "max_output_tokens": 500, "store": False,
+            "reasoning": {"effort": "low"},
+        }
+        for arm in prepared_runner.ARMS
+    }
+    request_file = tmp_path / "proposed-requests.json"
+    request_file.write_text(json_text(requests), encoding="utf-8")
+    (tmp_path / "reference-and-preflight.json").write_text(json_text({
+        "target": {"sha256": sha(original)},
+        "requests": {arm: {"body_sha256": sha(json_text(body))} for arm, body in requests.items()},
+    }), encoding="utf-8")
+    (tmp_path / "reading-copy-preflight.md").write_text(
+        f"# Preflight\n\n## Frozen original\n\n{original}\n\n"
+        f"## Previously rejected revision\n\n{rejected}\n", encoding="utf-8",
+    )
+    ledger = tmp_path / "existing.sqlite3"
+    budget = Budget(ledger, 3)
+    args = ["rewrite-prepared", "--workspace", str(tmp_path), "--ledger", str(ledger)]
+    approve = ["--approve", sha(request_file.read_bytes())]
+    return requests, budget, tmp_path / "run", args, approve
+
+
+def test_prepared_preview_and_approval_guards(prepared_trial):
+    _, budget, run, args, approve = prepared_trial
+    runner = CliRunner()
+    preview = runner.invoke(main, args)
+    assert preview.exit_code == 0 and approve[1] in preview.output
+    assert "Offline preview" in preview.output and not run.exists()
+    wrong = runner.invoke(main, args + ["--approve", "wrong"])
+    assert wrong.exit_code != 0 and "Approval must match" in wrong.output
+    low = runner.invoke(main, args + approve + ["--max-usd", "0.01"])
+    assert low.exit_code != 0 and "exceeds approved limit" in low.output
+    budget.reserve("prior", "gpt-6.2-astra", Decimal("2.99"))
+    blocked = runner.invoke(main, args + approve)
+    assert blocked.exit_code != 0 and "existing USD 3 spending ledger" in blocked.output
+    assert not run.exists()
+
+
+@pytest.mark.parametrize("outcome", ["completed", "api_error", "incomplete"])
+def test_prepared_dispatch_and_packet(prepared_trial, monkeypatch, outcome):
+    httpx = pytest.importorskip("httpx")
+    requests, budget, run, args, approve = prepared_trial
+    sent = []
+
+    def handler(request):
+        arm = prepared_runner.ARMS[len(sent)]
+        body = json.loads(request.content)
+        sent.append(body)
+        assert request.url.path == "/v1/responses" and body == requests[arm]
+        if outcome == "api_error" and len(sent) == 2:
+            return httpx.Response(503, json={"error": {"message": "Private error detail"}})
+        status = outcome if len(sent) == 2 else "completed"
+        return httpx.Response(200, headers={"x-request-id": f"req_{arm}"}, json={
+            "id": f"resp_{arm}", "model": "gpt-6.2-astra", "status": status,
+            "output": [{"type": "message", "id": f"msg_{arm}", "role": "assistant",
+                        "status": "completed", "content": [
+                            {"type": "output_text", "text": f"Synthetic output {len(sent)}.",
+                             "annotations": []},
+                        ]}],
+            "usage": {"input_tokens": 100, "input_tokens_details": {"cached_tokens": 0},
+                      "output_tokens": 50, "output_tokens_details": {"reasoning_tokens": 0},
+                      "total_tokens": 150},
+            "extra_response_field": "kept in the complete response",
+        })
+
+    backend = partial(OpenAIResponses, client=official_client(handler))
+    monkeypatch.setattr(prepared_runner, "OpenAIResponses", backend)
+    monkeypatch.setenv("OPENAI_API_KEY", "mock-only")
+    runner = CliRunner()
+    result = runner.invoke(main, args + approve)
+    assert sent == list(requests.values())
+    private = run / "private"
+    arm = private / "direct-imitation"
+    raw = json.loads((arm / "response.json").read_text())
+    reply = json.loads((arm / "reply.json").read_text())
+    assert raw["extra_response_field"] == "kept in the complete response"
+    assert reply["usage"]["total_tokens"] == raw["usage"]["total_tokens"] == 150
+    assert reply["request_id"] == "req_direct-imitation"
+    assert json.loads((arm / "request.json").read_text()) == requests["direct-imitation"]
+    with sqlite3.connect(budget.path) as db:
+        statuses = db.execute("SELECT status FROM api_attempts ORDER BY id").fetchall()
+    archive = run / "author-review.zip"
+    if outcome == "api_error":
+        assert result.exit_code != 0 and "Private error detail" not in result.output
+        assert statuses == [("completed",), ("api_error",)] and not archive.exists()
+    elif outcome == "incomplete":
+        assert result.exit_code != 0 and "incomplete or empty" in result.output
+        assert statuses == [("completed",), ("incomplete",)] and not archive.exists()
+        assert (private / "ordinary-edit" / "response.json").exists()
+    else:
+        assert result.exit_code == 0, result.output
+        assert statuses == [("completed",), ("completed",)]
+        key = json.loads((private / "blind-key.json").read_text())
+        assert set(key.values()) == {"original", "previously-rejected", *requests}
+        with ZipFile(archive) as packet:
+            assert packet.namelist() == ["reading-copy.md"]
+            reading = packet.read("reading-copy.md").decode()
+        for text in ("The synthetic original.", "The synthetic rejected revision.",
+                     "Synthetic output 1.", "Synthetic output 2."):
+            assert text in reading
+        assert all(f"## Candidate {label}" in reading for label in key)
+        assert all(arm not in reading for arm in requests)
+    replay = runner.invoke(main, args + approve)
+    assert replay.exit_code != 0 and "no replay" in replay.output and len(sent) == 2
+
+
+def test_prepared_replication_uses_dedicated_ledger_and_blinds_each_pair(
+    prepared_trial, monkeypatch
+):
+    httpx = pytest.importorskip("httpx")
+    requests, initial_budget, run, args, _ = prepared_trial
+    workspace = run.parent
+    pairs, targets = {}, {}
+    for number in range(1, 5):
+        target = f"P{number}"
+        original = f"Original {number}."
+        pairs[target] = {
+            arm: {**body, "input": prepared_runner.target_input(original)}
+            for arm, body in requests.items()
+        }
+        targets[target] = {"original_sha256": sha(original), "requests": {
+            arm: {"body_sha256": sha(json_text(body))} for arm, body in pairs[target].items()
+        }}
+    encoded = json_text(pairs)
+    (workspace / "proposed-requests.json").write_text(encoded, encoding="utf-8")
+    (workspace / "reference-and-preflight.json").write_text(json_text({
+        "protocol": "hay-direct-imitation-replication-v1", "targets": targets,
+    }), encoding="utf-8")
+    args = args[:-2] + ["--replication"]
+    sent = []
+
+    def handler(request):
+        sent.append(json.loads(request.content))
+        return httpx.Response(200, json={
+            "id": f"resp_{len(sent)}", "model": "gpt-6.2-astra", "status": "completed",
+            "output": [{"type": "message", "content": [
+                {"type": "output_text", "text": f"Revision {len(sent)}."},
+            ]}],
+        })
+
+    monkeypatch.setattr(prepared_runner, "OpenAIResponses",
+                        partial(OpenAIResponses, client=official_client(handler)))
+    runner = CliRunner()
+    preview = runner.invoke(main, args)
+    assert preview.exit_code == 0 and "8 requests" in preview.output and not run.exists()
+    args += ["--approve", sha(encoded)]
+    no_limit = runner.invoke(main, args)
+    assert no_limit.exit_code != 0 and "spending ceiling" in no_limit.output and not sent
+    monkeypatch.setenv("OPENAI_API_KEY", "mock-only")
+    result = runner.invoke(main, args + ["--max-usd", "1"])
+    assert result.exit_code == 0, result.output
+    assert sent == [body for pair in pairs.values() for body in pair.values()]
+    with sqlite3.connect(initial_budget.path) as db:
+        assert db.execute("SELECT count(*) FROM api_attempts").fetchone() == (0,)
+    private = run / "private"
+    with sqlite3.connect(private / "spend.sqlite3") as db:
+        assert db.execute("SELECT count(*) FROM api_attempts").fetchone() == (8,)
+    key = json.loads((private / "blind-key.json").read_text())
+    assert len(key) == 12
+    for target in pairs:
+        assert {entry["source"] for entry in key.values() if entry["target"] == target} == {
+            "original", *requests,
+        }
+    with ZipFile(run / "author-review.zip") as packet:
+        reading = packet.read("reading-copy.md").decode()
+    assert all(f"## Passage {target}" in reading for target in pairs)
+    assert all(f"### Candidate {label}" in reading for label in key)
+    assert all(arm not in reading for arm in requests)
 
 
 def test_prompt_components_versioning_controls_and_native_review_schema():

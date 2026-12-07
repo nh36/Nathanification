@@ -60,6 +60,68 @@ and its pricing before proceeding. Configure stage overrides with
 Only supply settings the chosen model supports (for example, omit sampling
 parameters for models that reject them at the selected reasoning effort).
 
+## Run the prepared Hay comparison on your Mac
+
+Run these commands yourself in Terminal. The launcher does not need a
+Copilot session. From this checkout, install the optional SDK if needed
+(`.venv/bin/python -m pip install -e '.[llm]'`), then preview the two
+prepared requests without loading a key or making a network call:
+
+```sh
+cd "$HOME/Code/Nathanification"
+.venv/bin/nathanify rewrite-prepared
+```
+
+Review `outputs/rewriting/hay-direct-imitation/proposed-requests.json`
+locally. The preview verifies each body against its preflight hash and
+prints the file SHA-256. The combined conservative reservation is
+**USD 1.837200** for these inputs, within the **USD 1.84** pair limit and
+the original **USD 3** envelope. These are local estimates at the
+configured rates, not an API-side billing cap. The command refuses to
+start if both requests do not fit under the limits.
+
+After reviewing the material, replace `PASTE_PREVIEW_SHA256_HERE` with
+the hash from the preview and run this block from the same directory:
+
+```sh
+(
+  set +x
+  unset OPENAI_LOG
+  credential="$(cat "$HOME/Code/WtSOCR/work/openai-api-key")" || exit 1
+  [ -n "$credential" ] || exit 1
+  OPENAI_API_KEY="$credential" .venv/bin/nathanify rewrite-prepared \
+    --max-usd 1.84 --approve PASTE_PREVIEW_SHA256_HERE
+)
+```
+
+The key is not printed or copied into the checkout. The launcher sends
+the two frozen bodies through the existing OpenAI Responses backend with
+`store: false`. It makes no separate model lookup or retry. Keep the
+original spending ledger in place at
+`outputs/rewriting/hay-style-correction/trial/private/spend.sqlite3`;
+each dispatch is reserved and recorded there.
+
+Open **`outputs/rewriting/hay-direct-imitation/run/author-review.zip`**
+or its unpacked `run/review/reading-copy.md`. All four passages are
+shuffled and anonymously labeled. Keep `run/private/` separate until
+review is complete: it holds the blind key, the approval record, and
+each arm's `request.json`, full successful HTTP `response.json`, and
+`reply.json` with token usage, request IDs, and estimated cost. An API
+error is recorded in the ledger without its response body. If a request
+fails or an output is incomplete, no four-way ZIP is published. Inspect
+the local records before taking any further action; an existing `run/`
+prevents accidental replay.
+
+A future browser interface could run on loopback and reuse the same CLI
+and backend. It would let you choose local manuscript and reference
+files, a prompt plan, a model, and a spend limit, then preview the exact
+transmission and require explicit approval before dispatch. The CLI does
+not depend on that interface.
+
+The [Hay baseline and replication record](HAY_IMITATION.md) documents
+the author-approved result and how to preview and launch the separately
+budgeted four-passage replication.
+
 ## Approve the exact material before running
 
 The full English translation is the common read-only context, including its

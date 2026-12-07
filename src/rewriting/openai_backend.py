@@ -4,6 +4,7 @@ import json
 import os
 import sqlite3
 import time
+from collections.abc import Callable
 from contextlib import closing
 from decimal import ROUND_CEILING, Decimal, InvalidOperation
 from pathlib import Path
@@ -27,6 +28,39 @@ def usd(value) -> Decimal:
     except InvalidOperation:
         pass
     raise ValueError("USD amounts must be finite and nonnegative")
+
+
+def request_body(model: str, settings: dict, system: str, payload: str) -> dict:
+    if set(settings) - ALLOWED:
+        raise ValueError("Unsupported or stateful OpenAI settings in the plan")
+    maximum = settings.get("max_output_tokens")
+    if type(maximum) is not int or not 16 <= maximum <= 128_000:
+        raise ValueError("Set max_output_tokens between 16 and 128000")
+    return dict(settings, instructions=system, input=payload, model=model, store=False)
+
+
+def pricing_rates(prices: dict, model: str) -> tuple[Decimal, ...]:
+    if model not in prices:
+        raise ValueError("Set prices for each requested model before dispatch")
+    pricing = prices[model]
+    in_rate, out_rate = usd(pricing["input"]), usd(pricing["output"])
+    cached_rate = usd(pricing.get("cached_input", in_rate))
+    short_write = usd(pricing.get("cache_write_30m", in_rate))
+    long_write = usd(pricing.get("cache_write_12h", short_write))
+    if not (0 < in_rate <= short_write <= long_write and 0 < out_rate
+            and cached_rate <= in_rate):
+        raise ValueError("Invalid OpenAI prices")
+    return in_rate, out_rate, cached_rate, short_write, long_write
+
+
+def request_reservation(serialized: str, maximum: int, long_write: Decimal,
+                        out_rate: Decimal) -> Decimal:
+    # Bytes plus framing allowance deliberately overestimates ordinary text token counts.
+    input_bound = len(serialized.encode()) + 1024
+    if input_bound > 250_000:
+        raise ValueError("Split the input into smaller units; only short-context rates apply")
+    estimate = (input_bound * long_write + maximum * out_rate) / MICRO
+    return estimate.quantize(Decimal("0.000001"), rounding=ROUND_CEILING)
 
 
 class Budget:
@@ -117,34 +151,22 @@ class OpenAIResponses:
                 "check API project access and credentials"
             ) from None
 
-    def generate(self, model: str, settings: dict, system: str, payload: str) -> Reply:
-        if set(settings) - ALLOWED:
-            raise ValueError("Unsupported or stateful OpenAI settings in the plan")
-        maximum = settings.get("max_output_tokens")
-        if type(maximum) is not int or not 16 <= maximum <= 128_000:
-            raise ValueError("Set max_output_tokens between 16 and 128000")
-        if model not in self.prices:
-            raise ValueError("Set prices for each requested model before dispatch")
-        pricing = self.prices[model]
-        in_rate, out_rate = usd(pricing["input"]), usd(pricing["output"])
-        cached_rate = usd(pricing.get("cached_input", in_rate))
-        short_write = usd(pricing.get("cache_write_30m", in_rate))
-        long_write = usd(pricing.get("cache_write_12h", short_write))
-        if not (0 < in_rate <= short_write <= long_write and 0 < out_rate
-                and cached_rate <= in_rate):
-            raise ValueError("Invalid OpenAI prices")
-        body = dict(settings, instructions=system, input=payload, model=model, store=False)
+    def generate(self, model: str, settings: dict, system: str, payload: str, *,
+                 save_response: Callable[[str], None] | None = None) -> Reply:
+        body = request_body(model, settings, system, payload)
+        in_rate, out_rate, cached_rate, short_write, long_write = pricing_rates(self.prices, model)
         serialized = json.dumps(body, ensure_ascii=False, sort_keys=True)
-        # Bytes plus framing allowance deliberately overestimates ordinary text token counts.
-        input_bound = len(serialized.encode()) + 1024
-        if input_bound > 250_000:
-            raise ValueError("Split the input into smaller units; only short-context rates apply")
-        reserve = (input_bound * long_write + maximum * out_rate) / MICRO
+        reserve = request_reservation(serialized, body["max_output_tokens"], long_write, out_rate)
         for index in range(self.retries + 1):
             attempt = self.budget.reserve(sha(serialized), model, reserve)
             start = time.monotonic()
             try:
-                response = self.client.responses.create(**body)
+                if save_response is None:
+                    response = self.client.responses.create(**body)
+                else:
+                    raw = self.client.responses.with_raw_response.create(**body)
+                    save_response(raw.text)
+                    response = raw.parse()
             except self.sdk.APIError as exc:
                 status = getattr(exc, "status_code", None)
                 self.budget.finish(attempt, "api_error", {

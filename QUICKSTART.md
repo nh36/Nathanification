@@ -19,6 +19,9 @@ See [API setup and the synthetic preflight](editorial/REWRITING_API.md)
 before sending any manuscript or excerpt. Install the optional SDK with
 `pip install -e '.[llm]'`.
 
+For the frozen Hay trial, use the
+[standalone Mac launcher](editorial/REWRITING_API.md#run-the-prepared-hay-comparison-on-your-mac).
+
 ### Rewrite scholarly prose locally
 
 For local model setup and blind comparisons, see
