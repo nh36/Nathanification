@@ -5,13 +5,11 @@ plans still use local inference; version 3 plans use independently
 configurable editorial stages and natural prose by default. No fine-tuning
 or publication-analysis campaign is required.
 
-**Milestone status.** The SDK integration and comparison were exercised with
-synthetic test doubles. The mosquito plan resolves its exact baseline, three
-target paragraphs and two edition-pinned local excerpts. No live requests
-were made: this environment did not have `OPENAI_API_KEY`, and transmission
-of the experimental materials has not been separately cleared. There are no
-API-generated candidates, author packet, measured usage figures, or
-calibration results to report for this phase.
+**Milestone status.** The live synthetic preflight succeeded with
+`gpt-6.2-astra`. After separate clearance, the first three-target A–E run
+produced five distinct candidates for private author review. Four changed
+all three targets; one retained two original paragraphs after protection
+checks. One replicate establishes feasibility, not a winning prompt.
 
 ## Credentials and synthetic preflight
 
@@ -29,11 +27,33 @@ export OPENAI_API_KEY
 nathanify rewrite-api-check --config config/rewrite/mosquito-openai-v3.yaml
 ```
 
+If you already have an authorized key in a private, owner-readable file,
+reuse that file instead of copying the key into this checkout or an `.env`
+file. Run from the repository root with the path to your existing file:
+
+```sh
+(
+  set +x
+  unset OPENAI_LOG
+  key_file="/path/to/existing/private/key-file"
+  credential="$(cat "$key_file")" || exit 1
+  [ -n "$credential" ] || exit 1
+  OPENAI_API_KEY="$credential" nathanify rewrite-api-check \
+    --config config/rewrite/mosquito-openai-v3.yaml
+)
+```
+
+The key is passed only to the requested process and is not exported to your
+interactive session. Use the same pattern for the benchmark or an approved
+experiment. The credential's project is billed for the requests; confirm
+that the project may be used for this work.
+
 The command retrieves each configured model ID using that account and sends
 one synthetic text-only Responses request per model. Use a new `--workspace`
 to force a fresh synthetic request rather than reuse the local checkpoint.
 The public [Astra model page](https://developers.openai.com/api/docs/models/gpt-6.2-astra)
-lists `gpt-6.2-astra`; the plan proposes it, not guaranteed access to it.
+lists `gpt-6.2-astra`; successful access in one project does not imply
+access in another.
 If unavailable, grant model access or set an account-verified model ID
 and its pricing before proceeding. Configure stage overrides with
 `operations.<stage>.model` and `.settings`; plan-wide settings are inherited.
@@ -124,13 +144,33 @@ python -m scripts.benchmark_openai_verifier --config "$plan" \
 
 Compare the independently prepared positive controls and record false
 alarms, misses, abstentions and malformed/incomplete returns separately.
+
+In the first live `gpt-6.2-astra` calibration, all three variants flagged
+all 12 seeded errors. Of 12 legitimate revisions, the general prompt
+flagged six, the checklist flagged one, and the claim-and-evidence variant
+flagged two. All 72 replies were usable; none abstained. This single
+synthetic run favors a short checklist for the next comparison, not
+automatic acceptance. In particular, all three variants falsely flagged
+the same legitimate reformulation of an attestation.
+
 `rewrite-review` combines finished sessions into a private ZIP: clean
 documents, a consolidated Markdown reading copy, the baseline, separated
 diffs, and summary verification for the changed blocks. The condition key
-is outside the archive. Judge the prose
-before consulting that key. Use `rewrite-feedback` to record separate
-scholarly, expository and authorial judgments. A passed automatic gate
-means eligible for review, not approval to publish.
+is outside the archive. Judge the prose before consulting that key. Write
+`outputs/rewriting/decision.yaml`, for example:
+
+```yaml
+decision: modify
+scholarly: Confirm that the wording preserves the scope of the conclusion.
+expository: The transition is easier to follow.
+authorial: Prefer the baseline opening.
+```
+
+Save it with
+`nathanify rewrite-feedback "$session" "$label" outputs/rewriting/decision.yaml`,
+where `$session` contains the `review/` directory and `$label` is the anonymous
+candidate ID or `baseline`. A passed automatic gate means eligible for review,
+not approval to publish.
 
 ## Privacy, audit and spending
 
@@ -151,12 +191,17 @@ reported tokens including cached and reasoning tokens when supplied,
 elapsed time, verification and repair. Configured standard rates turn
 reported usage into **estimated**, not invoiced, USD. Before each paid
 attempt, including retries, SQLite reserves a conservative amount based on
-UTF-8 request size plus framing allowance and the maximum output budget.
+UTF-8 request size plus framing allowance at the highest configured
+cache-write rate, and the maximum output budget.
 Ambiguous failures retain that reserve. The limit is cumulative for calls
 sharing one workspace ledger, not a provider-side guarantee; verify current
-tariffs and billing. Estimates do not model separate cache-write fees.
-Use one ledger for a single cost envelope and don't
-delete it to bypass a limit. The SDK's implicit retries are disabled.
+tariffs and billing. Cache reads and writes use their own rates when
+configured; Astra's rate table covers both reported write lifetimes.
+The first live ledger predated cache-write metering; its separate local
+reconciliation accounts for the difference without changing the original
+records. Account for that difference before spending from the same envelope.
+Use one ledger for a single cost envelope and don't delete it to bypass
+a limit. The SDK's implicit retries are disabled.
 
 **First comparison to run:** one replicate of the three targets through
 A–E, then inspect the blind text for real changes and manually check the

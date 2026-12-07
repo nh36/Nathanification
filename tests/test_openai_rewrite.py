@@ -41,7 +41,12 @@ def test_responses_sdk_request_stateless_and_metered(tmp_path):
                             {"type": "output_text", "text": "Synthetic revision.",
                              "annotations": []},
                         ]}],
-            "usage": {"input_tokens": 200, "input_tokens_details": {"cached_tokens": 100},
+            "usage": {"input_tokens": 200, "input_tokens_details": {
+                          "cached_tokens": 100, "cache_write_tokens": 50,
+                          "cache_write_tokens_details": {
+                              "ttl_30m_tokens": 40, "ttl_12h_tokens": 10,
+                          },
+                      },
                       "output_tokens": 50, "output_tokens_details": {"reasoning_tokens": 10},
                       "total_tokens": 250},
         })
@@ -55,7 +60,7 @@ def test_responses_sdk_request_stateless_and_metered(tmp_path):
     assert (reply.text, reply.response_id, reply.request_id) == (
         "Synthetic revision.", "resp_test", "req_test",
     )
-    assert reply.model == "gpt-6.2-astra-snapshot" and reply.cost == pytest.approx(0.00284)
+    assert reply.model == "gpt-6.2-astra-snapshot" and reply.cost == pytest.approx(0.00304)
     assert reply.usage["input_tokens_details"]["cached_tokens"] == 100
     assert b"test-not-a-real-secret" not in path.read_bytes()
     with pytest.raises(ValueError, match="stateful"):
@@ -74,7 +79,7 @@ def test_retry_reserves_budget_and_redacts_provider_errors(tmp_path, monkeypatch
     monkeypatch.setattr("src.rewriting.openai_backend.time.sleep", lambda _: None)
     plan = load_config(PLAN)["openai"]
     ledger = tmp_path / "ledger.sqlite3"
-    backend = OpenAIResponses({**plan, "max_usd": 0.016}, ledger,
+    backend = OpenAIResponses({**plan, "max_usd": 0.035}, ledger,
                               client=official_client(handler))
     with pytest.raises(OSError, match="spending limit"):
         backend.generate("gpt-6.2-astra", {"max_output_tokens": 100}, "Edit.", "Synthetic data.")
@@ -83,7 +88,7 @@ def test_retry_reserves_budget_and_redacts_provider_errors(tmp_path, monkeypatch
         state, detail = db.execute("SELECT status,detail FROM api_attempts").fetchone()
     assert state == "api_error" and json.loads(detail)["status"] == 503
     assert "DO NOT LOG" not in detail
-    resumed = OpenAIResponses({**plan, "max_usd": 0.016}, ledger,
+    resumed = OpenAIResponses({**plan, "max_usd": 0.035}, ledger,
                               client=official_client(handler))
     with pytest.raises(OSError, match="spending limit"):
         resumed.generate("gpt-6.2-astra", {"max_output_tokens": 100}, "Edit.", "Synthetic data.")

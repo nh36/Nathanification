@@ -128,7 +128,10 @@ class OpenAIResponses:
         pricing = self.prices[model]
         in_rate, out_rate = usd(pricing["input"]), usd(pricing["output"])
         cached_rate = usd(pricing.get("cached_input", in_rate))
-        if not (0 < in_rate and 0 < out_rate and cached_rate <= in_rate):
+        short_write = usd(pricing.get("cache_write_30m", in_rate))
+        long_write = usd(pricing.get("cache_write_12h", short_write))
+        if not (0 < in_rate <= short_write <= long_write and 0 < out_rate
+                and cached_rate <= in_rate):
             raise ValueError("Invalid OpenAI prices")
         body = dict(settings, instructions=system, input=payload, model=model, store=False)
         serialized = json.dumps(body, ensure_ascii=False, sort_keys=True)
@@ -136,7 +139,7 @@ class OpenAIResponses:
         input_bound = len(serialized.encode()) + 1024
         if input_bound > 250_000:
             raise ValueError("Split the input into smaller units; only short-context rates apply")
-        reserve = (input_bound * in_rate + maximum * out_rate) / MICRO
+        reserve = (input_bound * long_write + maximum * out_rate) / MICRO
         for index in range(self.retries + 1):
             attempt = self.budget.reserve(sha(serialized), model, reserve)
             start = time.monotonic()
@@ -164,10 +167,20 @@ class OpenAIResponses:
             basis = "reserved estimate; usage unavailable"
             # The requested ID must meter at the declared tariff, even if the API names a snapshot.
             if "input_tokens" in usage and "output_tokens" in usage:
-                cached = (usage.get("input_tokens_details") or {}).get("cached_tokens") or 0
-                cost = ((usage["input_tokens"] - cached) * in_rate + cached * cached_rate
-                        + usage["output_tokens"] * out_rate) / MICRO
-                basis = "estimated from reported token usage and configured tariffs"
+                details = usage.get("input_tokens_details") or {}
+                cached = details.get("cached_tokens") or 0
+                writes = details.get("cache_write_tokens") or 0
+                tiers = details.get("cache_write_tokens_details") or {}
+                short_tokens = tiers.get("ttl_30m_tokens") or 0
+                long_tokens = tiers.get("ttl_12h_tokens") or 0
+                if short_tokens + long_tokens != writes:
+                    short_tokens, long_tokens = 0, writes
+                ordinary = usage["input_tokens"] - cached - writes
+                if ordinary >= 0:
+                    cost = (ordinary * in_rate + cached * cached_rate
+                            + short_tokens * short_write + long_tokens * long_write
+                            + usage["output_tokens"] * out_rate) / MICRO
+                    basis = "estimated from reported token usage and configured tariffs"
             result = Reply(
                 response.output_text, response.model, usage,
                 float(cost) if cost is not None else None,
