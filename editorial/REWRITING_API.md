@@ -252,3 +252,39 @@ Use `v1/manuscript-plan` to read a separately cleared complete source and
 those calls with the editing ledger. Run the source project's exposition
 validator and publication build in a separate staging checkout. Author
 review, not the API verifier or a successful build, controls release.
+
+### First complete manuscript run: Old English ‘hay’
+
+The [source branch](https://github.com/nh36/caprWIP/tree/research/hay-canterbury-revision/Germanic/articles/hay)
+was frozen at CAPR commit `0391bbef78a7e81a42ecb3bba8036faff59e1f11`.
+The input SHA-256 was
+`b7b84e68877aa7b0be34ff7564023b55f7cf3573fb5da26e1e4b5cb6f7b531ab`.
+The public source is not the Nathanified review draft.
+
+The focused comparison covered the opening, a technical comparison, and
+the conclusion. It contrasted ordinary Astra editing with guided Astra
+and guided Sol. Both guided arms used the same manuscript plan and four
+edition-pinned examples, chosen for evidence provenance, testing a
+diagnostic after a concession, separating refutation from its successor,
+and distinguishing relative chronology from an unknown cause.
+One replicate does not establish an authorial preference. The guided
+drafts usefully separated what a spelling attests from what stem history
+it can establish. The audit also found places where sharper prose raised
+the force of the underlying claim. A failed reassembly check in one arm
+exposed the cost of restoring unrelated edits; restoration is now
+configurable by group.
+
+The full draft used Sol for generation and grammar and Astra for planning
+and localized scholarly verification. It changed 51 of 64 eligible text
+slots. All 30 exposition anchors survived, and the baseline and revised
+PDF builds reported zero unresolved internal references. The final
+assembled audit led to four localized corrections, independently checked.
+The manuscript remains an author-review draft, not a published revision.
+
+The comparison, production run, and follow-up work cost an estimated
+**$11.32** against the $12 cap. Production alone cost about **$6.29**.
+These are estimates from reported usage and configured tariffs, not
+invoiced amounts. The manuscript, reading copies, diffs, exact prompts,
+and blind key are not in this public repository. To review the prose in
+ChatGPT, attach the private revised PDF or Markdown directly; a local
+filesystem link in a chat message does not attach the file.
