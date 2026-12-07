@@ -279,7 +279,10 @@ and localized scholarly verification. It changed 51 of 64 eligible text
 slots. All 30 exposition anchors survived, and the baseline and revised
 PDF builds reported zero unresolved internal references. The final
 assembled audit led to four localized corrections, independently checked.
-The manuscript remains an author-review draft, not a published revision.
+The author rejected the draft: the voice was unrecognizable, and the
+prose relied on artificial contrast, explanatory colons, and dense
+sentences. Preserve it as a negative witness, not an authoritative
+revision. Passing the technical checks did not establish authorial fidelity.
 
 The comparison, production run, and follow-up work cost an estimated
 **$11.32** against the $12 cap. Production alone cost about **$6.29**.
@@ -288,3 +291,42 @@ invoiced amounts. The manuscript, reading copies, diffs, exact prompts,
 and blind key are not in this public repository. To review the prose in
 ChatGPT, attach the private revised PDF or Markdown directly; a local
 filesystem link in a chat message does not attach the file.
+
+### Corrective passage trial
+
+The prompt audit found that the first trial used four short guided
+examples, selected for argumentative function, and never called the
+existing rhetorical-negation detector. The prompts lacked concrete
+readability objectives and independent stylistic review. Initial
+generation accounted for about $1.21 of the $11.32 total; scholarly
+verification alone accounted for about $7.59. Some awkward phrasing was
+inherited, some was introduced, and some was restored for protection or
+verification reasons. None of those mechanisms judged authorial voice.
+
+`scripts.run_style_trial` uses the `v2` templates for a bounded
+comparison. Sol edits the same short passages with cumulative guidance:
+ordinary readability editing; a fixed continuous published reference;
+explicit author preferences and negative examples; and scoped analytical
+guidance. Analytical guidance is for deciding what to say, not for
+choosing the prose's vocabulary. The trial permits paragraph splits and
+merges, runs deterministic diagnostics before and after editing, and
+has a separate style/readability review. Diagnostic hits are candidates
+for review, not bans on substantive negation, contrast, or qualification.
+Use only a separately authorized, hash-pinned scope and a new ignored
+output directory. Review the anonymized prose before opening the checks;
+keep the condition key and exact API records private.
+
+Across three passages, all 12 drafts removed the flagged dense sentences
+under the heuristic, including the ordinary-editing controls. Eleven
+drafts had exact protection discrepancies, including repeated protected
+forms, markup substitutions, or changed citation grouping. The only
+draft to reach scholarly review shifted the scope of an uncertainty
+and failed that review. Neither held-out generic transformation cleared
+both independent verification and exact protection, so no recovery was
+attempted. These results show locally promising readability changes,
+not authorial superiority or release-ready prose. The 29 calls cost an
+estimated **$0.96**, including about $0.40 for passage generation and
+$0.50 for style review. Astra was used only for the two generic controls.
+Keep Sol as the short-passage baseline; resolve the protection and
+review problems and obtain direct author judgments before any further
+paid comparison or manuscript-wide revision.
