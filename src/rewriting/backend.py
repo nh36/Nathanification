@@ -14,6 +14,7 @@ class Reply:
     usage: dict
     cost: float | None = None
     finish_reason: str | None = None
+    fingerprint: str | None = None
 
 
 class Backend(Protocol):
@@ -53,4 +54,5 @@ class LocalChat:
             data = json.load(response)
         choice = data["choices"][0]
         return Reply(choice["message"]["content"] or "", data.get("model") or model,
-                     data.get("usage") or {}, data.get("cost"), choice.get("finish_reason"))
+                     data.get("usage") or {}, data.get("cost"), choice.get("finish_reason"),
+                     data.get("system_fingerprint"))

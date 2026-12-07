@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from .rules.engine import RuleEngine
 from .ingest.extractor import extract_text
 from .reports.generator import generate_markdown_report, save_report
-from .rewriting.cli import experiment, feedback, rewrite
+from .rewriting.cli import experiment, feedback, review_packet, rewrite
 
 
 console = Console()
@@ -330,6 +330,7 @@ def corpus_audit(root: Path, replay: bool):
 main.add_command(rewrite)
 main.add_command(experiment)
 main.add_command(feedback)
+main.add_command(review_packet)
 
 if __name__ == "__main__":
     main()

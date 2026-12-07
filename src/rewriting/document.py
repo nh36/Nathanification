@@ -1,5 +1,6 @@
 """Lossless block reconstruction and conservative span protection."""
 
+from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -22,6 +23,22 @@ RAW = re.compile(
     r"[\w\p{M}ːʰˤ]*|"
     r"(?<!\w)[+-]?\d+(?:[.,:/–-]\d+)*(?:%|[a-z](?!\w))?"
 )
+# A closing emphasis delimiter cannot follow whitespace or begin another form.
+_LEGACY_EMPHASIS = r"(?<!\w)\*[^*\n]+\*"
+FLEX_RAW = re.compile(RAW.pattern.replace(
+    _LEGACY_EMPHASIS, r"(?<![\w\\])\*(?![\s*])[^*\n]*?(?<!\s)\*(?![\p{L}\p{M}])"
+))
+NOTE = re.compile(r"[⁰¹²³⁴⁵⁶⁷⁸⁹]+|\[\^[^\]\n]+\]")
+
+
+def note_anchors(text: str) -> Counter:
+    """Track callouts immediately attached to a recognized form or quoted gloss."""
+    matches = list(FLEX_RAW.finditer(text))
+    return Counter(
+        (left[0], right[0]) for left, right in zip(matches, matches[1:])
+        if NOTE.fullmatch(right[0]) and not NOTE.fullmatch(left[0])
+        and text[left.end():right.start()] in ("", ",")
+    )
 STRUCTURE = re.compile(r"(?m)^\s*(?:#{1,6}\s|[-+*]\s|\d+[.)]\s|>| {4}|\t|\|)")
 SPECIAL = re.compile(
     r"(?ms)^ {0,3}(?P<fence>`{3,}|~{3,})[^\n]*\n"
@@ -38,6 +55,32 @@ class Block:
     original: str
     masked: str
     spans: dict[str, str]
+
+    def normalize_revision(self, text: str, *, masked: bool) -> str:
+        """Preserve exact atoms while allowing order changes subject to fresh review."""
+        if not masked and text == self.original:
+            return text
+        text = " ".join(line.strip() for line in text.strip().splitlines())
+        if masked:
+            tokens = TOKEN.findall(text)
+            if Counter(tokens) != Counter(self.spans.keys()):
+                raise ValueError(f"{self.id}: protected placeholders lost, added or duplicated")
+            text = TOKEN.sub(lambda m: self.spans[m[0]], text)
+        found = [m[0] for m in FLEX_RAW.finditer(text)]
+        if Counter(found) != Counter(self.spans.values()):
+            raise ValueError(f"{self.id}: protected forms, citations or markers changed")
+        if note_anchors(text) != note_anchors(self.original):
+            raise ValueError(f"{self.id}: note marker detached from its protected anchor")
+        remainder = FLEX_RAW.sub("", text)
+        if (not text or STRUCTURE.match(text)
+                or re.search(r"[*_`<>|⟦⟧]|\[[^\]]*\]", remainder)):
+            raise ValueError(f"{self.id}: expected ordinary prose without new markup")
+        for punctuation in ("..", ",,", ".;", ".,"):
+            if text.count(punctuation) > self.original.count(punctuation):
+                raise ValueError(f"{self.id}: doubled punctuation")
+        if self.original.endswith(":") and not text.endswith(":"):
+            raise ValueError(f"{self.id}: retain the colon introducing the fixed display")
+        return text
 
     def mask_candidate(self, revision: str) -> str:
         if revision == self.original:
@@ -72,13 +115,13 @@ class Document:
     blocks: list[Block]
 
     @classmethod
-    def read(cls, path: Path, locks: list[str] | None = None) -> "Document":
+    def read(cls, path: Path, locks: list[str] | None = None, *, flexible=False) -> "Document":
         if path.suffix.lower() not in {".md", ".markdown", ".txt"}:
             raise ValueError("Only UTF-8 .md, .markdown, and .txt are supported")
-        return cls.prepare(path.read_bytes().decode("utf-8"), locks)
+        return cls.prepare(path.read_bytes().decode("utf-8"), locks, flexible=flexible)
 
     @classmethod
-    def prepare(cls, text: str, locks: list[str] | None = None) -> "Document":
+    def prepare(cls, text: str, locks: list[str] | None = None, *, flexible=False) -> "Document":
         if "⟦" in text or "⟧" in text:
             raise ValueError("Input contains reserved protection delimiters")
         explicit = [re.compile(pattern) for pattern in locks or []]
@@ -107,7 +150,8 @@ class Document:
 
             if len(original) >= 100000:
                 raise ValueError("Paragraph too large; split the input into smaller sections")
-            masked = re.sub(r"\r?\n", " ", RAW.sub(mask, original))
+            scanner = FLEX_RAW if flexible else RAW
+            masked = re.sub(r"\r?\n", " ", scanner.sub(mask, original))
             if not re.search(r"[a-zA-Z]{2}", TOKEN.sub("", masked)):
                 continue
             blocks.append(Block(f"p{number + 1}", match.start(), match.start() + len(original),
@@ -121,3 +165,38 @@ class Document:
         for block in reversed(self.blocks):
             output = output[:block.start] + block.restore(revisions[block.id]) + output[block.end:]
         return output
+
+    def render(self, revisions: dict[str, str]) -> str:
+        """Reconstruct locally from already validated paragraph replacements."""
+        if set(revisions) - {block.id for block in self.blocks}:
+            raise ValueError("Revision refers to an unknown or read-only block")
+        output = self.text
+        for block in reversed(self.blocks):
+            if block.id in revisions:
+                output = output[:block.start] + revisions[block.id] + output[block.end:]
+        return output
+
+    def following_apparatus(self, identifier: str) -> str:
+        """Return the immutable gap after a target in its original bytes."""
+        for index, block in enumerate(self.blocks):
+            if block.id == identifier:
+                end = self.blocks[index + 1].start if index + 1 < len(self.blocks) else None
+                return self.text[block.end:end].strip()
+        raise ValueError("Unknown target")
+
+    def context(self, editable: set[str], revisions: dict[str, str] | None = None) -> list[dict]:
+        """Expose the complete section in reading order, including immutable apparatus."""
+        result = []
+        cursor = 0
+        for block in self.blocks:
+            fixed = self.text[cursor:block.start]
+            if fixed.strip():
+                result.append({"role": "read-only", "text": fixed.strip()})
+            result.append({
+                "role": "target" if block.id in editable else "read-only",
+                "id": block.id, "text": (revisions or {}).get(block.id, block.original),
+            })
+            cursor = block.end
+        if self.text[cursor:].strip():
+            result.append({"role": "read-only", "text": self.text[cursor:].strip()})
+        return result

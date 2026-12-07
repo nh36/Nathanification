@@ -6,7 +6,7 @@ import click
 import yaml
 
 from .backend import LocalChat
-from .experiment import execute, load_config, record_feedback
+from .experiment import execute, load_config, package_review, record_feedback
 from .pipeline import CONDITIONS, atomic
 
 INPUT = click.Path(exists=True, dir_okay=False, path_type=Path)
@@ -50,19 +50,29 @@ def rewrite(input_file, output, condition, config, endpoint, workspace):
 @click.option("--condition", type=click.Choice(list(CONDITIONS)), multiple=True)
 @click.option("--repeats", type=click.IntRange(min=1), default=2, show_default=True)
 @click.option("--model", help="Override the local model ID for this recorded comparison.")
+@click.option("--interface", type=click.Choice(["natural", "masked"]))
+@click.option("--granularity", type=click.Choice(["paragraph", "section"]))
 @click.option("--intervention", type=click.Choice(["conservative", "moderate", "substantial"]))
 @click.option("--surface", is_flag=True,
               help="Give the editor the forms directly, then check them against the masks.")
 @click.option("--recover-from", type=click.Path(exists=True, file_okay=False, path_type=Path),
               help="Replay recorded generations, restoring invalid paragraphs before verification.")
 @model_options
-def experiment(input_file, condition, repeats, model, intervention, surface, recover_from,
-               config, endpoint, workspace):
+def experiment(input_file, condition, repeats, model, interface, granularity, intervention,
+               surface, recover_from, config, endpoint, workspace):
     """Run or resume a controlled comparison without revealing blind conditions."""
     try:
         plan = load_config(config)
+        if plan["version"] == 1 and (interface or granularity):
+            raise ValueError("--interface and --granularity require a version 2 plan")
+        if plan["version"] == 2 and surface:
+            raise ValueError("--surface is for version 1; use --interface natural in version 2")
         if model is not None:
             plan["model"] = model
+        if interface is not None:
+            plan["interface"] = interface
+        if granularity is not None:
+            plan["granularity"] = granularity
         if intervention is not None:
             plan["intervention"] = intervention
         if surface:
@@ -75,6 +85,21 @@ def experiment(input_file, condition, repeats, model, intervention, surface, rec
     except (OSError, ValueError, KeyError) as exc:
         raise click.ClickException(str(exc)) from exc
     click.echo(f"Blind review packet: {directory / 'review'}")
+
+
+@click.command("rewrite-review")
+@click.argument("sessions", nargs=-1, required=True,
+                type=click.Path(exists=True, file_okay=False, path_type=Path))
+@click.option("--output", required=True, type=click.Path(file_okay=False, path_type=Path))
+def review_packet(sessions, output):
+    """Package distinct released changes across sessions without exposing conditions."""
+    try:
+        if output.exists():
+            raise ValueError("Choose a new output directory")
+        package_review(output, list(sessions))
+    except (OSError, ValueError, KeyError) as exc:
+        raise click.ClickException(str(exc)) from exc
+    click.echo(output / "author-review.zip")
 
 
 @click.command("rewrite-feedback")

@@ -1,0 +1,26 @@
+version: 2
+name: mosquito-evidence-led-paragraphs
+input_sha256: dbfad431dd9f3f96270910ec04a77a85025d3c37f1fbf043643dbc07d21f3c69
+model: mlx-community/Qwen3-8B-4bit
+model_provenance:
+  runtime: mlx-lm 0.32.2
+  platform: macOS arm64
+  chat_template_options: {enable_thinking: false}
+  snapshots:
+    mlx-community/Qwen3-8B-4bit:
+      revision: 545dc4251c05440727734bcd94334791f6ab0192
+      quantization: 4-bit
+settings: {temperature: 0.62, top_p: 0.92, max_tokens: 480, seed: 8827}
+interface: natural
+granularity: paragraph
+targets: [p11, p15]
+scope_brief: >-
+  Use the original target's propositions only. Make the transition express the
+  contrast or purpose directly rather than describing the organisation of the
+  paper. Keep the original modal force of the ostensible obstacle and the
+  distinction between a research purpose and a conclusion already demonstrated.
+preferences: >-
+  Let an evidential contrast or a historical distinction drive the sentence.
+  Prefer ordinary verbs over abstract metadiscourse. Keep qualifications at
+  point of use; preserve authors' agency and change nothing just for variety.
+lock_blocks: ['^\*\*', '^Beijing ', '^蟁:', '^蟁，']

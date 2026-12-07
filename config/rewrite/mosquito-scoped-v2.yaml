@@ -1,0 +1,34 @@
+version: 2
+name: mosquito-target-last
+input_sha256: dbfad431dd9f3f96270910ec04a77a85025d3c37f1fbf043643dbc07d21f3c69
+model: mlx-community/Qwen3-8B-4bit
+model_provenance:
+  runtime: mlx-lm 0.32.2
+  platform: macOS arm64
+  chat_template_options: {enable_thinking: false}
+  snapshots:
+    mlx-community/Qwen3-8B-4bit:
+      revision: 545dc4251c05440727734bcd94334791f6ab0192
+      quantization: 4-bit
+    mlx-community/Qwen3-14B-4bit:
+      revision: a4d9b2df59d2c150bef02fcbe0d91046b7ca33a4
+      quantization: 4-bit
+settings: {temperature: 0.60, top_p: 0.9, max_tokens: 420, seed: 9323}
+interface: natural
+presentation: target-last
+granularity: paragraph
+targets: [p15]
+scope_brief: >-
+  Start with the two types of evidence rather than announcing the contents of
+  the article. Keep the authors' intention to demonstrate a result distinct
+  from claiming that the paragraph has already demonstrated it. Do not turn
+  the ancillary discussion into a further conclusion.
+preferences: >-
+  Maintain the authors' evidential qualifications. Use the syntax to make
+  the contrast between the older form and the innovation easy to follow.
+commitments:
+  p15:
+    - The authors combine two kinds of evidence with the aim of establishing the older form.
+    - The innovation postdates the change in rhyme-group membership.
+    - The irregularities are announced as a topic, not treated as a result already established.
+lock_blocks: ['^\*\*', '^Beijing ', '^蟁:', '^蟁，']

@@ -1,0 +1,35 @@
+version: 2
+name: mosquito-information-structure
+input_sha256: dbfad431dd9f3f96270910ec04a77a85025d3c37f1fbf043643dbc07d21f3c69
+model: mlx-community/Qwen3-4B-Instruct-2507-4bit
+verify_model: mlx-community/Qwen3-8B-4bit
+model_provenance:
+  runtime: mlx-lm 0.32.2
+  platform: macOS arm64
+  chat_template_options: {enable_thinking: false}
+  snapshots:
+    mlx-community/Qwen3-4B-Instruct-2507-4bit:
+      revision: 50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b
+      quantization: 4-bit
+    mlx-community/Qwen3-8B-4bit:
+      revision: 545dc4251c05440727734bcd94334791f6ab0192
+      quantization: 4-bit
+settings:
+  temperature: 0.45
+  top_p: 0.9
+  max_tokens: 540
+  seed: 8510
+interface: natural
+granularity: paragraph
+targets: [p15]
+intervention: >-
+  Write a more direct closing paragraph. Where useful, let the evidence or the
+  historical distinction carry the syntax rather than announcing the contents
+  of the paper. Vary the sentence structure, not the intellectual commitments.
+preferences: >-
+  Give the evidence or contested item a subject position where it clarifies
+  the argument. Make the relationship between evidence and inference explicit
+  without redundant signposting. Retain when and by whom a claim is made,
+  what the argument sets out to demonstrate, and the modest status of an
+  ancillary topic.
+lock_blocks: ['^\*\*', '^Beijing ', '^蟁:', '^蟁，']

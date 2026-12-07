@@ -1,5 +1,87 @@
 # Local scholarly rewriting
 
+## Version 2 plans: write prose, not JSON
+
+The first run's [failure inventory](REWRITE_FAILURES_V1.md) distinguishes
+interface violations from changed scholarship, grammar regressions, and
+legitimate retention. Historical version 1 configurations and records keep
+their original protocol. See the [second-phase results](REWRITE_FEASIBILITY_V2.md)
+for the actual model/interface comparison and reviewer errors.
+
+Set `version: 2` for natural-prose generation. The model sees the whole English
+section—including read-only headings, displays, quotations and notes—and
+returns only the target prose. `targets` optionally selects paragraph IDs;
+omit it for all editable text. `granularity: paragraph` sends one target per
+call; `section` requests all target paragraphs in order, separated by blank
+lines, without JSON. `interface: masked` changes the expected output to
+placeholder-based prose without withholding the shared original context.
+Neither interface lets a model modify locked material. The original Chinese
+article, as distinct from the embedded quotation in the English baseline,
+is not a rewrite or review input.
+
+For version 2, the deterministic gate preserves the inventory of forms,
+citations and common note markers within each slot, not their order. It
+checks directly attached notes where a protected anchor is recognizable.
+Two fresh calls check scholarship and grammar separately. Localized issues
+name original and revised evidence and say whether the defect is established
+and repairable. An optional `commitments` mapping (paragraph ID → checklist)
+reaches the scholarly reviewer only. Repair is limited to one attempt on
+localized, repairable issues, followed by both checks. Failing a check restores
+original text. Passing automated checks does not establish scholarly or
+authorial fidelity; the reviewer can miss errors or abstain due to schema
+problems.
+
+```sh
+nathanify rewrite-experiment "$HOME/Downloads/nathanification_translation_baseline.md" \
+  --config config/rewrite/mosquito-feasibility-v2.yaml \
+  --endpoint http://127.0.0.1:18089/v1 --condition B --repeats 1 \
+  --interface natural --workspace outputs/rewriting/mosquito-v2
+```
+
+Cross `--interface natural|masked` with the two `--model` IDs in the plan.
+Use offline cached snapshots, MLX 0.32.2, and
+`--chat-template-args '{"enable_thinking":false}'`. The main comparison holds
+the context, scope, reviewer and editorial guidance constant. The manifest
+records the configured snapshot pins, quantization and runtime, the checkout
+commit and hashes of the rewriting code. Call records include exact prompts,
+returned model identity, system fingerprint when available, usage,
+timings, completion status and any transport errors. The server's snapshot
+must match the declared one; the client does not attest the weights behind
+an arbitrary local endpoint.
+
+`mosquito-focused-v2.yaml` tests the role of tighter target scoping, including
+joint and separate passes. `mosquito-scoped-v2.yaml` instead places the
+editable paragraph last, outside the read-only section, and supplies a short
+commitment checklist to scholarly review. Neither comparison tests a benefit
+from authentic examples or analytical guidance. For a later controlled
+comparison use version 2 assignments A (basic copyediting), B (preferences),
+C/D (authentic excerpts), E (exactly D's excerpts plus analysis), and F
+(author preferences, examples, analysis and extra diagnosis). Keep
+verification shared and interpret E–F as a change in both preparation and
+guidance, not as the isolated effect of analysis.
+
+Use `nathanify rewrite-review SESSION... --output outputs/private-review`
+to combine completed sessions sharing a baseline. It deduplicates changed
+released copies by hash while retaining run provenance, randomizes the
+reading order, separates diffs, and creates `author-review.zip` without the
+key or diagnostics. Keep the ZIP, manuscript, excerpts and private logs
+off GitHub. `rewrite-feedback` accepts candidate IDs from this combined packet.
+Record a preference for keeping the original with the ID `baseline`.
+
+Run the independent synthetic reviewer benchmark with:
+
+```sh
+python -m scripts.benchmark_rewrite_verifier --endpoint http://127.0.0.1:18089/v1 \
+  --model mlx-community/Qwen3-8B-4bit --output outputs/rewriting/verifier-v2
+```
+
+Use `config/rewrite/local-prose-v2.yaml` with `rewrite --condition B` for
+routine natural-prose use. Supply snapshot and runtime metadata when recording
+an experimental comparison; the generic local profile does not claim what
+weights your server is actually serving.
+
+## Original protocol and general setup
+
 The Python CLI prepares a section of Markdown or plain text, masks sensitive
 spans, and asks a local chat model for an ID-to-paragraph revision. It restores
 exact protected material and independently checks fidelity in a new conversation

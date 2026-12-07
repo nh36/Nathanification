@@ -1,0 +1,11 @@
+version: 2
+model: mlx-community/Qwen3-8B-4bit
+settings: {temperature: 0.45, top_p: 0.9, max_tokens: 1300}
+verify_settings: {max_tokens: 800}
+interface: natural
+granularity: paragraph
+presentation: target-last
+preferences: >-
+  Let the evidence or contested item take subject position when it clarifies the
+  argument. Let the sequence of evidence carry transitions. Remove redundant
+  metadiscourse, but retain scholarly agency and evidential qualifications.

@@ -1,0 +1,47 @@
+version: 2
+name: mosquito-hinge-guidance-comparison
+input_sha256: dbfad431dd9f3f96270910ec04a77a85025d3c37f1fbf043643dbc07d21f3c69
+model: mlx-community/Qwen3-8B-4bit
+model_provenance:
+  runtime: mlx-lm 0.32.2
+  platform: macOS arm64
+  chat_template_options: {enable_thinking: false}
+  prompt_cache: {max_entries: 2, max_bytes: 500000000}
+  snapshots:
+    mlx-community/Qwen3-8B-4bit:
+      revision: 545dc4251c05440727734bcd94334791f6ab0192
+      quantization: 4-bit
+settings: {temperature: 0.60, top_p: 0.9, max_tokens: 260, seed: 14230}
+verify_settings: {max_tokens: 780}
+interface: natural
+presentation: target-last
+targets: [p11]
+preferences: >-
+  Give the evidential contrast grammatical force. Let evidence drive the change
+  of topic; avoid announcing more than the argument establishes. Place a
+  qualification beside the point it restricts.
+commitments:
+  p11:
+    - Later phonological developments are compatible with the conventional assignment.
+    - The named dictionary entry is probably the sole obstacle.
+lock_blocks: ['^\*\*', '^Beijing ', '^蟁:', '^蟁，']
+exclude: [nohara-akitani-2025-mosquito]
+functions: [test-evidential-sufficiency]
+example_limit: 1
+examples:
+  - work: hill-review-baxter-sagart
+    general: true
+    functions: [test-evidential-sufficiency]
+    path: corpus/07 final published/Hill rv 2017 Baxter and Sagart.pdf
+    pdf_page: 4
+    locus: p. 138, move from item-level objections to independently supported contrast
+    start: Unfortunately, their proposals are not sufficiently explicit
+    stop: '3. Starostin motivated'
+    precedents: [separate-the-contrast-from-item-predictions]
+    v2:
+      source: editorial/dossiers/hill-review-baxter-sagart-prose.md#let-the-strongest-evidence-govern-the-scope-of-agreement-138
+      summary: >-
+        The adversative hinge changes grammatical subject from the proponents'
+        rules to the evidence that supports a narrower contrast. Limit the new
+        predicate to what this evidence establishes. Do not transfer the review's
+        emphatic degree of confirmation to a passage about mere compatibility.

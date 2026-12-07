@@ -104,10 +104,11 @@ def response_text(record: dict) -> str:
 
 def call(
     directory: Path, stage: str, backend: Backend, model: str, settings: dict,
-    system: str, payload: dict,
+    system: str, payload: dict | str,
 ) -> dict:
     request = {"model": model, "settings": settings, "system": system,
-               "payload": json_text(payload), "backend": backend.identity, "kind": backend.kind}
+               "payload": json_text(payload) if isinstance(payload, dict) else payload,
+               "backend": backend.identity, "kind": backend.kind}
     path = directory / f"{stage}.json"
     if path.exists():
         previous = json.loads(path.read_text(encoding="utf-8"))
@@ -115,7 +116,15 @@ def call(
             raise ValueError(f"{stage}: checkpoint request differs")
         return previous
     start = time.monotonic()
-    reply = backend.generate(model, settings, system, request["payload"])
+    try:
+        reply = backend.generate(model, settings, system, request["payload"])
+    except OSError as exc:
+        failures = directory / f"{stage}-transport-failures.json"
+        prior = json.loads(failures.read_text("utf-8")) if failures.exists() else []
+        prior.append({"request": request, "error_type": type(exc).__name__,
+                      "message": str(exc), "elapsed_seconds": time.monotonic() - start})
+        atomic(failures, json_text(prior))
+        raise
     record = {"request": request, "reply": asdict(reply), "elapsed_seconds": time.monotonic()-start}
     atomic(path, json_text(record))
     return record
