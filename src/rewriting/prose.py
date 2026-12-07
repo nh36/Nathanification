@@ -292,7 +292,30 @@ def revise(
                     records[key]["trimmed_read_only_echo"] = True
             except ValueError as exc:
                 records[key] = {"generation": "protection_failure", "reason": str(exc)}
+                if not (modular and config.get("repair_protection")):
+                    continue
+                answer = modular.invoke("repair", f"{key}-protection-repair", model, settings, {
+                    "read_only_context": modular.context(document, [key]),
+                    "manuscript_plan": config.get("manuscript_plan"),
+                    "protected": list(by_id[key].spans.values()),
+                    "commitments": config.get("commitments", {}).get(key),
+                    "original": by_id[key].original, "issues": [str(exc)],
+                    "editable": draft, "format": "Return one plain paragraph.",
+                })
+                try:
+                    proposed[key] = by_id[key].normalize_revision(
+                        response_text(answer), masked=False,
+                    )
+                except ValueError as repair_error:
+                    records[key]["protection_repair_error"] = str(repair_error)
+                else:
+                    records[key].update(generation="valid", protection_repaired=True)
     atomic(directory / "proposed.md", document.render(proposed))
+    review_groups = groups if modular and config.get("verify_within_groups") else [targets]
+    grouped = {}
+    for group in review_groups:
+        revisions = {key: proposed[key] for key in group if key in proposed}
+        grouped.update(dict.fromkeys(group, revisions))
     approved = {}
     for key, text in proposed.items():
         row = records[key]
@@ -301,14 +324,14 @@ def revise(
             continue
         claims = config.get("commitments", {}).get(key)
         checks = check(directory, backend, verify_model, verify_settings, document, key,
-                       proposed, claims=claims, modular=modular)
+                       grouped[key], claims=claims, modular=modular)
         row["initial_review"] = checks
         if all(result["verdict"] == "pass" for result in checks.values()):
             approved[key] = text
             row["outcome"] = "accepted"
             continue
         failed = [result for result in checks.values() if result["verdict"] != "pass"]
-        if config.get("repair", True) and all(
+        if not row.get("protection_repaired") and config.get("repair", True) and all(
             r["issues"] and all(i["repairable"] for i in r["issues"]) for r in failed
         ):
             repair_payload = {
@@ -331,7 +354,7 @@ def revise(
                 row["repair_error"] = str(exc)
             else:
                 repair_checks = check(directory, backend, verify_model, verify_settings, document,
-                                      key, {**proposed, key: repaired}, "-repaired", claims,
+                                      key, {**grouped[key], key: repaired}, "-repaired", claims,
                                       modular)
                 row["repair_review"] = repair_checks
                 if all(r["verdict"] == "pass" for r in repair_checks.values()):
@@ -341,23 +364,24 @@ def revise(
                     continue
         row["outcome"] = "restored"
     # Independently approved adjacent edits need one last check in their actual context.
-    changed_proposals = {key: text for key, text in proposed.items()
-                         if text != by_id[key].original}
-    if approved and approved != changed_proposals and len(changed_proposals) > 1:
-        final = dict(approved)
-        for key in approved:
+    for group in review_groups:
+        changed_proposals = {key: proposed[key] for key in group if key in proposed
+                             and proposed[key] != by_id[key].original}
+        group_approved = {key: approved[key] for key in group if key in approved}
+        if not group_approved or group_approved == changed_proposals or len(changed_proposals) < 2:
+            continue
+        failed = False
+        for key in group_approved:
             checks = check(directory, backend, verify_model, verify_settings, document, key,
-                           approved, "-assembled", config.get("commitments", {}).get(key),
+                           group_approved, "-assembled", config.get("commitments", {}).get(key),
                            modular)
             records[key]["assembled_review"] = checks
             if any(r["verdict"] != "pass" for r in checks.values()):
-                final.pop(key)
+                failed = True
+        if failed:
+            for key in group_approved:
                 records[key]["outcome"] = "restored"
-        if final != approved:
-            for key in final:
-                records[key]["outcome"] = "restored"
-            final = {}
-        approved = final
+                del approved[key]
     output = document.render(approved)
     valid = all(r["generation"] == "valid" for r in records.values())
     return output, {

@@ -238,6 +238,12 @@ duplicate and unknown IDs. Matching IDs does not imply a correct historical
 judgment. Grouped generation still returns one paragraph per original
 slot; propose paragraph splits, merges and movements separately rather than
 changing their traceability implicitly.
+`repair_protection: true` permits one focused repair of a deterministic
+protection failure before restoring the original; a successful repair
+still requires independent review.
+With `verify_within_groups: true`, a failed reassembly check restores the
+affected group, not unrelated groups. This setting still requires an
+independent audit of the complete assembled document.
 
 Use `v1/manuscript-plan` to read a separately cleared complete source and
 `v1/manuscript-audit` for a final independent assembled comparison. Store

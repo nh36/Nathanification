@@ -265,3 +265,59 @@ def test_comparison_and_dynamic_retrieval_share_only_intended_material(tmp_path,
     reading_copy = (folder / "review/reading-copy.md").read_text()
     assert label in reading_copy and "The reading is attested in the tablets." in reading_copy
     assert reading_copy.count("The tablets attest the reading.") == 1
+
+
+def test_protection_repair_is_independently_verified(tmp_path):
+    source = tmp_path / "draft.md"
+    source.write_text("This reading is attested in the tablets at *hei*.\n")
+    cfg = load_config(PLAN)
+    del cfg["input_sha256"]
+    cfg["targets"] = ["p1"]
+    cfg["repair_protection"] = True
+
+    class BrokenForm(Stub):
+        def generate(self, model, settings, system, payload):
+            reply = super().generate(model, settings, system, payload)
+            if reply.text == "The tablets attest the reading.":
+                form = "hei" if "## Issues" in payload else "heg"
+                return Reply(f"The tablets attest the reading at *{form}*.", model, {})
+            return reply
+
+    _, _, scope = inputs(source, cfg, ("A",), 1, Path("."))
+    _, [result] = execute(source, cfg, tmp_path / "runs", BrokenForm(), ("A",), 1,
+                          authorization={"provider": "openai", "permission_to_transmit": True,
+                                         "scope_sha256": sha(json_text(scope))})
+    row = result["targets"]["p1"]
+    assert row["protection_repaired"] and row["outcome"] == "accepted"
+    assert set(row["initial_review"]) == {"scholarship", "grammar"}
+
+
+def test_failed_assembled_group_does_not_restore_unrelated_edit(tmp_path):
+    source = tmp_path / "draft.md"
+    original = "The reading is attested in the tablets."
+    source.write_text("\n\n".join([original] * 3) + "\n")
+    cfg = load_config(PLAN)
+    del cfg["input_sha256"]
+    cfg.update(targets=["p1", "p2", "p3"], target_groups=[["p1", "p2"], ["p3"]],
+               verify_within_groups=True, repair=False)
+
+    class Partial(Stub):
+        def generate(self, model, settings, system, payload):
+            reply = super().generate(model, settings, system, payload)
+            if "grammar, syntax" in system:
+                if "## Target id\np2\n" in payload or (
+                    "## Target id\np1\n" in payload and "## Neighbors" not in payload
+                ):
+                    return Reply("not valid JSON", model, {})
+            if "Return exactly 2 target" in payload:
+                return Reply(f"{reply.text}\n\n{reply.text}", model, {})
+            return reply
+
+    _, _, scope = inputs(source, cfg, ("A",), 1, Path("."))
+    folder, [result] = execute(source, cfg, tmp_path / "runs", Partial(), ("A",), 1,
+                               authorization={"provider": "openai", "permission_to_transmit": True,
+                                              "scope_sha256": sha(json_text(scope))})
+    assert result["targets"]["p1"]["assembled_review"]["grammar"]["verdict"] == "uncertain"
+    assert (folder / "private/A-01/output.md").read_text().splitlines()[::2] == [
+        original, original, "The tablets attest the reading.",
+    ]
