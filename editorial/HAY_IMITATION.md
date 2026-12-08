@@ -74,7 +74,7 @@ amounts. Scope, text, provider request IDs, and full usage are kept local.
 | `direct-imitation/output.md` | `a56d11063966b15d7a64751e82389daad988482ebdc7ea0b44a40a1b9d58b99c` |
 | `ordinary-edit/output.md` | `72515e39e37b8794255c5a3937a2ee00c6ebd4749cd45e451ec2ebdb7bed5845` |
 
-## Replication v1 — prepared, not submitted
+## Replication v1 — completed
 
 Four new passages from the same pinned manuscript test different uses
 of the method. Each passage receives one direct imitation and one
@@ -101,40 +101,34 @@ cache-write rate. This requires a separate user-approved ceiling
 (for example **$7.27**) and does not draw from the original $3 ledger.
 The ceiling is local and estimated, not an API billing guarantee.
 
-The prepared payload is local at
-`outputs/rewriting/hay-direct-imitation-replication-v1/proposed-requests.json`.
-The offline preparation module `python -m scripts.prepare_hay_replication`
-checks the manuscript and baseline archive before staging the requests.
-It refuses to replace an existing replication directory. Preview the
-already prepared bundle from the repository root:
+Nathan and the reviewing assistant chose independently before consulting
+the key. Neither ranked an original first.
 
-```sh
-cd "$HOME/Code/Nathanification"
-.venv/bin/nathanify rewrite-prepared --replication
-```
+| Set | Nathan | Reviewing assistant |
+|---|---|---|
+| Opening (initial experiment) | Direct imitation | Direct imitation |
+| P1 — Philological evidence | Direct imitation | Direct imitation |
+| P2 — Historical derivation | Ordinary editing | Direct imitation |
+| P3 — Competing explanations | Direct imitation | Direct imitation |
+| P4 — Conclusion | Direct imitation | Direct imitation |
 
-After reviewing the exact local requests and approving the separate
-budget, substitute the printed SHA-256 and run this from the same
-directory in your own Terminal:
+Nathan preferred direct imitation in four of five comparisons; the
+reviewing assistant preferred it in five of five. Nathan objected to
+“remains to be determined” at the end of his preferred P2 control. This
+is an objection to that wording, not a change to the imitation prompt.
+The eight replication replies sum to **$1.021494** in locally estimated
+usage costs.
 
-```sh
-(
-  set +x
-  unset OPENAI_LOG
-  credential="$(cat "$HOME/Code/WtSOCR/work/openai-api-key")" || exit 1
-  [ -n "$credential" ] || exit 1
-  OPENAI_API_KEY="$credential" .venv/bin/nathanify rewrite-prepared --replication \
-    --max-usd 7.27 --approve PASTE_PREVIEW_SHA256_HERE
-)
-```
+The opening, P1, P3 and P4 are the author-approved positive examples.
+Their exact texts and checksums are archived locally under
+`outputs/rewriting/hay-direct-imitation-replication-v1/author-preferences/v1/`.
+P2 is stored separately as an author-preferred **control**. The frozen
+requests and run records remain in the replication workspace; the baseline
+v1 archive is unchanged. `python -m scripts.archive_hay_preferences` creates
+the decisions archive from those local records without replaying the run.
 
-The packet will be written to
-`outputs/rewriting/hay-direct-imitation-replication-v1/run/author-review.zip`.
-It contains four sets, each with three anonymously labeled texts: the
-original and both model outputs. Each reviewer should independently rank
-or tie the candidates within each set and flag unacceptable shifts of
-evidence, attribution or uncertainty before consulting the blind key.
-Report the two rankings separately, by passage, including ties and
-failures. The blind key, per-arm request/response/usage files and dedicated
-ledger are in `run/private/`. An interrupted run retains its logs and
-does not replay or publish a partial packet.
+Direct imitation from authentic reference prose is now the provisional
+core method, not a guarantee of preference on every passage. The
+[reference-selection experiment](REFERENCE_SELECTION.md) asks whether
+the earlier analytical work helps choose prose examples. It does not send
+that analysis to the model or reorganize the application around it.

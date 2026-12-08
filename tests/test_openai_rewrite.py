@@ -334,6 +334,110 @@ def test_prepared_replication_uses_dedicated_ledger_and_blinds_each_pair(
     assert all(arm not in reading for arm in requests)
 
 
+def test_prepared_reference_selection_keeps_controls_and_blinds_each_set(
+    prepared_trial, monkeypatch
+):
+    httpx = pytest.importorskip("httpx")
+    requests, prior_budget, run, args, _ = prepared_trial
+    workspace = run.parent
+    args = args[:-2] + ["--reference-selection"]
+    arms = prepared_runner.REFERENCE_ARMS
+    start, end = prepared_runner.REFERENCE_START, prepared_runner.REFERENCE_END
+    target_input = prepared_runner.target_input
+    frozen = {**requests["direct-imitation"],
+              "input": f"{start}Fixed prose.{end}{target_input('Earlier passage.')}"}
+    baseline = workspace / "baseline"
+    baseline.mkdir()
+    baseline_text = json_text({"direct-imitation": frozen})
+    (baseline / "proposed-requests.json").write_text(baseline_text, encoding="utf-8")
+    monkeypatch.setattr(prepared_runner, "BASELINE", baseline)
+    monkeypatch.setattr(prepared_runner, "BASELINE_REQUEST_SHA", sha(baseline_text))
+    bundles, targets, originals = {}, {}, {}
+    for number in range(1, 4):
+        target = f"T{number}"
+        originals[target] = original = f"Synthetic original {number}."
+        targets[target] = {"original_sha256": sha(original), "requests": {}}
+        bundles[target] = {}
+        for arm in arms:
+            ref = "Fixed prose." if arm == "A" else f"Synthetic reference {arm}{number}."
+            body = {**frozen, "input": f"{start}{ref}{end}{target_input(original)}"}
+            bundles[target][arm] = body
+            targets[target]["requests"][arm] = {
+                "body_sha256": sha(json_text(body)), "reference_sha256": sha(ref),
+            }
+    request_file = workspace / "proposed-requests.json"
+    preflight = json_text({
+        "protocol": "reference-selection-v1", "targets": targets,
+        "baseline_requests_sha256": sha(baseline_text),
+    })
+    (workspace / "reference-and-preflight.json").write_text(preflight, encoding="utf-8")
+    sent = []
+
+    def handler(request):
+        sent.append(json.loads(request.content))
+        return httpx.Response(200, json={
+            "id": f"resp_{len(sent)}", "model": "gpt-6.2-astra", "status": "completed",
+            "output": [{"type": "message", "content": [
+                {"type": "output_text", "text": f"Synthetic revision {len(sent)}."},
+            ]}],
+            "usage": {"input_tokens": 100, "output_tokens": 40, "total_tokens": 140},
+        })
+
+    monkeypatch.setattr(prepared_runner, "OpenAIResponses",
+                        partial(OpenAIResponses, client=official_client(handler)))
+    runner = CliRunner()
+    body = bundles["T1"]["B"]
+    for key, value in (
+        ("instructions", "Changed instructions."),
+        ("input", f"{start}Synthetic reference B1.{end}{target_input('Wrong original.')}"),
+    ):
+        request_file.write_text(json_text({
+            **bundles, "T1": {**bundles["T1"], "B": {**body, key: value}},
+        }), encoding="utf-8")
+        result = runner.invoke(main, args)
+        assert result.exit_code != 0 and "frozen settings differ" in result.output
+
+    encoded = json_text(bundles)
+    request_file.write_text(encoded, encoding="utf-8")
+    preview = runner.invoke(main, args)
+    assert preview.exit_code == 0 and "12 requests" in preview.output
+    approve = ["--approve", sha(encoded)]
+    assert approve[1] in preview.output
+    for flags, error in (([], "spending ceiling"),
+                         (["--max-usd", "0.01"], "exceeds approved limit")):
+        blocked = runner.invoke(main, args + approve + flags)
+        assert blocked.exit_code != 0 and error in blocked.output
+    assert not sent and not run.exists()
+    monkeypatch.setenv("OPENAI_API_KEY", "mock-only")
+    dispatch = args + approve + ["--max-usd", "1"]
+    result = runner.invoke(main, dispatch)
+    assert result.exit_code == 0, result.output
+    assert sent == [body for group in bundles.values() for body in group.values()]
+    private = run / "private"
+    assert (private / "reference-and-preflight.json").read_text() == preflight
+    assert len(list(private.glob("T*/*/response.json"))) == 12
+    assert all(json.loads(p.read_text())["usage"]["total_tokens"] == 140
+               for p in private.glob("T*/*/reply.json"))
+    with sqlite3.connect(private / "spend.sqlite3") as db:
+        assert db.execute("SELECT count(*) FROM api_attempts").fetchone() == (12,)
+    with sqlite3.connect(prior_budget.path) as db:
+        assert db.execute("SELECT count(*) FROM api_attempts").fetchone() == (0,)
+    key = json.loads((private / "blind-key.json").read_text())
+    assert len(key) == 15
+    with ZipFile(run / "author-review.zip") as packet:
+        assert packet.namelist() == ["reading-copy.md"]
+        reading = packet.read("reading-copy.md").decode()
+    assert "Synthetic reference" not in reading and "Fixed prose." not in reading
+    for target, original in originals.items():
+        assert f"## Passage {target}" in reading and original in reading
+        by_target = {label: row["source"] for label, row in key.items()
+                     if row["target"] == target}
+        assert set(by_target.values()) == {"original", *arms}
+        assert all(f"### Candidate {label}" in reading for label in by_target)
+    replay = runner.invoke(main, dispatch)
+    assert replay.exit_code != 0 and "no replay" in replay.output and len(sent) == 12
+
+
 def test_prompt_components_versioning_controls_and_native_review_schema():
     cfg = load_config(PLAN)
     base = dict(task="task", examples=["authentic"], analysis=["analysis"], protected={},

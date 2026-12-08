@@ -1,0 +1,109 @@
+# PDF page and inclusive pdftotext -layout line numbers. Ranges retain one
+# continuous argument per excerpt, omitting page furniture and indicated displays.
+excerpts:
+  grammar-history:
+    map: hill-2014-grammar-conditioned
+    year: 2014
+    pdf: Hill ar 2014 grammatically conditioned sound change.pdf
+    source_sha256: ad5560c71cf000da556deb3c18f27ffa702078b114755321c78f9e0742ab7dad
+    printed: 211–225, opening historical case through the concluding methodological argument
+    ranges: [[1, 27, 51], [2, 3, 52], [3, 3, 51], [4, 3, 53], [5, 3, 49], [6, 3, 49], [7, 3, 50], [8, 3, 48], [9, 3, 49], [10, 3, 51], [11, 3, 49], [12, 3, 36], [12, 43, 45], [13, 3, 9], [13, 15, 48], [14, 3, 50], [15, 3, 20]]
+  grammar-tests:
+    map: hill-2014-grammar-conditioned
+    year: 2014
+    pdf: Hill ar 2014 grammatically conditioned sound change.pdf
+    source_sha256: ad5560c71cf000da556deb3c18f27ffa702078b114755321c78f9e0742ab7dad
+    printed: 216–221, chronological case survey from 1972 to before the 1985 entry
+    ranges: [[6, 29, 49], [7, 3, 50], [8, 3, 48], [9, 3, 49], [10, 3, 51], [11, 3, 38]]
+  mirative-method:
+    map: hill-2012-mirativity
+    year: 2012
+    pdf: Hill ar 2012 mirativity does not exist.pdf
+    source_sha256: 107b02568048cd68f484393f0161e0cc1a6266f30b454bc34f3d25618a47e809
+    printed: 428–430, sections 3.4 and 4
+    ranges: [[40, 3, 42], [41, 3, 43], [42, 3, 34]]
+  kuki:
+    map: hill-2014-kuki-chin
+    year: 2014
+    pdf: Hill ar 2014 proto-kuki-chin.pdf
+    source_sha256: 1ba2c09c204f5eff32ed3aed73c5c758f57e5adfaa5d368db81215f8937652a0
+    printed: 14–26, sections 4–8, with tabular comparisons and footnotes omitted
+    ranges: [[4, 15, 45], [5, 3, 42], [6, 3, 20], [6, 39, 50], [7, 3, 23], [7, 42, 48], [8, 3, 20], [8, 34, 46], [9, 22, 36], [9, 43, 47], [10, 3, 5], [10, 22, 42], [11, 3, 20], [11, 39, 49], [12, 3, 16], [12, 29, 50], [13, 3, 54], [14, 3, 48], [15, 3, 40], [16, 3, 29]]
+  ablaut:
+    map: hill-2019-ablaut
+    year: 2019
+    pdf: Hill ar 2019 The prefix g- and -o- ablaut in Tibetan.pdf
+    source_sha256: 9585e9b40aaf233da0396cb4e7f1eaccc53bd83ddebc124c0253c1ca052520ba
+    printed: 229–234, argument from the standard account through the conclusion
+    ranges: [[1, 28, 48], [2, 3, 37], [3, 3, 38], [4, 10, 39], [5, 3, 48], [6, 3, 13]]
+  ersu:
+    map: hill-2022-ersuic
+    year: 2022
+    pdf: Hill ar 2022 Two notes on Proto-Ersuic.pdf
+    source_sha256: 8a9a1d2f3da6913db753deea30d78a9cfdf41d2186181e0c27919c5424e97c30
+    printed: 105–111, sections 1–4, without tables or footnote bodies
+    ranges: [[1, 36, 44], [2, 3, 38], [3, 3, 33], [4, 38, 43], [5, 30, 37], [6, 3, 43], [7, 3, 37]]
+  fire:
+    map: hill-2013-fire
+    year: 2013
+    pdf: Hill ar 2013 OChi sm.pdf
+    source_sha256: 37afb09b021e9ca79d8a144f0c2b3c0e60f6d10490f452b9d17e947ebddfddf4
+    printed: 60–70, assessment of the Old Tibetan reading and implications for the Chinese argument
+    ranges: [[1, 43, 44], [2, 3, 35], [3, 3, 48], [4, 3, 44], [5, 3, 39], [6, 2, 45], [7, 3, 45], [8, 3, 36], [9, 3, 38], [10, 3, 9], [10, 15, 19], [10, 26, 31], [11, 3, 19]]
+  contextual:
+    map: hill-2013-contextual-semantics
+    year: 2013
+    pdf: Hill ar 2013 contextual semantics.pdf
+    source_sha256: cd3eed5fe518b37512a3a800f7ce8744b39c612162d922a46dec6c30aa1cca1f
+    printed: 47–52, body of the published reply
+    ranges: [[1, 19, 46], [2, 1, 47], [3, 1, 45], [4, 1, 47], [5, 1, 48], [6, 1, 19]]
+  mongolian:
+    map: hill-mongolian-indirect
+    year: "2012/2013"
+    pdf: Hill ar 2013 Mong indirect.pdf
+    source_sha256: f2b4be5723cadc3bd525ca02fdcf3873c8ffe79b9645fcfab30b76ca92137785
+    printed: 11–18, typological framing through the analysis
+    ranges: [[2, 9, 30], [3, 3, 46], [4, 3, 43], [5, 3, 48], [6, 3, 48], [7, 3, 47], [8, 3, 48], [9, 3, 8]]
+  perfect:
+    map: hill-2017-perfect-experiential
+    year: 2017
+    pdf: Hill ch 2017 perfect experiential.pdf
+    source_sha256: 6ecf3facafa653f65edfab1ff8d315cf6c68c6e03ac2407091195dc1b0366b6d
+    printed: 131–138, introduction, terminology and distinction from the perfect; self-reused discussion and long illustration omitted
+    ranges: [[7, 11, 36], [8, 5, 29], [9, 4, 37], [10, 5, 23], [11, 23, 37], [12, 5, 48], [13, 4, 35], [14, 5, 15], [14, 35, 40]]
+  scholarship:
+    map: hill-2021-trans-himalayan-scholarship
+    year: 2021
+    pdf: Hill ch 2021 Scholarship on Trans-Himalayan.pdf
+    source_sha256: 09afb0e91dc4127656eb69488259e9bd19fb76340d35be4d000633101bf738fc
+    printed: 111–115, introduction and research trends
+    ranges: [[17, 5, 29], [18, 5, 43], [19, 5, 46], [20, 5, 46], [21, 5, 22]]
+
+random_pool: [ablaut, contextual, ersu, fire, grammar-tests, kuki, mirative-method, mongolian, perfect, scholarship]
+matches:
+  T1:
+    C:
+      kuki: Historical phonology article comparing consonantal outcomes and alternative histories across related varieties.
+      ersu: Comparative segmental history with arguments about whether an apparent reversal is inherited or innovative.
+      fire: Philological source scrutiny and comparative reconstruction of segmental material.
+    D:
+      grammar-history: "Map orders and survey: distinguish evidence for a phonological path from a possible restoration or competing order."
+      contextual: "Dossier §§1–3: distinguish a possible reading, a normal reading and evidence for an unrestricted claim."
+  T2:
+    C:
+      grammar-history: Sound change, syncope and conditioning, including historical comparisons and cases from Indo-European.
+      ersu: Reconstruction and conditioned vowel histories assessed from reflexes across related varieties.
+    D:
+      grammar-tests: "Map survey and dossier §§3–4: turn apparent nonapplications into diagnostic comparisons without treating the countermodel as proven."
+      kuki: "Dossier §§3–5 and map's comparison steps: isolate an independently discriminating witness and retain weak cases as limits."
+      ablaut: "Map's repair and assignment steps: work a proposed explanation forward, preserve the failed output and compare independent witnesses."
+  T3:
+    C:
+      grammar-history: History and methodology of the regular-sound-change tradition central to the book’s domain.
+      scholarship: Chapter-length disciplinary overview by the same author on the practice and history of comparative research.
+    D:
+      mirative-method: "Map conclusion and dossier transfer: separate descriptive success, explanation and the warrant for generalizing."
+      perfect: "Map introduction and terminology anchors: motivate a methodological distinction and establish how an informative counterexample would bear on it."
+      contextual: "Dossier §§1–4: turn a stated methodological principle into falsifiable diagnostics and delimit their consequences."
+      mongolian: "Map opening-to-ending: set out a comparison procedure, then end by stating precisely what the comparison cannot decide."
+      scholarship: "Map framing and ending: make the architecture serve the research question while keeping limits of the evidence visible."

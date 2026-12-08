@@ -119,8 +119,8 @@ transmission and require explicit approval before dispatch. The CLI does
 not depend on that interface.
 
 The [Hay baseline and replication record](HAY_IMITATION.md) documents
-the author-approved result and how to preview and launch the separately
-budgeted four-passage replication.
+the author-approved results. The [reference-selection protocol](REFERENCE_SELECTION.md)
+gives the Terminal commands and separate budget for the twelve-request comparison.
 
 ## Approve the exact material before running
 
